@@ -1,7 +1,7 @@
 {
-  "edition": "2026-11-28-am",
+  "edition": "2026-11-28-pm1",
   "date": "2026-11-28",
-  "updated_at": "2026-11-28T04:40:32-05:00",
+  "updated_at": "2026-11-28T20:04:52-05:00",
   "lead": "trump-melania-thanksgiving-troops-victory-at-hand",
   "stories": [
     {
@@ -5113,6 +5113,44 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-documentary-will-be-called-the-halo-effect",
+      "date": "2026-11-28",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Announces His Documentary Will Be Called “The Halo Effect”",
+      "deck": "No release date, no platform, no plot. He did tag a Los Angeles creative studio.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has a documentary. It has a title.\n\nAt 7:41 p.m. Saturday, he announced it on X: “The clavicular documentary will be called ‘The Halo Effect.’” He tagged @creatyler, whose website describes Crea Tyler Corp as a Los Angeles creative studio with past films for Iman Gadzhi and Robin Sharma.\n\nHe did not say when it comes out, where it will stream, or what happens in it.\n\nThe halo effect is the psychology term for assuming attractive people are better at everything else.\n\nWithin 20 minutes, 209 people liked the post.",
+      "pull_quote": "The clavicular documentary will be called “The Halo Effect”",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-documentary-will-be-called-the-halo-effect.jpg",
+        "alt": "FNN graphic: The Halo Effect",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular announced Saturday night that his documentary will be called “The Halo Effect.” No release date, no platform, no plot.",
+        "caption": "“THE HALO EFFECT.”"
+      },
+      "record": [
+        {
+          "date": "2026-11-28",
+          "date_label": "Saturday, 7:41 p.m. ET, post",
+          "label": "“The clavicular documentary will be called “The Halo Effect” @creatyler” 209 likes, 3 reposts, 18 replies, 4 quotes, 8,037 views at about 8:05 p.m. ET Saturday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2126839023658586506",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "date_label": "Studio website (the account he tagged links here)",
+          "label": "Crea Tyler Corp: “a creative studio partnering with leading brands and innovators,” Los Angeles, CA; selected work includes Iman Gadzhi The Great Reset and Robin Sharma The Wealth Money Can't Buy.",
+          "source": "crea.us",
+          "url": "https://crea.us",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-lasers-off-last-facial-hair-on-stream",
