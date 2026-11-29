@@ -1,9 +1,201 @@
 {
-  "edition": "2026-11-28-pm1",
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T20:04:52-05:00",
-  "lead": "trump-melania-thanksgiving-troops-victory-at-hand",
+  "edition": "2026-11-29-am",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T04:42:25-05:00",
+  "lead": "centcom-iran-no-longer-has-a-navy-fabricated-lie",
   "stories": [
+    {
+      "slug": "centcom-iran-no-longer-has-a-navy-fabricated-lie",
+      "section": "freedom",
+      "kicker": "CENTCOM · FACT CHECK",
+      "headline": "Iran's Navy Chief Claimed His Commandos Retook Two Tankers From Sleeping Americans. CENTCOM: “Iran No Longer Has a Navy”",
+      "deck": "U.S. Central Command called the tanker story “another fabricated lie,” said the USS Abraham Lincoln was never hit, and said there is no toll on Hormuz.",
+      "body": "Iranian state media quoted Navy Commander Shahram Irani: “They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back.” The Americans guarding the ship, he said, were “asleep.”\n\nCENTCOM's answer Friday night on X: “Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie.”\n\nHis claim that Iran hit the USS Abraham Lincoln? The strike group “was well defended and never struck by Iran,” and it came home last month.\n\nA toll on Hormuz? “There is no toll for passing ships.”",
+      "pull_quote": "Iran no longer has a navy.",
+      "record": [
+        {
+          "date": "2026-11-27",
+          "label": "CENTCOM on X, 7:05 p.m. ET: “An Iranian military commander made multiple FALSE claims concerning U.S. Forces over the past 24 hours”; “CLAIM: The U.S. military stole two Iranian oil tankers and the IRGC's navy retook the vessels while American troops on board slept”; “FACT: Iran no longer has a navy.”",
+          "source": "U.S. Central Command on X",
+          "url": "https://x.com/CENTCOM/status/2126467565253779814",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Tasnim quoting Navy Commander Amir Shahram Irani: “They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back”; “the team assigned to protect it was asleep”; CENTCOM: “Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie”; “The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result. In fact, the strike group completed a historically successful combat deployment to the Middle East and safely returned to the United States last month”; “there is no toll for passing ships”",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "CENTCOM denied the claims Friday; “Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie”; the carrier strike group “was well defended and never struck by Iran”; a June memorandum of understanding later collapsed",
+          "source": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/us-israel-iran-war/us-central-command-denies-iranian-commanders-claims-about-seized-tankers-carrier-strike-hormuz-toll/4141102",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "CENTCOM says Iran “no longer has a navy,” rejects tanker and carrier claims as false",
+          "source": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/centcom-says-iran-no-longer-has-a-navy-rejects-tanker-carrier-claims-as-false-3233369",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/centcom-iran-no-longer-has-a-navy-fabricated-lie.jpg",
+        "alt": "FNN graphic: no navy",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Iran's navy chief claimed his commandos retook two tankers from sleeping Americans. CENTCOM: “Iran no longer has a navy.” The tanker tale: “another fabricated lie.”",
+        "caption": "“IRAN NO LONGER HAS A NAVY”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-29"
+    },
+    {
+      "slug": "musk-usaid-scam-useful-parts-went-to-state-kristof",
+      "section": "freedom",
+      "kicker": "ELON MUSK",
+      "headline": "Kristof Blames the USAID Cuts. Musk: “Anything That Seemed Even Remotely Good Was Transferred to the State Department”",
+      "deck": "Kristof blames the cuts for deaths in South Sudan. Musk: the useful parts moved. State, July 2025: programs that “advance American interests” went there.",
+      "body": "Saturday, New York Times columnist Nicholas Kristof wrote from South Sudan that Elon Musk's USAID cuts closed clinics and cost lives. He called the cuts Trump's “most lethal policy.”\n\nMusk hasn't budged. “USAID was a scam,” he posted early Sunday. “Anything that seemed even remotely good was transferred to the State Department.”\n\nThat handoff is on the record. On July 1, 2025, the State Department said programs that “advance American interests” would be run by State “with more accountability, strategy, and efficiency.”\n\nKristof renewed his offer to tour aid programs with Musk. Musk had turned him down before.",
+      "pull_quote": "Anything that seemed even remotely good was transferred to the State Department.",
+      "record": [
+        {
+          "date": "2026-11-29",
+          "label": "Musk, 1:49 a.m. ET: “USAID was a scam. Anything that seemed even remotely good was transferred to the State Department.”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2126931585404486025",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Musk, 3:31 p.m. ET: “USAID was a regime change operation for global homogenization. Whatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department.”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2126775898376675646",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Kristof's column from South Sudan on the aid cuts (paywalled; described through the coverage below)",
+          "source": "The New York Times (Nicholas Kristof)",
+          "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Kristof called the cuts Trump's “most lethal policy”; “I thought I still owed him an account of what he missed on this trip to South Sudan”; he reported clinic closures and deaths; Musk declined an earlier invitation",
+          "source": "Common Dreams",
+          "url": "https://www.commondreams.org/news/elon-musk-south-sudan-usaid",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Kristof, 9:02 a.m. ET: “Elon Musk insists that no one died after he slashed humanitarian aid”; per the full post embedded by Common Dreams: “I had invited Musk to come on a trip like this to see the consequences of aid cuts. He declined. But I renew my offer”",
+          "source": "Nicholas Kristof on X",
+          "url": "https://x.com/NickKristof/status/2126678057763438780",
+          "role": null
+        },
+        {
+          "date": "2025-07-01",
+          "label": "State Department: on July 1, “USAID will officially cease to implement foreign assistance. Foreign assistance programs that align with administration policies—and which advance American interests—will be administered by the State Department, where they will be delivered with more accountability, strategy, and efficiency.”",
+          "source": "U.S. State Department",
+          "url": "https://statedept.substack.com/p/making-foreign-aid-great-again",
+          "role": null
+        },
+        {
+          "date": "2025-07-01",
+          "label": "“The State Department is taking over programs previously run by the U.S. Agency for International Development (USAID)”",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Health/usaid-programs-now-run-state-department-agency-ends/story?id=123373289",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-usaid-scam-useful-parts-went-to-state-kristof.jpg",
+        "alt": "FNN graphic: transferred to State",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Times' Kristof blames Musk's USAID cuts for deaths in South Sudan. Musk: “Anything that seemed even remotely good was transferred to the State Department.”",
+        "caption": "“TRANSFERRED TO THE STATE DEPARTMENT”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-29"
+    },
+    {
+      "slug": "nyt-anthropic-essay-ipo-day-omidyar-not-disclosed",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · UNMASKED",
+      "headline": "The Times Ran Its New AI Writer's Anthropic Essay on IPO Day. Not in the Author Line: Her Funder Owns Anthropic Shares",
+      "deck": "Omidyar Network paid Jasmine Sun as a 2026 Reporter in Residence and has held Anthropic stock since 2024. The Times' author line mentioned neither.",
+      "body": "On Nov. 17, the New York Times named Jasmine Sun its newest Opinion writer. On Nov. 18, the day Anthropic priced its IPO, the Times ran her essay on Anthropic.\n\nThe author line: “Ms. Sun writes about A.I. and Silicon Valley for Opinion.”\n\nNot mentioned: Omidyar Network named her a 2026 Reporter in Residence, a stipend reported at about $50,000. Omidyar bought Anthropic shares in 2024.\n\nHer own Substack lists Omidyar as a supporter. Nothing shows Omidyar shaped the essay, and Omidyar says residents keep editorial control.\n\nThe Times didn't respond to TFTC's request for comment.",
+      "pull_quote": "Ms. Sun writes about A.I. and Silicon Valley for Opinion.",
+      "record": [
+        {
+          "date": "2026-11-17",
+          "label": "Opinion editor Kathleen Kingsbury: “I'm delighted to tell you about two hires I've been eager to bring aboard: Jasmine Sun as Opinion's newest writer”",
+          "source": "The New York Times Company",
+          "url": "https://www.nytco.com/press/new-hires-in-opinion",
+          "role": null
+        },
+        {
+          "date": "2026-11-18",
+          "label": "The essay (paywalled; author line as quoted by Sulat, TFTC and Dealroom)",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Essay ran Nov. 18, “the day Anthropic priced its IPO, and the author line named no funder”; author line as reported: “Ms. Sun writes about A.I. and Silicon Valley for Opinion”; the $50,000 figure comes from a recruitment listing that is gone (“treat it as reported”); “Nothing in the record shows a funder directing her coverage”",
+          "source": "Sulat (JP Caparas)",
+          "url": "https://news.sulat.com/2026/11/28/nyt-sun-omidyar-disclosure/",
+          "role": null
+        },
+        {
+          "date": "2026-01-15",
+          "label": "2026 class of Reporters in Residence includes “Jasmine Sun,” who “will examine the communities, values, and subcultures that drive the AI industry”",
+          "source": "Omidyar Network",
+          "url": "https://omidyar.com/update/omidyar-network-announces-2026-class-of-reporters-in-residence",
+          "role": null
+        },
+        {
+          "date": "2024-04-01",
+          "label": "Omidyar Network “recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX's bankruptcy proceedings”",
+          "source": "Omidyar Network",
+          "url": "https://omidyar.com/update/omidyar-network-purchases-shares-of-anthropic",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Sun's About page: “This project has been supported by Omidyar Network's Reporters in Residence”",
+          "source": "Jasmine Sun's Substack",
+          "url": "https://jasmi.news/about",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Author line, in full: “Ms. Sun writes about A.I. and Silicon Valley for Opinion.” The Times, Sun, Omidyar Network and Tarbell “did not respond to requests for comment”",
+          "source": "TFTC",
+          "url": "https://www.tftc.io/nyt-anthropic-ipo-essay-omidyar-funding-no-disclosure",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nyt-anthropic-essay-ipo-day-omidyar-not-disclosed.jpg",
+        "alt": "FNN graphic: the author line",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Times ran its new AI writer's Anthropic essay on IPO day. The author line: “Ms. Sun writes about A.I. and Silicon Valley for Opinion.” Not mentioned: her funder owns Anthropic shares.",
+        "caption": "WHAT THE AUTHOR LINE LEFT OUT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-29"
+    },
     {
       "slug": "trump-melania-thanksgiving-troops-victory-at-hand",
       "section": "freedom",
@@ -9470,6 +9662,263 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in a $590 fake Rolex, logged about 34 approaches and one probable number, and flies to Miami Wednesday for a palatal expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "south-carolina-methodist-churches-keep-their-buildings",
+      "date": "2026-11-29",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Outside the Ambit of This Court's Authority”: Judge Tosses Methodist Suits to Take 70 Departing Churches' Buildings",
+      "deck": "Churches that left the United Methodist Church were sued for their property. A South Carolina judge says a civil court can't enforce a church rulebook.",
+      "byline": "By FNN Desk",
+      "body": "The Methodist Church of Simpsonville has stood on Southeast Main Street since 1916. When its people voted to leave the United Methodist Church, the denomination's South Carolina Conference sued for the property and the pastor's parsonage.\n\nOn Nov. 13, Circuit Judge Brian Gibbons threw the case out, along with suits against dozens of other departing churches. The conference, he wrote, “asks this Court to interpret and apply its religious doctrine,” questions “outside the ambit of this Court's authority.”\n\nMost of the church's deeds had no trust clause at all.\n\nThe conference called the ruling “disappointing” and plans to appeal.",
+      "pull_quote": "Outside the ambit of this Court's authority",
+      "record": [
+        {
+          "date": "2026-11-25",
+          "label": "Gibbons, Nov. 13: “(T)he Conference's Complaint asks this Court to interpret and apply its religious doctrine, as set forth in the UMC Book of Discipline, and to find that Simpsonville Methodist has violated the religious text”; “outside the ambit of this Court's authority”; most deeds lacked a trust clause; conference: “While this development is disappointing”; it intends “to appeal these rulings”",
+          "source": "The State (Bristow Marchant)",
+          "url": "https://www.thestate.com/living/religion/article318230644.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-23",
+          "label": "Suits against about 70 churches dismissed; the conference plans to appeal; departures followed the 2024 vote affirming gay marriage and ordination",
+          "source": "The Post and Courier",
+          "url": "https://www.postandcourier.com/greenville/news/methodist-church-lawsuit-dismissed-disaffiliate/article_6cd91b48-3d45-47f4-8259-5c2d11fa9c12.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-17",
+          "label": "Orders cover 68 consolidated churches plus the Simpsonville and Duncan Memorial cases",
+          "source": "Baptist News Global",
+          "url": "https://baptistnews.com/article/south-carolina-judge-wont-rule-on-70-umc-disaffiliation-claims/",
+          "role": null
+        },
+        {
+          "date": "2026-11-16",
+          "label": "The suit sought the property and to “force Pastor Smith out of the church-owned parsonage”; church founded 1916",
+          "source": "ReligiousLiberty.TV",
+          "url": "https://religiousliberty.tv/judge-throws-out-united-methodist-lawsuit-over-departing-churchs-property-citing-legal-double-standard/",
+          "role": null
+        },
+        {
+          "date": "2025-01-28",
+          "label": "Original suit seeks for pastor Michael Smith “to move out of the church's parsonage”",
+          "source": "The Post and Courier",
+          "url": "https://www.postandcourier.com/greenville/simpsonville-methodist-lawsuit-united-former-denomination/article_19cd776c-dcf3-11ef-97bb-cbfbca932436.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/south-carolina-methodist-churches-keep-their-buildings.jpg",
+        "alt": "FNN graphic: the church keeps its building",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A South Carolina judge threw out the Methodist conference's suits to take the buildings of churches that left: questions “outside the ambit of this Court's authority.”",
+        "caption": "“OUTSIDE THE AMBIT OF THIS COURT'S AUTHORITY”"
+      }
+    },
+    {
+      "slug": "adoption-month-two-mothers-four-sons",
+      "date": "2026-11-29",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“Children Are a Gift From God No Matter How They Come to You”: As Adoption Month Ends, Two Mothers Celebrate Fourth Sons",
+      "deck": "A Texas foster family made 1-year-old Joey theirs for good. A Catholic radio host who grieved infertility thanked the birth mothers of her four adopted boys.",
+      "byline": "By FNN Desk",
+      "body": "As National Adoption Month ends, two mothers are giving thanks for their fourth sons.\n\nIn Tyler, Texas, 13 children were adopted on Smith County's Adoption Day, KLTV reported. One was 1-year-old Joey, adopted by foster parents Christine and Manly Michaelson.\n\n“Children are a gift from God no matter how they come to you,” Christine said. “He's always been a Michaelson.”\n\nEWTN Radio host Leigh Snead, who has written about infertility, has four adopted boys. Her thanks go to their birth mothers: “Being asked to be the mother of another woman's child is the greatest gift I have ever received.”",
+      "pull_quote": "Children are a gift from God no matter how they come to you.",
+      "record": [
+        {
+          "date": "2026-11-25",
+          "label": "Smith County Adoption Day at Central Baptist Church, Tyler: 13 children adopted; Christine Michaelson: “Today we got to adopt our fourth son, Joseph”; “Children are a gift from God no matter how they come to you”; “He's always been a Michaelson”",
+          "source": "KLTV",
+          "url": "https://www.kltv.com/2026/11/26/1-year-old-joseph-one-thirteen-children-adopted-smith-countys-adoption-day/",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "The adoption day concluded National Adoption Month",
+          "source": "Texas Express (summarizing KLTV)",
+          "url": "https://texasexpres.com/local-news/tyler-family-adopts-one-year-old-joseph-michaelson-during-smith-county-adoption-day",
+          "role": null
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Leigh Snead of The Catholic Association, EWTN Radio host, four adopted boys: “I'm thankful for the brave love shown by all my sons' birth mothers and for all those women who choose life for their children”; “Being asked to be the mother of another woman's child is the greatest gift I have ever received”",
+          "source": "ChurchPop",
+          "url": "https://www.churchpop.com/why-one-mother-celebrates-the-joy-of-adoption-every-thanksgiving/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Psalm 68:6: “God setteth the solitary in families”; Psalm 127:3: “Lo, children are an heritage of the Lord”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9%3BPsalm+127%3A3%3BPsalm+68%3A6%3BJohn+1%3A46%3BMatthew+5%3A10%3BEphesians+6%3A11%3BMatthew+22%3A21%3BJames+1%3A27&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/adoption-month-two-mothers-four-sons.jpg",
+        "alt": "FNN graphic: a gift from God",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "As Adoption Month ends, two mothers give thanks for fourth sons. One of them: “Children are a gift from God no matter how they come to you.”",
+        "caption": "“A GIFT FROM GOD”"
+      }
+    },
+    {
+      "slug": "kirk-doesnt-take-talent-to-be-courageous",
+      "date": "2026-11-29",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“It Doesn't Take Talent to Be Courageous”: Charlie Kirk's Line, and the Prayer Erika Kirk Gave Students for Hard Days",
+      "deck": "At Turning Point's summit in July, Erika Kirk passed on her husband's line about courage and taught student leaders a prayer: “Just give me stronger shoulders.”",
+      "byline": "By FNN Desk",
+      "body": "Today is the first Sunday of Advent. Here is a line Charlie Kirk used to tell young people, as his widow, Erika, passed it on.\n\nAt Turning Point USA's Chapter Leadership Summit in July, students asked her how to be brave on campus.\n\n“You show up every day. That's step one,” she said. “Charlie would say it doesn't take talent to be courageous.”\n\n“It's a muscle.”\n\nThen a prayer for heavy days: “God do not give me any less of a burden on my shoulders. Just give me stronger shoulders.”",
+      "pull_quote": "It doesn't take talent to be courageous.",
+      "record": [
+        {
+          "date": "2026-07-13",
+          "label": "Erika Kirk, Chapter Leadership Summit (transcript with video): “Some of you asked, how do I be courageous on campus? You show up every day. That's step one. Charlie would say it doesn't take talent to be courageous. I agree with that. But it takes consistency, and it's a muscle”; “God do not give me any less of a burden on my shoulders. Just give me stronger shoulders”",
+          "source": "Gan Jing World (video and transcript)",
+          "url": "https://www.ganjingworld.com/video/1imegs7hqqa3kGFRgV0NPgUzc1ed1c",
+          "role": null
+        },
+        {
+          "date": "2026-07-13",
+          "label": "Summit in Washington, D.C., after a week of hearings in Utah",
+          "source": "Remembering Charlie Kirk",
+          "url": "https://www.charliekirk.co.za/video/erika-kirk-speaks-at-record-breaking-turning-point-usa-chapter-leadership-summit-after-emotional-week-in-court/15526/",
+          "role": null
+        },
+        {
+          "date": "2026-11-09",
+          "label": "Kirk, 31, was killed Sept. 10, 2025, at Utah Valley University",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
+          "role": null
+        },
+        {
+          "date": "2026-11-18",
+          "label": "Nov. 29, 2026, is the First Sunday of Advent",
+          "source": "National Catholic Reporter",
+          "url": "https://www.ncronline.org/spirituality/scripture-life/nov-29-2026-first-sunday-advent",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-doesnt-take-talent-to-be-courageous.jpg",
+        "alt": "FNN graphic: stronger shoulders",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Charlie Kirk's line, passed on by Erika Kirk to student leaders: “It doesn't take talent to be courageous.” Her prayer: “Just give me stronger shoulders.”",
+        "caption": "“IT DOESN'T TAKE TALENT TO BE COURAGEOUS”"
+      }
+    },
+    {
+      "slug": "europe-attacks-on-christians-up-44-percent-oidac",
+      "date": "2026-11-29",
+      "section": "faith",
+      "kicker": "THE PERSECUTED CHURCH",
+      "headline": "“Behind These Figures Are People”: Attacks on Christians in Europe Jumped 44% Last Year, a Watchdog Says",
+      "deck": "OIDAC Europe counted 2,465 anti-Christian hate crimes and incidents in 2025. In France, physical attacks on clergy quadrupled.",
+      "byline": "By FNN Desk",
+      "body": "Attacks on Christians in Europe rose 44% in 2025, a Vienna-based watchdog says.\n\nOIDAC Europe counted 2,465 anti-Christian hate crimes and incidents, including 395 attacks on people, up from 274 in 2024. Most targeted churches: arson, vandalism, desecration. In France, physical attacks on clergy quadrupled.\n\nOne victim: Ashur Sarnaya, a disabled Assyrian Christian who had fled ISIS. He was stabbed to death in Lyon in September 2025 while livestreaming about his faith.\n\nExecutive director Anja Tang: “Behind these figures are people who have been threatened or attacked because of their faith.”",
+      "pull_quote": "Behind these figures are people who have been threatened or attacked because of their faith.",
+      "record": [
+        {
+          "date": "2026-11-16",
+          "label": "2026 report: 2,465 anti-Christian hate crimes and incidents in 2025; at least 395 attacks on individuals vs. 274 in 2024; physical attacks on clergy in France increased fourfold; the Sarnaya killing",
+          "source": "OIDAC Europe",
+          "url": "https://www.intoleranceagainstchristians.eu/news/oidac-2026-report-new-findings",
+          "role": null
+        },
+        {
+          "date": "2026-11-19",
+          "label": "Vienna-based observatory; Sarnaya, 45, a disabled Assyrian Christian who fled ISIS, stabbed Sept. 10, 2025, while livestreaming on TikTok in Lyon; Anja Tang: “Behind these figures are people who have been threatened or attacked because of their faith”",
+          "source": "Christian Daily International",
+          "url": "https://www.christiandaily.com/news/attacks-on-christians-in-europe-rose-44-percent-in-2025-group-says",
+          "role": null
+        },
+        {
+          "date": "2026-11-22",
+          "label": "Report published Nov. 16; Tang: “Reliable data are essential in an increasingly politicised debate”",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/attacks-on-christians-in-europe-rose-44-last-year-observatory.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Matthew 5:10: “Blessed are they which are persecuted for righteousness' sake: for theirs is the kingdom of heaven”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9%3BPsalm+127%3A3%3BPsalm+68%3A6%3BJohn+1%3A46%3BMatthew+5%3A10%3BEphesians+6%3A11%3BMatthew+22%3A21%3BJames+1%3A27&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/europe-attacks-on-christians-up-44-percent-oidac.jpg",
+        "alt": "FNN graphic: behind the figures",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Attacks on Christians in Europe jumped 44% in 2025, a watchdog says. Its director: “Behind these figures are people who have been threatened or attacked because of their faith.”",
+        "caption": "“BEHIND THESE FIGURES ARE PEOPLE”"
+      }
+    },
+    {
+      "slug": "jasper-alabama-tent-revival-come-and-see",
+      "date": "2026-11-29",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "“We've Got to Go Where the Souls Are”: 25 Alabama Churches Pitched Tents in a Mall Parking Lot. Over 1,100 a Night Came",
+      "deck": "A friend told Brandon Glover nobody does tent meetings anymore. In Jasper, Alabama, an average of 1,130 people a night came anyway, and 17 were baptized.",
+      "byline": "By FNN Desk",
+      "body": "A preacher friend told Brandon Glover: “You can't do a tent meeting, not today.”\n\nGlover, a cattle farmer and member of Alabama's Liberty Church of Christ, did it anyway. In October, 25 congregations pitched three tents in the Jasper Mall parking lot for five nights.\n\nAn average of 1,130 people came each night, The Christian Chronicle reported. Seventeen were baptized, and a farm store furnished the cattle trough.\n\nHis reason: “We've got to get out of the building. We've got to go where the souls are.”\n\nThe theme came from John 1:46: “Come and see.”",
+      "pull_quote": "We've got to go where the souls are.",
+      "record": [
+        {
+          "date": "2026-11-11",
+          "label": "“You can't do a tent meeting, not today”; 25 Churches of Christ, three tents; average 1,130 a night; 17 baptisms; Rural King “furnished a cattle trough for baptisms”; Glover: “And I'm like, man, we've got to get out of the building. We've got to go where the souls are”",
+          "source": "The Christian Chronicle",
+          "url": "https://christianchronicle.org/25-churches-3-tents-1251-souls/",
+          "role": null
+        },
+        {
+          "date": "2026-09-14",
+          "label": "Walker County Campaign for Christ event set for Oct. 18 to 22 at the Jasper Mall",
+          "source": "The Walker Leader",
+          "url": "https://walkerleader.com/2026/09/14/come-and-see-walker-county-campaign-for-christ-event-set-for-october-18-22/",
+          "role": null
+        },
+        {
+          "date": "2026-11-12",
+          "label": "Summary of the Chronicle report: 25 churches, 17 baptized",
+          "source": "Watchman News",
+          "url": "https://watchmannews.com/story/jasper-tent-revival-25-churches-17-baptized",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "John 1:46: “Philip saith unto him, Come and see”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9%3BPsalm+127%3A3%3BPsalm+68%3A6%3BJohn+1%3A46%3BMatthew+5%3A10%3BEphesians+6%3A11%3BMatthew+22%3A21%3BJames+1%3A27&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jasper-alabama-tent-revival-come-and-see.jpg",
+        "alt": "FNN graphic: come and see",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A friend said nobody does tent meetings anymore. In Jasper, Alabama, 25 churches did, and 1,130 people a night came. “We've got to go where the souls are.”",
+        "caption": "“GO WHERE THE SOULS ARE”"
       }
     },
     {
