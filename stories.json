@@ -1,7 +1,7 @@
 {
-  "edition": "2026-11-29-am",
+  "edition": "2026-11-29-pm1",
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T04:42:25-05:00",
+  "updated_at": "2026-11-29T18:07:44-05:00",
   "lead": "centcom-iran-no-longer-has-a-navy-fabricated-lie",
   "stories": [
     {
@@ -5305,6 +5305,108 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "kick-was-built-by-the-casino-founders-after-twitch-banned-slots",
+      "date": "2026-11-29",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · KICK",
+      "headline": "Twitch Banned the Slots Streams. The Casino Founders Built Kick.",
+      "deck": "Ed Craven wrote that Kick was already underway when Twitch moved to ban online casino content. Official filings list Kick as a wholly owned Easygo subsidiary.",
+      "byline": "By FNN Desk",
+      "body": "Kick was not a random Twitch clone. It was built by the men who already ran a casino.\n\nEd Craven, a creator of Stake and Kick, wrote in May 2023 that Kick was underway when “the world’s largest online streaming platform announced plans to ban online casino content.” Twitch’s ban on unlicensed slots streams took effect Oct. 18, 2022. Kick launched in December.\n\nFilings he signed as Easygo’s sole director call Kick a “centrally managed wholly owned subsidiary” and say Easygo supports Stake and Kick.com. Creators keep $4.75 of a $5 subscription. The 5%, Kick says, “covers payment processing fees.”",
+      "pull_quote": "the world’s largest online streaming platform announced plans to ban online casino content.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kick-was-built-by-the-casino-founders-after-twitch-banned-slots.jpg",
+        "alt": "FNN graphic: Twitch banned the slots. They built Kick.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Twitch banned unlicensed slots streams in 2022. The casino founders behind Stake built Kick, and official filings still list it as a wholly owned Easygo subsidiary.",
+        "caption": "TWITCH BANNED THE SLOTS. THEY BUILT KICK."
+      },
+      "record": [
+        {
+          "date": "2023-05-02",
+          "date_label": "Tuesday, May 2, 2023, essay",
+          "label": "Ed Craven: Kick was “already some way into” development when, “In September, the world’s largest online streaming platform announced plans to ban online casino content viewed by millions and to dramatically reduce creator earnings.”",
+          "source": "Medium, Ed Craven, “A decade in the making: Kick.com”",
+          "url": "https://medium.com/@edcraven22/a-decade-in-the-making-kick-com-65a584e563fa",
+          "role": null
+        },
+        {
+          "date": "2022-09-21",
+          "date_label": "Wednesday, Sept. 21, 2022 (policy announced the evening of Sept. 20)",
+          "label": "CNBC: Twitch said it would prohibit streaming of sites with slots, roulette or dice games that are not “licensed in the U.S. or other jurisdictions that provide sufficient consumer protection,” effective Oct. 18, 2022. Twitch said the ban applied to sites “including Stake.com, Rollbit.com and Duelbits.com.” Quoted Twitch: “While we prohibit sharing links or referral codes to all sites that include slots, roulette or dice games, we’ve seen some people circumvent those rules and expose our community to potential harm.” Sports betting, fantasy sports and poker were not included.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2022/09/21/twitch-announces-ban-on-unlicensed-gambling-livestreams-after-backlash-.html",
+          "role": null
+        },
+        {
+          "date": "2022-11-14",
+          "date_label": "Active from Nov. 14, 2022",
+          "label": "KICK STREAMING PTY LTD, ABN 59 663 807 645, Australian private company, GST-registered from Nov. 14, 2022, main business location VIC 3000, ASIC ACN 663 807 645.",
+          "source": "Australian Business Register, ABN Lookup",
+          "url": "https://abr.business.gov.au/ABN/View?abn=59663807645",
+          "role": null
+        },
+        {
+          "date": "2022-12-05",
+          "date_label": "Monday, Dec. 5, 2022, 5:26 p.m. ET, post",
+          "label": "Trainwreck posted “PLATFORM UPDATE” and linked a Twitlonger. The Twitlonger text itself did not load in this desk’s check; a same-week account of the launch is in the next record.",
+          "source": "X, @Trainwreckstv",
+          "url": "https://x.com/Trainwreckstv/status/1599892953278849048",
+          "role": null
+        },
+        {
+          "date": "2022-12-06",
+          "date_label": "Tuesday, Dec. 6, 2022",
+          "label": "Tubefilter, the day after Trainwreck’s post: “Following Trainwreck’s post, Kick—which is in beta—opened to signups.”",
+          "source": "Tubefilter",
+          "url": "https://www.tubefilter.com/2022/12/06/trainwreck-twitch-competitor-kick-stake-gambling/",
+          "role": null
+        },
+        {
+          "date": "2026-05-29",
+          "date_label": "Signed May 29, 2026 (transitional statement, July 1–Dec. 31, 2025)",
+          "label": "Easygo Group Holdings Pty Ltd joint statement with “its centrally managed wholly owned subsidiary Kick Streaming Pty Ltd.” Easygo “works closely alongside entities that have built products including the online casino “Stake”, online streaming site “Kick.com” and various online iGaming service providers including Twist and Carrot.” Signed by Edward Craven, Sole Director. HQ: Level 2, 287 Collins Street, Melbourne 3000.",
+          "source": "Australian Modern Slavery Register",
+          "url": "https://modernslaveryregister.gov.au/statements/48szJpYnJrADGKU/pdf/",
+          "role": null
+        },
+        {
+          "date": "2025-06-30",
+          "date_label": "FY24/25 joint statement, register entry No. 2025-1807. The register page does not display a posting date; it states the period July 1, 2024–June 30, 2025.",
+          "label": "Reporting entities: Easygo Group Holdings Pty Ltd and Kick Streaming Pty Ltd. Included entities include Easygo Entertainment Pty Ltd and Stake Gaming Pty Ltd. Annual revenue recorded in the $900 million–$1 billion band.",
+          "source": "Australian Modern Slavery Register",
+          "url": "https://modernslaveryregister.gov.au/statements/24086/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "date_label": "Company timeline, fetched Sunday, Nov. 29, 2026",
+          "label": "Easygo’s 2022 entry: “Easygo diversifies. KICK launches to disrupt livestreaming.” The same year is marked “95-5 Revolutionary sub revenue.”",
+          "source": "Easygo, “Our Story” / Company",
+          "url": "https://easygo.io/company",
+          "role": null
+        },
+        {
+          "date": "2026-10-26",
+          "date_label": "Help article, updated Oct. 26, 2026",
+          "label": "Kick: “KICK uses a 95/5 split across our main revenue streams.” “The remaining 5% covers payment processing fees, so KICK doesn’t take a cut of your earnings.” Subscriptions are $5 a month: the streamer receives $4.75; the process fee is $0.25. The split also applies to KICKs.",
+          "source": "Kick.com Help Center, “Understanding KICK’s revenue split”",
+          "url": "https://help.kick.com/en/articles/15159722-understanding-kick-s-revenue-split",
+          "role": null
+        },
+        {
+          "date": "2026-04-22",
+          "date_label": "Wednesday, April 22, 2026, 8:39 a.m. ET, post",
+          "label": "Craven, whose bio reads “CEO @EasygoAU, creators of @Stake, @Kick & more,” posted: “A huge milestone for Easygo, and a testament to the amazing team behind @Stake, @Kick, and everything we continue to build.”",
+          "source": "X, @StakeEddie",
+          "url": "https://x.com/StakeEddie/status/2046931795741216834",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-documentary-will-be-called-the-halo-effect",
