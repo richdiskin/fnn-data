@@ -1,9 +1,166 @@
 {
-  "edition": "2026-11-29-pm2",
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T21:48:14-05:00",
-  "lead": "centcom-iran-no-longer-has-a-navy-fabricated-lie",
+  "edition": "2026-11-30-am",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T04:49:08-05:00",
+  "lead": "washington-post-starlink-iran-pentagon-no-record",
   "stories": [
+    {
+      "slug": "washington-post-starlink-iran-pentagon-no-record",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · DISPUTED",
+      "headline": "The Post Says Iran Used Starlink Against U.S. Troops. SpaceX: “It Never Happened.” The Pentagon: No Record of the Report",
+      "deck": "The Post cited a classified CENTCOM report to Pete Hegseth. The Pentagon says it has no record of one, and that it told the paper so before it published.",
+      "body": "Saturday, The Washington Post reported that Iran used Elon Musk's Starlink to help attack U.S. forces, citing people familiar with the operations and a classified CENTCOM report to Defense Secretary Pete Hegseth.\n\nPentagon spokesman Sean Parnell, Sunday: “The Department has no record of any Central Command report to the Office of the Secretary of War on this subject. We informed the Washington Post of this fact, but they published anyway.”\n\nSpaceX: “Because it never happened.”\n\nMusk: “Washington Post should get a fiction award.”\n\nParnell didn't address Iranian use itself. Trump: “It's possible.”",
+      "pull_quote": "We informed the Washington Post of this fact, but they published anyway.",
+      "record": [
+        {
+          "date": "2026-11-28",
+          "label": "The story, 4:00 p.m. ET (paywalled; headline and byline opened): “Iran used Elon Musk's Starlink to help wage attacks against U.S.”",
+          "source": "The Washington Post (Nakashima, Dwoskin, Copp, Horton)",
+          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Parnell, 9:05 a.m. ET: “The Department has no record of any Central Command report to the Office of the Secretary of War on this subject. We informed the Washington Post of this fact, but they published anyway.”",
+          "source": "Sean Parnell on X",
+          "url": "https://x.com/SeanParnellASW/status/2127041347140112509",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "SpaceX, 11:53 a.m. ET: “This “story” is patently false”; “we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened”; “We told the Washington Post weeks ago that their story was false”",
+          "source": "SpaceX on X",
+          "url": "https://x.com/SpaceX/status/2127083559101853960",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Musk, 12:30 p.m. ET: “Washington Post should get a fiction award”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2127092753850925069",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "The Post cited four people familiar with the operations and a classified CENTCOM report to Hegseth; Parnell's statement “did not directly address whether Iranian forces had used Starlink”; Trump: “It's possible that they would, yeah”; the Post said Musk and SpaceX “had not responded to multiple requests for comment”",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Pentagon press secretary Kingsley Wilson on Saturday: “the Department is not aware of the report to [Defense Sec. Pete Hegseth's office] pertaining to this subject”",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Parnell said officials informed the Post before publication, “but they published anyway”; SpaceX: “because it never happened”",
+          "source": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/us-disputes-report-alleging-iranian-military-used-starlink-during-operations-against-american-forces/4142172",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "SpaceX called the story “patently false”; Parnell's statement added Nov. 29",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/washington-post-starlink-iran-pentagon-no-record.jpg",
+        "alt": "FNN graphic: no record",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Washington Post says Iran used Starlink against U.S. troops. The Pentagon: “We informed the Washington Post of this fact, but they published anyway.” SpaceX: “It never happened.”",
+        "caption": "“BUT THEY PUBLISHED ANYWAY”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "spain-votes-out-sanchez-right-wins-186-seats",
+      "section": "freedom",
+      "kicker": "WORLD · SPAIN",
+      "headline": "“Spain Has Spoken, and Spoken Clearly”: Voters Throw Out Sánchez's Socialists. The Right Wins 186 Seats",
+      "deck": "Feijóo's People's Party won 132 seats and Vox matched its record 52, EFE reports. Together with a small ally: 10 past a majority, on turnout near 80%.",
+      "body": "Eight years of Socialist government in Spain ended at the ballot box Sunday.\n\nThe conservative People's Party won 132 seats in Congress. Add two from its Navarrese ally and Vox's 52, and the right holds 186, EFE reported, 10 more than the 176 needed for a majority. Turnout was nearly 80%.\n\nVox took 16.1% of the vote, its biggest share ever. Pedro Sánchez's Socialists fell to 116 seats.\n\n“Today Spain has spoken, and spoken clearly,” said Alberto Núñez Feijóo, expected to be the next prime minister.\n\nSánchez conceded and called Feijóo to congratulate him.",
+      "pull_quote": "Today Spain has spoken, and spoken clearly.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "PP 132 seats and 32.53%; with UPN's two and Vox's 52, “186 seats in Congress, 10 more than the 176 needed for an absolute majority”; turnout “nearly 80 percent”; Vox “its largest-ever share of the vote: 4.5 million ballots, or 16.1 percent”; PSOE 116; Feijóo: “Today Spain has spoken, and spoken clearly”; Sánchez acknowledged the result and called Feijóo “to congratulate him”",
+          "source": "EFE",
+          "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Full results, 100% counted, turnout 79.5%: PP 132, PSOE 116, Vox 52",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Provisional seats, 100.0% counted: PP 134 (counted with its Navarrese ally), Vox 52, PSOE 116",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/graphics/SPAIN-ELECTION/RESULTS/gkplygylbvb/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spain-votes-out-sanchez-right-wins-186-seats.jpg",
+        "alt": "FNN graphic: Spain has spoken",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Spain's voters threw out Pedro Sánchez's Socialists. The People's Party and Vox: 186 seats, 10 past a majority. Feijóo: “Today Spain has spoken, and spoken clearly.”",
+        "caption": "“SPAIN HAS SPOKEN”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "van-hollen-medicare-for-all-filibuster-leader-vote",
+      "section": "freedom",
+      "kicker": "SENATE DEMOCRATS",
+      "headline": "Running to Lead Senate Democrats Tuesday, Van Hollen: “At the End of the Day We Should Get to Medicare for All”",
+      "deck": "On Face the Nation, the Maryland Democrat challenging Chuck Schumer also floated changing the filibuster. He says he has “north of 15” votes. He needs 28.",
+      "body": "Senate Democrats pick their leader Tuesday. Challenger Chris Van Hollen told CBS what he'd push after the first 100 days.\n\n“I believe at the end of the day we should get to Medicare for all,” he said, though not “all in one step.”\n\nHe also wants to “consider ... reforming the filibuster,” which he said “allows 41 senators to block the will of the majority.”\n\nHe claims “north of 15” votes. He needs 28 to beat Chuck Schumer, The Guardian reported. Schumer: “I have the votes.”\n\nSen. John Fetterman has threatened to leave the caucus if Van Hollen wins.",
+      "pull_quote": "I believe at the end of the day we should get to Medicare for all.",
+      "record": [
+        {
+          "date": "2026-11-29",
+          "label": "Van Hollen: “we're north of 15”; “regardless of what happens on December 1st”; “it's the next 631 days where I think there will be clear differences”; “I believe at the end of the day we should get to Medicare for all. But I also understand that we're not going to get there all in one step in the first 100 days or even longer”; “I also believe we have to consider Nancy reforming the filibuster, the filibuster allows 41 senators to block the will of the majority”",
+          "source": "CBS News, Face the Nation transcript",
+          "url": "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Van Hollen needs 28 supporters to defeat Schumer “in a vote on Tuesday”; Schumer: “I have the votes”; Fetterman has threatened to leave the caucus if Van Hollen is selected: “It would be troubling if my caucus elects someone like Van Hollen”",
+          "source": "The Guardian (Edward Helmore)",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/van-hollen-medicare-for-all-filibuster-leader-vote.jpg",
+        "alt": "FNN graphic: Medicare for all",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A day before Senate Democrats pick a leader, challenger Chris Van Hollen: “I believe at the end of the day we should get to Medicare for all.” He also wants to look at the filibuster.",
+        "caption": "“MEDICARE FOR ALL”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-11-30"
+    },
     {
       "slug": "centcom-iran-no-longer-has-a-navy-fabricated-lie",
       "section": "freedom",
@@ -9834,6 +9991,333 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in a $590 fake Rolex, logged about 34 approaches and one probable number, and flies to Miami Wednesday for a palatal expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "cuba-nadir-martin-perdomo-baptist-released",
+      "date": "2026-11-30",
+      "section": "faith",
+      "kicker": "THE PERSECUTED CHURCH",
+      "headline": "“Thank You, Everyone”: A Baptist Father Walks Out of a Cuban Prison After Five Years. His Brother Is Still Inside",
+      "deck": "Nadir Martín Perdomo was jailed after Cuba's July 2021 protests. He came home Nov. 22. Four days later, police called him in. His brother Jorge is still held.",
+      "byline": "By FNN Desk",
+      "body": "Relatives cheered when Nadir Martín Perdomo got home to San José de las Lajas, Cuba, on Nov. 22. The Baptist father had served more than five years of a six-year sentence after peacefully joining Cuba's July 2021 protests, says CSW.\n\n“The only words that come out of my mouth are 'thank you, everyone,'” he said, as quoted by The Christian Post.\n\nFour days later, police summoned him. Told he was free, he answered, “Well, I doubt it,” by his cousin's account to CiberCuba.\n\nHis brother Jorge is still serving eight years. Scripture's charge: “Remember them that are in bonds.”",
+      "pull_quote": "The only words that come out of my mouth are 'thank you, everyone.'",
+      "record": [
+        {
+          "date": "2026-11-25",
+          "label": "Released from Aguacate Prison after more than five years of a six-year sentence; the brothers took part peacefully in the July 11, 2021, protests; Jorge's eight-year sentence; U.N. Working Group found the detention arbitrary; Bower: “it essentially marks the completion of a prison sentence he should never have had to serve”",
+          "source": "Christian Solidarity Worldwide",
+          "url": "https://www.csw.org.uk/press/baptist-christian-political-prisoner-released/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Homecoming cheers; “The only words that come out of my mouth are ‘thank you, everyone,’”; police summons four days later",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/baptist-man-political-prisoner-in-cuba-released-after-5-years.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Released after five years; brother Jorge remains detained",
+          "source": "Premier Christian News",
+          "url": "https://premierchristian.news/en/news/article/christian-political-prisoner-released-in-cuba-but-brother-remains-detained",
+          "role": null
+        },
+        {
+          "date": "2026-11-23",
+          "label": "Cousin Betty Guerra Perdomo confirms the release: “Today we cry tears of joy”",
+          "source": "CiberCuba (English)",
+          "url": "https://en.cibercuba.com/noticias/2026-11-23-u1-e208512-s27061-nid346416-sale-libertad-preso-politico-11j-nadir-martin",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Summoned four days after release; “Am I free or not free?”; “Well, I doubt it, because just four days before my freedom, look where I am now”",
+          "source": "CiberCuba (English)",
+          "url": "https://en.cibercuba.com/noticias/2026-11-27-u1-e74-s27061-nid346765-apenas-salio-prision-citan-amenazarlo-denuncia-familia",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Hebrews 13:3: “Remember them that are in bonds, as bound with them”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97%3A10%3BMatthew+5%3A13-14%3BMark+2%3A17%3BHebrews+13%3A3%3BRevelation+19%3A16%3B1+Timothy+4%3A12%3BMatthew+5%3A11-12%3B1+Peter+3%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cuba-nadir-martin-perdomo-baptist-released.jpg",
+        "alt": "FNN graphic: thank you, everyone",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Baptist father walked out of a Cuban prison after five years. “The only words that come out of my mouth are 'thank you, everyone.'” His brother Jorge is still inside.",
+        "caption": "“THANK YOU, EVERYONE”"
+      }
+    },
+    {
+      "slug": "fatima-bosch-viva-cristo-rey-miss-universe-farewell",
+      "date": "2026-11-30",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“Long Live Christ the King”: On Her Last Walk as Miss Universe, Fátima Bosch Held Up the Old Cry of Mexico's Martyrs",
+      "deck": "Mexico's Bosch, 26, gave up her crown Nov. 24 in San Juan with a sash reading “¡Viva Cristo Rey!” and a word for young women: let God guide your steps.",
+      "byline": "By FNN Desk",
+      "body": "Pageant farewells mean tears and a wave. Fátima Bosch added three words.\n\nOn Nov. 24 in San Juan, Puerto Rico, Miss Universe 2025 took her last walk holding a white sash: “¡Viva Cristo Rey!” Long live Christ the King. It was the cry of Mexican Catholics persecuted in the 1920s, EWTN News reported.\n\n“A year ago, God placed a crown on my head and a mission in my heart,” she said, per Infobae (FNN's translation). To young women watching: never be afraid “to defend what you believe and to let God guide your steps.”\n\nThen she crowned her successor.",
+      "pull_quote": "A year ago, God placed a crown on my head and a mission in my heart.",
+      "record": [
+        {
+          "date": "2026-11-25",
+          "label": "Bosch held up a sash reading “Viva Cristo Rey” (“Long live Christ the King”) at the Nov. 24 final in San Juan; the image “quickly went viral”; “¡Viva Cristo Rey!” “was the rallying cry of Mexican Catholics during the religious persecution of the 1920s”; Barreto, 27, “the first mother to win the Miss Universe title”",
+          "source": "EWTN News (David Ramos)",
+          "url": "https://www.ewtnnews.com/world/americas/long-live-christ-the-king-the-parting-gesture-of-catholic-miss-universe",
+          "role": null
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Farewell speech (Spanish): “Hace un año, Dios puso sobre mi cabeza una corona y en mi corazón una misión”; “nunca tengas miedo de ser tú misma, de defender lo que crees y de dejar que Dios guíe tus pasos”",
+          "source": "Infobae (Cinthia Salvador)",
+          "url": "https://www.infobae.com/mexico/2026/11/25/ultimo-mensaje-de-fatima-bosch-antes-de-coronar-a-la-nueva-reina-de-miss-universo-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Before pageants she considered becoming a nun; after her 2025 win, dreams come true “porque Dios así lo quiso”",
+          "source": "Infobae (Marco Ruiz)",
+          "url": "https://www.infobae.com/mexico/2026/11/25/viva-cristo-rey-la-historia-de-fe-que-fatima-bosch-llevo-al-dejar-su-corona-en-miss-universo/",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Born May 19, 2000, in Teapa, Tabasco",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F%C3%A1tima_Bosch",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Revelation 19:16: “King Of Kings, And Lord Of Lords”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97%3A10%3BMatthew+5%3A13-14%3BMark+2%3A17%3BHebrews+13%3A3%3BRevelation+19%3A16%3B1+Timothy+4%3A12%3BMatthew+5%3A11-12%3B1+Peter+3%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/fatima-bosch-viva-cristo-rey-miss-universe-farewell.jpg",
+        "alt": "FNN graphic: long live Christ the King",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "On her last walk as Miss Universe, Mexico's Fátima Bosch held up a sash: “¡Viva Cristo Rey!” Long live Christ the King. Her word to young women: let God guide your steps.",
+        "caption": "“LONG LIVE CHRIST THE KING”"
+      }
+    },
+    {
+      "slug": "felix-ngole-disagreement-is-not-discrimination",
+      "date": "2026-11-30",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Disagreement Is Not Discrimination”: A U.K. Court Rules a Charity Broke the Law Pulling a Christian Social Worker's Job",
+      "deck": "A Leeds charity withdrew Felix Ngole's job offer after finding coverage of his biblical views on marriage. On Nov. 27, the Court of Appeal ruled 2-1 for him.",
+      "byline": "By FNN Desk",
+      "body": "Felix Ngole has worked as a social worker, a teacher and a housing officer. “I've never had a single complaint against me,” he told Premier Christian News.\n\nIn 2022, the charity Touchstone Leeds offered him a job, then withdrew it after an online search turned up his earlier court fight over his Christian views, Christian Today reported.\n\nOn Nov. 27, England's Court of Appeal ruled 2-1 that the charity unlawfully discriminated against him.\n\n“I thank God,” Ngole said. “Disagreement is not discrimination, and holding biblical beliefs does not make someone a danger to others.”",
+      "pull_quote": "Disagreement is not discrimination.",
+      "record": [
+        {
+          "date": "2026-11-27",
+          "label": "2-1 ruling; permission to appeal to the Supreme Court refused; Touchstone Leeds withdrew a 2022 job offer after an online search found his Sheffield case; Ngole: “I thank God, my family, the Christian Legal Centre and everyone who has stood with me”; “Disagreement is not discrimination, and holding biblical beliefs does not make someone a danger to others”",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/christian-social-worker-wins-discrimination-case-after-charity-withdrew-job-offer",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Same report: the ruling came Friday, Nov. 27",
+          "source": "The Christian Post (from Christian Today)",
+          "url": "https://www.christianpost.com/news/christian-social-worker-wins-discrimination-case-over-faith.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Ngole: “I've never had a single complaint against me”; “An employer is saying that because of your belief, people are going to die”; Touchstone cited safeguarding concerns",
+          "source": "Premier Christian News (Rachel Huston)",
+          "url": "https://premierchristian.news/en/news/article/felix-ngole-christian-social-worker-wins-case-of-discrimination-in-court-of-appeal",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "1 Peter 3:15: “ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97%3A10%3BMatthew+5%3A13-14%3BMark+2%3A17%3BHebrews+13%3A3%3BRevelation+19%3A16%3B1+Timothy+4%3A12%3BMatthew+5%3A11-12%3B1+Peter+3%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/felix-ngole-disagreement-is-not-discrimination.jpg",
+        "alt": "FNN graphic: disagreement is not discrimination",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A charity pulled Felix Ngole's job offer over his Christian beliefs. Britain's Court of Appeal ruled it broke the law. Ngole: “Disagreement is not discrimination.”",
+        "caption": "“DISAGREEMENT IS NOT DISCRIMINATION”"
+      }
+    },
+    {
+      "slug": "kirk-church-is-a-hospital-for-sinners-visalia",
+      "date": "2026-11-30",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“Church Is Not a Country Club for Saints. It's a Hospital for Sinners.”: Charlie Kirk's Last Word to the Church",
+      "deck": "A week before he was killed, Kirk told a packed California sanctuary that a church afraid of controversy has forgotten its job. His show re-aired it Nov. 15.",
+      "byline": "By FNN Desk",
+      "body": "On Sept. 2, 2025, Charlie Kirk spoke at a pro-life fundraiser at Visalia First Church. Eight days later he was killed.\n\nMost churches, he said, avoid the abortion fight as “too controversial.”\n\n“Church is not a country club for saints. It's a hospital for sinners,” he said. “If not the church, then who?”\n\nHe asked churches to build ministries to help women heal after abortion, and to “open our arms to women that are in crisis.”\n\nAnd he named what comes first: “who must be in charge of your life is Jesus Christ.”\n\nHis show re-aired the talk Nov. 15.",
+      "pull_quote": "Church is not a country club for saints. It's a hospital for sinners.",
+      "record": [
+        {
+          "date": "2026-11-15",
+          "label": "Transcript of the archive episode (machine-generated): “too controversial”; “Church is not a country club for saints. It's a hospital for sinners”; “If not the church, then who?”; “we have a ministry here for you to help you heal”; “open our arms to women that are in crisis”; “who must be in charge of your life is Jesus Christ”",
+          "source": "fight.fudgie.org (Charlie Kirk Show transcript)",
+          "url": "https://fight.fudgie.org/search/show/ck/episode/20261115_from-the-archive-charlies-fina_fdc79234",
+          "role": null
+        },
+        {
+          "date": "2026-11-15",
+          "label": "“From the Archive: Charlie's Final Message to the Church”: “a wake-up call for the American church in a fiery speech in Visalia, California”",
+          "source": "Tapesearch",
+          "url": "https://www.tapesearch.com/episode/from-the-archive-charlie-s-final-message-to-the-church/BSDfu3QRN28CxFZjddVLF9",
+          "role": null
+        },
+        {
+          "date": "2026-11-15",
+          "label": "Episode posted by Charlie Kirk Staff",
+          "source": "CharlieKirk.com",
+          "url": "https://www.charliekirk.com/podcasts/from-the-archive-charlies-final-message-to-the-church",
+          "role": null
+        },
+        {
+          "date": "2025-09-03",
+          "label": "Tulare-Kings Resources for Life event at Visalia First Church; crowd nearing 3,000",
+          "source": "The Collegian (Fresno State)",
+          "url": "https://fscollegian.com/2025/09/charlie-kirk-and-isabel-brown-speak-at-pro-life-event-in-visalia/",
+          "role": null
+        },
+        {
+          "date": "2025-09-11",
+          "label": "Kirk spoke at Visalia First one week before the shooting",
+          "source": "ABC30 Fresno",
+          "url": "https://abc30.com/post/political-activist-charlie-kirk-was-event-visalia-church-1-week-before-shooting/17787656/",
+          "role": null
+        },
+        {
+          "date": "2025-09-18",
+          "label": "Kirk's Sept. 2 visit to Visalia",
+          "source": "KVPR",
+          "url": "https://www.kvpr.org/government-politics/2025-09-18/charlie-kirk-drew-controversy-but-christians-in-californias-central-valley-saw-a-leader",
+          "role": null
+        },
+        {
+          "date": "2026-11-09",
+          "label": "Kirk was killed Sept. 10, 2025, at Utah Valley University",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Mark 2:17: “They that are whole have no need of the physician, but they that are sick”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97%3A10%3BMatthew+5%3A13-14%3BMark+2%3A17%3BHebrews+13%3A3%3BRevelation+19%3A16%3B1+Timothy+4%3A12%3BMatthew+5%3A11-12%3B1+Peter+3%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-church-is-a-hospital-for-sinners-visalia.jpg",
+        "alt": "FNN graphic: a hospital for sinners",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A week before he was killed, Charlie Kirk told a California church: “Church is not a country club for saints. It's a hospital for sinners.” “If not the church, then who?”",
+        "caption": "“A HOSPITAL FOR SINNERS”"
+      }
+    },
+    {
+      "slug": "suny-broome-christian-clubs-appeal-second-circuit",
+      "date": "2026-11-30",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "Turned Away by a Federal Judge, Two Christian Student Ministries Take Their Fight for Christian Leaders to Appeals Court",
+      "deck": "A Bible fellowship that met at SUNY Broome for nearly 30 years and a new InterVarsity chapter lost bids for club status. The appeals will be heard in tandem.",
+      "byline": "By FNN Desk",
+      "body": "Any student can join Campus Bible Fellowship or InterVarsity at SUNY Broome Community College in Binghamton, New York. They just ask that leaders share the faith.\n\nThe college refused to recognize them. On Nov. 9, Judge Mae D'Agostino denied both groups club status while their suits go on, relying on the Supreme Court's 2010 Martinez ruling.\n\nBoth appealed. On Nov. 18, the Second Circuit ordered the appeals “to be heard in tandem.”\n\nBecket's Colten Stanberry: “Telling InterVarsity it can't have Christian leaders is like telling a Yankees fan club that it has to let a Red Sox fan be president.”",
+      "pull_quote": "Telling InterVarsity it can't have Christian leaders is like telling a Yankees fan club that it has to let a Red Sox fan be president.",
+      "record": [
+        {
+          "date": "2026-11-09",
+          "label": "Campus Bible Fellowship order (N.D.N.Y. 3:26-CV-1678): preliminary injunction denied; relies on Christian Legal Society v. Martinez; “Martinez held that an all-comers policy does not violate the Free Exercise Clause, which controls here”",
+          "source": "U.S. District Court, N.D.N.Y. (PDF hosted by ADF)",
+          "url": "https://adflegal.org/wp-content/uploads/2026/11/cbf-v-suny-broome-community-college-2026-11-09-mpi-order.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-11-09",
+          "label": "InterVarsity order (3:26-CV-1623): preliminary injunction denied",
+          "source": "U.S. District Court, N.D.N.Y. (PDF hosted by Becket)",
+          "url": "https://becketnewsite.s3.amazonaws.com/20261109135927/IVCF-v-SUNY-Broome-_-PI-Denial.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-11-18",
+          "label": "“ORDER, directing appeals 26-3254 and 26-3309 to be heard in tandem”",
+          "source": "Justia Dockets (Second Circuit 26-3309)",
+          "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-3309",
+          "role": null
+        },
+        {
+          "date": "2026-11-12",
+          "label": "InterVarsity interlocutory appeal opened",
+          "source": "Justia Dockets (Second Circuit 26-3254)",
+          "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-3254",
+          "role": null
+        },
+        {
+          "date": "2026-09-21",
+          "label": "CBF has met at SUNY Broome since the 1990s; “That means the club will not receive any benefits as this case proceeds”",
+          "source": "Alliance Defending Freedom",
+          "url": "https://adflegal.org/article/campus-bible-fellowship-suny-broome-explainer/",
+          "role": null
+        },
+        {
+          "date": "2026-08-31",
+          "label": "Jake Sonner: “Everyone is welcome. You don't have to be a Christian to walk through our door”; Stanberry: “Telling InterVarsity it can't have Christian leaders is like telling a Yankees fan club that it has to let a Red Sox fan be president”",
+          "source": "Becket",
+          "url": "https://becketfund.org/media/christian-students-ask-court-to-stop-suny-broome-from-dictating-who-can-lead-their-ministry/",
+          "role": null
+        },
+        {
+          "date": "2026-08-21",
+          "label": "Case filed; the chapter began with a student Bible study of around a dozen students",
+          "source": "Becket (case page)",
+          "url": "https://becketfund.org/case/intervarsity-christian-fellowship-v-suny-broome-community-college/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "1 Timothy 4:12: “Let no man despise thy youth”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97%3A10%3BMatthew+5%3A13-14%3BMark+2%3A17%3BHebrews+13%3A3%3BRevelation+19%3A16%3B1+Timothy+4%3A12%3BMatthew+5%3A11-12%3B1+Peter+3%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/suny-broome-christian-clubs-appeal-second-circuit.jpg",
+        "alt": "FNN graphic: Christian leaders",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Two Christian student groups at SUNY Broome just want Christian leaders. A judge said no for now. Becket: it's like making a Yankees fan club elect a Red Sox fan.",
+        "caption": "“LET A RED SOX FAN BE PRESIDENT”"
       }
     },
     {
