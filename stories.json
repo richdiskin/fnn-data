@@ -1,7 +1,7 @@
 {
-  "edition": "2026-11-30-am",
+  "edition": "2026-11-30-pm1",
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T04:49:08-05:00",
+  "updated_at": "2026-11-30T11:57:05-05:00",
   "lead": "washington-post-starlink-iran-pentagon-no-record",
   "stories": [
     {
@@ -5462,6 +5462,44 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-says-25-million-a-year-money-is-a-comical-cope",
+      "date": "2026-11-30",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Says He Makes $25 Million a Year. He Also Says Money Is “a Comical Cope.”",
+      "deck": "His Monday findings: a private chef is Grandma making pancakes, a gambling deal is welfare, and true happiness is being a NEET.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has completed his review of money.\n\nAt 8:22 a.m. Monday, he posted on X that his life is “virtually the same making millions vs 0$.” His evidence: “Private chef vs Grandma making pancakes” and “Gambling deal vs Welfare.” The third item needed no comparison: “Doing literally nothing all day.”\n\nHis conclusion: “True happiness comes from being a NEET,” meaning not in education, employment, or training.\n\nAt 11:18 a.m., he supplied a figure. He says he makes “25 mil per year.”\n\nHis ruling: “Money is a comical cope lol.”\n\nBy 11:57 a.m., 10,529 people had liked the first post.",
+      "pull_quote": "Money is a comical cope lol.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-says-25-million-a-year-money-is-a-comical-cope.jpg",
+        "alt": "FNN graphic: Money is a comical cope",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular says he makes $25 million a year and that his life is “virtually the same” as making $0. His ruling: money is “a comical cope.”",
+        "caption": "“MONEY IS A COMICAL COPE.”"
+      },
+      "record": [
+        {
+          "date": "2026-11-30",
+          "date_label": "Monday, 8:22 a.m. ET, post",
+          "label": "“My life is virtually the same making millions vs 0$. -Private chef vs Grandma making pancakes -Gambling deal vs Welfare -Doing literally nothing all day. True happiness comes from being a NEET, not being wealthy.” 10,529 likes, 550 reposts, 259 replies, 83 quotes, 268,985 views as of 11:57 a.m. ET Monday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2127392710604812402",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "date_label": "Monday, 11:18 a.m. ET, reply",
+          "label": "“I make 25 mil per year, not net worth fairy tale numbers. Actual revenue… and im still telling you this. Money is a comical cope lol.” 112 likes, 2 reposts, 9 replies, 3,461 views as of 11:57 a.m. ET Monday. The figure is his claim; FNN has not verified it.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2127437043206652174",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "hexumlite-signed-duel-new-owner-ossi-ketola",
