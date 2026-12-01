@@ -12,7 +12,7 @@ import datetime as dt, html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = ROOT / "today" / "index.html"
 STORY = "https://www.fnnfakenewsnetwork.com/story/"
-MAG = "https://amber-breeze-giant-tundra.grok.me/"
+MAG = "https://stories.fnnfakenewsnetwork.com/mogazine/"
 BANNED = re.compile(r"\b(fictional|AI-generated|Elo)\b", re.I)
 
 def die(m): print("STOP: " + m, file=sys.stderr); sys.exit(1)
@@ -88,7 +88,7 @@ def main():
             '  <div class="tp-body"><div class="w">\n' + "\n".join(body) + "\n  </div></div>\n</div>\n</body></html>\n")
 
     if re.search(r"<\s*/?\s*script|\son\w+\s*=", page, re.I): die("script or on* handler in page")
-    if "grok.me/story" in page: die("grok.me story link")
+    if re.search(r"grok\.me", page, re.I): die("grok.me link")
     txt = re.sub(r"<[^>]+>", " ", page.split("</style>", 1)[1])
     if BANNED.search(txt): die("banned word in page: " + BANNED.search(txt).group(0))
     if "--check" in sys.argv:
