@@ -1,7 +1,7 @@
 {
-  "edition": "2026-11-30-pm3",
+  "edition": "2026-11-30-pm4",
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T20:30:00-05:00",
+  "updated_at": "2026-11-30T22:15:00-05:00",
   "lead": "washington-post-starlink-iran-pentagon-no-record",
   "stories": [
     {
@@ -5462,6 +5462,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-itll-just-talk-for-a-few-hours-its-like-a-masterpiece",
+      "date": "2026-11-30",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Mogs Clip-Chasing Kick Streamers: “It’ll Just Talk for a Few Hours and Boom. It’s Like a Masterpiece.”",
+      "deck": "Sunday night on “DesktopMaxing,” he mogged Kick streamers who fight for “four seconds on the Twitter timeline.” On Nick Fuentes: “It’s like a masterpiece.”",
+      "byline": "By FNN Desk",
+      "body": "The clip-chase crowd thinks a fight is a win. Clavicular said the opposite.\n\nSunday night on Kick, mid-“DesktopMaxing,” he went after streamers who “throw eggs or something or fight” so it will “go viral.”\n\n“You have someone’s attention for about four seconds on the Twitter timeline and like they think that’s a win.” On Nick Fuentes: “Nick has never had to do something just so completely retarded that like it’s a clip.” Then: “It’ll just talk for a few hours and boom. It’s like a masterpiece.”\n\n@Clav0Updates posted the 1:19 at 9:02 p.m. ET, minutes after the stream.",
+      "pull_quote": "It’ll just talk for a few hours and boom. It’s like a masterpiece.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-itll-just-talk-for-a-few-hours-its-like-a-masterpiece.jpg",
+        "alt": "FNN graphic: It’ll just talk for a few hours and boom. It’s like a masterpiece.",
+        "credit": "FNN"
+      },
+      "video": {
+        "provider": "file",
+        "id": "https://richdiskin.github.io/fnn-data/clips/clavicular-itll-just-talk-for-a-few-hours-its-like-a-masterpiece.mp4",
+        "label": "Watch the clip",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://richdiskin.github.io/fnn-data/clips/clavicular-itll-just-talk-for-a-few-hours-its-like-a-masterpiece-poster.jpg"
+      },
+      "share": {
+        "line": "Clavicular, via @Clav0Updates, mogs Kick streamers who fight for “four seconds on the Twitter timeline.” On Nick Fuentes: “It’ll just talk for a few hours and boom. It’s like a masterpiece.”",
+        "caption": "“IT’LL JUST TALK FOR A FEW HOURS AND BOOM. IT’S LIKE A MASTERPIECE.”"
+      },
+      "record": [
+        {
+          "date": "2026-11-29",
+          "date_label": "Sunday, 8:09 p.m. ET, Kick stream “DesktopMaxing,” 48:16, Just Chatting",
+          "label": "Clavicular streamed “DesktopMaxing” on Kick in Just Chatting, starting Sunday, Nov 29, 2026, at 8:09:52 p.m. ET (start_time 2026-11-30T01:09:52Z). Duration 2,896 seconds (48:16). The web API lists end_time 2026-11-30T01:59:39Z (8:59 p.m. ET). Kick API v2 (id 141085610, slug 84bb18ba-desktopmaxing) listed 69,557 views and a viewer_count of 5,054 as of 10:05 p.m. ET Monday. Video uuid 01a22a00-4b00-7315-bdbd-f7f44c0293e9. Public VOD: https://kick.com/clavicular/videos/01a22a00-4b00-7315-bdbd-f7f44c0293e9 (HTTP 200, title “DesktopMaxing - clavicular VOD on KICK”). On-screen tweets in the @Clav0Updates clip (Zherka “57m,” Elon Musk “7h,” Tim Sweeney “9h,” Kitana “9h”) date the monologue to about 8:52 p.m. ET, roughly 42 minutes into the VOD. FNN dated the stream from Kick’s API and those on-screen timestamps; it did not re-download the Kick HLS to re-extract the same 79 seconds.",
+          "source": "Kick, clavicular, “DesktopMaxing”",
+          "url": "https://kick.com/clavicular/videos/01a22a00-4b00-7315-bdbd-f7f44c0293e9",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "date_label": "Sunday, 9:02 p.m. ET, post, with a 1:19 video",
+          "label": "Display name Clavicular Updates, handle @Clav0Updates (user id 1399418872164499456; profile: “Looksmax and @Clavicular news”), posted a 1:19 (79,181 ms) 1920×1080 video at 2026-11-30T02:02:09.000Z, Sunday, Nov 29, 2026, 9:02 p.m. ET, about four minutes after the DesktopMaxing stream ended. Full caption from note_tweet: “Clavicular shows love to Nick Fuentes for being entertaining without having to JESTER for clips 🤝👀” Then the quoted lines: “Do you know what’s one thing about Nick that I like? Nick has never had to do something just so completely retarded that like, it’s a clip… He’ll just talk for a few hours and it’s like boom. It’s a masterpiece.” The “JESTER for clips” sentence is the poster’s paraphrase; Clavicular does not say “jester” or “jestermaxxing” in the attached 1:19. The caption’s masterpiece wording (“it’s like boom. It’s a masterpiece.”) differs from the audio, which is “and boom. It’s like a masterpiece.” Faster-whisper medium and small both heard “boom. It’s like a masterpiece.” Medium heard “It’ll just talk”; small heard “they’ll just talk.” Independent RE passes (medium, small, and large-v3) also heard “It’ll.” The story follows the audio: “It’ll just talk for a few hours and boom. It’s like a masterpiece.” The contemporaneous @Clav0Updates caption says “He’ll just talk for a few hours and it’s like boom. It’s a masterpiece,” and is quoted as the caption only. “Screw around” was not used in copy (ASR: “score around”). Verbatim from the attached clip, in order, after a “Let’s see” and about 20 seconds of him scrolling his @clavicular X home timeline: “Do you know what’s one thing about Nick that I like”; “Nick has never had to do something just so completely retarded that like it’s a clip”; “you know he’s never had to say let me do the most insane thing that comes to mind and just go out IRL and fucking like I don’t know something really retarded”; “It’s like no. It’ll just talk for a few hours and boom. It’s like a masterpiece”; “but streamers will just do fucking stupid shit all the time”; “throw eggs or something or fight”; “that’s all kick streamers do is they just think oh my god let me just do a fight and it’ll go viral”; “you have someone’s attention for about four seconds on the Twitter timeline and like they think that’s a win”; “oh my gosh.” Credit: Via @Clav0Updates on X, from Clavicular’s own Kick stream “DesktopMaxing.” FNN did not find this monologue on @clavicular. 2,754 likes, 89 reposts, 35 replies, 6 quotes, 455 bookmarks, 125,738 impressions, 51,781 video views as of 10:12 p.m. ET Monday.",
+          "source": "X, @Clav0Updates",
+          "url": "https://x.com/Clav0Updates/status/2127221616044023918",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-you-can-care-about-a-girlfriend-no-matter-how-she-wronged-you",
