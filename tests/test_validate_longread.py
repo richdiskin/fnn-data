@@ -121,6 +121,16 @@ class BannedWords(unittest.TestCase):
         base = base_story()["body"].split()
         code, out = run(with_story(body=" ".join(base[:40]) + "\n\n" + " ".join(base[40:])))
         self.assertEqual(code, 0, out)
+    def test_marker_at_body_paragraph_start_refused(self):
+        base = base_story()["body"].split()
+        for w in ("NEEDS", "TODO", "EXAMPLE"):
+            b = " ".join(base[:40]) + "\n\n" + w + " " + " ".join(base[41:])
+            code, out = run(with_story(body=b))
+            self.assertEqual(code, 1, w + out); self.assertIn(f"internal marker '{w}' (body line start)", out)
+    def test_marker_at_full_body_paragraph_start_refused(self):
+        for tail in ("\n\nTODO check this.", "\n\nNEEDS a source.", "\n\n> EXAMPLE verse\n> \u2014 x"):
+            code, out = run(with_story(full_body=goodwin_text() + tail))
+            self.assertEqual(code, 1, repr(tail) + out); self.assertIn("internal marker", out)
     def test_kern_still_refused(self):
         code, out = run(with_story(deck="Kern says yes")); self.assertEqual(code, 1, out); self.assertIn("banned word 'Kern'", out)
     def test_h1_to_h5_still_refused(self):

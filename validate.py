@@ -35,6 +35,8 @@ for s in feed['stories']:
         if not isinstance(tx,str): continue
         for m in re.finditer(BANNED,tx,re.I):
             if re.search(r'\n[ \t>]*$',tx[:m.start()]): errs.append(f'{p}: banned word {m.group(0)!r} ({fld} line start)')
+        for m in re.finditer(CAPS,tx):   # same blind spot for the internal markers (RE, Nov 30, 2026, 10:25 PM ET)
+            if re.search(r'\n[ \t>]*$',tx[:m.start()]): errs.append(f'{p}: internal marker {m.group(0)!r} ({fld} line start)')
     roles=[r.get('role') for r in s['record']]
     if 'then' in s:
         if roles[:2]!=['then','now']: errs.append(f'{p}: record must start then, now')
