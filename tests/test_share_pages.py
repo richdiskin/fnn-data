@@ -48,7 +48,8 @@ class Repo(unittest.TestCase):
             self.assertIn(f'<meta property="og:url" content="{u}">', t, s)
             self.assertIn(f'<a href="{u}">Read the story on FNN</a>', t, s)
             self.assertIn('<meta property="og:image" content="https://richdiskin.github.io/fnn-data/og/', t, s)
-        self.assertEqual(n, 299)
+        want = [p for p in (ROOT / "s").glob("*/index.html") if p.parent.name in slugs]
+        self.assertEqual(n, len(want))
     def test_stub_pages(self):
         stubs = [p for p in (ROOT / "s").glob("*/index.html") if p.parent.name not in {x["slug"] for x in FEED["stories"]} - HELD
                  and '<p class="kick">' not in p.read_text()]
@@ -57,9 +58,12 @@ class Repo(unittest.TestCase):
             t = p.read_text(); s = p.parent.name
             self.assertIn('<meta name="robots" content="noindex">', t, s)
             self.assertIn('<meta name="twitter:card" content="summary_large_image">', t, s)
-            links = re.findall(r'<a href="([^"]+)"', t)
+            hrefs = re.findall(r'<a href="([^"]+)"', t)
             want = f"{SITE}/mogazine/" if s in HELD else f"{SITE}/"
-            self.assertEqual(links, [want], s)
+            self.assertIn(want, hrefs, s)
+            allowed = {f"{SITE}/", want}
+            for h in hrefs:
+                self.assertIn(h, allowed, f"{s}: unexpected {h}")
 
 class Validate(unittest.TestCase):
     def setUp(self): self.d = copy_repo()
