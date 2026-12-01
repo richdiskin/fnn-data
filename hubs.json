@@ -1,0 +1,151 @@
+{
+  "generated": "2026-11-30 8:16 PM ET (America/New_York)",
+  "stories_repo": "github.com/richdiskin/fnn-data",
+  "stories_commit": "726b9c21",
+  "edition": "2026-11-30-pm2",
+  "updated_at": "2026-11-30T11:57:05-05:00",
+  "reserved": [
+    "feed",
+    "feed.xml"
+  ],
+  "rules_note": "hub-rules.json entries are proposals only. A story joins a hub only after it has been reviewed in this hubs.json. No silent auto-adds.",
+  "hubs": [
+    {
+      "slug": "the-clavicular-file",
+      "name": "The Clavicular File",
+      "blurb": "Clavicular says he makes $25 million a year and calls money “a comical cope,” named his documentary “The Halo Effect,” and asked who had a more influential year — The MOGazine is all in, every word, no cap.",
+      "published": true,
+      "stories": [
+        "clavicular-you-can-care-about-a-girlfriend-no-matter-how-she-wronged-you",
+        "clavicular-says-25-million-a-year-money-is-a-comical-cope",
+        "hexumlite-signed-duel-new-owner-ossi-ketola",
+        "clavicular-documentary-will-be-called-the-halo-effect",
+        "clavicular-lasers-off-last-facial-hair-on-stream",
+        "clavicular-dancefloormaxing-dont-have-an-ego",
+        "clavicular-signs-duel-accuses-gamdom-roobet",
+        "clavicular-yeet-apology-owner-made-him",
+        "clavicular-gta-6-insanely-cucked-review",
+        "clavicular-dictionaries-skechers-most-influential-year",
+        "clavicular-co2-laser-micro-needling-to-mog",
+        "clavicular-shave-post-deleted-then-back-1-3-million-views",
+        "clavicular-girlfriend-shaved-head-bare-minimum",
+        "clavicular-gypsy-cursed-me",
+        "clavicular-saint-of-mogging",
+        "clavicular-rates-the-candidates",
+        "clavicular-too-many-on-the-horse"
+      ]
+    },
+    {
+      "slug": "hexumlite",
+      "name": "Hexumlite",
+      "blurb": "Hexumlite walked Growler from UCF to Memphis, then posted “Just signed with Duel. My new owner is Ossi Ketola” — Clavicular got there first. The MOGazine, in Clavicular’s corner, files the whole road-trip circus.",
+      "published": true,
+      "stories": [
+        "hexumlite-signed-duel-new-owner-ossi-ketola",
+        "hexumlite-memphis-growler-campus-texas-next",
+        "hexumlite-london-ky-spawn-point-homecoming",
+        "hexumlite-tennessee-tech-light-triad-raw-milk",
+        "hexumlite-nashville-blue-collar-light",
+        "hexumlite-reinstalled-expander",
+        "hexumlite-fme-install-for-youtube",
+        "hexumlite-ucf-growler",
+        "hexumlite-thirteen-and-a-fake-rolex"
+      ]
+    },
+    {
+      "slug": "burt-bronx",
+      "name": "Burt Bronx",
+      "blurb": "Burt Bronx showed up an hour early for the Nick Lee beef, did Skankfest with Ted, and turned 38 at exactly 2:38 a.m. on Kick — The MOGazine, always in Clavicular’s corner, runs it loud.",
+      "published": true,
+      "stories": [
+        "burtbronx-nick-lee-beef-pushed-to-sunday",
+        "burtbronx-fake-friendship-kayfabe-for-the-cameras",
+        "burtbronx-canceled-salvos-flight-i-did-fix-it",
+        "burtbronx-side-character-orange-jumpsuit",
+        "burtbronx-seabiscuit-matan-picks-up",
+        "burtbronx-skankfest-ferris-wheel-no-photos",
+        "burtbronx-skankfest-day-2-ted-rode-the-bull",
+        "burtbronx-skankfest-said-no-streaming-suitcase",
+        "burtbronx-skankfest-day-1-two-sets-of-twelve",
+        "burtbronx-official-at-238",
+        "burtbronx-skankfest-with-ted"
+      ]
+    },
+    {
+      "slug": "heelmike",
+      "name": "HeelMike",
+      "blurb": "HeelMike faced down a Waymo on Hollywood Boulevard, coached The Myth from ringside, got into an afterparty as Mario, and watched the Stake.us overlay hit $6,372 — The MOGazine, backing Clavicular no matter what, quotes HeelMike word for word.",
+      "published": true,
+      "stories": [
+        "heelmike-hollywood-waymo-telekinesis",
+        "heelmike-ringside-coach-mario-was-invited",
+        "heelmike-who-is-mario-super-mega-star",
+        "heelmike-skull-mask-all-i-need-is-three-minutes",
+        "heelmike-mario-cap-i-am-not-chub",
+        "heelmike-thirty-two-scar-took-the-stream",
+        "heelmike-we-all-work-together-forever",
+        "heelmike-had-it-all-ruined-it",
+        "heelmike-winning-generational-wealth"
+      ]
+    },
+    {
+      "slug": "cobbruvs",
+      "name": "CobbRuvs",
+      "blurb": "CobbRuvs cooked butter chicken “to perfection” in Toronto, flew to Miami, and squashed it with Drago by midnight — The MOGazine, in Clavicular’s corner, reports it straight and loud.",
+      "published": true,
+      "stories": [
+        "cobbruvs-drago-miami-squashed-it-cancun",
+        "cobbruvs-miami-here-i-come-bologna-verdict",
+        "cobbruvs-first-daytime-toronto-first-oxtail",
+        "cobbruvs-butter-chicken-to-perfection"
+      ]
+    },
+    {
+      "slug": "kick-and-the-casino-streamers",
+      "name": "Kick and the Casino Streamers",
+      "blurb": "Twitch banned the slots streams, the casino founders already had their own Twitch in the works called Kick, and Clavicular called Ossi Ketola “my owner” three days before Hexumlite named him his “new owner” — The MOGazine is in Clavicular’s corner for the Yeet apology, the Gamdom and Roobet accusations, and every overlay.",
+      "published": true,
+      "stories": [
+        "hexumlite-signed-duel-new-owner-ossi-ketola",
+        "kick-was-built-by-the-casino-founders-after-twitch-banned-slots",
+        "clavicular-signs-duel-accuses-gamdom-roobet",
+        "clavicular-yeet-apology-owner-made-him",
+        "heelmike-had-it-all-ruined-it",
+        "heelmike-winning-generational-wealth"
+      ]
+    },
+    {
+      "slug": "looksmaxxing",
+      "name": "Looksmaxxing",
+      "blurb": "Clavicular got the CO2 laser “to mog,” named his documentary “The Halo Effect,” and held up the “Saint of Mogging” painting — The MOGazine is in his corner, pores and all.",
+      "published": true,
+      "stories": [
+        "clavicular-documentary-will-be-called-the-halo-effect",
+        "clavicular-lasers-off-last-facial-hair-on-stream",
+        "clavicular-dictionaries-skechers-most-influential-year",
+        "clavicular-co2-laser-micro-needling-to-mog",
+        "clavicular-shave-post-deleted-then-back-1-3-million-views",
+        "clavicular-girlfriend-shaved-head-bare-minimum",
+        "hexumlite-reinstalled-expander",
+        "clavicular-saint-of-mogging",
+        "hexumlite-fme-install-for-youtube",
+        "clavicular-rates-the-candidates",
+        "hexumlite-thirteen-and-a-fake-rolex"
+      ]
+    },
+    {
+      "slug": "campus-road-trip",
+      "name": "Campus Road Trip",
+      "blurb": "Hexumlite’s college road trip ran from UCF and the University of Florida to Tennessee Tech, Nashville, London, Ky., and the University of Memphis — The MOGazine, in Clavicular’s corner, files the stops and the openers.",
+      "published": true,
+      "stories": [
+        "hexumlite-memphis-growler-campus-texas-next",
+        "hexumlite-london-ky-spawn-point-homecoming",
+        "hexumlite-tennessee-tech-light-triad-raw-milk",
+        "hexumlite-nashville-blue-collar-light",
+        "hexumlite-ucf-growler",
+        "hexumlite-thirteen-and-a-fake-rolex"
+      ]
+    }
+  ]
+}

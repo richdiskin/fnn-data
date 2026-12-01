@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate stories.json against stories.schema.json plus FNN writer rules. Exit 1 on any error."""
-import json,re,sys
+import json,os,re,sys
 from jsonschema import Draft202012Validator, FormatChecker
 feed=json.load(open('stories.json')); sch=json.load(open('stories.schema.json'))
 errs=[f"schema: {'/'.join(map(str,e.path))}: {e.message}" for e in Draft202012Validator(sch,format_checker=FormatChecker()).iter_errors(feed)]
@@ -20,6 +20,90 @@ for s in feed['stories']:
     for m in re.finditer(BANNED,json.dumps(s,ensure_ascii=False),re.I): errs.append(f'{p}: banned word {m.group(0)!r}')
     for m in re.finditer(CAPS,json.dumps(s,ensure_ascii=False)): errs.append(f'{p}: internal marker {m.group(0)!r}')
     if re.search(r'grok\.me',json.dumps(s)): errs.append(f'{p}: grok.me URL')
+
+# Optional hubs.json checks (The MOGazine evergreen hubs). 'Elo' is allowed.
+# Existing paths under https://stories.fnnfakenewsnetwork.com/mogazine/ from the
+# live sitemap (fetched 2026-11-30), live HEAD checks, and fnn-stories-site build trees.
+EXISTING_MOGAZINE_PATHS = {'', 'index', 'index.html', 'feed', 'feed.xml'}
+KEBAB = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+if os.path.exists('hubs.json'):
+    hubsdoc = json.load(open('hubs.json'))
+    reserved = set(hubsdoc.get('reserved') or [])
+    for req in ('feed', 'feed.xml'):
+        if req not in reserved:
+            errs.append(f'hubs.json: reserved missing {req!r}')
+    hubs = hubsdoc.get('hubs')
+    if not isinstance(hubs, list):
+        errs.append('hubs.json: missing hubs list')
+        hubs = []
+    seen_hubs = set()
+    seen_names = set()
+    by_slug = {s['slug']: s for s in feed['stories']}
+    for i, h in enumerate(hubs):
+        if not isinstance(h, dict):
+            errs.append(f'hubs.json: hub[{i}] is not an object')
+            continue
+        slug = h.get('slug')
+        loc = slug or f'hub[{i}]'
+        if not slug or not isinstance(slug, str):
+            errs.append(f'hubs.json: hub[{i}] missing slug')
+            continue
+        if slug in seen_hubs:
+            errs.append(f'hubs.json: duplicate hub slug {slug}')
+        seen_hubs.add(slug)
+        if not KEBAB.match(slug):
+            errs.append(f'hubs.json: {loc}: not kebab-case')
+        if slug in reserved:
+            errs.append(f'hubs.json: {loc}: reserved slug')
+        if slug in by_slug:
+            errs.append(f'hubs.json: {loc}: collides with a story slug')
+        if slug in EXISTING_MOGAZINE_PATHS:
+            errs.append(f'hubs.json: {loc}: collides with existing /mogazine/{slug or "index"} path')
+        name = h.get('name')
+        if not isinstance(name, str) or not name.strip():
+            errs.append(f'hubs.json: {loc}: missing name')
+        blurb = h.get('blurb', '')
+        if not isinstance(blurb, str) or not blurb.strip():
+            errs.append(f'hubs.json: {loc}: missing blurb')
+        else:
+            if re.search(r'https?://|www\.|\]\(', blurb):
+                errs.append(f'hubs.json: {loc}: URL in blurb')
+            if '\n' in blurb.strip():
+                errs.append(f'hubs.json: {loc}: blurb is not one line')
+        for m in re.finditer(BANNED, json.dumps(h, ensure_ascii=False), re.I):
+            errs.append(f'hubs.json: {loc}: banned word {m.group(0)!r}')
+        blob = json.dumps(h, ensure_ascii=False)
+        if re.search(r'\bdesk\b', blob, re.I):
+            errs.append(f'hubs.json: {loc}: banned word \'desk\'')
+        if re.search(r'Page Six', blob, re.I):
+            errs.append(f'hubs.json: {loc}: banned phrase \'Page Six\'')
+        if re.search(r'(?:www\.fnnfakenewsnetwork\.com|github\.io|grok\.me)', blob, re.I):
+            errs.append(f'hubs.json: {loc}: www, github.io or grok.me link')
+        hname = (name or '').strip().casefold()
+        if hname and hname in seen_names:
+            errs.append(f'hubs.json: {loc}: duplicate hub name {name!r}')
+        seen_names.add(hname)
+        stories = h.get('stories')
+        if not isinstance(stories, list):
+            errs.append(f'hubs.json: {loc}: missing stories list')
+            stories = []
+        dupes = sorted({p for p in stories if stories.count(p) > 1})
+        for p in dupes:
+            errs.append(f'hubs.json: {loc}: story listed twice {p}')
+        for p in stories:
+            if p not in by_slug:
+                errs.append(f'hubs.json: {loc}: unknown story {p}')
+            elif by_slug[p].get('section') != 'mogazine':
+                errs.append(f'hubs.json: {loc}: {p} is not section mogazine')
+        published = h.get('published')
+        if published is not True and published is not False:
+            errs.append(f'hubs.json: {loc}: published must be a boolean')
+        elif len(stories) < 2 and published is not False:
+            errs.append(f'hubs.json: {loc}: published must be false with fewer than 2 stories')
+        dates = [by_slug[p]['date'] for p in stories if p in by_slug]
+        if dates != sorted(dates, reverse=True):
+            errs.append(f'hubs.json: {loc}: stories are not newest first')
+
 for e in errs: print('ERROR',e)
 print(f"{len(feed['stories'])} stories, {sum('then' in s for s in feed['stories'])} THEN|NOW, {len(errs)} errors")
 sys.exit(1 if errs else 0)
