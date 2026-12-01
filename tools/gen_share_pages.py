@@ -38,13 +38,20 @@ HUBS = {"mogazine": ("/mogazine/", "The MOGazine", "MOGazine"),
 # html lang on the 3 non-English stubs (R1). reuters-facilities was stored as lang="en".
 LANG = {"file-heather-fa": 'lang="fa" dir="rtl"', "file-midterms-fa": 'lang="fa" dir="rtl"',
         "reuters-facilities": 'lang="fr"'}
-# Landed on main 82182ac; RE requires this share page stay sha 2c30df00… (the pre-R2 template).
-KEEP_BYTE_IDENTICAL = {"whats-mogging-2026-12-01"}
 FA_NOTICE = "شما یک پیوند قدیمی FNN را دنبال کردید. این خبر دیگر در FNN نیست. همهٔ خبرهای FNN اینجاست:"
 FR_NOTICE = "Vous avez suivi un ancien lien FNN. Cet article n\u2019est plus sur FNN. Tous les articles de FNN sont ici\u202f:"
 FORBID = re.compile(r"grok\.me|location\.replace|http-equiv", re.I)
 E = lambda s: html.escape(s, quote=True)
 T = lambda s: html.escape(s, quote=False)
+
+# N2: never break a headline or dek at a hyphen that touches a digit (AR-15, 62-33, 66-Year-Old, …).
+# Wrap the whole token; do not substitute characters. Card fields stay unwrapped.
+_NB = re.compile(r"[^\s]+?(?:(?<=\d)-|-(?=\d))[^\s]*")
+
+def nowrap_digit_hyphens(s):
+    esc = T(s)
+    return _NB.sub(lambda m: f'<span class="nb">{m.group(0)}</span>', esc)
+
 
 CSS = """\
 :root{--paper:#fff;--ink:#12141a;--muted:#3f4553;--accent:#1d5a7a;--line:rgba(18,20,26,.16);\
@@ -67,6 +74,7 @@ main{padding:28px 0 48px}
 .card img{width:100%;aspect-ratio:1200/630;object-fit:cover;background:#e6eaf0}
 h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(28px,6.2vw,44px);line-height:1.05;margin:0 0 14px;letter-spacing:.01em;text-wrap:balance;overflow-wrap:anywhere}
 .dek{font-size:17px;line-height:1.45;color:var(--muted);margin:0 0 22px;overflow-wrap:anywhere}
+.nb{white-space:nowrap}
 .notice{font-family:var(--serif);font-size:16px;line-height:1.55;color:var(--muted);margin:0 0 14px;max-width:620px}
 main .go{margin:18px 0 0}
 main a.btn,main .go a,main p a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;font-family:var(--cond);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:15px;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--paper)}
@@ -182,7 +190,7 @@ def render(slug, f, kind, section=None):
         url = f"{WWW}/story/{slug}"; robots = '<meta name="robots" content="noindex">\n'
         path, name, short = HUBS.get(section, ("/", "FNN Fake News Network", "FNN"))
         tail = stub_notice(section, f["lang"], SITE + path)
-    main = figure(f) + f'<h1>{T(f["title"])}</h1>\n<p class="dek">{T(f["desc"])}</p>\n' + tail
+    main = figure(f) + f'<h1>{nowrap_digit_hyphens(f["title"])}</h1>\n<p class="dek">{nowrap_digit_hyphens(f["desc"])}</p>\n' + tail
     page = page_shell(f["lang"], meta_head(f, url, robots), main)
     if FORBID.search(page): raise SystemExit(f"{slug}: forbidden grok.me/redirect in output")
     return page
@@ -208,11 +216,6 @@ def plan(slugs, refresh=()):
         old = p.read_text(encoding="utf-8") if p.exists() else None
         if old is not None and '<p class="kick">' in old and "location.replace" not in old:
             continue   # full static Faith, Family and Freedom page: built word for word by fnn-stories, never touched
-        if s in KEEP_BYTE_IDENTICAL and old is not None:
-            x = st.get(s)
-            kind = "story" if x is not None and s not in hd else "stub"
-            out[s] = (p, old, old, kind)  # leave byte-identical (RE: sha 2c30df00…)
-            continue
         x = st.get(s)
         kind = "story" if x is not None and s not in hd else "stub"
         if old is None and x is None: raise SystemExit(f"{s}: no s/ page and no stories.json record")

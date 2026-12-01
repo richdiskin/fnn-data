@@ -118,3 +118,37 @@ class Generator(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class NowrapDigitHyphens(unittest.TestCase):
+    """N2 (RE, Dec 1): h1 and dek never break at a hyphen that touches a digit; card fields stay unwrapped."""
+    def setUp(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import gen_share_pages as g
+        self.g = g
+    def vis(self, s):
+        return re.sub(r"<[^>]+>", "", s)
+    def test_known_tokens_are_wrapped_and_visible_text_is_unchanged(self):
+        cases = {
+            "Supreme Court Hears Its First AR-15 Ban Case Wednesday.": ["AR-15"],
+            "The Senate passed the bill 62-33, a clear majority.": ["62-33,"],
+            "Charges against a 66-Year-Old preacher were dropped.": ["66-Year-Old"],
+            "Signs a 40-Year deal": ["40-Year"],
+            "a 17-minute talk": ["17-minute"],
+            "the 95-year-old teacher": ["95-year-old"],
+        }
+        for src, want in cases.items():
+            out = self.g.nowrap_digit_hyphens(src)
+            self.assertEqual(self.vis(out), src, src)
+            self.assertEqual(re.findall(r'<span class="nb">([^<]*)</span>', out), want, src)
+    def test_ordinary_compounds_are_not_wrapped(self):
+        src = "a Pro-Russian line and Notre-Dame, no digits"
+        out = self.g.nowrap_digit_hyphens(src)
+        self.assertEqual(out, src)
+        self.assertNotIn("span", out)
+    def test_share_page_h1_and_dek_wrap_but_card_fields_do_not(self):
+        t = (ROOT / "s" / "supreme-court-ar15-bans-trump-doj-sides-with-gun-owners" / "index.html").read_text()
+        self.assertIn('<span class="nb">AR-15</span>', t)
+        self.assertIn('.nb{white-space:nowrap}', t)
+        self.assertNotIn('<span class="nb">', t[t.find("<title>"):t.find("</head>")])
+        self.assertIn("AR-15", t[t.find("<title>"):t.find("</title>")])
+
