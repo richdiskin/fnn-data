@@ -6,6 +6,9 @@ feed=json.load(open('stories.json')); sch=json.load(open('stories.schema.json'))
 errs=[f"schema: {'/'.join(map(str,e.path))}: {e.message}" for e in Draft202012Validator(sch,format_checker=FormatChecker()).iter_errors(feed)]
 BANNED=r'\b(satire|satirical|parody|Kern|Chado|Mak|Stu|Rayb|H[1-5]|sidecar|prototype)\b'
 CAPS=r'\b(NEEDS|TODO|EXAMPLE)\b'
+# Optional long-read body (RE + Developer, Nov 30, 2026). 'body' stays the 80-100 word short version of every story;
+# 'full_body' carries the full text and is shown on the stories.* article page when present.
+FULL_MIN,FULL_MAX=150,2500
 slugs=[s['slug'] for s in feed['stories']]
 if len(slugs)!=len(set(slugs)): errs.append('duplicate slugs')
 if feed.get('lead') and feed['lead'] not in slugs: errs.append('lead not in stories')
@@ -13,6 +16,22 @@ for s in feed['stories']:
     p=s['slug']; wc=len(s['body'].split())
     if not 80<=wc<=100: errs.append(f'{p}: body {wc} words')
     if re.search(r'https?://|www\.|\]\(|Sources:',s['body']): errs.append(f'{p}: link in body')
+    if 'full_body' in s:
+        fb=s['full_body']; fw=len(fb.split()) if isinstance(fb,str) else 0
+        if not FULL_MIN<=fw<=FULL_MAX: errs.append(f'{p}: full_body {fw} words (allowed {FULL_MIN}-{FULL_MAX})')
+        elif fw<=wc: errs.append(f'{p}: full_body is not longer than body')
+        if isinstance(fb,str):
+            if re.search(r'https?://|www\.|\]\(|Sources:',fb): errs.append(f'{p}: link in full_body')
+            if re.search(r'<[a-zA-Z/!]',fb): errs.append(f'{p}: markup in full_body (plain text only; > lines for scripture)')
+            for para in re.split(r'\n\s*\n',fb):
+                lines=[l for l in para.strip().split('\n') if l.strip()]
+                q=[l.lstrip().startswith('>') for l in lines]
+                if any(q) and not all(q): errs.append(f'{p}: full_body paragraph mixes > quote lines and plain lines'); break
+                if len(' '.join(lines).split())>400: errs.append(f'{p}: full_body has a paragraph over 400 words'); break
+            # The json.dumps scan below sees a newline as the two characters '\\n', so a word that opens a paragraph has no
+            # word boundary there and is missed. full_body has many line starts, so those are checked here.
+            for m in re.finditer(BANNED,fb,re.I):
+                if re.search(r'\n[ \t>]*$',fb[:m.start()]): errs.append(f'{p}: banned word {m.group(0)!r} (full_body line start)')
     roles=[r.get('role') for r in s['record']]
     if 'then' in s:
         if roles[:2]!=['then','now']: errs.append(f'{p}: record must start then, now')

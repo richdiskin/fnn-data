@@ -176,7 +176,13 @@
         },
         "body": {
           "type": "string",
-          "description": "80-100 words. No URLs."
+          "description": "80-100 words. No URLs. The short version of every story: cards, feeds, share text and the article page when there is no full_body."
+        },
+        "full_body": {
+          "type": "string",
+          "minLength": 600,
+          "maxLength": 20000,
+          "description": "Optional full-length text for long reads (e.g. Faith, Family and Freedom). 150-2500 words (validate.py counts words) and longer than body. Plain text, no URLs, no markup. Paragraphs are separated by a blank line. A paragraph whose every line starts with '> ' is a scripture or quote block; a last line starting with '> — ' is its citation (e.g. '> — Proverbs 3:5 (KJV)'). When present, the stories.* article page shows it instead of body; body is still required."
         },
         "pull_quote": {
           "type": "string",
