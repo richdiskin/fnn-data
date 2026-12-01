@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-30 8:16 PM ET (America/New_York)",
+  "generated": "2026-11-30 8:34 PM ET (America/New_York)",
   "stories_repo": "github.com/richdiskin/fnn-data",
-  "stories_commit": "726b9c21",
-  "edition": "2026-11-30-pm2",
-  "updated_at": "2026-11-30T11:57:05-05:00",
+  "stories_commit": "6acf7354",
+  "edition": "2026-11-30-pm3",
+  "updated_at": "2026-11-30T20:34:59-05:00",
   "reserved": [
     "feed",
     "feed.xml"
@@ -38,7 +38,7 @@
     {
       "slug": "hexumlite",
       "name": "Hexumlite",
-      "blurb": "Hexumlite walked Growler from UCF to Memphis, then posted “Just signed with Duel. My new owner is Ossi Ketola” — Clavicular got there first. The MOGazine, in Clavicular’s corner, files the whole road-trip circus.",
+      "blurb": "Hexumlite walked Growler from Florida to Memphis, then posted “Just signed with Duel. My new owner is Ossi Ketola” — Clavicular got there first. The MOGazine, in Clavicular’s corner, files the whole road-trip circus.",
       "published": true,
       "stories": [
         "hexumlite-signed-duel-new-owner-ossi-ketola",
@@ -136,7 +136,7 @@
     {
       "slug": "campus-road-trip",
       "name": "Campus Road Trip",
-      "blurb": "Hexumlite’s college road trip ran from UCF and the University of Florida to Tennessee Tech, Nashville, London, Ky., and the University of Memphis — The MOGazine, in Clavicular’s corner, files the stops and the openers.",
+      "blurb": "Hexumlite’s college road trip hit the University of Florida, Nashville, Tennessee Tech and the University of Memphis — The MOGazine, in Clavicular’s corner, files the stops and the openers.",
       "published": true,
       "stories": [
         "hexumlite-memphis-growler-campus-texas-next",
