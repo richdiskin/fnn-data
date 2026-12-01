@@ -146,5 +146,29 @@ class BannedWords(unittest.TestCase):
             code, out = run(with_story(full_body=goodwin_text() + tail))
             self.assertEqual(code, 1, repr(tail) + out); self.assertIn("banned word", out)
 
+class LongReadBlocks(unittest.TestCase):
+    """Subheads, lists and tag lines in full_body (Hoax Files rebuild, RE M2, Dec 1, 2026)."""
+    def test_subhead_list_and_tag_pass(self):
+        fb = "~ Outlet \u00b7 SPIN\n~ As printed on the graphic: X\n\n## What they sold\n\n" + goodwin_text() + "\n\nIntro:\n\n- one item\n- two item"
+        code, out = run(with_story(full_body=fb)); self.assertEqual(code, 0, out)
+    def test_existing_hoax_entry_passes(self):
+        code, out = run(); self.assertEqual(code, 0, out)
+    def test_multiline_subhead_fails(self):
+        code, out = run(with_story(full_body=goodwin_text() + "\n\n## What they sold\nmore words"))
+        self.assertEqual(code, 1, out); self.assertIn("subhead (## ) must be a one-line paragraph", out)
+    def test_long_subhead_fails(self):
+        code, out = run(with_story(full_body=goodwin_text() + "\n\n## " + words(13)))
+        self.assertEqual(code, 1, out); self.assertIn("subhead (## )", out)
+    def test_mixed_list_fails(self):
+        code, out = run(with_story(full_body=goodwin_text() + "\n\n- an item\nplain line"))
+        self.assertEqual(code, 1, out); self.assertIn("mixes list (-) lines", out)
+    def test_mixed_tag_fails(self):
+        code, out = run(with_story(full_body=goodwin_text() + "\n\n~ a tag\nplain line"))
+        self.assertEqual(code, 1, out); self.assertIn("mixes tag line (~) lines", out)
+    def test_markers_are_not_words(self):
+        # 149 words plus 2 markers: counting the markers would make it 151 and pass; it must fail at 149
+        fb = "## Head\n\n" + words(147) + "\n\n- " + "x"
+        code, out = run(with_story(full_body=fb)); self.assertEqual(code, 1, out); self.assertIn("full_body 149 words", out)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

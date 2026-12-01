@@ -17,7 +17,7 @@ for s in feed['stories']:
     if not 80<=wc<=100: errs.append(f'{p}: body {wc} words')
     if re.search(r'https?://|www\.|\]\(|Sources:',s['body']): errs.append(f'{p}: link in body')
     if 'full_body' in s:
-        fb=s['full_body']; fw=len(fb.split()) if isinstance(fb,str) else 0
+        fb=s['full_body']; fw=len(re.sub(r'(?m)^[ \t]*(?:## |- |~ )','',fb).split()) if isinstance(fb,str) else 0   # markers are not words
         if not FULL_MIN<=fw<=FULL_MAX: errs.append(f'{p}: full_body {fw} words (allowed {FULL_MIN}-{FULL_MAX})')
         elif fw<=wc: errs.append(f'{p}: full_body is not longer than body')
         if isinstance(fb,str):
@@ -27,6 +27,17 @@ for s in feed['stories']:
                 lines=[l for l in para.strip().split('\n') if l.strip()]
                 q=[l.lstrip().startswith('>') for l in lines]
                 if any(q) and not all(q): errs.append(f'{p}: full_body paragraph mixes > quote lines and plain lines'); break
+                # Long-read blocks (Hoax Files rebuild, RE M2, Dec 1, 2026; parsed by fnn-stories words.longread_blocks):
+                # '## ' = a one-line section subhead; every line '- ' = a list; every line '~ ' = a tag line. No mixing.
+                st=[l.strip() for l in lines]
+                if any(l.startswith('## ') for l in st) and (len(st)!=1 or len(st[0][3:].split())>12 or not st[0][3:].strip()):
+                    errs.append(f'{p}: full_body subhead (## ) must be a one-line paragraph of 1-12 words'); break
+                bad=False
+                for mk,nm in (('- ','list'),('~ ','tag line')):
+                    m=[l.startswith(mk) for l in st]
+                    if any(m) and not all(m): errs.append(f'{p}: full_body paragraph mixes {nm} ({mk.strip()}) lines and plain lines'); bad=True; break
+                    if all(m) and any(not l[2:].strip() for l in st): errs.append(f'{p}: full_body has an empty {nm} item'); bad=True; break
+                if bad: break
                 if len(' '.join(lines).split())>400: errs.append(f'{p}: full_body has a paragraph over 400 words'); break
     # The json.dumps scan below sees a newline as the two characters '\\n', so a word that opens a paragraph or line has
     # no word boundary there and is missed (e.g. '\\n\\nKern'). Line starts in body and full_body are checked here (RE, Nov 30, 2026).
