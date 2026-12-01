@@ -110,6 +110,17 @@ class BannedWords(unittest.TestCase):
                        "We lean on the Lord in hard seasons.", "I lean on my wife every day.",
                        "Her lean years ended.", "The city stood on the edge of the river.", "She gave her sister an edge of lace."):
             code, out = run(with_story(full_body=goodwin_text() + "\n\n" + phrase)); self.assertEqual(code, 0, phrase + "\n" + out)
+    def test_banned_word_at_body_paragraph_start_refused(self):
+        base = base_story()["body"].split()
+        for w in ("Kern", "H2", "satire"):
+            b = " ".join(base[:40]) + "\n\n" + w + " " + " ".join(base[41:])
+            self.assertTrue(80 <= len(b.split()) <= 100)
+            code, out = run(with_story(body=b))
+            self.assertEqual(code, 1, w + out); self.assertIn(f"banned word '{w}' (body line start)", out)
+    def test_body_paragraphs_without_banned_words_pass(self):
+        base = base_story()["body"].split()
+        code, out = run(with_story(body=" ".join(base[:40]) + "\n\n" + " ".join(base[40:])))
+        self.assertEqual(code, 0, out)
     def test_kern_still_refused(self):
         code, out = run(with_story(deck="Kern says yes")); self.assertEqual(code, 1, out); self.assertIn("banned word 'Kern'", out)
     def test_h1_to_h5_still_refused(self):

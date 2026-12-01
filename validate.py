@@ -28,10 +28,13 @@ for s in feed['stories']:
                 q=[l.lstrip().startswith('>') for l in lines]
                 if any(q) and not all(q): errs.append(f'{p}: full_body paragraph mixes > quote lines and plain lines'); break
                 if len(' '.join(lines).split())>400: errs.append(f'{p}: full_body has a paragraph over 400 words'); break
-            # The json.dumps scan below sees a newline as the two characters '\\n', so a word that opens a paragraph has no
-            # word boundary there and is missed. full_body has many line starts, so those are checked here.
-            for m in re.finditer(BANNED,fb,re.I):
-                if re.search(r'\n[ \t>]*$',fb[:m.start()]): errs.append(f'{p}: banned word {m.group(0)!r} (full_body line start)')
+    # The json.dumps scan below sees a newline as the two characters '\\n', so a word that opens a paragraph or line has
+    # no word boundary there and is missed (e.g. '\\n\\nKern'). Line starts in body and full_body are checked here (RE, Nov 30, 2026).
+    for fld in ('body','full_body'):
+        tx=s.get(fld)
+        if not isinstance(tx,str): continue
+        for m in re.finditer(BANNED,tx,re.I):
+            if re.search(r'\n[ \t>]*$',tx[:m.start()]): errs.append(f'{p}: banned word {m.group(0)!r} ({fld} line start)')
     roles=[r.get('role') for r in s['record']]
     if 'then' in s:
         if roles[:2]!=['then','now']: errs.append(f'{p}: record must start then, now')
