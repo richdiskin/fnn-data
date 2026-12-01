@@ -28,8 +28,10 @@ def base_story():
 def run(mutate=None, hubs_mutate=None):
     d = Path(tempfile.mkdtemp(prefix="fnn-validate-"))
     try:
-        for f in ("validate.py", "stories.schema.json", "hubs.json"):
+        for f in ("validate.py", "stories.schema.json", "hubs.json", "404.html"):
             shutil.copy(ROOT / f, d / f)
+        shutil.copytree(ROOT / "s", d / "s"); (d / "tools").mkdir()   # S3 share-page checks (Dec 1) need s/ and the held list
+        shutil.copy(ROOT / "tools" / "held_as_published.txt", d / "tools" / "held_as_published.txt")
         feed = copy.deepcopy(FEED)
         if mutate: mutate(feed)
         (d / "stories.json").write_text(json.dumps(feed, ensure_ascii=False))

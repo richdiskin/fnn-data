@@ -139,6 +139,34 @@ if os.path.exists('hubs.json'):
         if dates != sorted(dates, reverse=True):
             errs.append(f'hubs.json: {loc}: stories are not newest first')
 
+# Share pages s/<slug>/ (S3, Review Everything, Dec 1, 2026). Rich's rule: no link ever points at grok.me.
+# Every file under s/ (and 404.html) is scanned. Share pages never redirect (no location.replace, no meta refresh).
+# The share page of a built story (in stories.json, not in tools/held_as_published.txt) has canonical, og:url and the
+# read link on https://stories.fnnfakenewsnetwork.com/story/<slug>/. Write pages with tools/gen_share_pages.py.
+GROK=re.compile(r'grok\.me',re.I)
+REDIR=re.compile(r'location\.(?:replace|href|assign)|http-equiv\s*=\s*["\']?refresh',re.I)
+if not os.path.isdir('s'): errs.append('s/: share-page folder missing')
+else:
+    held_p=os.path.join('tools','held_as_published.txt')
+    held={l.strip() for l in open(held_p) if l.strip() and not l.startswith('#')} if os.path.exists(held_p) else set()
+    if not os.path.exists(held_p): errs.append('tools/held_as_published.txt missing')
+    stories_by_slug={s['slug']:s for s in feed['stories']}
+    for root,_,files in os.walk('s'):
+        for fn in files:
+            fp=os.path.join(root,fn); raw=open(fp,'rb').read().decode('utf-8','replace')
+            if GROK.search(raw): errs.append(f'{fp}: grok.me')
+    for slug in sorted(os.listdir('s')):
+        ip=os.path.join('s',slug,'index.html')
+        if not os.path.isfile(ip): errs.append(f's/{slug}: no index.html'); continue
+        t=open(ip,encoding='utf-8').read()
+        if REDIR.search(t): errs.append(f's/{slug}: share page redirects (location.* or meta refresh)')
+        if slug in stories_by_slug and slug not in held:
+            u=f'https://stories.fnnfakenewsnetwork.com/story/{slug}/'
+            for want in (f'<link rel="canonical" href="{u}">', f'<meta property="og:url" content="{u}">', f'<a href="{u}">'):
+                if want not in t: errs.append(f's/{slug}: missing {want}')
+for fp in ('404.html',):
+    if os.path.exists(fp) and GROK.search(open(fp,encoding='utf-8').read()): errs.append(f'{fp}: grok.me')
+
 for e in errs: print('ERROR',e)
 print(f"{len(feed['stories'])} stories, {sum('then' in s for s in feed['stories'])} THEN|NOW, {len(errs)} errors")
 sys.exit(1 if errs else 0)

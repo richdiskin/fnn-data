@@ -23,3 +23,12 @@ A story may also carry `full_body`, the full-length text, which the stories.* ar
 
 - The same banned-word rules apply as everywhere else in the story. Stories without `full_body` are unchanged.
 - Tests: `python3 -m unittest -v tests/test_validate_longread.py`.
+
+## Share pages `s/<slug>/` (S3, Review Everything, Dec 1, 2026)
+
+- Write them only with `python3 tools/gen_share_pages.py <new slugs>` (a desk run) or `--all` (idempotent). Never copy an old page.
+- A built story's page links to `https://stories.fnnfakenewsnetwork.com/story/<slug>/` (canonical, og:url, "Read the story on FNN").
+- A stub (an s/ slug with no stories.* page: old share cards and `tools/held_as_published.txt`) is a self-contained noindex FNN page with one link to stories.*.
+- No page redirects and nothing under `s/` (or `404.html`) may contain grok.me: `validate.py` fails on it.
+- Keep `tools/held_as_published.txt` equal to fnn-stories `builder/config.json` `held_as_published`.
+- Tests: `python3 -m unittest -v tests/test_share_pages.py`.
