@@ -1,9 +1,225 @@
 {
-  "edition": "2026-11-30-pm4",
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T22:15:00-05:00",
-  "lead": "washington-post-starlink-iran-pentagon-no-record",
+  "edition": "2026-12-01-am",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T04:46:37-05:00",
+  "lead": "supreme-court-ar15-bans-trump-doj-sides-with-gun-owners",
   "stories": [
+    {
+      "slug": "supreme-court-ar15-bans-trump-doj-sides-with-gun-owners",
+      "section": "freedom",
+      "kicker": "SECOND AMENDMENT",
+      "headline": "Supreme Court Hears Its First AR-15 Ban Case Wednesday. Trump's Justice Department: “Those Bans Are Unconstitutional”",
+      "deck": "Cook County and Connecticut make owning one a crime. The government's brief calls the AR-15 “the most popular rifle in the country,” legal in 40 states.",
+      "body": "Wednesday at 10 a.m., the Supreme Court takes up the first case in its history directly asking whether government can ban the AR-15.\n\nCook County, Illinois, and Connecticut “have made the possession of AR-15s a crime,” says the Trump Justice Department, which is backing the gun owners.\n\nIts brief, quoting the Court itself, calls the AR-15 “the most popular rifle in the country,” lawful “at the federal level and in 40 States.” Its verdict: “Those bans are unconstitutional.”\n\nThe county and the state say the rifles are dangerous enough to ban.\n\nA ruling is expected by June.",
+      "pull_quote": "Those bans are unconstitutional.",
+      "record": [
+        {
+          "date": "2026-09-04",
+          "label": "Brief for the United States as amicus curiae supporting the petitioners: AR-15 is “the most popular rifle in the country” (quoting Smith & Wesson v. Estados Unidos Mexicanos, 2025); Connecticut and Cook County “have made the possession of AR-15s a crime”; “Those bans are unconstitutional”; “AR-15s are lawful at the federal level and in 40 States”",
+          "source": "U.S. Department of Justice, Office of the Solicitor General (PDF; date from file metadata)",
+          "url": "https://www.justice.gov/osg/media/1464436/dl?inline=",
+          "role": null
+        },
+        {
+          "date": "2026-09-09",
+          "label": "Motion for divided argument: 10 minutes of argument time to the United States; “The United States has filed a brief as amicus curiae supporting petitioners”",
+          "source": "Supreme Court docket 25-238 (PDF)",
+          "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/423604/20260909144515105%5F25-238%20Viramontes%20Divided%20Argument%20Motion.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Argument Wednesday; “The challengers argue that such weapons have become so commonplace that they cannot be prohibited. Defending the bans, Connecticut and Cook County contend that AR-15s are so dangerous that they can still be regulated”; the Trump administration's brief notes AR-15s are “lawful at the federal level and in 40 States”",
+          "source": "SCOTUSblog (Amy Howe)",
+          "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Solicitor General D. John Sauer's brief: “The overwhelming majority of AR-15 owners possess those rifles for the lawful purposes to which they are adapted, such as self-defense in the home, hunting, and target shooting”",
+          "source": "NBC Chicago",
+          "url": "https://www.nbcchicago.com/news/local/cook-countys-ar-15-ban-heads-to-the-supreme-court-what-to-know/4022846/",
+          "role": null
+        },
+        {
+          "date": "2026-11-18",
+          "label": "December 2 at 10 a.m., one hour of argument; “the first case in its history to directly address whether the government can ban AR-15s and similar semiautomatic rifles”; decision “expected by the end of the Court's term in June 2027”",
+          "source": "National Association for Gun Rights (advocacy group; filed its own amicus brief, per SCOTUSblog)",
+          "url": "https://gunrights.org/supreme-court-to-hear-first-ar-15-ban-case-december-2-as-justice-department-sides-with-gun-owners/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/supreme-court-ar15-bans-trump-doj-sides-with-gun-owners.jpg",
+        "alt": "FNN graphic: the most popular rifle in the country",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Wednesday the Supreme Court hears its first AR-15 ban case. Trump's Justice Department calls the AR-15 “the most popular rifle in the country.” Its verdict: “Those bans are unconstitutional.”",
+        "caption": "“THOSE BANS ARE UNCONSTITUTIONAL”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "harwich-elementary-holiday-free-december",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · SCHOOLS",
+      "headline": "December Starts Today. At a Cape Cod Public School, So Does the “Holiday-Free Environment”: No Santa, No Menorahs",
+      "deck": "A memo told Harwich Elementary teachers to skip Christmas trees, wreaths, Elf on the Shelf and dreidels. Snowmen are “encouraged.” Parents are pushing back.",
+      "body": "December starts today. At Harwich Elementary on Cape Cod, so does a “holiday-free environment.”\n\nA Nov. 19 memo from the principal told teachers to skip Christmas trees, wreaths, Elf on the Shelf, Santa, menorahs and dreidels. No holiday worksheets, crafts or videos, either. Snowflakes and snowmen “are encouraged.”\n\nThe reason: neutral spaces mean “every child feels an equal sense of belonging.”\n\nParents noticed the school already held a Halloween parade and Thanksgiving activities this fall. “It's not about religion, it's about fun and learning,” one mom told the Cape Cod Chronicle.\n\nThe superintendent: “no policy changes have been made.”",
+      "pull_quote": "It's not about religion, it's about fun and learning.",
+      "record": [
+        {
+          "date": "2026-11-25",
+          "label": "Memo sent to staff Nov. 19; the pre-K to grade 4 school will keep a “holiday-free environment” in December; neutral spaces “ensures that every child feels an equal sense of belonging”; examples: Christmas trees, wreaths, Elf on the Shelf, Santa imagery, menorahs and dreidels; winter themes “encouraged”",
+          "source": "The New England Signal",
+          "url": "https://www.newenglandsignal.com/article/post_1795622715102-harwich-parents-push-back-on-principals-holiday-free-december-memo",
+          "role": null
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Memo text: “General winter themes, like snowflakes, snowmen, winter animals, or cozy reading themes are encouraged”; “Avoid using holiday-themed worksheets, coloring pages, crafts, or video”; parent Abigail McGillen: “It's not about religion, it's about fun and learning”; Principal Christie Cutone could not be reached",
+          "source": "Cape Cod Chronicle (William F. Galvin)",
+          "url": "https://www.capecodchronicle.com/articles/5437/view/harwich-elementary-parents-push-back-on-holiday-free-environment",
+          "role": null
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Parent: her fourth grader had “a Halloween parade and a week of Thanksgiving activities”; Superintendent Robin Millen: “Our district wants to confirm that no policy changes have been made regarding holiday celebrations or recognitions in our schools”",
+          "source": "Boston 25 News (Amal Elhelw)",
+          "url": "https://www.boston25news.com/news/local/harwich-parents-push-back-against-elementary-schools-holiday-free-december-policy/LGG523UKGNFOTHLEIRVOSS2TCE/",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "The school PTO: “We are NOT part of the Monomoy School District administration”; public schools may teach about religious holidays for an objective educational purpose",
+          "source": "Newsweek",
+          "url": "https://www.newsweek.com/cape-cod-school-asks-staff-to-avoid-christmas-decor-and-santas-12771002",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "The memo, titled “Holiday Reminder”; the district's full statement on being “culturally responsive and aware”",
+          "source": "Fall River Reporter",
+          "url": "https://fallriverreporter.com/massachusetts-school-staff-memo-calls-for-holiday-free-december-drawing-parent-pushback/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/harwich-elementary-holiday-free-december.jpg",
+        "alt": "FNN graphic: holiday-free environment",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "December starts today. At a Cape Cod public school, so does a “holiday-free environment”: no Santa, no wreaths, no menorahs, no dreidels. Snowmen “are encouraged.”",
+        "caption": "“HOLIDAY-FREE ENVIRONMENT”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "the-view-we-miss-you-republicans-then-anti-people",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "Whoopi to Republicans: “We Miss You.” Same Segment, Co-Host Sara Haines: The GOP Is “Anti-People”",
+      "deck": "Monday's The View on the party's future. Haines' list: “gay people, immigrants, Black people, women.” Sunny Hostin: “rampant racism and rampant bigotry.”",
+      "body": "Monday on ABC's The View, Whoopi Goldberg had a message for the other party: “We miss you, Republicans.”\n\nThen co-host Sara Haines weighed in. She misses “the good old days” of policy fights, she said. The party of the last decade? It “is, like, anti-people.”\n\nHer list: “gay people, immigrants, Black people, women, you name it.” Her summary of the GOP's message: “you can't sit with us.”\n\nSunny Hostin went further: “rampant racism and rampant bigotry,” plus “sexism in this MAGA movement.”\n\nSo the invitation stands: come back. Also, you're anti-people.",
+      "pull_quote": "The Republican Party for, like, the last decade is, like, anti-people.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "Transcript: Haines: “I miss the good old days when it was about policy, like big government, small government”; “The Republican Party for, like, the last decade is, like, anti-people. And it's, like, all different people, gay people, immigrants, Black people, women, you name it. And it's like, you can't sit with us”; Hostin: “it's rampant racism and rampant bigotry. And that's what we've seen, you know, unfortunately, and sexism in this MAGA movement”",
+          "source": "Breitbart (Pam Key), from ABC's The View",
+          "url": "https://www.breitbart.com/clips/2026/11/30/abcs-sara-haines-republican-party-for-last-decade-has-been-anti-people/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Goldberg: “We miss you. We miss you, Republicans. We don't always agree, but we miss the well-thinking …”; Haines, same discussion: “The Republican party for the last decade is, like, anti-people”; “gay people, immigrants, Black people, women, you name it, it's like, you can't sit with us”",
+          "source": "Star, via Yahoo Entertainment (Brian Particelli)",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/whoopi-goldberg-sends-shocking-message-200003813.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Clip of the exchange; Hostin: “rampant racism and rampant bigotry”",
+          "source": "Louder With Crowder",
+          "url": "https://www.louderwithcrowder.com/haines-anti-people-party",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/the-view-we-miss-you-republicans-then-anti-people.jpg",
+        "alt": "FNN graphic: anti-people",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Whoopi Goldberg on The View: “We miss you, Republicans.” Minutes later, co-host Sara Haines: the GOP “is, like, anti-people.”",
+        "caption": "“ANTI-PEOPLE”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "warren-ukraine-funding-then-iran-war-cost-now",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · ELIZABETH WARREN",
+      "headline": "2023, in Kyiv: Warren Pushes Biden's “Request for Additional Ukraine Funding Through Congress.”",
+      "headline_now": "Now: “Let's Look at What We Could Have Done With That Money Instead”",
+      "deck": "Then, Massachusetts' senior senator backed more money for a war overseas. Now she's tallying what “Trump's $47 BILLION war with Iran” cost.",
+      "body": "August 2023: Sen. Elizabeth Warren of Massachusetts went to Kyiv as Biden sought $13 billion more in emergency defense aid for Ukraine, CBS reported.\n\nShe went, she said, to help move Biden's “request for additional Ukraine funding through Congress,” because Ukrainians “are on the frontlines in the battle for democracy and we must continue to support them.”\n\nSunday, Nov. 29, 2026, a different war: “How much has Trump's $47 BILLION war with Iran really cost us? Let's look at what we could have done with that money instead…”\n\nDifferent wars. Same taxpayers. The $47 billion is her figure.",
+      "pull_quote": "Let's look at what we could have done with that money instead…",
+      "then": {
+        "text": "I am glad to speak firsthand with those on the ground in order to help Ukrainians in need and move President's Biden's request for additional Ukraine funding through Congress.",
+        "date": "2023-08-23",
+        "source": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-graham-and-warren-meet-with-president-zelenskyy_top-officials-during-visit-to-ukraine",
+        "source_name": "joint release from the Senate delegation in Kyiv",
+        "who": "Sen. Elizabeth Warren, Kyiv"
+      },
+      "now": {
+        "text": "How much has Trump's $47 BILLION war with Iran really cost us? Let's look at what we could have done with that money instead…",
+        "date": "2026-11-29",
+        "source": "https://x.com/SenWarren/status/2127086895188390371",
+        "source_name": "her own post on X",
+        "who": "Sen. Elizabeth Warren",
+        "big": "$47B"
+      },
+      "record": [
+        {
+          "date": "2023-08-23",
+          "label": "Warren: “I am glad to speak firsthand with those on the ground in order to help Ukrainians in need and move President's Biden's request for additional Ukraine funding through Congress. Ukrainians are on the frontlines in the battle for democracy and we must continue to support them”",
+          "source": "Sen. Richard Blumenthal's office (joint release with Sens. Graham and Warren)",
+          "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-graham-and-warren-meet-with-president-zelenskyy_top-officials-during-visit-to-ukraine",
+          "role": "then"
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Warren, 12:06 p.m. ET: “How much has Trump's $47 BILLION war with Iran really cost us? Let's look at what we could have done with that money instead…”",
+          "source": "Sen. Elizabeth Warren on X",
+          "url": "https://x.com/SenWarren/status/2127086895188390371",
+          "role": "now"
+        },
+        {
+          "date": "2023-08-23",
+          "label": "Warren in Kyiv with Sens. Blumenthal and Graham; “Earlier this month, Biden requested from Congress another $13 billion in emergency defense aid to Ukraine”",
+          "source": "CBS Boston (WBZ-News Staff)",
+          "url": "https://www.cbsnews.com/boston/news/ukraine-zelenskyy-elizabeth-warren-kyiv-russia/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/warren-ukraine-funding-then-iran-war-cost-now.jpg",
+        "alt": "FNN graphic: what we could have done with that money",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "2023, Warren in Kyiv: move Biden's “request for additional Ukraine funding through Congress.” Now, on Iran: “Let's look at what we could have done with that money instead…”",
+        "caption": "“WHAT WE COULD HAVE DONE WITH THAT MONEY”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-01"
+    },
     {
       "slug": "washington-post-starlink-iran-pentagon-no-record",
       "section": "fake",
@@ -10113,6 +10329,293 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "bc-court-st-pauls-catholic-hospital-maid-ruling",
+      "date": "2026-12-01",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Profound Interference With Religious Freedom”: A Canadian Court Says a Catholic Hospital Need Not Allow Assisted Death",
+      "deck": "Dying with Dignity Canada sued to end British Columbia's faith-based opt-out from assisted death. On Nov. 27, the chief justice threw out the case.",
+      "byline": "By FNN Desk",
+      "body": "Vancouver's St. Paul's Hospital is run by Catholic Providence Health Care. British Columbia lets faith-based facilities like it opt out of medical assistance in dying, or MAiD.\n\nDying with Dignity Canada, a doctor and a grieving mother sued to end that. On Nov. 27, Chief Justice Ronald Skolrood dismissed the case.\n\nPatients still received MAiD “within a very short time,” he found. Forcing Providence to allow it would be a “profound interference with religious freedom,” he wrote, citing Canada's Supreme Court.\n\n“Accommodation does not equal preference or promotion.”\n\nThe B.C. Humanist Association says the ruling could be appealed.",
+      "pull_quote": "Accommodation does not equal preference or promotion.",
+      "record": [
+        {
+          "date": "2026-11-27",
+          "label": "O'Neill v British Columbia (Minister of Health), 2026 BCSC 2316: “the plaintiffs have not established any basis for the Court to interfere in that Policy”; “The action is therefore dismissed”; patients “received MAiD within a very short time after their decision to do so”; “Accommodation does not equal preference or promotion”; compelling third-party MAiD assessments in PHC facilities “would constitute a “profound interference with religious freedom” (Loyola High School at para 67)”",
+          "source": "Supreme Court of British Columbia, reasons for judgment (PDF hosted by the Justice Centre for Constitutional Freedoms)",
+          "url": "https://www.jccf.ca/wp-content/uploads/2026/11/Justice-Skolrood-re-ONeill-v-British-Columbia-Minister-of-Health-11-27.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Court dismisses the challenge to the opt-out for faith-based facilities; Sam O'Neill, who had Stage 4 cervical cancer, was transferred out of St. Paul's in April 2023 to receive MAiD; her father Jim: “I'm very disappointed with the outcome today”",
+          "source": "CBC News (Tara Carman)",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/court-dismisses-challenge-to-maid-ban-in-religious-health-care-facilities-9.7438902",
+          "role": null
+        },
+        {
+          "date": "2026-11-27",
+          "label": "86-page decision; Providence “respects the B.C. Supreme Court's decision”; Dr. Ryan Wilson: “You're not a burden. Your disease is a burden”; the B.C. Humanist Association said the decision could be appealed",
+          "source": "Canadian Catholic News",
+          "url": "https://canadiancatholicnews.ca/allowing-catholic-hospitals-to-refuse-maid-does-not-violate-charter-b-c-supreme-court/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/bc-court-st-pauls-catholic-hospital-maid-ruling.jpg",
+        "alt": "FNN graphic: profound interference with religious freedom",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Canadian court ruled a Catholic hospital in Vancouver does not have to allow assisted death under its roof. Forcing it would be a “profound interference with religious freedom.”",
+        "caption": "“PROFOUND INTERFERENCE WITH RELIGIOUS FREEDOM”"
+      }
+    },
+    {
+      "slug": "chhattisgarh-jashpur-villages-bar-pastors-priests-nuns",
+      "date": "2026-12-01",
+      "section": "faith",
+      "kicker": "THE PERSECUTED CHURCH",
+      "headline": "“We Will Not Stop”: Five Villages in India's Chhattisgarh Put Up Signs Banning Pastors, Priests and Nuns",
+      "deck": "Jabla's village council voted Nov. 27 to bar Christian clergy. Raipur's Catholic archbishop calls the signboards “an expression of hatred toward Christians.”",
+      "byline": "By FNN Desk",
+      "body": "The sign at the entrance to Jabla, India, reads: “Religious conversion activities by pastors, priests and nuns are prohibited in the village.”\n\nJabla's village council voted for it unanimously on Nov. 27. It is the fifth village in Chhattisgarh's Jashpur district to put up such a board.\n\nArchbishop Victor Henry Thakur of Raipur calls it “an expression of hatred toward Christians.” Village councils, he said, “have no authority to restrict the entry of Christians or their clergy.”\n\nAnd: “we will not stop exercising our constitutional right to practice our religion.”\n\nChurch leaders gave officials 15 days to remove the signs.",
+      "pull_quote": "We will not stop exercising our constitutional right to practice our religion.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "Jabla's gram sabha “unanimously adopted a resolution” on Nov. 27; signboard: “Religious conversion activities by pastors, priests and nuns are prohibited in the village”; Archbishop Thakur: “an expression of hatred toward Christians”; “gram sabhas have no authority to restrict the entry of Christians or their clergy”; “we will not stop exercising our constitutional right to practice our religion”; 15 days for officials to act",
+          "source": "UCA News",
+          "url": "https://www.ucanews.com/news/indian-villages-bar-christian-clergy-over-conversion-claims/116455",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Fifth village in Jashpur, first such case from northern Chhattisgarh; BJP legislator Raymuni Bhagat: “The village is protected under Schedule V of the Constitution, and villagers have the right to protect their traditions and culture”",
+          "source": "The Indian Express (Jayprakash S Naidu)",
+          "url": "https://indianexpress.com/article/india/5-more-villages-in-chhattisgarh-bar-entry-of-pastors-10982839/",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Five tribal villages put up boards; Christian groups' memorandum citing Articles 14, 15, 19 and 25",
+          "source": "The Times of India (Rashmi Drolia)",
+          "url": "https://timesofindia.indiatimes.com/city/raipur/no-entry-for-pastors-5-tribal-villages-in-chhattisgarh-put-up-boards-trigger-religious-freedom-row/articleshow/136225074.cms",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Village councils ban Christian clergy from five villages; Jabla on Nov. 27",
+          "source": "Religion Media Centre",
+          "url": "https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-1-december-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Acts 5:29: “We ought to obey God rather than men”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12%3BMatthew+22%3A37-39%3BNehemiah+8%3A10%3BJames+1%3A27%3BPsalm+18%3A2%3BJeremiah+29%3A7%3BActs+5%3A29%3BJohn+15%3A11&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/chhattisgarh-jashpur-villages-bar-pastors-priests-nuns.jpg",
+        "alt": "FNN graphic: we will not stop",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Five villages in India's Chhattisgarh have put up signs banning pastors, priests and nuns. Raipur's archbishop: “We will not stop exercising our constitutional right to practice our religion.”",
+        "caption": "“WE WILL NOT STOP”"
+      }
+    },
+    {
+      "slug": "jessica-bates-widowed-mom-oregon-adoption-580k",
+      "date": "2026-12-01",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“I Was Surprised to Feel God Nudging Me to Adopt”: A Widowed Mom of Five Wins Against Oregon. The State Pays $580K",
+      "deck": "Oregon turned Jessica Bates away from adoption over her Christian beliefs about gender. On Nov. 30, her lawyers announced the state will pay $580,000.",
+      "byline": "By FNN Desk",
+      "body": "In 2017, a truck crash killed Jessica Bates' husband and left her a widow with five children. “I feel like God is my rock,” she told a reporter that spring.\n\nYears later, she wanted to adopt a pair of siblings. Oregon turned her down: adoptive parents had to “respect, accept, and support” a child's gender identity, pronouns included.\n\nShe sued. A federal appeals court ruled for her in 2025. Now Oregon will pay $580,000, Alliance Defending Freedom announced Nov. 30.\n\n“As a widowed mom of five, I was surprised to feel God nudging me to adopt,” Bates said.",
+      "pull_quote": "As a widowed mom of five, I was surprised to feel God nudging me to adopt.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "Oregon agrees to pay $580,000; Bates: “As a widowed mom of five, I was surprised to feel God nudging me to adopt. I never dreamt it would lead to a years-long lawsuit when Oregon excluded me just because of my religious convictions about gender”",
+          "source": "Alliance Defending Freedom",
+          "url": "https://adflegal.org/press-release/oregon-pays-580k-after-trying-to-mandate-gender-ideology-for-adoptive-families/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "9th Circuit ruled 2-1 for Bates in July 2025 (Judge Daniel Bress); settlement order bars “requiring Bates to agree to use prescribed words or language, including chosen pronouns”",
+          "source": "The Christian Post (Michael Gryboski)",
+          "url": "https://www.christianpost.com/news/oregon-to-pay-580k-to-settle-lawsuit-with-christian-mother.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "date_label": "Undated case page",
+          "label": "Case page: Bates v. Wendt timeline and filings",
+          "source": "Alliance Defending Freedom",
+          "url": "https://adflegal.org/case/bates-v-wendt/",
+          "role": null
+        },
+        {
+          "date": "2017-04-20",
+          "label": "Jan. 9, 2017, crash; married almost 13 years; five children; “I feel like God is my rock, he is the one who gives me hope”; “The kids and I have been praying for him”",
+          "source": "The Oregonian/OregonLive (Pat Caldwell, The Enterprise)",
+          "url": "https://www.oregonlive.com/pacific-northwest-news/2017/04/tony_montwheeler_1.html",
+          "role": null
+        },
+        {
+          "date": "2023-04-07",
+          "label": "Bates' op-ed: ODHS requires adoptive parents to “respect, accept, and support” the gender identity of any child placed with them",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/opinion/christian-suing-state-because-refused-let-me-adopt-children",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Psalm 18:2: “The Lord is my rock, and my fortress, and my deliverer”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12%3BMatthew+22%3A37-39%3BNehemiah+8%3A10%3BJames+1%3A27%3BPsalm+18%3A2%3BJeremiah+29%3A7%3BActs+5%3A29%3BJohn+15%3A11&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jessica-bates-widowed-mom-oregon-adoption-580k.jpg",
+        "alt": "FNN graphic: God nudging me to adopt",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Oregon turned a widowed Christian mom of five away from adoption over her beliefs about gender. Now the state pays $580,000. Jessica Bates: “I was surprised to feel God nudging me to adopt.”",
+        "caption": "“GOD NUDGING ME TO ADOPT”"
+      }
+    },
+    {
+      "slug": "kirk-true-joy-comes-from-the-lord",
+      "date": "2026-12-01",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“I Believe the True Joy Comes From Relationship With the Lord”: Charlie Kirk's Word to Young Leaders for Hard Days",
+      "deck": "At a 2023 student summit, a chapter of five asked how to handle a torn-down table. Kirk: choose your attitude. Erika Kirk, this fall: “still experience joy.”",
+      "byline": "By FNN Desk",
+      "body": "At Turning Point USA's 2023 student leadership summit, a student from a five-member chapter asked how to handle a torn-down table and a dorm break-in.\n\n“You are 100% in control of the attitude that you bring to things that are out of your control,” Charlie Kirk said. “Look at it as a blessing.”\n\nLater: “Happiness is a choice.” And: “I believe the true joy comes from relationship with the Lord.”\n\nHis show re-aired the Q&A in June. In September, nearly a year after he was killed, Erika Kirk wrote: “I can have a broken heart and still experience joy.”",
+      "pull_quote": "I believe the true joy comes from relationship with the Lord.",
+      "record": [
+        {
+          "date": "2026-06-06",
+          "label": "Machine-generated transcript of “From the Archive: The Choice to be Joyful — Charlie's Q&A at CLS 2023”: a student's question about “people tearing down your table, breaking into your dorm room”; Kirk: “You are 100% in control of the attitude that you bring to things that are out of your control”; “Look at it as a blessing”; “Happiness is a choice”; “I believe the true joy comes from relationship with the Lord”",
+          "source": "fight.fudgie.org (podcast transcript archive)",
+          "url": "https://fight.fudgie.org/search/show/ck/episode/20260606_from-the-archive-the-choice-to_98ade6b5",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "date_label": "Undated episode page",
+          "label": "Episode summary: “Charlie explains how real happiness and joy are a choice that comes from living a rich life in alignment with God”",
+          "source": "The Charlie Kirk Show on Omny.fm",
+          "url": "https://omny.fm/shows/the-charlie-kirk-show/from-the-archive-the-choice-to-be-joyful-charlies-q-a-at-cls-2023",
+          "role": null
+        },
+        {
+          "date": "2023-04-04",
+          "label": "Seventh annual Chapter Leadership Summit, July 12-14 [2023], West Palm Beach, Florida",
+          "source": "Turning Point USA",
+          "url": "https://www.tpusa.com/live/applications-for-tpusas-chapter-leadership-summit-are-now-open",
+          "role": null
+        },
+        {
+          "date": "2026-09-08",
+          "label": "Erika Kirk: “I can miss him with every part of me and still laugh with our children. I can have a broken heart and still experience joy”",
+          "source": "The Salt Lake Tribune (essay first published in The New York Times)",
+          "url": "https://www.sltrib.com/opinion/commentary/2026/09/08/erika-kirk-what-ive-learned-about/",
+          "role": null
+        },
+        {
+          "date": "2026-11-09",
+          "label": "Kirk, 31, was killed Sept. 10, 2025, at Utah Valley University",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Nehemiah 8:10: “the joy of the Lord is your strength”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12%3BMatthew+22%3A37-39%3BNehemiah+8%3A10%3BJames+1%3A27%3BPsalm+18%3A2%3BJeremiah+29%3A7%3BActs+5%3A29%3BJohn+15%3A11&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-true-joy-comes-from-the-lord.jpg",
+        "alt": "FNN graphic: true joy comes from the Lord",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A student asked Charlie Kirk how to handle a torn-down table. His answer: “Happiness is a choice.” And: “I believe the true joy comes from relationship with the Lord.”",
+        "caption": "“THE TRUE JOY COMES FROM RELATIONSHIP WITH THE LORD”"
+      }
+    },
+    {
+      "slug": "zoe-chambers-youth-pray-over-youth-milwaukee",
+      "date": "2026-12-01",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“God Wants to Hear From Us”: At 18, Zoe Chambers Is Teaching Milwaukee's Teenagers to Pray Over Their Own City",
+      "deck": "After a 4-year-old was shot and a 7-year-old abducted in Milwaukee, she gathered teens in Sherman Park to pray. On Nov. 30, Christianity Today featured her.",
+      "byline": "By FNN Desk",
+      "body": "“We often feel like we need pastors to pray over us or adults to pray over us,” Zoe Chambers told Milwaukee's WUWM. “I had a realization I could pray over myself.”\n\nIn 2025, after a 4-year-old was shot to death and a 7-year-old abducted in her city, the 17-year-old hosted “Youth Pray Over Youth” in Sherman Park: food, games and prayer.\n\n“Our prayers don't have to be perfect,” she said. “We have authority in our voice, and God wants to hear from us,” she told TMJ4.\n\nOn Nov. 30, Christianity Today featured her, now 18, in a short documentary.",
+      "pull_quote": "We have authority in our voice, and God wants to hear from us.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "“The Praying Teen of Milwaukee”: Zoe Chambers “aims to counter community violence and advocate for justice through prayer, protest, and local mentorships”; interview by Sho Baraka",
+          "source": "Christianity Today",
+          "url": "https://www.christianitytoday.com/2026/11/the-praying-teen-of-milwaukee-dontre-hamilton-police-killing-violence/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Newsletter note on the new CT documentary short with Sho Baraka",
+          "source": "Christianity Today (CT Daily Briefing)",
+          "url": "https://www.christianitytoday.com/newsletter/archive/ct-daily-briefing-11-30-2026/",
+          "role": null
+        },
+        {
+          "date": "2025-08-22",
+          "label": "17-year-old high school student hosted “Youth Pray Over Youth” in Sherman Park, in response to the shooting death of a 4-year-old and the abduction of a 7-year-old; “We often feel like we need pastors to pray over us or adults to pray over us. I had a realization I could pray over myself”; “our prayers don't have to be perfect”",
+          "source": "WUWM 89.7 FM (Teran Powell)",
+          "url": "https://www.wuwm.com/race-ethnicity/2025-08-22/milwaukee-teens-youth-pray-over-youth-event-promotes-community-positivity",
+          "role": null
+        },
+        {
+          "date": "2025-08-01",
+          "label": "“We have authority in our voice, and God wants to hear from us”",
+          "source": "TMJ4 News (Gideon Verdin)",
+          "url": "https://www.tmj4.com/news/milwaukee-county/milwaukee-teen-leads-youth-prayer-event-to-combat-violence",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "1 Timothy 4:12: “Let no man despise thy youth”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12%3BMatthew+22%3A37-39%3BNehemiah+8%3A10%3BJames+1%3A27%3BPsalm+18%3A2%3BJeremiah+29%3A7%3BActs+5%3A29%3BJohn+15%3A11&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/zoe-chambers-youth-pray-over-youth-milwaukee.jpg",
+        "alt": "FNN graphic: God wants to hear from us",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At 17, Zoe Chambers gathered Milwaukee teens in a park to pray over their city. “We have authority in our voice, and God wants to hear from us.” Christianity Today just featured her.",
+        "caption": "“GOD WANTS TO HEAR FROM US”"
       }
     },
     {
