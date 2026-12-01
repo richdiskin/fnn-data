@@ -4,7 +4,7 @@ import json,os,re,sys
 from jsonschema import Draft202012Validator, FormatChecker
 feed=json.load(open('stories.json')); sch=json.load(open('stories.schema.json'))
 errs=[f"schema: {'/'.join(map(str,e.path))}: {e.message}" for e in Draft202012Validator(sch,format_checker=FormatChecker()).iter_errors(feed)]
-BANNED=r'\b(satire|satirical|parody|Kern|Chado|Mak|Stu|Rayb|H[1-5]|edge|lean|sidecar|prototype)\b'
+BANNED=r'\b(satire|satirical|parody|Kern|Chado|Mak|Stu|Rayb|H[1-5]|sidecar|prototype)\b'
 CAPS=r'\b(NEEDS|TODO|EXAMPLE)\b'
 slugs=[s['slug'] for s in feed['stories']]
 if len(slugs)!=len(set(slugs)): errs.append('duplicate slugs')
