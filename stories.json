@@ -1,9 +1,258 @@
 {
-  "edition": "2026-12-01-am2",
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T09:36:57-05:00",
-  "lead": "supreme-court-ar15-bans-trump-doj-sides-with-gun-owners",
+  "edition": "2026-12-02-am",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T04:41:00-05:00",
+  "lead": "trump-ends-section-907-azerbaijan-charter-signed",
   "stories": [
+    {
+      "slug": "trump-ends-section-907-azerbaijan-charter-signed",
+      "section": "freedom",
+      "kicker": "FOREIGN POLICY · PEACE DEAL",
+      "headline": "Trump Ends the Decades-Old Section 907 Ban on Azerbaijan: “Somebody Should Have Done This Years Before I Came Along”",
+      "deck": "At the White House Tuesday: a strategic charter and a permanent end to the 1992 restriction. Reuters adds the human-rights caveat, and so does this story.",
+      "body": "Tuesday at the White House, President Trump signed a document permanently ending Section 907, the 1992 Freedom Support Act restriction on U.S. cooperation with Azerbaijan, Reuters reported. A U.S. official said it lets Washington pursue long-term defense cooperation, for the first time, without an annual waiver.\n\n“For nearly 35 years, Section 907 restrictions have prevented stronger economic and defense ties between our two countries,” Trump said.\n\nHe and President Ilham Aliyev also signed a Comprehensive Strategic Partnership Charter.\n\nThe caveat: Reuters notes the State Department has reported “significant human rights issues” in Azerbaijan.",
+      "pull_quote": "Somebody should have done this years before I came along.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Trump and Aliyev “approved a charter”; Trump signed a document “to permanently terminate restrictions on cooperation with Azerbaijan stemming from the 1992 FREEDOM Support Act”; a U.S. official: removal lets the U.S. engage in long-term defense and strategic cooperation “without the need for an annual waiver”; Burgum: “closing in on $20 billion of commercial transactions between us”; Reuters on the State Department's 2025 report of “significant human rights issues” in Azerbaijan",
+          "source": "Reuters (Steve Holland and Humeyra Pamuk), via Investing.com",
+          "url": "https://www.investing.com/news/world-news/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties-5059195",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Remarks at the signing: “For nearly 35 years, Section 907 restrictions have prevented stronger economic and defense ties between our two countries”; “Somebody should have done this years before I came along”; “I'll sign a presidential determination that permanently terminates the restrictions on U.S.-Azerbaijani cooperation imposed by Section 907 of the 1992 Freedom Support Act”",
+          "source": "President of Azerbaijan (official transcript of the White House ceremony)",
+          "url": "https://president.az/en/articles/view/74890",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Trump lifted the Section 907 restrictions “permanently”; “It's a big deal”",
+          "source": "Euronews (Nargiz Mammadzada)",
+          "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Full text of the Charter on Comprehensive Strategic Partnership signed Dec. 1; it follows the Feb. 10, 2026 Charter on Strategic Partnership",
+          "source": "APA (Azerbaijan state news agency)",
+          "url": "https://en.apa.az/official-news/charter-on-comprehensive-strategic-partnership-between-the-government-of-the-republic-of-azerbaijan-and-the-government-of-the-united-states-of-america-full-text-539704",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-ends-section-907-azerbaijan-charter-signed.jpg",
+        "alt": "FNN graphic: Section 907 ends",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed a permanent end to Section 907, the 1992 restriction on U.S. cooperation with Azerbaijan: “Somebody should have done this years before I came along.” Reuters adds the human-rights caveat.",
+        "caption": "SECTION 907: OVER"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "concord-ma-anonymous-bias-hate-reporting-fire-warns",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · FREE SPEECH",
+      "headline": "Concord, Mass., Moves Ahead With an Anonymous “Bias and Hate” Reporting System. FIRE: It Would Chill Protected Speech",
+      "deck": "The town work group's own report says an incident may be reportable “whether or not a crime has occurred.” The town says the system is not an investigation.",
+      "body": "Concord, Massachusetts, is building a way for residents to report “bias and hate” incidents anonymously, by online form, hotline or email.\n\nOn Nov. 30 FIRE, a nonpartisan free-speech group, asked the Select Board to reject it. FIRE says the board voted to move ahead anyway.\n\nThe work group's own report: “An incident may be reportable whether or not a crime has occurred.” FIRE adds that reports need no “corroboration or verification” before the accused are “documented in government records.”\n\nThe town's reply: the system is “not an investigative body.”",
+      "pull_quote": "An incident may be reportable whether or not a crime has occurred.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "Letter to the Select Board: the proposed system “would chill constitutionally protected expression and undermine the open exchange of ideas essential to a free society”; the work group says “An incident may be reportable whether or not a crime has occurred and whether or not the motivation has been established”; “Reports do not require any corroboration or verification before the accused speakers are documented in government records”",
+          "source": "Foundation for Individual Rights and Expression (FIRE), letter (PDF)",
+          "url": "https://www.fire.org/sites/default/files/2026/12/FIRE%20Letter%20to%20Concord%20Select%20Board%2C%20November%2030%2C%202026.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "FIRE case page: the work group presented its proposal Nov. 30; “The Select Board ultimately voted to accept the working group's recommendation and move forward with implementing a bias and hate reporting system”",
+          "source": "FIRE (case page)",
+          "url": "https://www.fire.org/cases/concord-select-board-proposed-bias-and-hate-incident-reporting-system",
+          "role": null
+        },
+        {
+          "date": "2026-06-15",
+          "date_label": "Minutes dated from the file name: 06/15/2026",
+          "label": "Work group minutes: chair Paul Boehm “emphasized that the system is a tool to help the Town understand, document, and respond to antisemitism and other bias and hate incidents—not an investigative body, not a mechanism for publicly calling out individuals”; reporting by an online form, a hotline, a dedicated email address and in person; anonymous reports allowed",
+          "source": "Town of Concord, Bias and Hate Incident Reporting Work Group minutes (Minuteman Media agenda center)",
+          "url": "https://minuteman.media/AgendaCenter/ViewFile/Minutes/_06152026-13981",
+          "role": null
+        },
+        {
+          "date": "2026-08-04",
+          "date_label": "Minutes dated from the file name: 08/04/2026",
+          "label": "Work group minutes: Town Counsel's concern that names of alleged “harm doers” in the free-text field might not be shielded from a public-records request; the working form had a free-text field (“Box 4”) that Town Counsel cautioned about",
+          "source": "Town of Concord, Bias and Hate Incident Reporting Work Group minutes (Minuteman Media agenda center)",
+          "url": "https://minuteman.media/AgendaCenter/ViewFile/Minutes/_08042026-14069",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/concord-ma-anonymous-bias-hate-reporting-fire-warns.jpg",
+        "alt": "FNN graphic: bias and hate reporting",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Concord, Mass., is building an anonymous “bias and hate” reporting line. Its own report: an incident may be reportable “whether or not a crime has occurred.” FIRE: it would chill speech.",
+        "caption": "CONCORD'S ANONYMOUS “BIAS AND HATE” LINE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "trump-accounts-every-child-under-18-irs-community-note",
+      "section": "freedom",
+      "kicker": "TRUMP ACCOUNTS · THE RECORD",
+      "headline": "A Post Said Trump Accounts Are “ONLY” for Kids Born in Trump's Second Term. The IRS: Any Child Under 18 With an SSN",
+      "deck": "Treasury auto-enrolled over 60 million more children Oct. 1. Only the $1,000 seed is limited to kids born 2025-2028. The post drew a community note.",
+      "body": "A post on X at 8:47 p.m. ET Nov. 30 said: “Trump accounts are ONLY for eligible children born in Trump's second term.” It drew 343,302 views and a community note.\n\nThe IRS says a child qualifies with “a valid Social Security number,” if they won't turn 18 before the end of the year the account is established.\n\nTreasury says automatic enrollment on Oct. 1 left “over 60 million more eligible children” with an account ready to claim.\n\nOnly the one-time $1,000 seed is limited to children born from 2025 through 2028.",
+      "pull_quote": "Your child does not need to qualify for the $1,000 government contribution to have a Trump Account.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "Post by @patricialopez_4, 1:47 UTC Dec. 1 (8:47 p.m. ET Nov. 30): “Trump accounts are ONLY for eligible children born in Trump's second term and will remain largely inaccessible through most of their adult lives”; as read through the X API about 5 a.m. ET Dec. 2: 343,302 impressions, 3,591 replies",
+          "source": "X (post read through the X API)",
+          "url": "https://x.com/patricialopez_4/status/2127580269657919661",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Live page, read Dec. 2",
+          "label": "A child qualifies if they “Have a valid Social Security number” and “Will not turn 18 before the end of the calendar year in which the account is established”; “Your child does not need to qualify for the $1,000 government contribution to have a Trump Account”; the $1,000 goes to U.S. citizens “born from Jan. 1, 2025, through Dec. 31, 2028”",
+          "source": "Internal Revenue Service, Trump Accounts page (live page)",
+          "url": "https://www.irs.gov/trumpaccounts",
+          "role": null
+        },
+        {
+          "date": "2026-10-01",
+          "label": "“over 60 million more eligible children now have an account ready to be claimed”; “every eligible child under the age of eighteen with a valid Social Security number now has a Trump Account”; a parent or guardian must claim it",
+          "source": "U.S. Department of the Treasury press release",
+          "url": "https://home.treasury.gov/news/press-releases/sb0642",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Live page, read Dec. 2",
+          "label": "“All U.S. children under 18 with a valid Social Security number are eligible to establish a Trump Account”",
+          "source": "TrumpAccounts.gov (live page)",
+          "url": "https://trumpaccounts.gov/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-accounts-every-child-under-18-irs-community-note.jpg",
+        "alt": "FNN graphic: Trump Accounts correction",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A post said Trump Accounts are “ONLY” for kids born in Trump's second term. The IRS: any child under 18 with a valid SSN qualifies. Only the $1,000 seed is limited to 2025-2028 births.",
+        "caption": "WHO GETS A TRUMP ACCOUNT?"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "kristof-column-halbul-clinic-unfpa-kemp-kasten-record",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "Kristof Blames “the World's Richest Man.” His First Stop, a U.N.-Backed Clinic, Lost U.S. Funds Under a 1985 Law",
+      "deck": "The column itself says “Trump's defunding” of UNFPA closed the clinic. KFF: presidents withheld that money in 20 of 41 fiscal years. The headline names one man.",
+      "body": "Nicholas Kristof's New York Times column, reprinted Dec. 1 as “What the world's richest man did to the world's poorest children,” goes first to Halbul, South Sudan. A clinic there closed after “Musk's cuts and Trump's defunding of the U.N. Population Fund, which had supported the clinic.”\n\nUnder the 1985 Kemp-Kasten amendment a president decides whether to withhold UNFPA money. KFF counts 20 of the past 41 fiscal years, including May 2025.\n\nKristof counts at least two women and seven babies dead. The column also says at least 100 South Sudan health centers lost support.",
+      "pull_quote": "Musk's cuts and Trump's defunding of the U.N. Population Fund, which had supported the clinic.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Kristof: “the first place I would take Musk is the village of Halbul”; the clinic closed after “Musk's cuts and Trump's defunding of the U.N. Population Fund, which had supported the clinic”; “My incomplete count is that at least two women and seven babies died unnecessarily as a result of the shutdown of this one clinic”; “at least 100 health centers are no longer supported”; “Elon Musk has continued to insist that “zero” children died”",
+          "source": "The Berkshire Eagle, reprint of Nicholas Kristof's New York Times column (the Times original is dated Nov. 28)",
+          "url": "https://www.berkshireeagle.com/opinion-columnists/what-the-worlds-richest-man-did-to-the-worlds-poorest-children/5687539",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Live page, read Dec. 2",
+          "label": "The Kemp-Kasten amendment has been in effect for 41 years; it lets a president withhold UNFPA funding; withheld “in 20 of the past 41 fiscal years”; “in May 2025, the United States again invoked Kemp-Kasten to withhold funding from UNFPA”; Congress later rescinded the FY 2025 UNFPA funding in a broader foreign aid rescission package",
+          "source": "KFF, “UNFPA Funding and Kemp-Kasten: An Explainer” (live page)",
+          "url": "https://www.kff.org/global-health-policy/unfpa-funding-and-kemp-kasten-an-explainer/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "date_label": "Date not shown on the page; the column ran Nov. 28",
+          "label": "Coverage of the column: Musk “declined” Kristof's invitation to see South Sudan; Kristof's account of the clinic and the graves",
+          "source": "Common Dreams",
+          "url": "https://www.commondreams.org/news/elon-musk-south-sudan-usaid",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kristof-column-halbul-clinic-unfpa-kemp-kasten-record.jpg",
+        "alt": "FNN graphic: the clinic and the headline",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Kristof blames “the world's richest man.” His column also says a clinic closed after “Trump's defunding of the U.N. Population Fund.” KFF: presidents withheld that money in 20 of 41 years.",
+        "caption": "THE CLINIC AND THE HEADLINE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "markey-says-van-hollen-warren-no-comment-schumer-vote",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · SENATE",
+      "headline": "Markey Says He Voted for Van Hollen Over Schumer. Warren, Asked How She Voted: “It's All About Moving Forward Now”",
+      "deck": "Schumer won 38-12 on a secret ballot. Left-wing groups had pressed both Massachusetts senators to back Van Hollen. One told voters. One said “no comment.”",
+      "body": "Senate Democrats re-elected Chuck Schumer leader 38-12 on a secret ballot Tuesday. Then Massachusetts' two senators split on disclosure.\n\nEd Markey posted: “I cast my vote for Senator Van Hollen.”\n\nElizabeth Warren, a member of Schumer's leadership team, would not say. “It's all about moving forward now,” she told reporters, the Boston Globe reported. The Greenfield Recorder says she repeatedly answered “no comment.”\n\nUMass Lowell political scientist John Cluverius told GBH either answer costs her something: “neither of those are advantageous for her.”",
+      "pull_quote": "It's all about moving forward now.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Markey: “It was important for the Democratic caucus to have a choice in its leadership, especially for our newest Senators”; Warren, a “member of Schumer's leadership team,” told reporters she would not reveal her vote: “It's all about moving forward now”",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Markey: “I cast my vote for Senator Van Hollen”; “Fellow Massachusetts Sen. Elizabeth Warren has not yet shared who she voted for”; “Groups on the left had been pushing Warren and Markey to back Van Hollen over Schumer”",
+          "source": "CBS Boston",
+          "url": "https://www.cbsnews.com/boston/news/markey-warren-schumer-van-hollen-majority-leader-senate/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Cluverius on Warren's silence: “neither of those are advantageous for her”; Markey and Warren “had kept silent on who they planned to support for weeks”",
+          "source": "GBH News (with AP)",
+          "url": "https://www.wgbh.org/news/politics/2026-12-01/schumer-reelected-democratic-leader-markey-reveals-he-voted-for-rival-van-hollen",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "“Warren on Tuesday repeatedly said ‘no comment’ when asked by the media about her vote”; Schumer won the closed-door vote 38-12",
+          "source": "Greenfield Recorder (Samuel Gelinas)",
+          "url": "https://recorder.com/2026/12/01/schumer-wins-senate-leadership/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/markey-says-van-hollen-warren-no-comment-schumer-vote.jpg",
+        "alt": "FNN graphic: no comment",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Markey told voters he cast his ballot for Van Hollen over Schumer. Warren, asked about hers: “It's all about moving forward now.”",
+        "caption": "MARKEY TOLD. WARREN: “NO COMMENT.”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-02"
+    },
     {
       "slug": "supreme-court-ar15-bans-trump-doj-sides-with-gun-owners",
       "section": "freedom",
@@ -10407,6 +10656,265 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "chad-sadie-roberts-blind-pastor-marriage",
+      "date": "2026-12-02",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“This Can Either Grind You Down or It Can Polish You Up”: A Blind Pastor and His Wife on Finding Each Other Again",
+      "deck": "Pastor Chad Roberts was going blind as his fourth child was born. He and Sadie told FamilyLife Today how Christian counseling closed the gap between them.",
+      "byline": "By FNN Desk",
+      "body": "Chad Roberts was training pastors in Central America when blood vessels burst behind his left eye. By February 2019 he was blind.\n\n“I can look into the sun and feel its heat but see no light whatsoever,” he told FamilyLife Today on Dec. 1.\n\nAn older man told him: “This can either grind you down or it can polish you up. The choice is yours.” Roberts chose polish, but withdrew: “I let a big gap grow between me and Sadie.”\n\nChristian counseling changed that. “When we went on the offense,” he said, “it changed everything.”",
+      "pull_quote": "This can either grind you down or it can polish you up.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "FamilyLife Today, “When Crisis Comes Between You: Chad & Sadie Roberts” (Day 1 of 2): Prayer Mountain, surgeries and blindness; “I can look into the sun and feel its heat but see no light whatsoever”; “This can either grind you down or it can polish you up”; “I let a big gap grow between me and Sadie”; “Go into counseling immediately.” Machine-generated transcript on the page",
+          "source": "FamilyLife",
+          "url": "https://www.familylife.com/podcast/familylife-today/when-crisis-comes-between-you-chad-sadie-roberts/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Undated page",
+          "label": "Excerpt from Chad Roberts's book Blind Faith: Seeing God Through Darkness: planted Preaching Christ Church; Paul's thorn and 2 Corinthians 12:9",
+          "source": "Lifeway",
+          "url": "https://www.lifeway.com/en/articles/a-front-row-seat-to-gods-faithfulness",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Live page",
+          "label": "Chad Roberts, pastor and author of Blind Faith, who lost his sight in 2018",
+          "source": "chadroberts.org",
+          "url": "https://chadroberts.org/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Psalm 23:2 and 2 Corinthians 12:9 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1%3BJohn+1%3A5%3BJohn+1%3A14%3BJohn+3%3A16-17%3BGalatians+6%3A9%3BPsalm+23%3A2%3BPsalm+118%3A24%3BMatthew+19%3A14%3B2+Corinthians+12%3A9&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/chad-sadie-roberts-blind-pastor-marriage.jpg",
+        "alt": "FNN graphic: grind you down or polish you up",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A blind pastor and his wife on FamilyLife Today: “This can either grind you down or it can polish you up. The choice is yours.” Christian counseling closed the gap between them.",
+        "caption": "“IT CAN POLISH YOU UP”"
+      }
+    },
+    {
+      "slug": "kirk-greatest-love-story-ever-told-word-made-flesh",
+      "date": "2026-12-02",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“It's the Greatest Love Story Ever Told”: Charlie Kirk on the Word Made Flesh, and What Fatherhood Taught Him",
+      "deck": "In a 2024 church talk replayed Nov. 1, Charlie Kirk called God becoming man a “rescue mission” and said becoming a dad split his life into B.C. and A.D.",
+      "byline": "By FNN Desk",
+      "body": "In March 2024, at Calvary Chapel OC, Pastor John Randall told Charlie Kirk, “But now you are a father.” Kirk said it was “like B.C. and A.D.”\n\nAsked how important Jesus is to him: “It's everything.” Christianity, he said, is the one faith in which God took human form, and “the only explanation could be love. It's the greatest love story ever told.”\n\nReading John 3, he called it “a rescue mission.”\n\nThe talk aired again Nov. 1 on The Charlie Kirk Show. Kirk was killed Sept. 10, 2025, at 31.",
+      "pull_quote": "It's the greatest love story ever told.",
+      "record": [
+        {
+          "date": "2026-11-01",
+          "label": "Machine-generated transcript of “From the Archive: Charlie on Keeping Our Country Christlike”: Randall: “But now you are a father”; Kirk: “like B.C. and A.D.”; “It's everything”; “the only explanation could be love. It's the greatest love story ever told”; “this is a rescue mission”",
+          "source": "Exa podcast library (transcript via Particle)",
+          "url": "https://exa.ai/library/podcast/lbg5wrlblv9/episode/br2hd5s93jn",
+          "role": null
+        },
+        {
+          "date": "2026-11-01",
+          "label": "Episode description: in March of 2024 Charlie gave a speech at Calvary Chapel OC",
+          "source": "Pray.com (The Charlie Kirk Show)",
+          "url": "https://www.pray.com/series/the-charlie-kirk-show/024f5e49-134d-4ebe-921b-68b4fcf26307/",
+          "role": null
+        },
+        {
+          "date": "2026-11-09",
+          "label": "Charlie Kirk, 31, was gunned down on Sept. 10 [2025] at Utah Valley University",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "John 1:14 and John 3:16-17 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1%3BJohn+1%3A5%3BJohn+1%3A14%3BJohn+3%3A16-17%3BGalatians+6%3A9%3BPsalm+23%3A2%3BPsalm+118%3A24%3BMatthew+19%3A14%3B2+Corinthians+12%3A9&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-greatest-love-story-ever-told-word-made-flesh.jpg",
+        "alt": "FNN graphic: the greatest love story ever told",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Charlie Kirk, March 2024, Calvary Chapel OC: God taking human form is “the greatest love story ever told.” Becoming a father, he said, was “like B.C. and A.D.”",
+        "caption": "“THE GREATEST LOVE STORY EVER TOLD”"
+      }
+    },
+    {
+      "slug": "leland-youth-for-christ-dallas-church-school-doj",
+      "date": "2026-12-02",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“It May Not Play Favorites”: DOJ Backs a Michigan Youth for Christ Club and a Dallas Church School",
+      "deck": "A Michigan town stopped teens' Bible study in a district that lists even strip clubs as a possible use. The Justice Department says that breaks federal law.",
+      "byline": "By FNN Desk",
+      "body": "The Justice Department says Leland Township, Michigan, allows “schools, libraries, clubs that serve food, museums, and even strip clubs” downtown, but not churches or religious assemblies. A Youth for Christ club for local teens was told to stop meeting for Bible study and prayer.\n\nOn Dec. 1 DOJ sided with the club. “The government may regulate land use, but it may not play favorites,” said Craig Trainor.\n\nThe township says it “does not ban religion” and that an appeal is pending. DOJ also backed a Dallas church's plan for a school.",
+      "pull_quote": "If a secular assembly may gather, a religious assembly may gather on equal terms.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Trainor: “The government may regulate land use, but it may not play favorites. If a secular assembly may gather, a religious assembly may gather on equal terms”; two statements of interest, one for a Michigan Youth for Christ club and one for a Dallas church school",
+          "source": "U.S. Department of Justice press release",
+          "url": "https://www.justice.gov/opa/pr/justice-department-supports-christian-groups-lawsuits-seeking-relief-youth-and-educational",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Statement of interest, Apollos Properties v. Leland Township, No. 1:26-cv-02307 (W.D. Mich.): “In Leland Township's downtown district, schools, libraries, clubs that serve food, museums, and even strip clubs—all nonreligious places where people may go to gather—are permitted uses, but churches and religious assemblies are not”",
+          "source": "U.S. Department of Justice, statement of interest (PDF)",
+          "url": "https://www.justice.gov/crt/media/1474846/dl",
+          "role": null
+        },
+        {
+          "date": "2026-11-06",
+          "label": "Township's response: Leland Township “does not ban religion, and it does not stop anyone from praying, studying the Bible, or gathering to worship”",
+          "source": "Court filing, W.D. Mich. ECF No. 19 (CourtListener, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.miwd.122029/gov.uscourts.miwd.122029.19.0.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-09-23",
+          "label": "Preliminary injunction motion; Jim VanSteenhouse: “The students have already lost nearly a year in a place that was created for them”",
+          "source": "Leelanau Enterprise",
+          "url": "https://www.leelanaunews.com/article/8864,yfc-pursues-preliminary-injunction",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Statement of interest, Trinity Bible Church of Dallas v. City of Dallas, No. 3:26-cv-02589 (N.D. Tex.): the ordinance “on its face, treats religious educational use less favorably than nonreligious public schools”",
+          "source": "U.S. Department of Justice, statement of interest (PDF)",
+          "url": "https://www.justice.gov/crt/media/1474656/dl",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Matthew 19:14 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1%3BJohn+1%3A5%3BJohn+1%3A14%3BJohn+3%3A16-17%3BGalatians+6%3A9%3BPsalm+23%3A2%3BPsalm+118%3A24%3BMatthew+19%3A14%3B2+Corinthians+12%3A9&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/leland-youth-for-christ-dallas-church-school-doj.jpg",
+        "alt": "FNN graphic: it may not play favorites",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "DOJ says a Michigan town allows even strip clubs downtown but not a teen Bible study: “The government may regulate land use, but it may not play favorites.”",
+        "caption": "“IT MAY NOT PLAY FAVORITES”"
+      }
+    },
+    {
+      "slug": "samford-vance-let-us-not-grow-weary",
+      "date": "2026-12-02",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“Let Us Not Grow Weary”: A Christian College Kept Its Invitation, and JD Vance Told Gen Z Not to Give Up",
+      "deck": "Samford kept its invitation despite student objections. On Dec. 1, the vice president told students their faith doesn't belong in a “culture wars” box.",
+      "byline": "By FNN Desk",
+      "body": "Some Samford University students objected to a visit from Vice President JD Vance. The Christian school in Homewood, Alabama, kept the invitation. President Beck A. Taylor: past visits “reflected our belief that students grow intellectually by encountering serious people and serious ideas.”\n\nOn Dec. 1 Vance told students, “Our faith demands that we look after the least of these. Our faith demands that we serve the common good.” Gen Z, he said, will “save our politics.”\n\nHe closed with Galatians 6:9: “Let us not grow weary of doing good.”",
+      "pull_quote": "Our faith demands that we serve the common good.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Vance's Dec. 1 Samford address: “Our faith demands that we look after the least of these. Our faith demands that we serve the common good”; Gen Z “will save our politics by rejecting the idea that your faith should be stuck in a box labeled ‘culture wars’”; closing: “Let us not grow weary of doing good, for in due season we will reap if we do not give up”",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/jd-vance-exhorts-young-people-not-to-give-up-in-samford-speech.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Samford's announcement; the Black Student Union's objection; President Beck A. Taylor: “Their visits reflected our belief that students grow intellectually by encountering serious people and serious ideas”",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/student-group-opposes-jd-vance-speech-at-christian-university.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Galatians 6:9 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1%3BJohn+1%3A5%3BJohn+1%3A14%3BJohn+3%3A16-17%3BGalatians+6%3A9%3BPsalm+23%3A2%3BPsalm+118%3A24%3BMatthew+19%3A14%3B2+Corinthians+12%3A9&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/samford-vance-let-us-not-grow-weary.jpg",
+        "alt": "FNN graphic: let us not grow weary",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Samford kept its invitation to JD Vance. His Dec. 1 closing, Galatians 6:9: “Let us not grow weary of doing good.”",
+        "caption": "“LET US NOT GROW WEARY”"
+      }
+    },
+    {
+      "slug": "taybeh-west-bank-church-burned-advent",
+      "date": "2026-12-02",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“Burning the Church Will Not Prevent Us From Celebrating Christmas”: Attackers Torch a West Bank Church in Advent",
+      "deck": "Attackers set fire to St. George church in the Christian town of Taybeh and hit two more Christian sites. Ambassador Huckabee: “This is a disgrace.”",
+      "byline": "By FNN Desk",
+      "body": "At about 2 a.m. Tuesday, attackers hit three Christian sites in the West Bank, The Guardian reported. In Taybeh, two men dragged tires into the Melkite Greek Catholic church of St. George and set them alight. The fire reached the altar, pews, icons and the Nativity scene set up for Sunday.\n\nTaybeh's mayor told ABC News: “Burning the church will not prevent us from celebrating Christmas, but we must now rebuild it.”\n\nU.S. Ambassador Mike Huckabee, blaming “Israeli terrorists”: “This is a disgrace.” The Times of Israel reported no arrests.",
+      "pull_quote": "Burning the church will not prevent us from celebrating Christmas, but we must now rebuild it.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Attacks at about 2 a.m. on churches in Taybeh and Aboud and the St. Hariton monastery; in Taybeh two men dragged tyres into the Melkite Greek Catholic church and set them alight; the blaze reached “the altar, pews, icons and the nativity scene”; “Huckabee we are waiting for your condemnation” graffiti; Latin Patriarchate: “acts of terror against holy sites and the communities living in those areas”",
+          "source": "The Guardian (Emma Graham-Harrison)",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Taybeh's mayor: “Burning the church will not prevent us from celebrating Christmas, but we must now rebuild it”; Huckabee: “Attacks last night on two churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered”; “This is a disgrace”",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/west-bank-churches-attacked-israeli-settlers-church-officials/story?id=138557091",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "“There were no immediate arrests reported in connection with any of the three attacks”; security-camera footage of three masked people at the Aboud church",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "John 1:5 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1%3BJohn+1%3A5%3BJohn+1%3A14%3BJohn+3%3A16-17%3BGalatians+6%3A9%3BPsalm+23%3A2%3BPsalm+118%3A24%3BMatthew+19%3A14%3B2+Corinthians+12%3A9&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/taybeh-west-bank-church-burned-advent.jpg",
+        "alt": "FNN graphic: burning the church will not prevent us",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Attackers burned a church in Taybeh on the first day of Advent. The mayor: “Burning the church will not prevent us from celebrating Christmas, but we must now rebuild it.”",
+        "caption": "“WE MUST NOW REBUILD IT”"
       }
     },
     {
