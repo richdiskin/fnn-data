@@ -1,9 +1,232 @@
 {
-  "edition": "2026-12-02-pm1",
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T15:57:56-05:00",
-  "lead": "trump-ends-section-907-azerbaijan-charter-signed",
+  "edition": "2026-12-03-am",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T04:40:55-05:00",
+  "lead": "supreme-court-ar15-argument-transcript-sauer-cannot-be-banned",
   "stories": [
+    {
+      "slug": "supreme-court-ar15-argument-transcript-sauer-cannot-be-banned",
+      "section": "freedom",
+      "kicker": "SUPREME COURT · SECOND AMENDMENT",
+      "headline": "AR-15 Argument Transcript: “They Cannot Be Banned,” the U.S. Tells the Supreme Court",
+      "deck": "Gen. Sauer backed the challengers; Elizabeth Prelogar defended the bans. Justice Alito called the wounding claim “a hotly disputed empirical point.”",
+      "body": "The Supreme Court heard the AR-15 ban cases Wednesday; the transcript is out. Gen. D. John Sauer, for the United States supporting the challengers: “Today, AR-15s are in common use for lawful purposes by any metric, and, therefore, they cannot be banned.” Challengers' lawyer Peter Patterson: the Court “has unanimously described the AR-15 as the most popular rifle in the country.”\n\nElizabeth Prelogar, for the respondents, called AR-15s “unusually dangerous.” Justice Alito asked whether their wounding capacity is “a hotly disputed empirical point,” citing a study with “exactly the opposite conclusion.”\n\nThe transcript is “Subject to Final Review.”",
+      "pull_quote": "Today, AR-15s are in common use for lawful purposes by any metric, and, therefore, they cannot be banned.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Official transcript, Khaya v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566), argued Dec. 2 at 10:05 a.m.: Gen. D. John Sauer, for the United States as amicus supporting the petitioners: “Today, AR-15s are in common use for lawful purposes by any metric, and, therefore, they cannot be banned”; Peter Patterson: “this Court has unanimously described the AR-15 as the most popular rifle in the country”; Elizabeth Prelogar, for the respondents: “AR-15s are unusually dangerous”; Justice Alito to Prelogar: “isn't that a hotly disputed empirical point?” and a study “that drew exactly the opposite conclusion”; every page is marked “Official - Subject to Final Review”",
+          "source": "Supreme Court of the United States (official transcript, 162 pages, Heritage Reporting)",
+          "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Argued 12/02/26",
+          "label": "Argument audio and transcript link for the consolidated cases (the page lists the lead case as Viramontes v. Cook County; the transcript caption reads Khaya v. Cook County)",
+          "source": "Supreme Court of the United States (argument audio page)",
+          "url": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/supreme-court-ar15-argument-transcript-sauer-cannot-be-banned.jpg",
+        "alt": "FNN graphic: the AR-15 argument transcript",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The AR-15 argument transcript is out. Gen. Sauer, for the U.S.: “they cannot be banned.” Prelogar: “unusually dangerous.” Alito: “a hotly disputed empirical point.”",
+        "caption": "THE AR-15 ARGUMENT, IN THE COURT'S OWN WORDS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "tesla-dealership-firebomber-pleads-guilty-salem-oregon",
+      "section": "freedom",
+      "kicker": "MUSK · TESLA ATTACKS",
+      "headline": "Salem Man Pleads Guilty to Firebombing a Tesla Center: DOJ Says He Also Pointed a Rifle at a Customer",
+      "deck": "Seven vehicles damaged, at least $500,000 in losses. The Justice Department says fingerprints on the Molotov cocktails tied him to the 2025 attack.",
+      "body": "A Salem, Oregon, man pleaded guilty Wednesday to attempted arson for firebombing a Tesla sales and service center, the Justice Department said. Adam Matthew Lansky, 43, admitted preparing and deploying Molotov cocktails before dawn on Jan. 20, 2025. Seven vehicles were damaged and losses were at least $500,000. Prosecutors say he also pointed what appeared to be a suppressed AR-style rifle at a departing customer.\n\nU.S. Attorney Scott Bradford: “Those who resort to violence and destruction will be held accountable.” The release gives no motive. OPB reports sentencing is March 25.",
+      "pull_quote": "Those who resort to violence and destruction will be held accountable.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "DOJ release: Lansky “pleaded guilty to one count of attempted arson of property used in interstate commerce”; “multiple Molotov cocktails, damaging seven vehicles, and causing at least $500,000 in losses”; Jan. 20, 2025, about 3:44 a.m.; “what appeared to be an AR-style rifle equipped with a suppressor” pointed toward a departing customer; fingerprints on the Molotov cocktails; U.S. Attorney Scott E. Bradford: “Those who resort to violence and destruction will be held accountable”; no motive stated",
+          "source": "U.S. Department of Justice, Office of Public Affairs (press release 26-1426)",
+          "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Plea in open court before Judge Adrienne Nelson; sentencing March 25; the attack came during “a spasm of violence toward Tesla, the electric car manufacturer owned by Elon Musk”; counts dropped; two related Tesla-attack cases in Colorado and South Carolina are ongoing",
+          "source": "OPB (Troy Brynelson)",
+          "url": "https://www.opb.org/article/2026/12/02/salem-man-guilty-tesla-firebombing-portland/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Local report of the plea; repeats the DOJ account (its text says the attack happened in March 2025; the DOJ release and OPB say Jan. 20, 2025, and FNN follows DOJ)",
+          "source": "KATU",
+          "url": "https://katu.com/news/local/salem-man-pleads-guilty-to-federal-arson-in-tesla-center-firebombing-case-molotov-vandalism-tesla-cybertruck-ar-rifle-",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-dealership-firebomber-pleads-guilty-salem-oregon.jpg",
+        "alt": "FNN graphic: Tesla attack plea",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Salem, Oregon, man pleaded guilty to firebombing a Tesla service center. DOJ: seven vehicles damaged, at least $500,000 in losses, and a rifle pointed at a customer.",
+        "caption": "TESLA FIREBOMBER PLEADS GUILTY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "melania-trump-fostering-the-future-accounts-22-democratic-governors-healey",
+      "section": "freedom",
+      "kicker": "FOSTER CHILDREN · MASSACHUSETTS",
+      "headline": "Every Republican Governor Joined Melania Trump's Foster Accounts. Only Two Democrats Did; Healey Isn't One",
+      "deck": "The First Lady says only Hawaii's and Colorado's Democrats have joined. The White House says 22 “have refused to commit.” Treasury: opt-in.",
+      "body": "First Lady Melania Trump said Nov. 28 that every Republican governor has pledged to open Fostering the Future Accounts, investment accounts for foster children. “Only Democratic Governors Josh Green of Hawaii and Jared Polis of Colorado have joined,” she wrote. The White House says the other 22 Democratic governors “have refused to commit.”\n\nMassachusetts's governor, Democrat Maura Healey, is not one of the two. FNN found no announcement from her office joining. “Refused” is the White House's word; Treasury says state agencies “may elect” to open accounts.",
+      "pull_quote": "A foster child's financial future should never depend on geography or politics.",
+      "record": [
+        {
+          "date": "2026-11-28",
+          "label": "Melania Trump's post: “All Republican Governors have pledged their support. Only Democratic Governors Josh Green of Hawaii and Jared Polis of Colorado have joined in the ‘Blue’ States”; “A foster child's financial future should never depend on geography or politics”",
+          "source": "First Lady Melania Trump (@FLOTUS), X post (read through the X API)",
+          "url": "https://x.com/FLOTUS/status/2126729593021231454",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "White House release: “Every Republican governor has signed on to participate. Only two Democrat governors — Jared Polis (Colorado) and Josh Green (Hawaii) — have joined. The other 22 Democrat governors have refused to commit”",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/",
+          "role": null
+        },
+        {
+          "date": "2026-06-11",
+          "label": "Treasury and the First Lady launch: a child welfare agency that is the legal guardian of an eligible child “may elect to open an initial Trump Account for that child”",
+          "source": "U.S. Department of the Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0530",
+          "role": null
+        },
+        {
+          "date": "2026-11-03",
+          "label": "“Democratic Gov. Maura Healey was declared victorious in her bid for reelection”",
+          "source": "WAMC",
+          "url": "https://www.wamc.org/news/2026-11-03/election-2026-massachusetts-maura-healey-wins-reelection-governor",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "The question was raised in Massachusetts and Maine; “The Maine Wire could not find any public announcement” from Maine's governor either; federal officials want accounts open for eligible foster youth by December 2027",
+          "source": "The Maine Wire",
+          "url": "https://www.themainewire.com/2026/11/mills-has-yet-to-commit-to-opening-trump-accounts-for-maine-foster-children-publicly/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/melania-trump-fostering-the-future-accounts-22-democratic-governors-healey.jpg",
+        "alt": "FNN graphic: foster accounts and the governors",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Melania Trump: every Republican governor has pledged Fostering the Future Accounts for foster kids; only Hawaii's and Colorado's Democrats have joined. Massachusetts's Healey is not one of them.",
+        "caption": "FOSTER KIDS, 22 DEMOCRATIC GOVERNORS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "scarborough-legacy-media-right-90-95-percent-no-source-musk-liar",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "Scarborough: Legacy Media “Get It Right 90-95% of the Time.” Neither Account of the Segment Cites a Source",
+      "deck": "Morning Joe's host called Elon Musk's media criticism “bullsh*t.” Musk's reply Wednesday: “Scarborough is one of the biggest liars.”",
+      "body": "On MS NOW's Morning Joe Tuesday, Joe Scarborough told Axios co-founder Jim VandeHei that Elon Musk and his followers “jump up and down” when one outlet will “screw up every once in a while,” calling the complaints “bullsh*t” because “they get it right 90-95% of the time.”\n\nNeither Mediaite's nor NewsBusters' account of the segment cites a study or count behind the 90-95%. Musk replied on X Wednesday: “Scarborough is one of the biggest liars.” FNN labels the percentage UNPROVEN, not false: it is Scarborough's estimate.",
+      "pull_quote": "They get it right 90-95% of the time.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Scarborough on Morning Joe: “And okay, so one of them will screw up every once in a while”; “because they get it right 90-95% of the time”; he also said X is useful and “Of course, there are a lot of lies on social media”; VandeHei: legacy media is “maybe even stronger”",
+          "source": "Mediaite (David Gilmour)",
+          "url": "https://www.mediaite.com/media/tv/joe-scarborough-slams-magas-horse-sht-claims-legacy-media-is-dead-companies-that-buckled-lost-audiences/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Same segment, quoting Scarborough: “they get it right 90-95 percent of the time”; VandeHei: “A couple of the networks buckled, but most didn't”",
+          "source": "NewsBusters (Nicholas Spinnato)",
+          "url": "https://newsbusters.org/blogs/nb/nicholas-spinnato/2026/12/01/morning-joe-defends-elitist-media-claims-they-get-90-95-news",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Musk, replying to a post about the segment: “Scarborough is one of the biggest liars” (10:30 AM ET; X API created_at 2026-12-02T15:30:56Z)",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2128149926903480361",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/scarborough-legacy-media-right-90-95-percent-no-source-musk-liar.jpg",
+        "alt": "FNN graphic: the 90-95% claim",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Scarborough says legacy media “get it right 90-95% of the time.” Neither Mediaite's nor NewsBusters' account cites a source for the number. Musk: “Scarborough is one of the biggest liars.”",
+        "caption": "WHERE'S THE 90-95%?"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "house-gop-holdouts-force-broader-stock-trading-ban-president-vice-president",
+      "section": "freedom",
+      "kicker": "CONGRESS · STOCK TRADING",
+      "headline": "House Republican Holdouts Force a Vote on a Stock-Trading Ban That Would Cover the President and Vice President",
+      "deck": "They blocked a narrower bill that let members keep their stocks. The Speaker agreed to a vote next week. The final text is not written.",
+      "body": "House Republican holdouts forced a bigger stock-trading ban. Rep. Tim Burchett, R-Tenn.: “We got an agreement with the speaker.” Roll Call reports a vote as soon as next Wednesday on a ban reaching top officials in all three branches. NBC News: it would cover the president and vice president and might ban prediction-market trading.\n\nThe holdouts had blocked a narrower bill that let members keep the stocks they own. Johnson says President Trump “uses a blind trust,” NBC reports. The text is not final; the Senate and Trump must still act.",
+      "pull_quote": "We got an agreement with the speaker.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Burchett: “We got an agreement with the speaker”; a vote as soon as next Wednesday on a ban extending to top officials in all three branches; the Steil bill would block new stock purchases but let members keep and sell stocks they own and covers only lawmakers, spouses and dependent children",
+          "source": "Roll Call (CQ Roll Call staff)",
+          "url": "https://rollcall.com/2026/12/02/stock-ban-effort-moves-forward-setting-up-showdown-next-week",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Johnson struck a deal with GOP holdouts; the president and vice president would be covered; it could ban prediction-market trading; Johnson: “He uses a blind trust”; Roy: any version “must apply to the White House and to the court and judges”; the bill still needs the Senate and Trump's signature; Democrats vow a tougher ban in January",
+          "source": "NBC News (Scott Wong)",
+          "url": "https://www.nbcnews.com/politics/congress/new-stock-trading-restrictions-congress-president-show-signs-life-rcna612248",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Summary of the deal citing NBC News and CNN: Fitzpatrick's bill as the starting point; the final text is expected to include a ban on betting in prediction markets across the federal government",
+          "source": "Quartz",
+          "url": "https://qz.com/johnson-deal-gop-holdouts-stock-trading-bill-president-120226",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/house-gop-holdouts-force-broader-stock-trading-ban-president-vice-president.jpg",
+        "alt": "FNN graphic: the stock-trading ban",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "House Republican holdouts forced a vote next week on a stock-trading ban covering Congress, the president, the vice president and the judiciary. Burchett: “We got an agreement with the speaker.”",
+        "caption": "THE REPUBLICAN REBELS' STOCK BAN"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-03"
+    },
     {
       "slug": "trump-ends-section-907-azerbaijan-charter-signed",
       "section": "freedom",
@@ -10702,6 +10925,272 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-ohio-american-heritage-act-better-book",
+      "date": "2026-12-03",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“Show Me a Better Book”: Ohio Sends the Charlie Kirk American Heritage Act to the Governor's Desk",
+      "deck": "On Dec. 2, Ohio lawmakers voted to make Oct. 14, Charlie's birthday, Charlie Kirk Memorial Day and to let teachers tell how faith shaped America.",
+      "byline": "By FNN Desk",
+      "body": "On Dec. 2 the Ohio Senate passed House Bill 486, the Charlie Kirk American Heritage Act, 22-10, and the House agreed to the Senate's changes, 60-30. It goes to Gov. Mike DeWine. The bill makes Oct. 14, Kirk's birthday, Charlie Kirk Memorial Day and lets teachers teach about religion's positive impact on American history. Republican Sen. Andrew Brenner: it “does not require teachers to teach Christianity.” The Ohio Council of Churches is among the critics. Kirk, on the Ten Commandments in classrooms: “Show me a better book, a better teacher, than the Bible to create good citizens.”",
+      "pull_quote": "Show me a better book, a better teacher, than the Bible to create good citizens.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Senate passes HB 486 22-10; House concurs 60-30; sent to Gov. DeWine; Oct. 14 Charlie Kirk Memorial Day; teachers may teach positive impacts of religion on American history; Brenner: the bill “does not require teachers to teach Christianity, convert students to a particular faith, or establish a state religion”; the Ohio Council of Churches opposes",
+          "source": "Dayton Daily News",
+          "url": "https://www.daytondailynews.com/local/ohio-lawmakers-pass-charlie-kirk-inspired-bill-requiring-display-of-historical-documents-at-schools/article_1855017a-aaaa-5f2a-af64-9d26af311f3a.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Vote counts; the governor has 10 days to sign or veto once he receives the bill; Oct. 14 is Kirk's birthday; the Senate President on a disputed lesson line: such lines “can always be something that's amended in the future”",
+          "source": "Statehouse News Bureau",
+          "url": "https://www.statenews.org/government-politics/2026-12-02/ohio-senate-advances-bill-weaving-christian-teachings-into-schools",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Bill heads to DeWine's desk after the House concurs",
+          "source": "WSYX ABC6",
+          "url": "https://abc6onyourside.com/news/local/ohio-charlie-kirk-bill-passes-senate-heads-governor-gov-mike-dewine-desk-american-heritage-act-hb-486-house",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Bill text, Dec. 2026 copy",
+          "label": "Bill text, Sec. 5.64: Oct. 14 designated “Charlie Kirk Memorial Day” in recognition of Charles James Kirk, born on that day in 1993",
+          "source": "Ohio Sub. H.B. 486 (State Affairs copy)",
+          "url": "https://cms.stateaffairs.com/wp-content/uploads/2026/12/l_136_2014-4.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "Live page",
+          "label": "Status history: introduced 9/29/2025; House passed 11/19/2025; Senate passed and House concurred 12/2/2026; primary sponsors Click and Dovilla",
+          "source": "Ohio House of Representatives (status page)",
+          "url": "https://ohiohouse.gov/legislation/136/hb486/status",
+          "role": null
+        },
+        {
+          "date": "2025-09-14",
+          "label": "Kirk: “Show me a better book, a better teacher, than the Bible to create good citizens,” about his support for displaying the Ten Commandments in classrooms",
+          "source": "The Arizona Republic (paywalled to curl; read through WebFetch)",
+          "url": "https://www.azcentral.com/story/news/politics/arizona/2025/09/14/charlie-kirk-christian-religious-beliefs-shaped-advocacy/86116403007/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Exodus 20:2-3 (KJV) and Deuteronomy 6:7 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A1-3%3BDeuteronomy+6%3A6-7%3BRomans+10%3A9%3BHebrews+13%3A3%3B1+Timothy+4%3A12%3BPsalm+150%3A6%3BMark+10%3A14%3BLuke+5%3A18-19%3BMatthew+5%3A10&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-ohio-american-heritage-act-better-book.jpg",
+        "alt": "FNN graphic: show me a better book",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Ohio sent the Charlie Kirk American Heritage Act to the governor, 22-10 in the Senate and 60-30 in the House. Kirk: “Show me a better book, a better teacher, than the Bible to create good citizens.”",
+        "caption": "“SHOW ME A BETTER BOOK”"
+      }
+    },
+    {
+      "slug": "iran-kourosh-keramati-appeal-rejected-mashhad",
+      "date": "2026-12-03",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "Bibles Seized, 10 Days in Solitary, Four Years in Prison: Iran Rejects a Christian Convert's Appeal",
+      "deck": "Kourosh Keramati, 44, was convicted of “deviant” Christian teaching in Mashhad. An appeals court upheld his sentence, rights groups reported this week.",
+      "byline": "By FNN Desk",
+      "body": "An Iranian appeals court has upheld a four-year prison sentence for Kourosh Keramati, 44, a Christian convert in Mashhad, rights group HRANA reported Sunday, Nov. 29, per Iran International. He was convicted in July under Article 500 bis of “deviant proselytising and educational activities contrary to the sacred law of Islam,” Article 18 reports. Agents searched his home in June and took his Bibles; he spent 10 days in solitary confinement. FCNN says the case file, the judgment and his defense have not been made public. Hebrews 13:3: “Remember them that are in bonds, as bound with them.”",
+      "pull_quote": "Remember them that are in bonds, as bound with them.",
+      "record": [
+        {
+          "date": "2026-11-29",
+          "label": "An Iranian appeals court upheld a four-year sentence and more than five years' deprivation of social rights for a Christian convert in Mashhad, rights group HRANA reported Sunday; June arrest, Bibles and Christian symbols confiscated; 10 days in solitary; Vakilabad prison; released on bail after three months",
+          "source": "Iran International",
+          "url": "https://www.iranintl.com/en/202611293933",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Appeal rejected; sentenced in July under Article 500 bis, which criminalises “deviant proselytising and educational activities contrary to the sacred law of Islam”; the case “has only now been made public after the rejection of his appeal”; age 44; five years' deprivation of social rights after release",
+          "source": "Article 18",
+          "url": "https://articleeighteen.com/news/24878/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "date_label": "Page says 2 days ago",
+          "label": "Seventh Branch of the Court of Appeals of Razavi Khorasan Province upheld the sentence of the Fifth Branch of the Revolutionary Court in Mashhad: four years and five years and one day of deprivation of social rights; “complete details of the case file, the court judgment text, and his defense have not been made publicly available independently”",
+          "source": "FCNN",
+          "url": "https://fcnn.com/en/four-year-prison-sentence-of-kourosh-karamati-upheld-continuing-judicial-pressure-on-christian-citizens-in-iran/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "date_label": "Undated page",
+          "label": "Hebrews 13:3 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A1-3%3BDeuteronomy+6%3A6-7%3BRomans+10%3A9%3BHebrews+13%3A3%3B1+Timothy+4%3A12%3BPsalm+150%3A6%3BMark+10%3A14%3BLuke+5%3A18-19%3BMatthew+5%3A10&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/iran-kourosh-keramati-appeal-rejected-mashhad.jpg",
+        "alt": "FNN graphic: remember them that are in bonds",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Iran's appeals court upheld a four-year sentence for Christian convert Kourosh Keramati, convicted of “deviant” teaching. His Bibles were seized. Hebrews 13:3: “Remember them that are in bonds.”",
+        "caption": "“REMEMBER THEM THAT ARE IN BONDS”"
+      }
+    },
+    {
+      "slug": "meet-me-in-the-water-30000-baptized-rural-revival",
+      "date": "2026-12-03",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "“I Have No Plans to Stop”: A Rural Revival Ministry Says More Than 30,000 Have Been Baptized in Rivers and Ponds",
+      "deck": "Meet Me in the Water drew 54 people to its first revival in 2023. Its founder now reports 30,000-plus baptisms, including 1,021 in one Minnesota river weekend.",
+      "byline": "By FNN Desk",
+      "body": "Meet Me in the Water, a traveling baptism ministry led by Kayla Marie Gabbard, says more than 30,000 people have been baptized. CBN News, reporting it Nov. 30, said it cannot independently confirm the number. The Fillmore County Journal reported that nearly 3,000 people came to farmland near Peterson, Minnesota, Aug. 29-30, and 1,021 were baptized in the Root River. Admission, parking and food were free. Pastor Elwood Patrick: “It is people obeying the Spirit of the Lord and doing what God has told them to do.” Romans 10:9.",
+      "pull_quote": "It is people obeying the Spirit of the Lord and doing what God has told them to do.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "The ministry says more than 30,000 people have been baptized; “CBN News does not have a way to independently confirm that number”; launched in 2024; Gabbard and Pastor Elwood Patrick of Cobhill, Kentucky; more than two dozen states",
+          "source": "CBN News (Benjamin Gill)",
+          "url": "https://cbn.com/news/us/massive-move-god-30000-reportedly-baptized-healed-delivered-demons-rural-revival",
+          "role": null
+        },
+        {
+          "date": "2026-09-07",
+          "date_label": "Page undated in text; reported Sept. 7",
+          "label": "Peterson, Minnesota revival Aug. 29-30: nearly 3,000 attended, 1,021 baptized in the Root River; first revival in 2023 drew 54; free admission, parking, food and Bibles; Pastor Patrick: “It is people obeying the Spirit of the Lord and doing what God has told them to do”",
+          "source": "Fillmore County Journal",
+          "url": "https://fillmorecountyjournal.com/meet-me-in-the-water-revival-attracts-nearly-3000-to-peterson/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "date_label": "Undated page",
+          "label": "Romans 10:9 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A1-3%3BDeuteronomy+6%3A6-7%3BRomans+10%3A9%3BHebrews+13%3A3%3B1+Timothy+4%3A12%3BPsalm+150%3A6%3BMark+10%3A14%3BLuke+5%3A18-19%3BMatthew+5%3A10&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/meet-me-in-the-water-30000-baptized-rural-revival.jpg",
+        "alt": "FNN graphic: no plans to stop",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Meet Me in the Water says it has baptized more than 30,000 people. CBN cannot confirm the total. The Fillmore County Journal counted 1,021 baptisms in one Minnesota weekend.",
+        "caption": "30,000 BAPTISMS, AS REPORTED"
+      }
+    },
+    {
+      "slug": "mark-ellis-jr-ablaze-youth-choir-real-win",
+      "date": "2026-12-03",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“Winning Souls to Jesus Will Always Be the Real Win”: At 22, Mark Ellis Jr. Took a Youth Choir to Gospel's Top Stage",
+      "deck": "A pastor's son asked his father to restart the church youth choir. Now Ablaze has 80-plus voices, a Stellar Award and a director who says souls matter most.",
+      "byline": "By FNN Desk",
+      "body": "In 2022 Mark Ellis Jr., now 22, asked his father, the founding pastor of United Christian Faith Ministries in Baton Rouge, to restart the youth choir that had paused in 2020. His father agreed on one condition: Mark would direct it. The choir, Ablaze, now has more than 80 members and won New Artist of the Year at the Stellar Gospel Music Awards on Aug. 15. Ellis told WBRZ, “To hear my name called, my heart was beating out of my chest.” His own measure: “winning souls to Jesus will always be the real win for us.”",
+      "pull_quote": "Winning souls to Jesus will always be the real win for us.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Profile: Ellis asked his father in 2022 to restart the youth choir paused in 2020; his father agreed on the condition that he direct it; “We're just a local church choir, a bunch of youth who love to sing to their God”",
+          "source": "225 Magazine (Baton Rouge)",
+          "url": "https://www.225batonrouge.com/our-city/people/award-winning-local-choir-director",
+          "role": null
+        },
+        {
+          "date": "2026-08-17",
+          "label": "Ablaze wins New Artist of the Year Aug. 15 at the Spectrum Center in Charlotte; the church says: “winning souls to Jesus will always be the real win for us”; 80-plus members",
+          "source": "United Christian Faith Ministries",
+          "url": "https://ucfministries.org/blog/2026/08/17/baton-rouge-youth-choir-ablaze-wins-new-artist-of-the-year-at-the-41st-annual-stellar-gospel-music-awards",
+          "role": null
+        },
+        {
+          "date": "2026-08-20",
+          "label": "Ellis, a Baton Rouge elementary school teacher, won New Artist of the Year; “To hear my name called, my heart was beating out of my chest”",
+          "source": "WBRZ",
+          "url": "https://www.wbrz.com/news/baton-rouge-teacher-wins-new-artist-of-the-year-at-2026-stellar-awards/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "date_label": "Live page",
+          "label": "41st Stellar Awards winners list: New Artist of the Year, Ablaze",
+          "source": "Stellar Gospel Music Awards",
+          "url": "https://www.thestellarawards.com/2026-winners.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "date_label": "Undated page",
+          "label": "1 Timothy 4:12 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A1-3%3BDeuteronomy+6%3A6-7%3BRomans+10%3A9%3BHebrews+13%3A3%3B1+Timothy+4%3A12%3BPsalm+150%3A6%3BMark+10%3A14%3BLuke+5%3A18-19%3BMatthew+5%3A10&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mark-ellis-jr-ablaze-youth-choir-real-win.jpg",
+        "alt": "FNN graphic: the real win",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Mark Ellis Jr., 22, restarted a Baton Rouge church youth choir. Ablaze won a Stellar Award. His measure: “winning souls to Jesus will always be the real win for us.”",
+        "caption": "“THE REAL WIN”"
+      }
+    },
+    {
+      "slug": "church-of-england-lego-minecraft-youth-mission",
+      "date": "2026-12-03",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "LEGO Bible Stories and Minecraft Worship: The Church of England Puts £1.2 Million Into Reaching Children",
+      "deck": "More than 600 English parishes will get help to start new worshipping communities for kids, teens and families, and for adults exploring faith.",
+      "byline": "By FNN Desk",
+      "body": "On Dec. 2 the Church of England announced £1.2 million for four mission organizations to help more than 600 churches start new worshipping communities for children, young people and families. Go Chatter Studios makes LEGO Bible-story videos with 54 million views, the church says. BlockCraft Church lets children build Bible stories in Minecraft; more than half of its participants are new to church, the church says. Bishop of Chester Mark Tanner: “Jesus met everyday people in the everyday lives.” Mark 10:14: “Suffer the little children to come unto me, and forbid them not.”",
+      "pull_quote": "Jesus met everyday people in the everyday lives.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "More than 600 churches; £1.2 million from four mission organizations; Go Chatter Studios LEGO videos with 54 million views, downloaded more than 8,100 times by 3,700 churches; BlockCraft Church (Fresh Expressions UK), more than half of participants new to church; Bishop of Chester Mark Tanner: “Jesus met everyday people in the everyday lives”",
+          "source": "Church of England",
+          "url": "https://www.churchofengland.org/news/more-600-churches-nationally-benefit-funding-mission-children-young-people-and-adults",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "date_label": "Undated page",
+          "label": "Mark 10:14 and Luke 5:18-19 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A1-3%3BDeuteronomy+6%3A6-7%3BRomans+10%3A9%3BHebrews+13%3A3%3B1+Timothy+4%3A12%3BPsalm+150%3A6%3BMark+10%3A14%3BLuke+5%3A18-19%3BMatthew+5%3A10&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/church-of-england-lego-minecraft-youth-mission.jpg",
+        "alt": "FNN graphic: LEGO, Minecraft and the gospel",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Church of England is putting £1.2 million into LEGO Bible videos, Minecraft worship and youth ministry to reach 600-plus churches' children and families.",
+        "caption": "LEGO, MINECRAFT AND THE GOSPEL"
       }
     },
     {
