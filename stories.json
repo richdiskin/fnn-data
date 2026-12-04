@@ -1,9 +1,202 @@
 {
-  "edition": "2026-12-03-am",
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T04:40:55-05:00",
-  "lead": "supreme-court-ar15-argument-transcript-sauer-cannot-be-banned",
+  "edition": "2026-12-04-am",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T04:38:01-05:00",
+  "lead": "honduras-1863-schools-starlink-asfura-musk-connects-schools",
   "stories": [
+    {
+      "slug": "honduras-1863-schools-starlink-asfura-musk-connects-schools",
+      "section": "freedom",
+      "kicker": "MUSK · STARLINK · HONDURAS",
+      "headline": "Honduras's President: 1,863 Schools Now Connected by Starlink, 6,137 to Go. Musk: “Starlink Connects Schools”",
+      "deck": "President Asfura set a goal of 8,000 connected schools and welcomed Musk to Honduras. About three-quarters of the target are still offline.",
+      "body": "On Dec. 1 Honduran President Nasry Asfura wrote on X that 1,863 schools are now connected with Starlink and 6,137 more are needed to reach his goal of 8,000. He also listed 60,000 AI licenses for teachers and 10 million school textbooks, and closed: “Bienvenido a Honduras @elonmusk.”\n\nHours earlier Musk had quoted a post about the plan with “Starlink connects schools.” The count is the president's own; FNN found no independent tally. La Stampa notes that more than 75% of the planned schools are still unconnected.",
+      "pull_quote": "Starlink connects schools.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "President Asfura's post (Spanish): 1,863 centros educativos connected with Starlink, 6,137 to reach the goal of 8,000, 60,000 AI licenses for teachers, 10 million textbooks; ends “Bienvenido a Honduras @elonmusk” (read through the X API)",
+          "source": "Nasry Asfura (@TitoAsfuraPHN), X post",
+          "url": "https://x.com/TitoAsfuraPHN/status/2127805708368265392",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Musk's post quoting a post about Honduras's plan to connect 8,000 schools: “Starlink connects schools” (read through the X API; posted 1:19 a.m. ET)",
+          "source": "Elon Musk (@elonmusk), X post",
+          "url": "https://x.com/elonmusk/status/2127648715968328164",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Asfura says 1,863 schools are connected and 6,137 remain to reach 8,000; Musk's “Starlink conecta escuelas” reaction",
+          "source": "La Prensa (Honduras)",
+          "url": "https://www.laprensa.hn/honduras/elon-musk-transformacion-digital-educacion-hondurena-nasry-asfura-NI32816795",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Same figures; Musk reposted the announcement",
+          "source": "El Heraldo (Honduras)",
+          "url": "https://www.elheraldo.hn/honduras/elon-musk-reacciona-conexion-de-mas-1-800-escuelas-hondurenas-starlink-LI32818672",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Government highlights 1,863 connected schools after Musk's message, goal of 8,000",
+          "source": "Hondudiario",
+          "url": "https://www.hondudiario.com/2026/12/01/gobierno-destaca-conexion-de-1863-centros-educativos-con-starlink-en-honduras/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "More than 75% of the planned schools are still pending connection; Asfura reported on X that 6,137 remain",
+          "source": "La Stampa (Honduras)",
+          "url": "https://stampa.hn/2026/12/02/honduras-suma-1863-centros-educativos-con-acceso-a-internet-a-traves-de-starlink/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/honduras-1863-schools-starlink-asfura-musk-connects-schools.jpg",
+        "alt": "FNN graphic: Starlink connects schools",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Honduras's president says 1,863 schools are now connected by Starlink and 6,137 more are needed to hit 8,000. Musk's post: “Starlink connects schools.” The count is the government's own.",
+        "caption": "1,863 SCHOOLS ON STARLINK"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "spacex-vermilion-parish-20-million-wired-nov-24-sheriff-bank-statement",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · LOUISIANA",
+      "headline": "SpaceX Wired Louisiana's Vermilion Parish $20 Million on Nov. 24, and the Sheriff's Bank Statement Matches",
+      "deck": "A $5 test wire came first. The next day: $19,999,995. A local paper compared the sheriff's summary with the bank's own records.",
+      "body": "SpaceX paid Vermilion Parish, Louisiana, the one-time $20 million “Community Infrastructure Investment Payment” in its lease for land from the parish Industrial Development Board, the Sheriff's Office says. The bank statement shows a $5 wire Nov. 23, then $19,999,995 Nov. 24, The Vermilion Times reports: “Every number matches.”\n\nThe sheriff, as tax collector, split it six ways, including $7,812,816 for the School Board and $8,792,046 for the Police Jury. A first $25 million payment is due Dec. 31. One district's $289,893 check was uncashed as of Nov. 30.",
+      "pull_quote": "Every number matches.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Sheriff's transparency page: lease with the Industrial Development Board; one-time “Community Infrastructure Investment Payment” of $20,000,000 received Nov. 24, 2026 and distributed to six bodies (School Board $7,812,816; Police Jury $8,792,046; Sheriff $1,943,506; Harbor and Terminal District $614,617; Assessor $547,122; Fresh Water District $289,893); first $25,000,000 payment in lieu of taxes due Dec. 31, 2026",
+          "source": "Vermilion Parish Sheriff's Office (official page, updated Dec. 3)",
+          "url": "https://www.vermilionsheriff.gov/transparency/spacex-pilot",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Bank statement: $5.00 wire from Space Exploration Technologies Corp. Nov. 23, $19,999,995.00 Nov. 24; four checks cashed Nov. 25; “Every number matches”; the Fresh Water District's $289,893 check not cashed as of Nov. 30 (“it may have been cashed since”)",
+          "source": "The Vermilion Times (Brison McPhail, 7:50 p.m. Dec. 3)",
+          "url": "https://thevermiliontimes.com/news/spacex-20-million-bank-statement-5-dollar-test-wire-checks-one-not-cashed/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-vermilion-parish-20-million-wired-nov-24-sheriff-bank-statement.jpg",
+        "alt": "FNN graphic: SpaceX's $20 million to Vermilion Parish",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX wired Louisiana's Vermilion Parish $20 million on Nov. 24, per the Sheriff's Office. The Vermilion Times checked the bank statement: “Every number matches.” $25 million is due Dec. 31.",
+        "caption": "SPACEX PAID: $20 MILLION"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "healey-trump-heating-oil-post-eia-tanker-attacks-gas-tax-30-121",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · HEATING OIL",
+      "headline": "Healey Blames “President Trump's High Heating Oil Prices.” EIA's Outlook Names Tanker Attacks and Names No President",
+      "deck": "Her post promotes a real state benefit. Her own two-month gas-tax holiday died 30-121 in the Democratic-run House on Oct. 21.",
+      "body": "Gov. Maura Healey posted Thursday: “Middle-class families are getting squeezed by President Trump's high heating oil prices.” EIA data put the Massachusetts residential average at $5.302 a gallon for the week ending Nov. 30, down from $6.164 on Nov. 2 and up from $3.811 a year earlier.\n\nEIA's November outlook, which names no president, cites falling inventories and tanker attacks in the Persian Gulf. On Oct. 21 the state House rejected, 30-121, Healey's own proposed gas-tax holiday. Her post points to a state aid program; her office's reply is not in the record.",
+      "pull_quote": "Middle-class families are getting squeezed by President Trump's high heating oil prices.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Healey's post: “Middle-class families are getting squeezed by President Trump's high heating oil prices. In Massachusetts, we're stepping up to help folks who don't qualify for traditional assistance stay warm this winter. Apply now at” a state link (read through the X API; posted 2:22 p.m. ET)",
+          "source": "Gov. Maura Healey (@MassGovernor), X post",
+          "url": "https://x.com/MassGovernor/status/2128570546807853563",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Weekly Massachusetts No. 2 heating oil residential price: $6.164 (Nov. 2), $5.962 (Nov. 9), $5.302 (Nov. 30); $3.811 (Dec. 1, 2025); release date Dec. 2, 2026",
+          "source": "U.S. Energy Information Administration (data table)",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=W_EPD2F_PRS_SMA_DPG&f=W",
+          "role": null
+        },
+        {
+          "date": "2026-11-10",
+          "label": "Short-Term Energy Outlook: crude prices rose “as falling global inventories, attacks on oil tankers in the Persian Gulf, constrained shipping capacity, and higher transportation costs tightened supply”; no president is named on the page",
+          "source": "U.S. Energy Information Administration (STEO, released Nov. 10)",
+          "url": "https://www.eia.gov/outlooks/steo/",
+          "role": null
+        },
+        {
+          "date": "2026-10-21",
+          "label": "The Massachusetts House rejected a suspension of the gas tax 30-121 on Wednesday; Healey had recommended a two-month gas tax holiday weeks earlier",
+          "source": "NBC Boston (State House News Service)",
+          "url": "https://www.nbcboston.com/news/local/massachusetts-gas-tax-relief-plan-maura-healey-spending-bill/4034633/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Account of the post; EIA price comparison; a state benefit of up to $680 for about 50,000 oil-heated households announced Oct. 5; the post drew more than 200 replies and fewer than 20 likes by late Thursday afternoon (X shows 713 replies and 62 likes at the time of FNN's read)",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/03/healey-trump-heating-oil-prices-gas-tax-massachusetts",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-trump-heating-oil-post-eia-tanker-attacks-gas-tax-30-121.jpg",
+        "alt": "FNN graphic: the heating oil post",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Healey: “President Trump's high heating oil prices.” EIA's November outlook cites tanker attacks in the Persian Gulf and names no president. Her gas-tax holiday lost 30-121.",
+        "caption": "HEALEY, HEATING OIL, EIA"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "boston-council-11-1-elected-school-committee-wu-letter-cannot-support",
+      "section": "freedom",
+      "kicker": "BOSTON · SCHOOL COMMITTEE",
+      "headline": "Boston Council Votes 11-1 for a Mostly Elected School Committee. Wu's Letter the Night Before: “I Cannot Support” It",
+      "deck": "Axios: about 80% of Boston voters backed an elected committee in 2021. Wu says the appointed board is delivering rising graduation rates.",
+      "body": "On Dec. 2 the Boston City Council voted 11-1 for a 13-member School Committee: nine members elected by district, four picked by the mayor and two non-voting students. The night before, Mayor Michelle Wu wrote councilors: “I cannot support a charter change that I believe would jeopardize the progress now well underway to deliver a better public education for our students.”\n\nAxios says 80% of voters backed an elected committee in a non-binding 2021 question, and that Wu vetoed a fully elected plan in 2023 and is likely to veto this one. Her office declined comment beyond the letter.",
+      "pull_quote": "I cannot support a charter change.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Council votes 11-1 for a 13-member committee (nine elected, four appointed, two non-voting students); Wu's letter: “I cannot support a charter change that I believe would jeopardize the progress now well underway to deliver a better public education for our students”; 80% of voters backed an elected committee in a non-binding measure three decades after 1991; Wu vetoed a fully elected plan in 2023 and will likely veto this one; her office declined comment beyond the letter; Wu ties the appointed committee to rising graduation rates",
+          "source": "Axios Boston (Steph Solis; curl 403, read through WebFetch)",
+          "url": "https://www.axios.com/local/boston/2026/12/02/boston-city-council-hybrid-school-board-wu-veto",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Vote, roll call and Wu's letter; 99,088 yes to 26,847 no in the 2021 non-binding question per the city's unofficial results; the home rule petition cannot go to the State House without the mayor's signature",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/03/boston-elected-school-committee-council-vote-wu-veto-hybrid",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/boston-council-11-1-elected-school-committee-wu-letter-cannot-support.jpg",
+        "alt": "FNN graphic: Boston's school committee vote",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Boston's City Council voted 11-1 for a mostly elected School Committee. Mayor Wu's letter: “I cannot support a charter change.” Axios: 80% of voters backed an elected committee in 2021.",
+        "caption": "BOSTON VOTES 11-1; WU: NO"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-04"
+    },
     {
       "slug": "supreme-court-ar15-argument-transcript-sauer-cannot-be-banned",
       "section": "freedom",
@@ -10925,6 +11118,263 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "campus-pro-lifers-prayer-one-conversation-at-a-time",
+      "date": "2026-12-04",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“That's Something That God Can Do”: College Pro-Lifers Turn to Prayer and One Conversation at a Time",
+      "deck": "From Wheaton to Ohio State, student pro-life leaders tell Christianity Today that prayer vigils, friendly tables and service are where hearts change.",
+      "byline": "By FNN Desk",
+      "body": "Christianity Today's Dec. 2 report by Daniel K. Williams finds student pro-life leaders leaning on prayer and conversation. Kevin Hughes of Christendom College's Shield of Roses: “We are very focused on the part about changing hearts.” At Wheaton, Voice for Life prays weekly outside a clinic; its president Graham Flynn: “I think it's more so discipleship and education.” Alabama's Students for Life staffs a Friday table for people who disagree; Jack Walker: “generally it stays very respectful.” The students admit setbacks: CT says pro-lifers have lost ballot campaigns in 13 states since Roe was overturned.",
+      "pull_quote": "We are very focused on the part about changing hearts.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Williams report: Alabama Friday table; Christendom letter-writing and weekly vigils; Wheaton Voice for Life weekly prayer, chemical-abortion panel; Ashland 1,600 crosses then pregnancy-center drives; 13 state ballot losses since Roe; student quotes",
+          "source": "Christianity Today (Daniel K. Williams)",
+          "url": "https://www.christianitytoday.com/2026/12/student-pro-life-abortion-politics-dobbs-college-activism/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "CT Daily Briefing note: students turning to prayer and one-on-one conversations",
+          "source": "Christianity Today (CT Daily Briefing)",
+          "url": "https://www.christianitytoday.com/newsletter/archive/ct-daily-briefing-12-02-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Undated page",
+          "label": "Ezekiel 36:26 and Psalm 139:13 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A15%3BIsaiah+55%3A11%3BMatthew+10%3A32%3BRevelation+2%3A10%3BEphesians+6%3A4%3BPsalm+78%3A4%3BEzekiel+36%3A26%3BPsalm+139%3A13&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/campus-pro-lifers-prayer-one-conversation-at-a-time.jpg",
+        "alt": "FNN graphic: one conversation at a time",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Student pro-life leaders told Christianity Today that prayer, vigils and friendly conversations, more than lobbying, are what they trust to change hearts.",
+        "caption": "PRAYER AND ONE CONVERSATION"
+      }
+    },
+    {
+      "slug": "keys-for-kids-family-devotions-i-dont-know",
+      "date": "2026-12-04",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“That's How You Grow as a Family”: The Four-Minute Habit That Opens the Bible at Home, and Why “I Don't Know” Is Fine",
+      "deck": "Keys for Kids' Greg Yoder names three things that keep parents from family devotions, and says the best part is the questions kids ask afterward.",
+      "byline": "By FNN Desk",
+      "body": "Greg Yoder, executive director of Keys for Kids Ministries, told Mission Network News on Dec. 3 that parents struggle with three things: “they don't know where to start,” “they don't know what to read,” and “they don't have the time.” His answer is a free daily devotional that “takes four minutes!” in print, online or by podcast. When children ask questions a parent can't answer, he said, “it's amazing how the Holy Spirit gives you the direction that you need in order to answer the questions.” His summary: “That's how you grow as a family.”",
+      "pull_quote": "That's how you grow as a family.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Yoder on three hurdles; free four-minute daily devotionals in print, online and podcast; all Yoder quotes",
+          "source": "Mission Network News",
+          "url": "https://www.mnnonline.org/news/three-hurdles-parents-face-for-family-devotions-and-how-to-overcome-them/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Live page",
+          "label": "Origin as Children's Bible Hour; first Keys for Kids issue January 1982; Yoder executive director since 2015",
+          "source": "Keys for Kids Ministries (Our History)",
+          "url": "https://www.keysforkids.org/about-us/our-history",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Live page",
+          "label": "Mission statement; Grand Rapids address",
+          "source": "Keys for Kids Ministries (About Us)",
+          "url": "https://www.keysforkids.org/about-us",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Undated page",
+          "label": "Psalm 78:4 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A15%3BIsaiah+55%3A11%3BMatthew+10%3A32%3BRevelation+2%3A10%3BEphesians+6%3A4%3BPsalm+78%3A4%3BEzekiel+36%3A26%3BPsalm+139%3A13&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/keys-for-kids-family-devotions-i-dont-know.jpg",
+        "alt": "FNN graphic: four minutes at home",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Keys for Kids' Greg Yoder: parents get stuck on where to start, what to read and time. His fix is a four-minute daily devotional, and “I don't know” is fine.",
+        "caption": "FOUR MINUTES, THE BIBLE, KIDS"
+      }
+    },
+    {
+      "slug": "kirk-front-of-the-line-indiana-students",
+      "date": "2026-12-04",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“If You Disagree, You Get to Go to the Front of the Line”: The Indiana Students Who Picked Up Charlie Kirk's Open Mic",
+      "deck": "Charlie Kirk put his critics first in line. Now Indiana students who never met him are starting chapters and pulling up chairs for hard talks.",
+      "byline": "By FNN Desk",
+      "body": "Charlie Kirk told Frank Turek in 2022 that after his campus talks, “if you disagree, you get to go to the front of the line.” Indiana students are carrying that on, The 19th reports. At Butler, Mia Tedesco, 20, kept going after many of her “We are Charlie Kirk” bracelets ended up in the trash: “if we don't try, then we're not using our voice like Charlie would want.” At Indiana Wesleyan, Eli LaGrange gathered 300-plus signatures and tells members: “You need to go have hard conversations with people.” TPUSA says its college chapters grew 60% in a year.",
+      "pull_quote": "But I also know that if we don't try, then we're not using our voice like Charlie would want.",
+      "record": [
+        {
+          "date": "2022-06-17",
+          "label": "Kirk to Frank Turek on campus Q&A: “if you disagree, you get to go to the front of the line”; “Be the same person you are in public that you are in private”",
+          "source": "CrossExamined (transcript)",
+          "url": "https://crossexamined.org/wp-content/uploads/2022/06/Charlie_Kirk_6-16-2022.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-10-15",
+          "label": "Tedesco (Butler, 20), bracelets, hacked group chat 70 to 30; Roth at Taylor, 120 at first meeting; LaGrange at Indiana Wesleyan, 300-plus signatures, debate tables, racial reconciliation night with pastors",
+          "source": "The 19th",
+          "url": "https://19thnews.org/2026/10/erika-kirk-turning-point-usa/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Padilla interview: high school chapters up 180%, college chapters up 60%, more than 1,500 college chapters as of September, per TPUSA; many students Christian and seeking community",
+          "source": "KJZZ (The Show)",
+          "url": "https://www.kjzz.org/the-show/2026-12-02/new-turning-point-student-chapters-up-since-charlie-kirks-death-but-their-future-is-in-question",
+          "role": null
+        },
+        {
+          "date": "2025-09-15",
+          "label": "Gov. Dunleavy tribute: Kirk invited those who disagreed to the front of the line; silenced rude supporters",
+          "source": "Office of the Governor of Alaska",
+          "url": "https://gov.alaska.gov/a-tribute-to-charlie-kirk-and-the-first-amendment/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Undated page",
+          "label": "Isaiah 55:11 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A15%3BIsaiah+55%3A11%3BMatthew+10%3A32%3BRevelation+2%3A10%3BEphesians+6%3A4%3BPsalm+78%3A4%3BEzekiel+36%3A26%3BPsalm+139%3A13&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-front-of-the-line-indiana-students.jpg",
+        "alt": "FNN graphic: the front of the line",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Charlie Kirk's rule: if you disagree, you go to the front of the line. Indiana students who never met him are starting chapters and having the hard conversations.",
+        "caption": "THE FRONT OF THE LINE"
+      }
+    },
+    {
+      "slug": "mozambique-cabo-delgado-beheaded-they-said-they-were-christians",
+      "date": "2026-12-04",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“Asked Their Religion, They Said They Were Christians”: Two Captives Beheaded in Mozambique as Advent Begins",
+      "deck": "A freed hostage says jihadists beheaded a young man and an old man for saying they were Christians. Church leaders plead for peace by Christmas.",
+      "byline": "By FNN Desk",
+      "body": "Aid to the Church in Need reported Dec. 3 that Bishop António Juliasse of Pemba, Mozambique, described a Christian named Pascoal, kidnapped in a jihadist raid in Cabo Delgado Province. Vatican News says he was held two days and freed after a ransom. According to the bishop, Pascoal saw captors behead two prisoners, a young man and an elderly man: “They were both beheaded, because when asked their religion, they said they were Christians.” It is the bishop's account of Pascoal's account; the men are unnamed. Fr. Kwiriwi Fonseca pleads for “a moment's peace” so Christmas can be celebrated.",
+      "pull_quote": "They were both beheaded, because when asked their religion, they said they were Christians.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Pascoal's account as told by Bishop Juliasse; the bishop's quote; U.N. figures (Nov. 15-25: at least 25 killed, 25 kidnapped, up to 33,000 displaced); Saure and Fonseca quotes; about 2,000 Christians among 6,600 killed since 2017",
+          "source": "Aid to the Church in Need (USA)",
+          "url": "https://www.churchinneed.org/more-christians-beheaded-in-mozambique/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Same account via ACN; Pascoal freed after ransom; Catholic University of Mozambique event",
+          "source": "Independent Catholic News",
+          "url": "https://www.indcatholicnews.com/news/56444",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Pascoal held two days and freed after a ransom; the bishop spoke in Beira and warned persecution of Christians keeps growing (Portuguese)",
+          "source": "Vatican News (Portuguese)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-delgado-terrorismo-perseguicao-cristaos-defesa-vida-humana.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Undated page",
+          "label": "Revelation 2:10 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A15%3BIsaiah+55%3A11%3BMatthew+10%3A32%3BRevelation+2%3A10%3BEphesians+6%3A4%3BPsalm+78%3A4%3BEzekiel+36%3A26%3BPsalm+139%3A13&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mozambique-cabo-delgado-beheaded-they-said-they-were-christians.jpg",
+        "alt": "FNN graphic: Cabo Delgado, Advent",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A bishop says a freed hostage saw two captives beheaded after saying they were Christians. Mozambique's church leaders ask for peace by Christmas. The account is the bishop's.",
+        "caption": "REPORTED: CABO DELGADO"
+      }
+    },
+    {
+      "slug": "wyoming-mother-willey-tenth-circuit-seat-at-the-table",
+      "date": "2026-12-04",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“A Seat at the Table and a Voice in the Conversation”: Court Revives a Christian Mom's Case Against Her School District",
+      "deck": "The 10th Circuit ruled Dec. 3 that Ashley Willey's parental faith claim over a pronoun policy must face strict scrutiny, the toughest legal test.",
+      "byline": "By FNN Desk",
+      "body": "On Dec. 3 a 10th Circuit panel revived Ashley Willey's free-exercise claim as a parent against Sweetwater County School District No. 1 in Rock Springs, Wyoming, and ordered strict scrutiny of the district's 2022 name-and-pronoun policy. Judge Richard Federico wrote that the Supreme Court recognized “both a seat at the table and a voice in the conversation” for parents on matters central to a child's identity. The district must show “interests of the highest order.” The panel rejected her separate claim as a teacher. Attorneys for neither side answered Courthouse News.",
+      "pull_quote": "Both a seat at the table and a voice in the conversation.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Full opinion (No. 25-8027): strict scrutiny applies; Federico: “both a seat at the table and a voice in the conversation”; 2022 policy text; teacher claim dismissed; individual administrators affirmed",
+          "source": "U.S. Court of Appeals for the 10th Circuit (Courthouse News copy)",
+          "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/willey-v-sweetwarter-appellate-ruling.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Ruling summary; Mahmoud and Mirabelli; panel; “Attorneys from neither side responded to emails seeking comment”",
+          "source": "Courthouse News Service",
+          "url": "https://www.courthousenews.com/10th-circuit-revives-religious-parents-challenge-to-school-pronoun-policy/",
+          "role": null
+        },
+        {
+          "date": "2026-01-22",
+          "label": "Oral argument: Trakas and Hevenor quotes; Rock Springs district; April 2025 dismissal",
+          "source": "Cowboy State Daily",
+          "url": "https://cowboystatedaily.com/2026/01/22/rock-springs-school-district-trans-privacy-policy-under-review-by-federal-court/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Undated page",
+          "label": "Ephesians 6:4 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A15%3BIsaiah+55%3A11%3BMatthew+10%3A32%3BRevelation+2%3A10%3BEphesians+6%3A4%3BPsalm+78%3A4%3BEzekiel+36%3A26%3BPsalm+139%3A13&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/wyoming-mother-willey-tenth-circuit-seat-at-the-table.jpg",
+        "alt": "FNN graphic: a seat at the table",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A federal appeals court sent a Wyoming mother's religious-liberty claim back for strict scrutiny, saying parents have a seat at the table and a voice in the conversation.",
+        "caption": "A SEAT AT THE TABLE"
       }
     },
     {
