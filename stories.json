@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-05-am2",
+  "edition": "2026-12-05-am3",
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T08:02:57-05:00",
+  "updated_at": "2026-12-05T09:38:52-05:00",
   "lead": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
   "stories": [
     {
@@ -6589,7 +6589,7 @@
       "headline": "Clavicular Declares Bitcoin “Not a Serious Asset,” Calls a Crypto CEO’s Head Too Meaty for Nuance",
       "deck": "He says Bitcoin is down 20% since he posted “Fiat>bitcope.” The Helius CEO brought up lipstick. It escalated from there.",
       "byline": "By FNN Desk",
-      "body": "Clavicular has reviewed Bitcoin and found it wanting.\n\nOn Thursday he posted “Fiat>bitcope.” Late Friday he quoted himself: “Bitcoin is down 20% since this tweet.” Binance.US prices put the drop near 19%.\n\n“It is simply not a serious asset,” he wrote, adding that whales buy crypto to “send it to Duel or Stake, and gamble.”\n\nMert, the CEO of Helius, replied that lipstick and heels had not made him “a renowned mathematician.”\n\nClavicular answered that tattooed “crypto CEOs” tend to be larps, and called his point “Too nuanced” for Mert’s “meat head.”\n\nHis Bitcoin post has nearly 750,000 views.",
+      "body": "Clavicular has reviewed Bitcoin and found it wanting.\n\nOn Thursday he posted “Fiat>bitcope.” Late Friday he quoted himself: “Bitcoin is down 20% since this tweet.” Binance.US prices put the drop near 19%.\n\n“It is simply not a serious asset,” he wrote, adding that whales buy crypto to “send it to Duel or Stake, and gamble.”\n\nMert, the CEO of Helius, replied that lipstick and heels had not made him “a renowned mathematician.”\n\nClavicular answered that tattooed “crypto CEOs” tend to be larps, and called his point “Too nuanced” for Mert’s “meat head.”\n\nHis Bitcoin post has over 1 million views.",
       "pull_quote": "It is simply not a serious asset.",
       "image": {
         "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-declares-bitcoin-not-a-serious-asset.jpg",
@@ -6604,7 +6604,7 @@
         {
           "date": "2026-12-03",
           "date_label": "Thursday, Dec. 3, 11:12 a.m. ET, quote post",
-          "label": "“Fiat>bitcope” 3,108 likes, 144 reposts, 445 replies, 132 quotes, 625,379 views as of 8:01 a.m. ET Saturday.",
+          "label": "Bitcoin statement 1 of 4: “Fiat>bitcope” (quote post). 3,154 likes, 145 reposts, 448 replies, 135 quotes, 718,566 views as of about 9:35 a.m. ET Saturday.",
           "source": "X, @clavicular",
           "url": "https://x.com/clavicular/status/2128522763333996597",
           "role": null
@@ -6612,7 +6612,7 @@
         {
           "date": "2026-12-04",
           "date_label": "Friday, Dec. 4, 11:53 p.m. ET, quote post of his own Dec. 3 post",
-          "label": "“Bitcoin is down 20% since this tweet. Bitcoiners cannot fathom that they unironically bought numbers on a screen secured by badly understood math. … It is simply not a serious asset. … whale gamblers tend to buy crypto with fiat, send it to Duel or Stake, and gamble. That's the main use case. No store of value. Get out while there's still something left.” 3,121 likes, 118 reposts, 1,358 replies, 263 quotes, 749,443 views as of 8:01 a.m. ET Saturday.",
+          "label": "Bitcoin statement 2 of 4: “Bitcoin is down 20% since this tweet. Bitcoiners cannot fathom that they unironically bought numbers on a screen secured by badly understood math. … It is simply not a serious asset. … No store of value. Get out while there’s still something left.” 3,700 likes, 148 reposts, 1,543 replies, 313 quotes, 1,021,732 views as of about 9:35 a.m. ET Saturday.",
           "source": "X, @clavicular",
           "url": "https://x.com/clavicular/status/2129076785207717905",
           "role": null
@@ -6627,8 +6627,24 @@
         },
         {
           "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 12:19 a.m. ET, repost",
+          "label": "Bitcoin statement 3 of 4: Clavicular’s repost of @TheClavCel’s post about an old clip of him on Sneako’s stream: “It can realistically crash to zero tomorrow. This all seems like cope to me.” The quote is from the post’s caption; clip date and audio not verified by FNN.",
+          "source": "X, @clavicular (repost)",
+          "url": "https://x.com/clavicular/status/2129083333783257291",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 12:01 a.m. ET, post",
+          "label": "The @TheClavCel post he reposted, with the 83-second video. 371 likes, 12 reposts, 14 replies, 2 quotes, 30,513 views as of about 9:35 a.m. ET.",
+          "source": "X, @TheClavCel",
+          "url": "https://x.com/TheClavCel/status/2129078677594137041",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
           "date_label": "Saturday, Dec. 5, 5:16 a.m. ET, reply",
-          "label": "@mert (bio: “ceo @helius”): “didnt realize putting on lipstick and wearing heels made you a renowned mathematician. if PQ sigs had no safety guarantees as you say, the entirety of the internet would be over forever, along with your career” 887 likes, 47,966 views as of 8:01 a.m. ET.",
+          "label": "Context for statement 4: @mert (bio: “ceo @helius”): “didnt realize putting on lipstick and wearing heels made you a renowned mathematician. if PQ sigs had no safety guarantees as you say, the entirety of the internet would be over forever, along with your career” 1,570 likes, 27 reposts, 34 replies, 9 quotes, 96,184 views as of about 9:35 a.m. ET.",
           "source": "X, @mert",
           "url": "https://x.com/mert/status/2129157860496122162",
           "role": null
@@ -6636,12 +6652,85 @@
         {
           "date": "2026-12-05",
           "date_label": "Saturday, Dec. 5, 5:59 a.m. ET, reply",
-          "label": "“Tattooed \"crypto CEOs\" tend to be larps, so let me educate you. … There is absolutely no guarantee that PQ is secure to even nearly the same standard that ECC/RSA was thought to be before today. … Too nuanced of a point for your meat head perhaps, but a correct one.” 180 likes, 148 replies, 36,809 views as of 8:01 a.m. ET.",
+          "label": "Bitcoin statement 4 of 4: “Tattooed \"crypto CEOs\" tend to be larps, so let me educate you. … There is absolutely no guarantee that PQ is secure to even nearly the same standard that ECC/RSA was thought to be before today. … Too nuanced of a point for your meat head perhaps, but a correct one.” 441 likes, 12 reposts, 301 replies, 91 quotes, 133,525 views as of about 9:35 a.m. ET.",
           "source": "X, @clavicular",
           "url": "https://x.com/clavicular/status/2129168853317898435",
           "role": null
+        },
+        {
+          "date": "2022-04-06",
+          "date_label": "Conversation April 6, 2022; published April 18, 2022",
+          "label": "Editor’s note source: Michael Saylor, Washingtonian interview with Cathy Merrill (transcript): “the best way to think of it is digital property”; “the ownership of the Bitcoin is through the possession of private keys”; “nobody can seize it.”",
+          "source": "The Washingtonian",
+          "url": "https://washingtonian.com/2022/04/18/a-conversation-on-crypto-with-michael-saylor/",
+          "role": null
+        },
+        {
+          "date": "2021-06-23",
+          "date_label": "Conversation June 23, 2021; transcript posted Aug. 8, 2022",
+          "label": "Editor’s note source: Michael Saylor, The Atlas Society Asks Michael Saylor (video and transcript): “Bitcoin is digital property”; “give it to 8 billion people, friction free at the speed of light.”",
+          "source": "The Atlas Society",
+          "url": "https://www.atlassociety.org/post/the-atlas-society-asks-michael-saylor",
+          "role": null
+        },
+        {
+          "date": "2022-01-20",
+          "date_label": "Jan. 20, 2022",
+          "label": "Editor’s note source: Michael Saylor on Bloomberg Technology with Emily Chang, about 2:04: “Look, Bitcoin is digital property.”",
+          "source": "Bloomberg Technology on YouTube",
+          "url": "https://www.youtube.com/watch?v=kCwktI38LIo&t=124s",
+          "role": null
+        },
+        {
+          "date": "2020-11-06",
+          "date_label": "Nov. 6, 2020",
+          "label": "Editor’s note source: Michael Saylor on John Vallis’s Bitcoin Rapid-Fire, about 33:44: “there’s no second best crypto asset. There’s a crypto asset. It’s called Bitcoin.”",
+          "source": "John Vallis - Bitcoin Rapid-Fire on YouTube",
+          "url": "https://www.youtube.com/watch?v=hIZIXKTicw4&t=2019s",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Page opened Dec. 5, 2026",
+          "label": "Editor’s note source: Bitcoin.org FAQ: “only 21 million bitcoins will ever be created”; balances “cannot be fraudulently altered by anybody”; users “have exclusive control over their funds.”",
+          "source": "Bitcoin.org",
+          "url": "https://bitcoin.org/en/faq",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Page opened Dec. 5, 2026",
+          "label": "Editor’s note source: Bitcoin developer guide, Wallets: wallet programs “use the corresponding private keys to spend those satoshis.”",
+          "source": "Bitcoin.org developer documentation",
+          "url": "https://developer.bitcoin.org/devguide/wallets.html",
+          "role": null
+        },
+        {
+          "date": "2008-10-31",
+          "date_label": "Whitepaper, 2008",
+          "label": "Editor’s note source: “Bitcoin: A Peer-to-Peer Electronic Cash System” by Satoshi Nakamoto (whitepaper): a record “that cannot be changed without redoing the proof-of-work.”",
+          "source": "Bitcoin.org",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "role": null
+        },
+        {
+          "date": "2014-03-25",
+          "date_label": "Notice 2014-21 (2014)",
+          "label": "Editor’s note source: IRS Notice 2014-21, Q-1/A-1: “For federal tax purposes, virtual currency is treated as property.” Names Bitcoin as an example.",
+          "source": "IRS",
+          "url": "https://www.irs.gov/pub/irs-drop/n-14-21.pdf",
+          "role": null
+        },
+        {
+          "date": "2015-09-17",
+          "date_label": "Sept. 17, 2015",
+          "label": "Editor’s note source: CFTC release 7231-15: “the CFTC for the first time finds that Bitcoin and other virtual currencies are properly defined as commodities.”",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/7231-15",
+          "role": null
         }
-      ]
+      ],
+      "full_body": "Clavicular has reviewed Bitcoin and found it wanting.\n\nOn Thursday he posted “Fiat>bitcope.” Late Friday he quoted himself: “Bitcoin is down 20% since this tweet.” Binance.US prices put the drop near 19%.\n\n“It is simply not a serious asset,” he wrote, adding that whales buy crypto to “send it to Duel or Stake, and gamble.”\n\nMert, the CEO of Helius, replied that lipstick and heels had not made him “a renowned mathematician.”\n\nClavicular answered that tattooed “crypto CEOs” tend to be larps, and called his point “Too nuanced” for Mert’s “meat head.”\n\nHis Bitcoin post has over 1 million views.\n\n## Everything he has said about Bitcoin\n\nBelow is every Bitcoin statement from Clavicular’s X account that FNN found, oldest first, with times in Eastern. FNN searched his full X archive for bitcoin, btc, bitcope, crypto, Saylor and Mert, and read his posts through Saturday morning. Each statement is linked in this story’s record, in the same order, and counts are as of about 9:35 a.m. ET Saturday. His casino and gambling posts are not part of this list.\n\n1. Thursday, Dec. 3, 11:12 a.m. ET, quote post. In full: “Fiat>bitcope.” It quoted another user’s post. It has 3,154 likes, 145 reposts and 718,566 views.\n\n2. Friday, Dec. 4, 11:53 p.m. ET, quote post of his own No. 1. The full text, in five parts:\n\n“Bitcoin is down 20% since this tweet”\n\n“Bitcoiners cannot fathom that they unironically bought numbers on a screen secured by badly understood math. They also did not research that most of their ‘investment returns’ on the run up came from Michael Saylor cornering the market and buying price indiscriminately, a phenomenon which will now stop and reverse. And when Saylor starts selling... It'll be a bloodbath.”\n\n“There is also no guarantee that the new math Bitcoin moves to will remain secure, after ECC is now considered broken. There may be a mad dash from algo to algo as AI claims victim after victim. The age of guaranteed cryptographic secureness of Bitcoin is permanently over. It is simply not a serious asset.”\n\n“The true use case for crypto has always been ephemeral purchases. It started with dark web markets and graduated to gambling. … That's the main use case. No store of value.” (The omitted sentences name crypto casinos.)\n\n“Get out while there's still something left.”\n\nThat post has 3,700 likes, 148 reposts, 1,543 replies, 313 quotes and 1,021,732 views.\n\n3. Saturday, Dec. 5, 12:19 a.m. ET, repost. Clavicular reposted an @TheClavCel post that says an old clip of him is resurfacing from a year ago, in which he predicts a Bitcoin crash on Sneako’s stream. The post quotes him: “It can realistically crash to zero tomorrow. This all seems like cope to me.” The video frames show a stream set with a neon “SNEAKO” sign. FNN has not confirmed the date of the clip, and the quote comes from the post’s caption, not from audio FNN could verify.\n\n4. Saturday, Dec. 5, 5:59 a.m. ET, reply to Mert, the Helius CEO, who had written at 5:16 a.m.: “didnt realize putting on lipstick and wearing heels made you a renowned mathematician.” Clavicular’s full reply, in three parts:\n\n“Tattooed \"crypto CEOs\" tend to be larps, so let me educate you.”\n\n“ECC was widely to be considered safe and cryptographically guaranteed, and attacks were theoretical. AI is changing all of that. The rapid and exponential rate of AI progress means there are new breakthroughs on new crypto constantly. There is absolutely no guarantee that PQ is secure to even nearly the same standard that ECC/RSA was thought to be before today. Not only is it much less tested, you have to price in AI's exponential breakthrough capabilities and what the next few months of progress will bring.”\n\n“Bitcoin will probably eventually settle on something somewhat secure but my point is there will likely be a ton of jumping around as new exploits are found and hasty switches need to be made. And when the dust eventually settles, faith in cryptocurrencies will be permanently damaged. Too nuanced of a point for your meat head perhaps, but a correct one.”\n\nThat reply has 441 likes, 12 reposts, 301 replies, 91 quotes and 133,525 views. Mert’s reply has 1,570 likes and 96,184 views.\n\nThat is the whole list: four items. No older Bitcoin post from his account turned up.\n\n## Editor’s note: Bitcoin is digital property\n\nClavicular calls Bitcoin “numbers on a screen.” Property has always been a record of who owns what, backed by rules everyone can check. Here is the case that Bitcoin belongs in the same family as land, gold and stock, with every claim tied to a source in this story’s record.\n\nFixed supply. Bitcoin.org’s FAQ says “only 21 million bitcoins will ever be created,” and that each one divides into 100,000,000 satoshis. The same FAQ says new coins arrive “at a decreasing and predictable rate.” Nobody gets to print more.\n\nOwnership by key. Bitcoin.org’s developer guide says wallet programs “use the corresponding private keys to spend” satoshis. Michael Saylor, then MicroStrategy’s chairman, told The Washingtonian on April 6, 2022: “the ownership of the Bitcoin is through the possession of private keys,” and “if you convey the private keys to someone else on the network, then the ownership moves to them away from you.” That is a bearer asset. Whoever holds the keys holds the property. Saylor added that with Bitcoin you do not have to worry about “some central bank or some custodian taking your gold,” and that “nobody can seize it.” That is Saylor’s description, and it applies to coins you hold yourself. Bitcoin.org’s FAQ is blunt about the other side: wallet files that store the private keys “can be accidentally deleted, lost or stolen.”\n\nA ledger nobody can quietly rewrite. The Bitcoin whitepaper says the network timestamps transactions into “a record that cannot be changed without redoing the proof-of-work.” Bitcoin.org’s FAQ says balances “cannot be fraudulently altered by anybody,” that users “have exclusive control over their funds,” and that “Nobody owns the Bitcoin network much like no one owns the technology behind email.”\n\nPortable across borders. Bitcoin.org lists portability among the traits Bitcoin shares with money. Saylor told the Atlas Society on June 23, 2021 that digital property means you can “give it to 8 billion people, friction free at the speed of light,” which you cannot do with gold.\n\nThe law already treats it as property. IRS Notice 2014-21 says: “For federal tax purposes, virtual currency is treated as property,” and names Bitcoin as its example. On Sept. 17, 2015, the CFTC found for the first time that “Bitcoin and other virtual currencies are properly defined as commodities.”\n\nSaylor’s own words. On Bloomberg on Jan. 20, 2022, he said: “Look, Bitcoin is digital property. It’s universally acknowledged as common property because of a fair distribution, no ICO, no management team, Satoshi disappeared.” Describing how an institution would choose a crypto asset, he said on Nov. 6, 2020: “there’s no second best crypto asset. There’s a crypto asset. It’s called Bitcoin.”\n\nWhat FNN could not confirm. Clavicular says ECC “is now considered broken” and that most of the run-up’s returns came from Saylor “cornering the market.” FNN found no source for either claim in this review. Mert disputed the security premise, writing that if post-quantum signatures had no safety guarantees, “the entirety of the internet would be over forever.” On price, Binance.US hourly candles show Bitcoin opening at $54,675.28 at 11 a.m. ET Dec. 3 and $44,132.85 at 11 p.m. ET Dec. 4, a drop of about 19.3%.\n\nFNN’s view: America was built on the idea that what is yours is yours, and that no one takes it without due process. An asset whose owner holds the keys himself, that the IRS taxes as property, that the CFTC calls a commodity, and that its best-known corporate buyer calls digital property, is a lot more than numbers on a screen. A 20% slide in two days is a price story. It is not a property story."
     },
     {
       "slug": "clavicular-jaw-ruled-a-legitimate-surgical-case",
