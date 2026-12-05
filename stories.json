@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-05-am3",
+  "edition": "2026-12-05-pm1",
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T09:38:52-05:00",
+  "updated_at": "2026-12-05T14:02:25-05:00",
   "lead": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
   "stories": [
     {
@@ -6580,6 +6580,84 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-reverses-on-bitcoin-cites-duel-reserves",
+      "date": "2026-12-05",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Twelve Hours After Calling Bitcoin “Not a Serious Asset,” Clavicular Calls It a “Generational Bottom”",
+      "deck": "The reason, he says: someone holds “a large amount of Bitcoin for Duel reserves.” His stance has now changed.",
+      "byline": "By FNN Desk",
+      "body": "Twelve hours after calling Bitcoin “not a serious asset,” Clavicular has reconsidered.\n\n“It has come to my attention that Ossi Ketola, holds a large amount of Bitcoin for Duel reserves,” he posted. Duel is a crypto casino.\n\n“My stance has now changed,” he wrote. “$BTC HIGHER.”\n\nAn account credited him with “a 5% candle.” Binance.US shows that hour closed up 2.4%. He quoted it anyway: “And so it was written.”\n\nInvestor Nic Carter offered to debate him in Miami. He replied, “Never claiming to be an expert,” then added: “my owner needs his bags to go up quite urgently.”",
+      "pull_quote": "My stance has now changed.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-reverses-on-bitcoin-cites-duel-reserves.jpg",
+        "alt": "FNN graphic: My stance has now changed",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Twelve hours after calling Bitcoin “not a serious asset,” Clavicular says someone holds Bitcoin for Duel reserves, so his “stance has now changed.” $BTC HIGHER.",
+        "caption": "“MY STANCE HAS NOW CHANGED.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-04",
+          "date_label": "Friday, Dec. 4, 11:53 p.m. ET, quote post",
+          "label": "“Bitcoin is down 20% since this tweet. … It is simply not a serious asset. … Get out while there's still something left.” (FNN covered it Saturday morning.)",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129076785207717905",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 12:07 p.m. ET, quote post of his Dec. 3 “Fiat>bitcope” post",
+          "label": "“It has come to my attention that Ossi Ketola, holds a large amount of Bitcoin for Duel reserves. My stance has now changed. I trust that Bitcoin Core will make the network cryptographically secure. This FUD is a generational bottom buying opportunity. $BTC HIGHER.” 3,237 likes, 143 reposts, 579 replies, 190 quotes, 292,525 views as of 2:00 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129261442452852880",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 12:50 p.m. ET, post by @lbexplorer",
+          "label": "“Clav just changed his stance on Bitcoin and calls for higher and we instantly get a 5% candle. The new GCR” 153 likes, 41,195 views as of 2:00 p.m. ET.",
+          "source": "X, @lbexplorer",
+          "url": "https://x.com/lbexplorer/status/2129272087315407065",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "BTC/USDT hourly candle, 12 p.m. to 1 p.m. ET, Dec. 5",
+          "label": "Binance.US: opened $43,360.57, high $45,000.00, closed $44,402.74, up about 2.4% open to close (3.8% open to high).",
+          "source": "Binance.US public market data",
+          "url": "https://api.binance.us/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1796482800000&endTime=1796497200000&limit=10",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 1:14 p.m. ET, quote post",
+          "label": "“And so it was written.” (quoting @lbexplorer) 632 likes, 108 replies, 35,249 views as of 2:00 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129278152455471268",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 11:29 a.m. ET, reply by @nic_carter",
+          "label": "“Clav I live in Miami if you want to prove you actually know what you’re talking about invite me on stream and we can debate the merits of the post quantum transition. Tweets prove nothing other than the fact that you have a ChatGPT sub” 187 likes, 7,160 views.",
+          "source": "X, @nic_carter",
+          "url": "https://x.com/nic_carter/status/2129251718818934986",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 1:53 p.m. ET, reply",
+          "label": "“Never claiming to be an expert (I actually read and enjoy your work) … I couldn't implement ECC or PQ in code if you asked me to. … Like me inviting you to a pub crawl mog off. Anyway keep pushing the quantum security fight for bitcoin, my owner needs his bags to go up quite urgently.”",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129288185675223184",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-declares-bitcoin-not-a-serious-asset",
