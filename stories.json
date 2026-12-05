@@ -1,9 +1,246 @@
 {
-  "edition": "2026-12-04-am",
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T04:38:01-05:00",
-  "lead": "honduras-1863-schools-starlink-asfura-musk-connects-schools",
+  "edition": "2026-12-05-am",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T04:43:59-05:00",
+  "lead": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
   "stories": [
+    {
+      "slug": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
+      "section": "freedom",
+      "kicker": "MUSK · TESLA · SHAREHOLDERS",
+      "headline": "Tesla Shareholders Reelect Musk and Back His Pay. Denholm on SpaceX: “Making Progress,” No Deal Yet",
+      "deck": "The chair who leads Tesla's merger committee survived opposition from some proxy advisers, then told owners there is no agreement and no guarantee.",
+      "body": "Tesla shareholders on Dec. 3 reelected Elon Musk, board chair Robyn Denholm and co-founder JB Straubel, and approved Musk's 2025 pay in an advisory vote, CNBC reported. Reuters notes Denholm had faced opposition from some proxy advisers.\n\nDenholm, who leads Tesla's special committee on a possible SpaceX combination, gave owners the straight version: “While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will.” A merger was not on the agenda. Any deal needs a majority of outstanding Tesla shares; CNBC reported, citing sources, that a Christmas announcement is the aim.",
+      "pull_quote": "While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Denholm at the annual meeting (video transcript): Tesla's special committee, which she leads, is working with SpaceX's committee; “While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will”; the topic would not be taken in Q&A",
+          "source": "Yahoo Finance (video)",
+          "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Shareholders reelect Musk, Denholm and Straubel and approve Musk's 2025 pay on an advisory, non-binding basis; a majority of outstanding Tesla shares must approve any merger; CNBC's David Faber reported, citing sources, a deal is expected to be announced by Christmas",
+          "source": "CNBC (Lora Kolodny)",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Denholm, who leads the special committee, had faced opposition from some proxy advisers; merger not on the agenda; Musk says he has recused himself from the talks (read through WebFetch; curl 403)",
+          "source": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065053",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Denholm quote as delivered to shareholders at Gigafactory Texas; any merger needs both companies' shareholders (read through WebFetch; curl 403)",
+          "source": "TechCrunch (Tim De Chant)",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "The ballot: re-election of Musk, Denholm and Straubel, a non-binding say-on-pay vote and auditor ratification; no merger on the ballot",
+          "source": "The Auto Wire",
+          "url": "https://theautowire.com/2026/12/01/tesla-shareholders-vote-dec-3-as-spacex-combination-committees-weigh-a-deal/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet.jpg",
+        "alt": "FNN graphic: Tesla's owners vote",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tesla shareholders reelected Musk, Denholm and Straubel and backed Musk's pay. Denholm on a SpaceX merger: “While we are making progress, we have not yet reached agreement.”",
+        "caption": "TESLA OWNERS BACK MUSK"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "tesla-cybercab-miami-december-10-first-city-outside-texas",
+      "section": "freedom",
+      "kicker": "MUSK · TESLA · CYBERCAB",
+      "headline": "No Steering Wheel, No Pedals: Tesla's Cybercab Comes to Miami Dec. 10, Its First City Outside Texas",
+      "deck": "Tesla's Robotaxi account posted “12/10.” Firefighters from six South Florida agencies have already trained on the gold two-seaters.",
+      "body": "Tesla's Robotaxi account posted a gold Cybercab under palm-tree shadows with the words “Cybercab Miami” and a one-line caption, “12/10,” Teslarati and the Miami Herald report. Miami becomes the third city with public Cybercab rides, after Austin on Sept. 3 and Dallas on Nov. 19, and the first outside Texas.\n\nThe two-seater has no steering wheel or pedals. Miami Fire Rescue trained firefighters from six agencies on autonomous-vehicle emergencies. Tesla's Model Y robotaxis have run in Miami since July, in a zone of about 59 square miles. Tesla has not confirmed Cybercab fares, boundaries or fleet size, the Herald notes.",
+      "pull_quote": "The next generation of urban mobility.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Robotaxi account teaser: gold Cybercab over palm-tree shadows, “Cybercab Miami,” caption “12/10”; Austin paid rides began Sept. 3, Dallas Nov. 19; Miami Fire Rescue trained six agencies; Model Y rides in Miami since July 3, zone about 59 square miles",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Dec. 10 arrival; first city outside Texas; no steering wheel or pedals; Tesla has not confirmed boundaries, fares or fleet size; Waymo in Miami since January (read through WebFetch; curl timed out)",
+          "source": "Miami Herald (Luisa Yanez)",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/article318375454.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Robotaxi account announced public Cybercab rides in Miami on Dec. 10; first-responder training; training slide figures (not confirmed by Tesla, not used)",
+          "source": "Not a Tesla App (Nehal Malik)",
+          "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-cybercab-miami-december-10-first-city-outside-texas.jpg",
+        "alt": "FNN graphic: Cybercab Miami, 12/10",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tesla's Cybercab, with no steering wheel or pedals, starts public rides in Miami on Dec. 10, its first city outside Texas. Tesla's teaser: “Cybercab Miami” and “12/10.”",
+        "caption": "CYBERCAB MIAMI: 12/10"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "spacex-colossus-3-cochise-staff-recommend-approval-13-conditions-dec-9",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · ARIZONA",
+      "headline": "Cochise County Staff Recommend Approving SpaceX's $50 Billion Colossus 3 Data Center, With 13 Conditions",
+      "deck": "The zoning commission hears it Dec. 9. Opponents filed nearly 2,700 pages of comments, supporters 216. Staff's word is not the final one.",
+      "body": "Cochise County, Arizona, planning staff recommend that the Planning and Zoning Commission approve SpaceX's special-use request for an AI data center campus near Willcox, with 13 conditions covering power, fire response, water, wildlife and more. The Arizona Daily Star puts the project at $50 billion; Musk calls it Colossus 3.\n\nThe county lists up to nine supercomputing buildings drawing up to 6 gigawatts at full build-out. The hearing is Dec. 9 at 2 p.m. in Bisbee. Opponents filed nearly 2,700 pages of comments, supporters 216. The county says staff's recommendation does not decide the outcome.",
+      "pull_quote": "No official decision has been made on the application.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "date_label": "Live page, read Dec. 5",
+          "label": "County page for SU26-22: hearing Wednesday, Dec. 9, 2 p.m., Bisbee; applicant Tombstone Resources L.L.C., a wholly owned SpaceX subsidiary; up to nine supercomputing buildings, up to 6 gigawatts; 13 recommended conditions (electrical service, fire protection, water, wildlife, roads and more); “No official decision has been made on the application”",
+          "source": "Cochise County (official page)",
+          "url": "https://www.cochise.az.gov/1014/Data-Centers",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Staff report recommends approval; $50 billion project 'which Musk calls Colossus 3'; nearly 2,700 pages of opposing comments vs. 216 pages in favor",
+          "source": "Arizona Daily Star",
+          "url": "https://tucson.com/news/local/government-politics/article_b441a80f-a6ee-4573-b5a0-23779678d363.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Staff recommends approval with 13 conditions; SpaceX would still need a development agreement, building permits and other approvals",
+          "source": "Herald/Review (Sierra Vista)",
+          "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-staff-recommends-approval-of-spacex-data-center-with-13-conditions/article_fee1d218-d5e1-4de9-9bda-e0f80bb9639a.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-colossus-3-cochise-staff-recommend-approval-13-conditions-dec-9.jpg",
+        "alt": "FNN graphic: Colossus 3, staff says yes",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Cochise County planning staff recommend approving SpaceX's $50 billion Colossus 3 AI data center near Willcox, Ariz., with 13 conditions. The zoning commission takes it up Dec. 9.",
+        "caption": "COLOSSUS 3: STAFF SAYS YES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "dhs-fairfax-released-previously-deported-man-felony-drug-charge-ice-detainer",
+      "section": "freedom",
+      "kicker": "IMMIGRATION · VIRGINIA",
+      "headline": "DHS: Fairfax County Released a Previously Deported Man Facing a Felony Drug Charge Without Telling ICE",
+      "deck": "ICE lodged a detainer the day of his Oct. 9 arrest. DHS says he walked out Nov. 30 and is at large. The sheriff's policy: detainers are only requests.",
+      "body": "Fairfax County police arrested a Honduran man Oct. 9 on felony charges of distributing Schedule I/II drugs, and ICE lodged a detainer that day, the Department of Homeland Security says. On Nov. 30 the county released him without notifying ICE; DHS says he had been deported before and is at large.\n\nSecretary Markwayne Mullin: “Fairfax County sanctuary politicians refused to cooperate with ICE and released him without notifying us.” DHS blames Gov. Abigail Spanberger, who ordered an end to 287(g) agreements. The sheriff's office says it holds people on judicial warrants, not detainers. House Judiciary counts 1,670 declined detainers, 2023-2025.",
+      "pull_quote": "Fairfax County sanctuary politicians refused to cooperate with ICE and released him without notifying us.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "DHS: Oct. 9 Fairfax arrest on felony distribution charges, detainer lodged the same day; released Nov. 30 without notice to ICE, 'remains at large'; previously deported; Mullin quote; Spanberger's executive orders ended 287(g) agreements. DHS names the man; FNN does not",
+          "source": "Department of Homeland Security (press release)",
+          "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "DHS condemns Virginia's end of 287(g) partnerships; Mullin statement",
+          "source": "Department of Homeland Security (press release)",
+          "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g",
+          "role": null
+        },
+        {
+          "date": "2024-07-25",
+          "label": "Sheriff's policy: will detain anyone with a judicial warrant, including a judicial immigration warrant, but 'will not detain an individual based on an informal request or detainer'; cites a 2015 attorney general opinion that a detainer 'is merely a request'",
+          "source": "Fairfax County Sheriff's Office (policy statement)",
+          "url": "https://www.fairfaxcounty.gov/sheriff/policy-statement-concerning-treatment-undocumented-inmates",
+          "role": null
+        },
+        {
+          "date": "2026-10-20",
+          "label": "Interim staff report: the sheriff's office declined at least 1,670 ICE detainers from 2023 through 2025; Spanberger directed agencies to end 287(g) agreements; a federal judge paused portions of that directive in September",
+          "source": "House Judiciary Committee (Republican staff report)",
+          "url": "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/10-20-2026-fairfax-county-virginia-the-dangerous-consequences-of-sanctuary-policies.pdf",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dhs-fairfax-released-previously-deported-man-felony-drug-charge-ice-detainer.jpg",
+        "alt": "FNN graphic: released without telling ICE",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "DHS says Fairfax County released a previously deported man facing a felony drug charge on Nov. 30 without telling ICE, despite a detainer. He is at large, DHS says.",
+        "caption": "RELEASED. ICE NOT TOLD."
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "senate-51-36-advances-103-trump-nominees-en-bloc-markey-no-warren-not-voting",
+      "section": "freedom",
+      "kicker": "SENATE · NOMINEES",
+      "headline": "Senate Votes 51-36 to Move 103 Trump Nominees as One Package. Markey Voted No. Warren Didn't Vote",
+      "deck": "Thune's resolution covers U.S. attorneys, marshals, ambassadors and a consumer-bureau director. The vote on the resolution is set for Monday.",
+      "body": "The Senate voted 51-36 on Dec. 3 to end debate on S. Res. 979, Majority Leader John Thune's resolution to take up 103 nominations en bloc: one vote instead of 103. The slate includes U.S. attorneys, U.S. marshals, ambassadors and Brian Johnson to direct the Consumer Financial Protection Bureau.\n\nAll 51 yes votes came from Republicans. Massachusetts Sen. Ed Markey voted no. Sen. Elizabeth Warren was one of 13 senators not voting. By unanimous consent, the vote on the resolution itself is set for Monday, Dec. 7, according to the Senate's floor record.",
+      "pull_quote": "Vote Counts: YEAs 51 NAYs 36 Not Voting 13",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Roll call vote 293, 6:55 p.m.: cloture on S. Res. 979 agreed to, 51-36, 13 not voting; Markey (D-MA) Nay; Warren (D-MA) Not Voting; every Yea is a Republican",
+          "source": "U.S. Senate (roll call vote)",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.htm",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Floor activity: cloture invoked 51-36 (Record Vote 293); 'By unanimous consent agreement, vote 12/7/2026'",
+          "source": "U.S. Senate (floor activity)",
+          "url": "https://www.senate.gov/legislative/LIS/floor_activity/floor_activity.htm",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Thune's resolution would take up 103 named nominations in one package, including Brian Johnson for the consumer bureau, ambassadors, U.S. attorneys and inspectors general",
+          "source": "The Lobby News (bill summary)",
+          "url": "https://www.thelobbynews.com/congress/bills/119/senate-resolution/979",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/senate-51-36-advances-103-trump-nominees-en-bloc-markey-no-warren-not-voting.jpg",
+        "alt": "FNN graphic: 103 nominees, one vote",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Senate voted 51-36 to move 103 Trump nominees as one package. Every yes was a Republican. Markey voted no; Warren didn't vote. The resolution vote is set for Monday.",
+        "caption": "103 NOMINEES. ONE VOTE."
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-05"
+    },
     {
       "slug": "honduras-1863-schools-starlink-asfura-musk-connects-schools",
       "section": "freedom",
@@ -11118,6 +11355,262 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "charlie-becker-god-doesnt-love-me-because-im-good-at-football",
+      "date": "2026-12-05",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“God Doesn't Love Me Because I'm Good at Football”: Indiana's Charlie Becker Plays for a Record and His Aunt",
+      "deck": "The Hoosiers receiver needs 20 yards to break a 1987 school record in tonight's Big Ten title game. His aunt has ALS, and he has a foundation.",
+      "byline": "By FNN Desk",
+      "body": "Indiana receiver Charlie Becker takes 1,246 yards into tonight's Big Ten Championship Game against UCLA, needing 20 to break Ernie Jones's 1987 school record of 1,265. On “The Walk Podcast,” reported by Crosswalk, he put it plainly: “God doesn't love me because I'm good at football. He loves me because I'm a child of God and I want to be in a relationship with Him.”\n\nHis aunt has ALS. Becker founded Huddle for Hope and pledged $1,000 per touchdown this season; Pat McAfee said he would match each one, Sports Spectrum reported. His Instagram bio holds 1 Corinthians 16:13.",
+      "pull_quote": "God doesn't care if I catch a pass, get 100 yards, or get two yards.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "Becker and teammate Carter Smith on “The Walk Podcast”: identity in Christ, Psalms, his aunt's ALS",
+          "source": "Crosswalk (Amber Ginter)",
+          "url": "https://www.crosswalk.com/headlines/contributors/amber-ginter/iu-football-star-charlie-becker-reveals-why-his-identity-is-in-christ-not-football.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Big Ten title game preview: Indiana vs. UCLA, Saturday 8 p.m. ET on FOX; Becker 64 catches, 1,246 yards, 13 touchdowns",
+          "source": "Big Ten Conference",
+          "url": "https://bigten.org/news/2026/12/2/football-one-last-time-hoosiers-and-bruins-meet-for-big-ten-title.aspx",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Becker needs 20 yards to break Ernie Jones's 1987 record of 1,265 yards",
+          "source": "Hoosier State of Mind",
+          "url": "https://hoosierstateofmind.com/charlie-becker-enters-big-ten-championship-game-with-history-on-the-line-01m8q3q5hcj8",
+          "role": null
+        },
+        {
+          "date": "2026-09-10",
+          "label": "Huddle for Hope, $1,000 per touchdown, McAfee match; 1 Corinthians 16:13 in his Instagram bio; 'All glory to God' after the 2025 title game (read through WebFetch; curl 403)",
+          "source": "Sports Spectrum (Cole Claybourn)",
+          "url": "https://sportsspectrum.com/sport/football/2026/09/10/indiana-charlie-becker-leadership-god-everything/",
+          "role": null
+        },
+        {
+          "date": "2026-08-25",
+          "label": "BuffaLouie's burger for Huddle for Hope; Becker: “My aunt was diagnosed with ALS and she's been an amazing light in my life” (read through WebFetch; curl 403)",
+          "source": "Fox 59",
+          "url": "https://fox59.com/news/buffalouies-partners-with-iu-football-player-charlie-becker-to-support-als-research/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Undated page",
+          "label": "1 Corinthians 16:13 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+16%3A13%3BMatthew+19%3A29%3BLuke+23%3A34%3BJohn+14%3A27%3BJoshua+4%3A6-7%3BPsalm+77%3A11%3BRomans+12%3A2&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/charlie-becker-god-doesnt-love-me-because-im-good-at-football.jpg",
+        "alt": "FNN graphic: worth settled before kickoff",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Indiana's Charlie Becker needs 20 yards for a school record tonight. On a podcast he said: “God doesn't love me because I'm good at football.”",
+        "caption": "PLAYING FOR MORE THAN YARDS"
+      }
+    },
+    {
+      "slug": "eternal-wall-answered-prayer-coleshill-unashamedly-christian",
+      "date": "2026-12-05",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "“Unashamedly Christian”: England Is Building a Monument of Answered Prayers, and the First Section Is Done",
+      "deck": "Founder Richard Gamble says Jesus gave him the vision in 2004. A 51-metre landmark near Birmingham is set to open in 2029.",
+      "byline": "By FNN Desk",
+      "body": "The Eternal Wall of Answered Prayer is under construction in Coleshill, near Birmingham, CBN News reported Nov. 28. The project describes a 51-metre landmark of one million bricks, each telling a story of Jesus answering prayer, “visible from six miles away.” The first of 188 concrete segments is done in Portugal; opening is planned for 2029.\n\n“We live in a country where Christianity has been pretty much put on mute,” founder Richard Gamble told CBN. “To build something that big and unashamedly Christian, I don't think anybody had the faith that it was going to happen.”",
+      "pull_quote": "We live in a country where Christianity has been pretty much put on mute.",
+      "record": [
+        {
+          "date": "2026-11-28",
+          "label": "Construction officially underway; Gamble quotes; 168-foot landmark, set to be the largest Christian monument in the nation",
+          "source": "CBN News",
+          "url": "https://cbn.com/news/world/eternal-wall-answered-prayer-now-under-construction-testimonies-divine-intervention",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Live page, read Dec. 5",
+          "label": "Project site: 51-metre landmark of one million bricks in Coleshill, visible from six miles away, opening 2029; counter read 135,484 answered prayers when FNN checked",
+          "source": "Eternal Wall of Answered Prayer (official site)",
+          "url": "https://www.eternalwall.org.uk/",
+          "role": null
+        },
+        {
+          "date": "2026-09-30",
+          "label": "First of 188 concrete segments completed at a factory in Portugal; public opening planned for 2029",
+          "source": "Eternal Wall of Answered Prayer (news)",
+          "url": "https://www.eternalwall.org.uk/news/10935/its-real-its-happening-the-first-section-is-complete/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Undated page",
+          "label": "2004 vision while carrying a cross around Leicestershire",
+          "source": "CBN (profile)",
+          "url": "https://cbn.com/article/christian-media/millions-prayers-one-monument-message-hope",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/eternal-wall-answered-prayer-coleshill-unashamedly-christian.jpg",
+        "alt": "FNN graphic: a million answered prayers",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "England's Eternal Wall of Answered Prayer, a 51-metre monument of a million testimony bricks, is under construction near Birmingham. First section done; opening 2029.",
+        "caption": "A MILLION ANSWERED PRAYERS"
+      }
+    },
+    {
+      "slug": "kirk-what-are-you-leaving-behind-legacy-award",
+      "date": "2026-12-05",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“What Are You Leaving Behind for Your Children?”: The Charlie Kirk Legacy Award Goes to a New Honoree Dec. 10",
+      "deck": "Erika Kirk presents the second award at FOX Nation's Patriot Awards in Washington. Accepting the first, she asked every family a question.",
+      "byline": "By FNN Desk",
+      "body": "FOX Nation's eighth annual Patriot Awards will be held Dec. 10 at Washington's DAR Constitution Hall, with Sean Hannity hosting, TVNewsCheck reported. Erika Kirk, chief executive of Turning Point USA, will present the second annual Charlie Kirk Legacy Award, for people who reflect Charlie's commitment to free speech, faith and family.\n\nShe received the first. Accepting it, she asked: “What are you leaving behind for your children? What are you standing for, for your family?” Charlie once named his order: “My kids are my most important thing in my world. My wife and my kids, my relationship with God.”",
+      "pull_quote": "What are you leaving behind for your children?",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "Eighth annual Patriot Awards Dec. 10 in Washington, D.C., at DAR Constitution Hall; Hannity hosts; Erika Kirk presents the second annual Charlie Kirk Legacy Award",
+          "source": "TVNewsCheck",
+          "url": "https://tvnewscheck.com/programming/article/sean-hannity-to-host-fox-nations-annual-patriot-awards-on-dec-10/",
+          "role": null
+        },
+        {
+          "date": "2025-11-06",
+          "label": "Erika Kirk accepts the first Charlie Kirk Legacy Award: “I know this award is about legacy… What are you leaving behind for your children?”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/erika-kirk-accepts-charlie-kirk-legacy-award-honoring-husband-vows-never-stay-silent",
+          "role": null
+        },
+        {
+          "date": "2025-11-03",
+          "label": "FOX Nation announces the inaugural Charlie Kirk Legacy Award, to be presented to Erika Kirk",
+          "source": "Fox News Media (press release)",
+          "url": "https://www.foxnews.com/press/2025/11/erika-kirk-to-receive-inaugural-charlie-kirk-legacy-award-at-2025-fox-nation-patriot-awards-on-thursday-november-6th",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Undated page",
+          "label": "Charlie Kirk clip transcript: “My kids are my most important thing in my world. My wife and my kids, my relationship with God. Top three things.”",
+          "source": "Remembering Charlie Kirk (tribute site, video transcript)",
+          "url": "https://www.charliekirk.co.za/video/charlie-kirk-on-honoring-god-building-strong-families-and-leading-a-movement-for-freedom/7718/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-what-are-you-leaving-behind-legacy-award.jpg",
+        "alt": "FNN graphic: what are you leaving behind?",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Erika Kirk hands the Charlie Kirk Legacy Award to its second honoree Dec. 10. Accepting the first, she asked: “What are you leaving behind for your children?”",
+        "caption": "WHAT ARE YOU LEAVING BEHIND?"
+      }
+    },
+    {
+      "slug": "somalia-abdul-mohammed-convert-loses-family-home",
+      "date": "2026-12-05",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“Grateful to Jesus for the Perfect Peace in My Heart”: A New Believer in Somalia Is Beaten and Driven From His Home",
+      "deck": "Abdul Mohammed, 40, came to Christ Nov. 2. Three weeks later, he told Morning Star News, he was bleeding, homeless and cut off from his wife and children.",
+      "byline": "By FNN Desk",
+      "body": "Abdul Mohammed, 40, put his faith in Christ on Nov. 2 in Dhobley, in Somalia's Lower Juba Region, Morning Star News reported Dec. 3. He told his family Nov. 16. On Nov. 23, he says, neighbors and Muslim elders questioned him, then residents and relatives beat him: “I was slapped, kicked and beaten with sticks and started bleeding from the mouth.” He was ordered out of his home.\n\n“I have lost everything, including my family, but I am grateful to Jesus for the perfect peace in my heart,” he said. Open Doors ranks Somalia second on its World Watch List.",
+      "pull_quote": "I am grateful to Jesus for the perfect peace in my heart.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "Mohammed's account: faith in Christ Nov. 2 in Dhobley; told family Nov. 16; beaten Nov. 23; ordered from his home; quotes",
+          "source": "Morning Star News",
+          "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Live page, read Dec. 5",
+          "label": "World Watch List: Somalia ranked 2; Christians 'Hundreds'",
+          "source": "Open Doors International",
+          "url": "https://www.opendoors.org/wwl/somalia",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/somalia-abdul-mohammed-convert-loses-family-home.jpg",
+        "alt": "FNN graphic: perfect peace",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A new Christian in Somalia says he was beaten and driven from his home three weeks after coming to Christ. His words: “I am grateful to Jesus for the perfect peace in my heart.”",
+        "caption": "BEATEN, HOMELESS, AT PEACE"
+      }
+    },
+    {
+      "slug": "youversion-verse-of-the-year-romans-12-2-be-not-conformed",
+      "date": "2026-12-05",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "“Do Not Conform to the Pattern of This World”: Romans 12:2 Is YouVersion's Verse of 2026, in a Record Year",
+      "deck": "The Bible App's global Verse of the Year unseats Isaiah 41:10, top in four of the last six years. Daily use rose over 13% to 18.5 million people.",
+      "byline": "By FNN Desk",
+      "body": "YouVersion named Romans 12:2 its global Verse of the Year for 2026 on Dec. 2: “Do not conform to the pattern of this world, but be transformed by the renewing of your mind.” It replaces Isaiah 41:10, which claimed the top spot four of the last six years, the company said.\n\nYouVersion says it added more than 160 million new installs this year, and daily use grew by over 13% to average 18.5 million people a day. Faithwire cites Barna: Bible reading among U.S. adults rose to 42% in 2025 from 30% in 2024, led by millennials and Gen Z.",
+      "pull_quote": "Do not conform to the pattern of this world, but be transformed by the renewing of your mind.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "Romans 12:2 named 2026 global Verse of the Year (NIV text quoted); Isaiah 41:10 top four of the last six years; 160 million-plus new installs; daily use up over 13% to 18.5 million",
+          "source": "YouVersion",
+          "url": "https://www.youversion.com/news/youversion-announces-2026-verse-of-the-year",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Isaiah 41:10 was the 2025 Verse of the Year",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/youversion-reveals-bible-verse-people-turned-to-most-in-2026.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Barna: U.S. adult Bible reading 42% in 2025, up from 30% in 2024, led by millennials and Gen Z, especially men",
+          "source": "Faithwire (Tré Goins-Phillips)",
+          "url": "https://www.faithwire.com/2026/12/02/youversion-bible-app-reveals-its-global-verse-of-the-year-for-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Undated page",
+          "label": "Romans 12:2 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+16%3A13%3BMatthew+19%3A29%3BLuke+23%3A34%3BJohn+14%3A27%3BJoshua+4%3A6-7%3BPsalm+77%3A11%3BRomans+12%3A2&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/youversion-verse-of-the-year-romans-12-2-be-not-conformed.jpg",
+        "alt": "FNN graphic: be transformed",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "YouVersion says Romans 12:2, “Do not conform to the pattern of this world,” was the world's most-engaged Bible verse of 2026, as daily readers hit 18.5 million.",
+        "caption": "THE VERSE OF 2026"
       }
     },
     {
