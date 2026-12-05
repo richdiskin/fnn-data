@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-05-am",
+  "edition": "2026-12-05-am2",
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T04:43:59-05:00",
+  "updated_at": "2026-12-05T08:02:57-05:00",
   "lead": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
   "stories": [
     {
@@ -6580,6 +6580,68 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-declares-bitcoin-not-a-serious-asset",
+      "date": "2026-12-05",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Declares Bitcoin “Not a Serious Asset,” Calls a Crypto CEO’s Head Too Meaty for Nuance",
+      "deck": "He says Bitcoin is down 20% since he posted “Fiat>bitcope.” The Helius CEO brought up lipstick. It escalated from there.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has reviewed Bitcoin and found it wanting.\n\nOn Thursday he posted “Fiat>bitcope.” Late Friday he quoted himself: “Bitcoin is down 20% since this tweet.” Binance.US prices put the drop near 19%.\n\n“It is simply not a serious asset,” he wrote, adding that whales buy crypto to “send it to Duel or Stake, and gamble.”\n\nMert, the CEO of Helius, replied that lipstick and heels had not made him “a renowned mathematician.”\n\nClavicular answered that tattooed “crypto CEOs” tend to be larps, and called his point “Too nuanced” for Mert’s “meat head.”\n\nHis Bitcoin post has nearly 750,000 views.",
+      "pull_quote": "It is simply not a serious asset.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-declares-bitcoin-not-a-serious-asset.jpg",
+        "alt": "FNN graphic: Not a serious asset",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular says Bitcoin is down 20% since he posted “Fiat>bitcope,” calls it “not a serious asset,” and tells the Helius CEO the point is “too nuanced” for his “meat head.”",
+        "caption": "“NOT A SERIOUS ASSET.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-03",
+          "date_label": "Thursday, Dec. 3, 11:12 a.m. ET, quote post",
+          "label": "“Fiat>bitcope” 3,108 likes, 144 reposts, 445 replies, 132 quotes, 625,379 views as of 8:01 a.m. ET Saturday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2128522763333996597",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Friday, Dec. 4, 11:53 p.m. ET, quote post of his own Dec. 3 post",
+          "label": "“Bitcoin is down 20% since this tweet. Bitcoiners cannot fathom that they unironically bought numbers on a screen secured by badly understood math. … It is simply not a serious asset. … whale gamblers tend to buy crypto with fiat, send it to Duel or Stake, and gamble. That's the main use case. No store of value. Get out while there's still something left.” 3,121 likes, 118 reposts, 1,358 replies, 263 quotes, 749,443 views as of 8:01 a.m. ET Saturday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129076785207717905",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "BTC/USDT hourly candles, Dec. 3 to Dec. 5",
+          "label": "Binance.US: the 11 a.m. ET Dec. 3 hourly candle opened at $54,675.28; the 11 p.m. ET Dec. 4 candle opened at $44,132.85, a drop of about 19.3%.",
+          "source": "Binance.US public market data",
+          "url": "https://api.binance.us/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1796310000000&endTime=1796475600000&limit=100",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 5:16 a.m. ET, reply",
+          "label": "@mert (bio: “ceo @helius”): “didnt realize putting on lipstick and wearing heels made you a renowned mathematician. if PQ sigs had no safety guarantees as you say, the entirety of the internet would be over forever, along with your career” 887 likes, 47,966 views as of 8:01 a.m. ET.",
+          "source": "X, @mert",
+          "url": "https://x.com/mert/status/2129157860496122162",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 5:59 a.m. ET, reply",
+          "label": "“Tattooed \"crypto CEOs\" tend to be larps, so let me educate you. … There is absolutely no guarantee that PQ is secure to even nearly the same standard that ECC/RSA was thought to be before today. … Too nuanced of a point for your meat head perhaps, but a correct one.” 180 likes, 148 replies, 36,809 views as of 8:01 a.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129168853317898435",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-jaw-ruled-a-legitimate-surgical-case",
