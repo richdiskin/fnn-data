@@ -1,9 +1,270 @@
 {
-  "edition": "2026-12-05-pm2",
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05T20:00:09-05:00",
-  "lead": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
+  "edition": "2026-12-06-am",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T04:41:30-05:00",
+  "lead": "fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice",
   "stories": [
+    {
+      "slug": "fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice",
+      "section": "freedom",
+      "kicker": "JUSTICE · FORT HOOD",
+      "headline": "Fort Hood Gunman Nidal Hasan Is Executed by Firing Squad, 17 Years After He Killed 13. Trump: “An Act of Justice”",
+      "deck": "The first U.S. military execution since 1961. About 55 victims and family members attended. A daughter who lost her father: “Justice was finally served.”",
+      "body": "Nidal Hasan, the former Army major who killed 13 people and wounded 31 at Fort Hood on Nov. 5, 2009, was executed by an Army firing squad at Fort Hood on Saturday. He was pronounced dead at 1:17 p.m. local time, CBS News reported. It was the first U.S. military execution since 1961; the Supreme Court turned down his last requests to stop it.\n\nPresident Trump called it “an act of justice.” About 55 victims and family members attended. Allison Greene was 7 when her father, Spc. Frederick Greene, was killed: “Today, justice was finally served.”",
+      "pull_quote": "Today, justice was finally served.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "Hasan executed by firing squad at Fort Hood, pronounced dead 1:17 p.m. CST (acting Army Secretary Adam Telle); 13 killed and 31 shot and wounded on Nov. 5, 2009; first military execution since April 1961; about 55 victims and family members present; Supreme Court denied his requests; Trump: “act of justice”; Allison Greene: “But today, justice was finally served”; survivor Joy Clark: it “should never, ever be about vengeance, and should only ever be about justice”",
+          "source": "CBS News (Emily Mae Czachor)",
+          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Pronounced dead 13:17 local time; 14-soldier firing squad, all volunteers; first execution by the U.S. military since 1961; Supreme Court denied a request to postpone on Friday; Trump on Truth Social: “an act of justice”; 55 victims and family members witnessed",
+          "source": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cv8e0507432jo",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice.jpg",
+        "alt": "FNN graphic: justice after 17 years",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Nidal Hasan, who killed 13 at Fort Hood in 2009, was executed by firing squad Saturday, the first U.S. military execution since 1961. A victim's daughter: “Today, justice was finally served.”",
+        "caption": "JUSTICE, 17 YEARS LATER"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "isaacman-nasa-is-not-a-business-stoller-spacex-toenail-clippings",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · NASA",
+      "headline": "Matt Stoller Calls SpaceX “Toenail Clippings.” NASA's Own Chief Answers: “NASA Is Not a Business”",
+      "deck": "Matt Stoller said a funded NASA beats SpaceX and “oligarchs are unnecessary.” Administrator Jared Isaacman's reply outdrew him more than 10 to 1 in likes.",
+      "body": "Matt Stoller posted Saturday that “a capable and funded NASA does a better job than SpaceX, which is just the toenail clippings of what was once a great national venture. Oligarchs are unnecessary.”\n\nNASA Administrator Jared Isaacman disagreed: “The missions of NASA and SpaceX are very different. By this logic, we wouldn't need Boeing if we just had a well-funded FAA building our airplanes. NASA is not a business.” And: “Reusable rockets and the resulting competition have lowered the cost of crew transport, resupply and science missions.” His reply drew 14,942 likes by Sunday morning; Stoller's, 1,271.",
+      "pull_quote": "NASA is not a business.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 9:49 a.m. ET",
+          "label": "Stoller's post, 9:49 a.m. ET: “The real threat to Elon Musk and the rest of his ilk is when we realize we don't need them. A capable and funded NASA does a better job than SpaceX, which is just the toenail clippings of what was once a great national venture. Oligarchs are unnecessary.” 1,271 likes, 599,076 views at FNN's read (about 4:45 a.m. ET Dec. 6, X API)",
+          "source": "X, @matthewstoller",
+          "url": "https://x.com/matthewstoller/status/2129226673778536658",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 6:33 p.m. ET",
+          "label": "Isaacman's quote post, 6:33 p.m. ET: “NASA is not a business”; “we wouldn't need Boeing if we just had a well-funded FAA building our airplanes”; “Reusable rockets and the resulting competition have lowered the cost of crew transport, resupply and science missions”; “For the good of the nation, we must always be builders.” 14,942 likes, 446,072 views at FNN's read (X API)",
+          "source": "X, @NASAAdmin (NASA Administrator Jared Isaacman)",
+          "url": "https://x.com/NASAAdmin/status/2129358528699572272",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Account of the exchange; NASA's $946 million modification for three more SpaceX crew flights (17 booked under that contract); the comments were not a new contract (read through WebFetch; curl 403)",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/05/nasa-chief-spacex-partnership-isaacman/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/isaacman-nasa-is-not-a-business-stoller-spacex-toenail-clippings.jpg",
+        "alt": "FNN graphic: NASA is not a business",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Matt Stoller called SpaceX “the toenail clippings” of a great national venture. NASA Administrator Jared Isaacman answered: “NASA is not a business.”",
+        "caption": "“NASA IS NOT A BUSINESS.”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "shotwell-starlink-should-not-be-used-in-the-kill-chain-reagan-forum",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · STARLINK",
+      "headline": "Shotwell at the Reagan Forum: Starlink “Should Not Be Used in the Kill Chain.” The Government Has Its Own Network",
+      "deck": "SpaceX's president says Starlink was built with private money and was “misused” for military targeting. She wants that traffic on the government-run Starshield.",
+      "body": "SpaceX President Gwynne Shotwell drew a line at the Reagan National Defense Forum Saturday. Starlink, she said, “was developed under private money.” Starshield, which the government calls the Space Data Network, is a constellation “they own, they operate, they control,” and that one can be part of the kill chain.\n\nStarlink for “ambulances in battle areas, fine. But it should not be used in the kill chain. And it was being misused in the kill chain,” she said. On regulators: SpaceX knows more about rockets “and even safety than the … branch of the FAA that … regulates us.”",
+      "pull_quote": "It should not be used in the kill chain.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "Full panel with Jamie Dimon: on Starlink, “It's a civil commercial capability. It was developed under private money”; the government's SDN is one “they own, they operate, they control”; “if you want to use Starlink for MWR, ambulances in battle areas, fine. But it should not be used in the kill chain. And it was being misused in the kill chain”; on the FAA: “we know more about rockets and trajectories and technology and even safety than the than the branch of the FAA that that um regulates us” (transcript read through WebFetch)",
+          "source": "YouTube (full panel video, AI1Z upload)",
+          "url": "https://www.youtube.com/watch?v=_vCMtgBP0DY",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Shotwell spoke at the Reagan National Defense Forum on Saturday; “Starlink serves very different purposes. It should not be used in the kill chain”; Musk said in October that Ukraine's military violated Starlink's terms of service (read through WebFetch; curl 403)",
+          "source": "Benzinga (Mohd Haider)",
+          "url": "https://www.benzinga.com/news/space/26/12/63901349/spacex-starlink-starshield-military-communications-separation",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Clip and quote: Starlink was “misused in the kill chain” (via the Reagan National Defense Forum interview)",
+          "source": "X, @SawyerMerritt",
+          "url": "https://x.com/SawyerMerritt/status/2129446865133289882",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Clip and quote on the FAA (via Reagan National Defense Forum)",
+          "source": "X, @SawyerMerritt",
+          "url": "https://x.com/SawyerMerritt/status/2129443424122352095",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/shotwell-starlink-should-not-be-used-in-the-kill-chain-reagan-forum.jpg",
+        "alt": "FNN graphic: not in the kill chain",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX's Gwynne Shotwell at the Reagan forum: Starlink was built with private money and “should not be used in the kill chain.” The government has Starshield for that.",
+        "caption": "NOT IN THE KILL CHAIN"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "desantis-no-amnesty-jeffries-dream-and-promise-act-reagan-1986",
+      "section": "freedom",
+      "kicker": "DESANTIS · IMMIGRATION",
+      "headline": "DeSantis on Jeffries' Amnesty Plan: Republicans Need “a Very Short Response, No Amnesty”",
+      "deck": "Florida's governor calls Reagan's 1986 amnesty “the biggest mistake he made as president” and says it “fueled future waves of illegal migration.”",
+      "body": "Incoming House Speaker Hakeem Jeffries has pledged to move the American Dream and Promise Act, a path to permanent residence for many brought here as children, in the new Congress's first 100 days. Florida Gov. Ron DeSantis has an answer.\n\n“I think Republicans should have a very short response, no amnesty,” he said Saturday on Fox News. Ronald Reagan is “one of my favorite Americans,” he said, but the 1986 amnesty “was the biggest mistake he made as president. … What it did was it fueled future waves of illegal migration because people assumed that they would get an amnesty.”",
+      "pull_quote": "I think Republicans should have a very short response, no amnesty.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "“Saturday in America” with Kayleigh McEnany: “I think Republicans should have a very short response, no amnesty. … Great president, one of my favorite Americans, but that was the biggest mistake he made as president. … What it did was it fueled future waves of illegal migration because people assumed that they would get an amnesty” (captions read through WebFetch)",
+          "source": "Fox News (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VT0Rdf0t2Eo",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "DeSantis: “Today, I joined Kayleigh McEnany on Fox News.” (10:37 a.m. ET, X API)",
+          "source": "X, @GovRonDeSantis",
+          "url": "https://x.com/GovRonDeSantis/status/2129238813251629173",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Transcript of the same interview, with the amnesty answer at 6:06 (read through WebFetch; curl 403)",
+          "source": "CEOInterviews.AI (transcript)",
+          "url": "https://ceointerviews.ai/interview/3509189/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Jeffries: Democrats are “committed to moving the Dream and Promise Act in the first 100 days”; the bill's conditional permanent residence for people who entered at 18 or younger; the discharge petition has 217 of 218 signatures",
+          "source": "The South Shore Press",
+          "url": "https://www.southshorepress.com/national/desantis-stop-amnesty-as-jeffries-pledges-dreamer-bill-in-100-days-8891d94b",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/desantis-no-amnesty-jeffries-dream-and-promise-act-reagan-1986.jpg",
+        "alt": "FNN graphic: no amnesty",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jeffries wants the Dream and Promise Act in the first 100 days. DeSantis: “I think Republicans should have a very short response, no amnesty.”",
+        "caption": "“NO AMNESTY.”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "ap-waltz-press-secretary-alert-signal-chat-green-beret",
+      "section": "freedom",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "AP's Alert on Trump's New Press Secretary Led With a Signal Chat. Not in It: Green Beret, Three Terms in Congress",
+      "deck": "Trump named U.N. Ambassador Mike Waltz to the podium starting Jan. 1. AP's breaking post defined him by one 2025 mistake; nearly 500,000 people saw it.",
+      "body": "Trump announced late Friday that U.N. Ambassador Mike Waltz will become White House press secretary on Jan. 1. AP's breaking post: “President Trump says Mike Waltz, who once mistakenly added a journalist to a Signal chat, will be his next press secretary.” It neared 500,000 views by Sunday.\n\nThe mistake is real: Waltz added The Atlantic's editor to a 2025 chat about Yemen strikes and lost his security post, Axios notes. Also real, and not in the alert: Green Beret tours in Africa, the Middle East and Afghanistan, and three House terms. NPR called him “a former Green Beret soldier.”",
+      "pull_quote": "Mike Waltz, who once mistakenly added a journalist to a Signal chat",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "date_label": "Friday, Dec. 4, 11:35 p.m. ET",
+          "label": "AP's post, 11:35 p.m. ET: “BREAKING: President Trump says Mike Waltz, who once mistakenly added a journalist to a Signal chat, will be his next press secretary.” 498,467 views, 517 replies at FNN's read (about 4:45 a.m. ET Dec. 6, X API)",
+          "source": "X, @AP",
+          "url": "https://x.com/AP/status/2129072104477729059",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Trump's post: Waltz “will become White House Press Secretary”; he has “cut BILLIONS of Dollars from the UN's Budget”; starts Jan. 1, 2027; the 2025 Signal chat with The Atlantic's Jeffrey Goldberg and his removal as national security adviser; three House terms (Florida's 6th district); Green Beret tours in Africa, the Middle East and Afghanistan (read through WebFetch; curl 403)",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "“Waltz, a former Green Beret soldier, congressman from Florida, and paid Fox News contributor”; the Signalgate background",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ap-waltz-press-secretary-alert-signal-chat-green-beret.jpg",
+        "alt": "FNN graphic: the alert",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "AP's breaking post on Trump's new press secretary: “Mike Waltz, who once mistakenly added a journalist to a Signal chat.” Not in it: Green Beret, three House terms.",
+        "caption": "ONE LINE, ONE MISTAKE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "healey-dga-vice-chair-chair-elect-2028-failed-leadership-chaos",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · HEALEY",
+      "headline": "Healey Gets a National Democratic Post, Blasts Washington's “Chaos.” Her New Group Spent $1M-Plus vs. Her GOP Rival",
+      "deck": "Democratic governors made her vice chair for 2027 and chair-elect for 2028. The Globe says that puts her center stage for the next presidential race.",
+      "body": "Democratic governors on Saturday elected Massachusetts Gov. Maura Healey vice chair of the Democratic Governors Association for 2027 and chair-elect for 2028, the DGA announced. Arizona's Katie Hobbs will chair in 2027.\n\nHealey's statement, per the Boston Globe: “Given the failed leadership, chaos and destructive policies of this federal administration that are hurting Americans and our economy … who your Governor is matters more than ever in this country.” The Globe also reports the DGA put more than $1 million into a super PAC that opposed her Republican challenger, Michael Minogue. She won by more than 27 points.",
+      "pull_quote": "who your Governor is matters more than ever in this country.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "DGA elects Gov. Katie Hobbs chair for 2027 and Gov. Maura Healey vice chair for 2027 and chair-elect for 2028, at its annual meeting in Asheville, N.C.",
+          "source": "Democratic Governors Association (release)",
+          "url": "https://democraticgovernors.org/updates/democratic-governors-elect-gov-hobbs-as-dga-chair-for-2027-elect-gov-healey-as-vice-chair-and-chair-elect-for-2028/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Healey's statement (“failed leadership, chaos and destructive policies of this federal administration”); the DGA poured more than $1 million into a super PAC that opposed Republican Michael Minogue, whom Healey beat by more than 27 points; Boston is a finalist for the 2028 convention",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/05/metro/healey-elected-dga-chair-elect/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-dga-vice-chair-chair-elect-2028-failed-leadership-chaos.jpg",
+        "alt": "FNN graphic: Healey goes national",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Healey is the Democratic governors' vice chair for 2027 and chair-elect for 2028. Her statement blames the “chaos” of “this federal administration.” The group spent $1M-plus against her GOP rival.",
+        "caption": "HEALEY GOES NATIONAL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-06"
+    },
     {
       "slug": "tesla-shareholders-reelect-musk-denholm-spacex-merger-making-progress-no-deal-yet",
       "section": "freedom",
@@ -11614,6 +11875,272 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-built-to-last-phoenix-campus-memorial",
+      "date": "2026-12-06",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“His Dream Does Live On”: Turning Point Will Build the Phoenix Campus Charlie Kirk Planned, With a Memorial at Its Heart",
+      "deck": "Erika Kirk announced a 100,000-square-foot expansion Charlie was pursuing in his final months. The memorial is the only piece he didn't plan.",
+      "byline": "By FNN Desk",
+      "body": "Turning Point USA announced Dec. 5 it will add more than 100,000 square feet to its Phoenix headquarters: activist training facilities, media production studios, a 3,000-seat convention center and a memorial to Charlie Kirk. The memorial is “the only feature added beyond Charlie's original vision,” the release says. Fox News reports groundbreaking is expected in April 2027.\n\nErika Kirk said their children will “walk these grounds and hear their father's voice.” Charlie, in June 2025: “I want to be remembered for courage for my faith.”",
+      "pull_quote": "His dream does live on.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "Campus expansion: more than 100,000 square feet; activist training facilities, media production studios, a 3,000-seat convention center; the memorial is “the only feature added beyond Charlie's original vision”; Charlie was “deeply immersed in the planning”",
+          "source": "Turning Point USA (press release, PDF)",
+          "url": "https://tpusa.com/wp-content/uploads/2026/12/TPUSA-Press-Release.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Erika Kirk on a conference call: the children will “walk these grounds and hear their father's voice”; “his dream does live on”; groundbreaking expected April 2027, opening targeted 2030",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/erika-kirk-says-tpusa-fulfill-charlie-kirks-vision-campus-called-universal-studios-right",
+          "role": null
+        },
+        {
+          "date": "2025-09-12",
+          "label": "Charlie Kirk on “The Iced Coffee Hour,” June 29, 2025: “I want to be remembered for courage for my faith”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/us/charlie-kirk-answered-how-do-you-want-remembered-less-than-3-months-before-killing",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "1 Corinthians 3:10-11 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+3%3A10-11%3BPsalm+78%3A4&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-built-to-last-phoenix-campus-memorial.jpg",
+        "alt": "FNN graphic: his dream does live on",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Turning Point will build the Phoenix campus Charlie Kirk planned. The only thing he didn't plan: the memorial to him at its center.",
+        "caption": "BUILT TO LAST"
+      }
+    },
+    {
+      "slug": "mauritania-three-christians-12-years-hard-labor-selibaby",
+      "date": "2026-12-06",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH · REPORTED",
+      "headline": "Three Christians in Mauritania Get 12 Years of Hard Labor, Despite a Medical Report, a Persecution Watchdog Reports",
+      "deck": "An armed man came looking for their pastor and later died in a hospital. An observer says the judge vouched for witnesses because they had done ritual washing.",
+      "byline": "By FNN Desk",
+      "body": "A court in Sélibaby, Mauritania, on Oct. 7 convicted three Christians, Ousmane Hada Jallow, Hamady Amadou Jallow and Mamadou El-Amin Jallow, of murder and sentenced them to 12 years of hard labor, International Christian Concern reported Dec. 5. ICC says a man hiding a blade came looking for Ousmane's brother, a pastor, on April 2, was chased off and later died in a hospital. The medical report said the cause was not a beating.\n\nObserver John Yany on the judge's reasoning: “Since when has ablution been considered conclusive proof of the validity of a claim?”",
+      "pull_quote": "Since when has ablution been considered conclusive proof of the validity of a claim?",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "Oct. 7 verdict, Court of the Guidimakha region, Sélibaby; the three named; 12 years with hard labor and about $7,400 each; April 2 events; medical report said the cause of death was not a beating; John Yany (Streams International Foundation) quotes (read through WebFetch; curl 403)",
+          "source": "International Christian Concern",
+          "url": "https://persecution.org/2026/12/05/mauritanian-court-sentences-3-christians-to-12-years-of-hard-labor/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Live page, read Dec. 6",
+          "label": "World Watch rank 21; about 11,100 Christians (0.2%); “Indigenous converts from Islam are the most vulnerable to persecution”",
+          "source": "Open Doors International",
+          "url": "https://www.opendoors.org/wwl/mauritania",
+          "role": null
+        },
+        {
+          "date": "2026-01-14",
+          "date_label": "January 2026",
+          "label": "World Watch List 2026 table: Mauritania rank 21, score 76 (2025: rank 23, score 74)",
+          "source": "Open Doors Analytical (PDF)",
+          "url": "https://opendoorsanalytical.org/wp-content/uploads/2026/01/WWL-2026-Table-of-Scores-and-Ranks-50-points-v.2.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "Hebrews 13:3; Psalm 146:7 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7%3BLuke+2%3A10-11%3BHebrews+13%3A3%3BProverbs+22%3A6%3BRomans+1%3A16%3BPsalm+146%3A7&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mauritania-three-christians-12-years-hard-labor-selibaby.jpg",
+        "alt": "FNN graphic: 12 years of hard labor",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Three Christians in Mauritania got 12 years of hard labor despite a medical report, ICC reports. An observer: “Since when has ablution been considered conclusive proof?”",
+        "caption": "12 YEARS OF HARD LABOR"
+      }
+    },
+    {
+      "slug": "nccu-pastor-philip-anthony-mitchell-he-found-christ-at-central",
+      "date": "2026-12-06",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“He Found Christ in Central”: NCCU Invites the Alumnus Pastor Whose Life Changed on Its Campus, Then Drops Him",
+      "deck": "North Carolina Central named Philip Anthony Mitchell its Dec. 11 commencement speaker, then reversed a day later. His reply: “Praying with love.”",
+      "byline": "By FNN Desk",
+      "body": "North Carolina Central University named alumnus Philip Anthony Mitchell, founder of Atlanta's 2819 Church, keynote speaker for its Dec. 11 commencement, then reversed a day later after criticism, The Christian Post and ABC11 reported. Critics pointed to a viral sermon clip about teaching children to obey police; he apologized in October: “It was insensitive and unkind.”\n\nStudents had hoped to hear his story. “He found Christ in Central in this building right here,” student David Kasongo told ABC11. Mitchell's response on Instagram: “Praying with love over the graduating class of NCCU.”",
+      "pull_quote": "Praying with love over the graduating class of NCCU.",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "NCCU reversed its choice a day after announcing it; 148th commencement Dec. 11; the sermon clip and his October apology (“It was insensitive and unkind”); his Instagram story; the university statement; the Rev. Jordan Wells and Bishop Talbert Swan reactions",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/philip-anthony-mitchell-offers-prayers-for-nccu-graduating-class.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Students David Kasongo (“he found Christ in Central in this building right here”) and Brincent Mitchell; alumni pushback",
+          "source": "ABC11",
+          "url": "https://abc11.com/story/nccu-reverses-decision-pastor-philip-anthony-mitchell-school-graduate-fall-2026-commencement-speaker-concerns-raised/20111177/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "NCCU names two speakers for Dec. 11: Nana Asante-Smith and Nikki Davis-Green",
+          "source": "ABC11",
+          "url": "https://abc11.com/story/nc-central-names-fall-2026-commencement-speakers-reversing-decision-alumnus-pastor-anthony-mitchell/20123032/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "Romans 1:16 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7%3BLuke+2%3A10-11%3BHebrews+13%3A3%3BProverbs+22%3A6%3BRomans+1%3A16%3BPsalm+146%3A7&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nccu-pastor-philip-anthony-mitchell-he-found-christ-at-central.jpg",
+        "alt": "FNN graphic: praying with love",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "NCCU invited the alumnus pastor who found Christ on its campus, then dropped him a day later. His reply: “Praying with love over the graduating class of NCCU.”",
+        "caption": "PRAYING WITH LOVE"
+      }
+    },
+    {
+      "slug": "oregon-homeschool-mom-bulzan-christian-curriculum-hearing",
+      "date": "2026-12-06",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Religious Families Who Choose to Homeschool Aren't Second-Class Citizens”: An Oregon Mom Takes Her Case to Court",
+      "deck": "Hillsboro pays homeschoolers $2,000 a child for “non-religious” materials. It denied Tessa Bulzan “due to the Christian and biblical worldview.”",
+      "byline": "By FNN Desk",
+      "body": "Hillsboro, Oregon, gives homeschooling families $2,000 per child for materials, as long as they are “non-religious,” Reason reports. Tessa Bulzan, a Christian mother of five, chose Abeka and Classical Conversations. The district refused to reimburse them “due to the Christian and biblical worldview that is taught,” according to Alliance Defending Freedom, which represents her.\n\nA federal judge heard her request for a preliminary injunction Dec. 3. The district cites the Establishment Clause and declined to comment. ADF's Kate Anderson: “Every aspect of this looks like a private homeschooling family.”",
+      "pull_quote": "Religious families who choose to homeschool aren't second-class citizens.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "$2,000-per-child allowance for “non-religious” resources; Dec. 3 hearing on a preliminary injunction; district cites the Establishment Clause; spokesperson declined to comment; Kate Anderson and Lindsey Burke quotes; Carson v. Makin",
+          "source": "Reason (Josh Pauzé)",
+          "url": "https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/",
+          "role": null
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Hearing advisory: the district's denial language; Anderson: “Religious families who choose to homeschool aren't second-class citizens”; “Julian Is a Mermaid” is reimbursed (read through WebFetch; curl 403)",
+          "source": "Alliance Defending Freedom (release)",
+          "url": "https://adflegal.org/press-release/oregon-homeschooling-mom-heads-to-court-to-defend-use-of-religious-curriculum/",
+          "role": null
+        },
+        {
+          "date": "2026-09-23",
+          "label": "Lawsuit filed; mother of five; Abeka, Classical Conversations, Firmly Planted Hillsboro co-op (read through WebFetch; curl 403)",
+          "source": "Alliance Defending Freedom (release)",
+          "url": "https://adflegal.org/press-release/homeschooling-mother-sues-oregon-school-district-for-discriminating-against-her-faith/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Docket, read Dec. 6",
+          "label": "Woolard v. Thurmond, No. 26-237: distributed for the Dec. 4 conference; no order listed as of Dec. 6",
+          "source": "Supreme Court of the United States (docket)",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-237.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "Deuteronomy 6:6-7 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7%3BLuke+2%3A10-11%3BHebrews+13%3A3%3BProverbs+22%3A6%3BRomans+1%3A16%3BPsalm+146%3A7&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/oregon-homeschool-mom-bulzan-christian-curriculum-hearing.jpg",
+        "alt": "FNN graphic: not second-class citizens",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An Oregon district pays homeschoolers $2,000 a child, but denied a Christian mom “due to the Christian and biblical worldview.” A federal judge heard her case Dec. 3.",
+        "caption": "NOT SECOND-CLASS"
+      }
+    },
+    {
+      "slug": "tell-the-christmas-story-at-home-lifeway-28-percent",
+      "date": "2026-12-06",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“That's What Christmas Is All About”: Only 28% of Churchgoers Say They Could Tell the Whole Christmas Story",
+      "deck": "Lifeway finds 91% of Americans celebrate Christmas, but just 16% feel sure they could tell its story. Families can change that by Christmas Eve.",
+      "byline": "By FNN Desk",
+      "body": "Linus recited Luke 2 in “A Charlie Brown Christmas.” Fewer than half of Americans think they could. Lifeway Research's survey of 1,000 adults, released Dec. 1, found 91% celebrate Christmas, but only 46% believe they could tell the biblical story from memory and 16% the full story accurately. Among churchgoing Christians, 28% said they could tell it all.\n\nAdults 18-29 celebrate most, 94%, yet 31% say they couldn't retell any of it. Lifeway's Scott McConnell: people “actually need some practice re-telling stories well.” Start with Luke 2 at dinner tonight.",
+      "pull_quote": "That's what Christmas is all about, Charlie Brown.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Survey of 1,000 Americans, Sept. 8-17, 2026: 91% celebrate; 46% could tell the story from memory; 16% the full story accurately; 28% of churchgoing Christians; 18-29: 94% celebrate, 31% couldn't retell any; McConnell quotes; Linus and Luke 2:8-14 (read through WebFetch; curl 403)",
+          "source": "Lifeway Research",
+          "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Coverage of the same study: only 28% of churchgoing Christians",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/only-28-of-christians-say-they-can-tell-full-christmas-story.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "Luke 2:8-17; Luke 1:26-31; Matthew 2:1-2 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A8-17%3BLuke+1%3A26-31%3BMatthew+2%3A1-2&version=KJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Undated page",
+          "label": "Deuteronomy 6:6-7; Luke 2:10-11 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7%3BLuke+2%3A10-11%3BHebrews+13%3A3%3BProverbs+22%3A6%3BRomans+1%3A16%3BPsalm+146%3A7&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tell-the-christmas-story-at-home-lifeway-28-percent.jpg",
+        "alt": "FNN graphic: tell it at home",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Lifeway: 91% of Americans celebrate Christmas, but only 16% say they could tell the whole story, and 28% of churchgoers. This year, tell it at home.",
+        "caption": "TELL IT AT HOME"
       }
     },
     {
