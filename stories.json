@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-07-am",
+  "edition": "2026-12-07-am1",
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T04:46:15-05:00",
+  "updated_at": "2026-12-07T10:05:30-05:00",
   "lead": "musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account",
   "stories": [
     {
@@ -7181,6 +7181,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-answers-coinbase-celebritygpt-post",
+      "date": "2026-12-07",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Answers Coinbase’s “CelebrityGPT” Post. Coinbase Did Not Name Him.",
+      "deck": "The exchange recommended listening to experts. He recommended respecting celebrities.",
+      "byline": "By FNN Desk",
+      "body": "Monday morning, Coinbase posted a recommendation: “Don’t want to read cryptography takes from CelebrityGPT? Follow @JLunglhofer (and other experts).”\n\nIt did not name anyone.\n\nClavicular replied three hours later. “Lol no one should listen to your larp in suits C levels,” he wrote. He added: “Complete clown show of boomer larpers.”\n\nThen he offered guidance: “Celebrities command attention, and you would do well to respect this fact.”\n\nOne minute earlier, writing about AI labs, he had declared it “time for adults to grab the reins back.”",
+      "pull_quote": "Celebrities command attention, and you would do well to respect this fact.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-answers-coinbase-celebritygpt-post.jpg",
+        "alt": "FNN graphic: Celebrities command attention",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Coinbase told followers to skip cryptography takes from “CelebrityGPT.” It named no one. Clavicular replied anyway: “Celebrities command attention, and you would do well to respect this fact.”",
+        "caption": "“CELEBRITIES COMMAND ATTENTION”"
+      },
+      "record": [
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 6:39 a.m. ET, post by @coinbase",
+          "label": "“Don’t want to read cryptography takes from CelebrityGPT? Follow @JLunglhofer (and other experts).” 108 likes, 47 replies, 64,650 views as of 10:05 a.m. ET.",
+          "source": "X, @coinbase",
+          "url": "https://x.com/coinbase/status/2129903675644510709",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 9:47 a.m. ET, reply to @coinbase (excerpt)",
+          "label": "“Lol no one should listen to your larp in suits C levels, there's a reason your stock is down only… Complete clown show of boomer larpers. Turns out the market is the final determiner, and the market will now move on new blood. Celebrities command attention, and you would do well to respect this fact.” 214 likes, 28 replies, 5,000 views as of 10:05 a.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129950886315065423",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 9:46 a.m. ET, post (excerpt)",
+          "label": "“I think the way AI labs have handled these recent cryptography disclosures is extremely distasteful… It's nice that the bigger companies allowed two startup labs to briefly have their day in the sun, but it's time for adults to grab the reins back.” 331 likes, 60 replies, 11,340 views as of 10:05 a.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129950623114129728",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-lil-pump-open-talks-on-bitcoin-quantum-future",
