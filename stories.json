@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-07-pm1",
+  "edition": "2026-12-07-pm2",
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T12:04:49-05:00",
+  "updated_at": "2026-12-07T16:00:56-05:00",
   "lead": "musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account",
   "stories": [
     {
@@ -7181,6 +7181,60 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-coinbase-security-chief-recommends-a-boulder-of-salt",
+      "date": "2026-12-07",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Coinbase’s Security Chief Recommends “a Boulder of Salt” for Clavicular. Lil Pump Responds.",
+      "deck": "Clavicular’s own response ran to one word.",
+      "byline": "By FNN Desk",
+      "body": "Monday morning, Coinbase told anyone tired of “cryptography takes from CelebrityGPT” to follow its chief security officer, Jeff Lunglhofer.\n\nBy late morning, Lunglhofer had named names. “If it isn't obvious, maybe take what ‘Lil Pump’ and ‘Clavicular’ say about security with a pinch of salt,” he wrote. “Or maybe a boulder of salt.”\n\nLil Pump answered for the defense. “Clav is the next GCR,” he wrote, adding a pledge involving Lunglhofer’s bald head, due “when BTC hits $200k.”\n\nClavicular’s reply, in full: “ESSKETITTTTTTTT.”",
+      "pull_quote": "Or maybe a boulder of salt.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-coinbase-security-chief-recommends-a-boulder-of-salt.jpg",
+        "alt": "FNN graphic: A boulder of salt",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Coinbase’s security chief said to take what Lil Pump and Clavicular say about security with “a boulder of salt.” Lil Pump: “Clav is the next GCR.” Clavicular: “ESSKETITTTTTTTT.”",
+        "caption": "“OR MAYBE A BOULDER OF SALT”"
+      },
+      "record": [
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 6:39 a.m. ET, post by @coinbase",
+          "label": "“Don’t want to read cryptography takes from CelebrityGPT? Follow @JLunglhofer (and other experts).” Names no one.",
+          "source": "X, @coinbase",
+          "url": "https://x.com/coinbase/status/2129903675644510709",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 10:51 a.m. ET, post by @JLunglhofer (bio: CSO @ Coinbase)",
+          "label": "“If it isn't obvious, maybe take what \"Lil Pump\" and \"Clavicular\" say about security with a pinch of salt. Or maybe a boulder of salt.” 217 likes, 33 replies, 37,979 views as of 4:05 p.m. ET.",
+          "source": "X, @JLunglhofer",
+          "url": "https://x.com/JLunglhofer/status/2129966956153627063",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 12:09 p.m. ET, reply by @lilpump (excerpt)",
+          "label": "“…Clav is the next GCR / And I will do cocaine off your bald head when BTC hits $200k / ESSKETITTT” 2,830 likes, 136 replies, 91,000 views as of 4:05 p.m. ET. Clavicular reposted it at 2:03 p.m. ET.",
+          "source": "X, @lilpump",
+          "url": "https://x.com/lilpump/status/2129986553699352762",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 2:10 p.m. ET, reply to @lilpump and @JLunglhofer",
+          "label": "“ESSKETITTTTTTTT” 598 likes, 19 replies, 10,913 views as of 4:05 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2130017118926017008",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-bitcoin-conference-invites-him-to-come-mog-in-nashville",
