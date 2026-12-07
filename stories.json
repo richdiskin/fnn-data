@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-07-am1",
+  "edition": "2026-12-07-pm1",
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T10:05:30-05:00",
+  "updated_at": "2026-12-07T12:04:49-05:00",
   "lead": "musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account",
   "stories": [
     {
@@ -7181,6 +7181,60 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-bitcoin-conference-invites-him-to-come-mog-in-nashville",
+      "date": "2026-12-07",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Bitcoin Conference Asks Clavicular to “Come Mog in Nashville.” He Will Check His Calendar.",
+      "deck": "The invitation did not mention a keynote. His reply did.",
+      "byline": "By FNN Desk",
+      "body": "Sunday night, a comedian posted that Clavicular had been announced as keynote speaker at the Bitcoin Conference. He had not been. The conference replied with one emoji: “👀”.\n\nMonday morning, the conference, which lists Nashville for July 15–17, 2027, made contact. “Clav hello, would you like to come mog in nashville?”\n\nClavicular answered ten minutes later. “Ill check if im available for those dates,” he wrote, “but I can more than likely be your keynote speaker.”\n\nThe conference had not offered a keynote. As of noon Monday, it had not said whether one was available.",
+      "pull_quote": "Ill check if im available for those dates, but I can more than likely be your keynote speaker.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-bitcoin-conference-invites-him-to-come-mog-in-nashville.jpg",
+        "alt": "FNN graphic: More than likely your keynote speaker",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Bitcoin Conference asked Clavicular to “come mog in nashville.” It did not mention a keynote. He did: “I can more than likely be your keynote speaker.”",
+        "caption": "“MORE THAN LIKELY YOUR KEYNOTE SPEAKER”"
+      },
+      "record": [
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 8:15 p.m. ET, post by @tatumturnup (comedian, per his bio)",
+          "label": "“BREAKING: @clavicular announced as keynote speaker at @TheBitcoinConf” 516 likes, 43 replies, 26,861 views as of 12:05 p.m. ET Dec. 7. No announcement from the conference followed.",
+          "source": "X, @tatumturnup",
+          "url": "https://x.com/tatumturnup/status/2129746533478244648",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 8:58 p.m. ET, reply by @TheBitcoinConf",
+          "label": "“👀” 24 likes, 1,188 views as of 12:05 p.m. ET Dec. 7.",
+          "source": "X, @TheBitcoinConf",
+          "url": "https://x.com/TheBitcoinConf/status/2129757292510027838",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 10:44 a.m. ET, reply by @TheBitcoinConf",
+          "label": "“Clav hello, would you like to come mog in nashville?” 130 likes, 16 replies, 77,671 views as of 12:05 p.m. ET. The account's bio lists Nashville, July 15-17 2027.",
+          "source": "X, @TheBitcoinConf",
+          "url": "https://x.com/TheBitcoinConf/status/2129965171984552447",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Monday, Dec. 7, 10:53 a.m. ET, quote post",
+          "label": "“Ill check if im available for those dates, but I can more than likely be your keynote speaker.” 1,777 likes, 117 replies, 84,516 views as of 12:05 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129967658174964038",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-answers-coinbase-celebritygpt-post",
