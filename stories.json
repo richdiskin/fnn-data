@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-06-pm1",
+  "edition": "2026-12-06-pm2",
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T14:06:09-05:00",
+  "updated_at": "2026-12-06T20:00:07-05:00",
   "lead": "fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice",
   "stories": [
     {
@@ -6841,6 +6841,44 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-lil-pump-open-talks-on-bitcoin-quantum-future",
+      "date": "2026-12-06",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular and Lil Pump Open Talks on Bitcoin’s Quantum Future",
+      "deck": "The two agree the network needs quantum resistance. They remain divided on what to do with Satoshi’s coins.",
+      "byline": "By FNN Desk",
+      "body": "The Bitcoin quantum debate has reached its final stage: Clavicular and Lil Pump.\n\n“Have to agree with Clav’s take on Bitcoin and quantum upgradeability,” Lil Pump posted Sunday, calling for “real post-quantum signatures implemented on Bitcoin ASAP.” He said he was “personally still undecided on the fate of the Satoshi coins.”\n\nClavicular quoted him that evening. “We completely need quantum resistance,” he wrote, but warned that taking Satoshi’s coins “becomes a slippery slope.”\n\n“If we freeze Satoshi, why not Saylor,” he asked.\n\nHe closed with an offer: “would be curious to pick your brain.”",
+      "pull_quote": "If we freeze Satoshi, why not Saylor",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-lil-pump-open-talks-on-bitcoin-quantum-future.jpg",
+        "alt": "FNN graphic: If we freeze Satoshi, why not Saylor",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Lil Pump backs Clavicular’s take on Bitcoin quantum upgrades. Clavicular agrees, but draws the line at seizing Satoshi’s coins: “If we freeze Satoshi, why not Saylor.”",
+        "caption": "“IF WE FREEZE SATOSHI, WHY NOT SAYLOR”"
+      },
+      "record": [
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 5:17 p.m. ET, post by @lilpump (excerpt)",
+          "label": "“Have to agree with Clav’s take on Bitcoin and quantum upgradeability… we absolutely need real post-quantum signatures implemented on Bitcoin ASAP… I’m personally still undecided on the fate of the Satoshi coins.” 6,405 likes, 746 reposts, 1,108 replies, 741,379 views as of 8:00 p.m. ET.",
+          "source": "X, @lilpump",
+          "url": "https://x.com/lilpump/status/2129701849154400422",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 7:31 p.m. ET, quote post (excerpt)",
+          "label": "“Aligned with you there, we completely need quantum resistance. We disagree on the Satoshi seizure point, it becomes a slippery slope if we take his coins (how do we define his coins?)… (if we freeze Satoshi, why not Saylor or someone else considered a threat to the network). We should have a discussion about this at some point, would be curious to pick your brain” 537 likes, 138 replies, 47 quotes, 24,664 views as of 8:00 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2129735515343839416",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-vows-he-will-never-launch-a-coin",
