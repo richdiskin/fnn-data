@@ -1,9 +1,349 @@
 {
-  "edition": "2026-12-06-pm2",
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T20:00:07-05:00",
-  "lead": "fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice",
+  "edition": "2026-12-07-am",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T04:46:15-05:00",
+  "lead": "musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account",
   "stories": [
+    {
+      "slug": "musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · TRUMP ACCOUNTS",
+      "headline": "Musk to Parents: “Be Sure to Claim Your Child's Account!” The First SpaceX Shares Could Land “Within a Week or So”",
+      "deck": "Brad Gerstner says 3 million kids' Trump Accounts were claimed in the last seven days. A second share comes from Musk himself after his June lockup.",
+      "body": "Elon Musk just gave parents a deadline worth hustling for. “Be sure to claim your child's account!” he posted Sunday. “Hoping to be able to distribute the first SpaceX shares within a week or so.” Then another share “from me personally as soon as my lockup expires in June next year.”\n\nSpaceX pledged one newly issued Class A share to every active Trump Account last month, and Musk promised to match it. Brad Gerstner, an architect of the accounts, says 3 million were claimed in seven days: “Every parent wants their kid's shares of @SpaceX for Christmas.”",
+      "pull_quote": "Be sure to claim your child's account!",
+      "record": [
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 5:36 p.m. ET",
+          "label": "Musk's quote post, 5:36 p.m. ET: “Be sure to claim your child's account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year.” 51,784 likes, 3.1 million views at FNN's read (about 4:40 a.m. ET Dec. 7, X API)",
+          "source": "X, @elonmusk",
+          "url": "https://x.com/elonmusk/status/2129706654359036267",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 5:32 p.m. ET",
+          "label": "Gerstner, 5:32 p.m. ET: “Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days. Huge bi-partisan momentum. Every parent wants their kid's shares of @SpaceX for Christmas.”",
+          "source": "X, @altcap (Brad Gerstner)",
+          "url": "https://x.com/altcap/status/2129705566436204876",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "SpaceX “would donate one newly issued share of Class A common stock to every active Trump account, with Musk personally matching the gift”; Gerstner called “an architect of Trump Accounts”; nearly 1 million claimed over Thanksgiving weekend; caveat: “it remains unclear how many of the nearly 70 million accounts created so far meet that definition” (active); 180-day IPO lockup expires Tuesday",
+          "source": "CNBC (Jenny Lee, Jessica Dickler)",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "SpaceX's Nov. 25 commitment; Treasury: more than 60 million children auto-enrolled in October; parents must claim through the official app; SpaceX “has not publicly specified how many accounts will qualify”",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-says-first-spacex-shares-for-us-children-could-be-distributed-within-a-week-or-so-101796629110169.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Live page, read Dec. 7",
+          "label": "Official claim site linked in Gerstner's post",
+          "source": "Trump Accounts",
+          "url": "https://trumpaccount.com",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-first-spacex-shares-trump-accounts-within-a-week-claim-your-childs-account.jpg",
+        "alt": "FNN graphic: claim your child's account",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk: “Hoping to be able to distribute the first SpaceX shares within a week or so.” Gerstner: 3 million kids' Trump Accounts claimed in seven days. Parents, claim yours.",
+        "caption": "SPACEX SHARES, WITHIN A WEEK"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "ice-releases-okc-office-video-attorney-chair-push-claim-disputed",
+      "section": "freedom",
+      "kicker": "ICE · OKLAHOMA CITY · DISPUTED",
+      "headline": "Attorney Said an ICE Officer Pushed Her Chair Back Against the Wall. Asked if ICE's Video Shows That, She Said: “No”",
+      "deck": "ICE: “At no time did immigration officers push her down, shove her, or lay hands on her.” The attorney still says they did, and has filed a damages claim.",
+      "body": "Immigration attorney Yovana Medina told Oklahoma City's KFOR that in March an ICE officer “literally reached over me and pushed me back in my chair,” which she said ended up tipped against the wall. ICE called her claims “FALSE,” then released video: “At no time did immigration officers push her down, shove her, or lay hands on her.”\n\nAsked if the video showed that, Medina answered, “No.” And: “It was really the officer who moved the chair back, as we saw in the video.” She maintains, “They did put their hands on me,” and has filed a damages claim.",
+      "pull_quote": "At no time did immigration officers push her down, shove her, or lay hands on her.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "ICE released the security footage; ICE statement: “ICE will not allow demonstrably inaccurate allegations about its officers to stand uncorrected” and “At no time did immigration officers push her down, shove her, or lay hands on her”; Medina: “They did put their hands on me”; asked whether the video showed the officer pushing her back until the chair hit the wall: “No ... It was really the officer who moved the chair back, as we saw in the video”; “I was trapped”; in the video she is seen raising her hand toward the officer's arm, which she says came after she was pushed (read through WebFetch; curl 403)",
+          "source": "KFOR (Dylan Brown)",
+          "url": "https://kfor.com/news/local/ice-releases-video-after-okc-immigration-attorney-files-complaint/",
+          "role": null
+        },
+        {
+          "date": "2026-11-19",
+          "label": "Original claim: “He literally reached over me and pushed me back in my chair”; ICE: “Claims that the individual was assaulted, harassed, or surveilled by ICE are FALSE”; claim filed with Jones Law Firm and NPAP (read through WebFetch; curl 403)",
+          "source": "KFOR (Dylan Brown)",
+          "url": "https://kfor.com/news/okc-immigration-attorney-claims-she-was-attacked-by-ice-agent/",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Case page, read Dec. 7",
+          "label": "Her lawyers' account: officer “shoved” her; SF-95 damages claim filed October 2026, a first step toward a Federal Tort Claims Act suit; also alleges surveillance and intimidation",
+          "source": "National Police Accountability Project",
+          "url": "https://nationalpoliceaccountability.org/yovana-lopez-medina/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ice-releases-okc-office-video-attorney-chair-push-claim-disputed.jpg",
+        "alt": "FNN graphic: the tape is out",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An attorney said an ICE officer pushed her chair back against the wall. ICE released the video. Asked if it shows that, she said “No.” She still says officers put hands on her.",
+        "caption": "ICE RELEASED THE TAPE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "fort-hood-victims-son-political-correctness-kills-caraveo",
+      "section": "freedom",
+      "kicker": "FORT HOOD · THE FAMILIES",
+      "headline": "“Political Correctness Kills”: A Fort Hood Victim's Son Says Warning Signs Were Ignored for Fear of the Word “Racist”",
+      "deck": "Hours after Nidal Hasan's execution, the son of Maj. Libardo Eduardo Caraveo asked for one change: a way to flag a radicalized soldier before it's too late.",
+      "body": "Hours after Nidal Hasan was executed Saturday, the son of Maj. Libardo Eduardo Caraveo, one of the 13 killed at Fort Hood in 2009, stepped to the microphones. His first words: “political correctness kills.”\n\nHe said Hasan was a low performer who kept being advanced because commanders feared being “labeled racist or homophobic,” and that the FBI ran only a four-hour investigation. “All these warning signs were ignored. Why? Because people didn't want to be labeled racist.”\n\nHis ask: a way to flag concerns to higher command. “I don't want my dad's death to go in vain.”",
+      "pull_quote": "I don't want my dad's death to go in vain.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5",
+          "label": "Full news conference of survivors and families after the execution; Caraveo's son at about 32:50: “political correctness kills”; Hasan a “low performer”; command staff afraid to be “labeled racist or homophobic”; “He should have been removed from the military when they saw there were issues with his radicalism”; the FBI's “4-hour investigation”; “All these warning signs were ignored. Why? Because people didn't want to be labeled racist”; “I don't want my dad's death to go in vain” (YouTube auto-captions, read Dec. 7)",
+          "source": "CBS News (YouTube)",
+          "url": "https://www.youtube.com/watch?v=zQ5BiYtHE8g",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Same remarks; his father arrived at Fort Hood the day before the attack, preparing to deploy to Afghanistan to counsel soldiers on combat stress; FBI read Hasan's emails in December 2008",
+          "source": "The Union Star",
+          "url": "https://www.theunionstar.com/political-correctness-kills-fort-hood-victims-son-says-army-pushed-gunman-through-training/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/fort-hood-victims-son-political-correctness-kills-caraveo.jpg",
+        "alt": "FNN graphic: political correctness kills",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Fort Hood victim's son, hours after Hasan's execution: “Political correctness kills.” “All these warning signs were ignored. Why? Because people didn't want to be labeled racist.”",
+        "caption": "“POLITICAL CORRECTNESS KILLS”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "tim-scott-i-want-to-turn-new-york-red-schumer-retires",
+      "section": "freedom",
+      "kicker": "GOP · SENATE 2028",
+      "headline": "Schumer Says He's Done After 2028. Tim Scott's Answer: “I Want to Turn New York Red”",
+      "deck": "New York hasn't elected a Republican senator since 1992. Scott's read on the Democrats' succession: “one liberal being replaced by another liberal.”",
+      "body": "Chuck Schumer announced Sunday he won't seek re-election in 2028. Sen. Tim Scott, who ran the GOP's Senate campaigns this year, went on Fox the same morning. Schumer's exit, he said, means “one liberal being replaced by another liberal.” Then: “I want to turn New York red.”\n\nLarry Kudlow laughed: “Good luck on that.” The odds are long. New York hasn't sent a Republican to the Senate since Alfonse D'Amato won in 1992, and Texas, Kansas and Mississippi elected Democrats this year. Big comebacks start with somebody saying it out loud.",
+      "pull_quote": "I want to turn New York red.",
+      "record": [
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 10:41 a.m. ET",
+          "label": "Clip, Fox Sunday morning: Scott: “one liberal being replaced by another liberal. I want to turn New York red”; Kudlow: “good luck on that” (FNN transcribed the 43-second clip)",
+          "source": "X, @Acyn (Fox video clip)",
+          "url": "https://x.com/Acyn/status/2129602051214872724",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Schumer will not seek re-election in 2028; Scott on Fox: “I want to turn New York red. That's what I want to figure out how to do”; Scott “led the GOP's Senate election efforts this year”; no New York Republican senator since D'Amato's 1992 re-election; Kansas, Texas, Mississippi and South Carolina elected Democrats this year",
+          "source": "Fox News (Chad Pergram)",
+          "url": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tim-scott-i-want-to-turn-new-york-red-schumer-retires.jpg",
+        "alt": "FNN graphic: turn New York red",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Schumer won't run again in 2028. Tim Scott on Fox: “I want to turn New York red.” Kudlow: “Good luck on that.” New York's last GOP senator won in 1992.",
+        "caption": "TURN NEW YORK RED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "abc-succumbed-to-his-injuries-brooklyn-subway-chef-media-watch",
+      "section": "freedom",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "ABC's Alert Said a Beaten Brooklyn Chef “Succumbed to His Injuries.” ABC's Own Story Says He Was Stomped on the Head",
+      "deck": "The alert drew nearly 7 million views. The DA calls it a “senseless loss of life” and plans to seek murder charges. A founder's reply: “He got murdered.”",
+      "body": "Jacky Jie Cai Liang, 42, was riding home from work Nov. 25 when attackers, all minors, allegedly punched and kicked him and stomped on his head while he lay unconscious, ABC News reported, citing the NYPD. He was declared dead Dec. 4.\n\nABC's X alert, viewed nearly 7 million times, said he “has succumbed to his injuries.” Brooklyn DA Eric Gonzalez mourned a “senseless loss of life” and plans to seek murder charges. Founder Xiaoyin Qu: “He didn't succumb to his injuries. He got murdered.” Fox News asked ABC for comment.",
+      "pull_quote": "He didn't succumb to his injuries. He got murdered.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "date_label": "Friday, Dec. 4, 3:33 p.m. ET",
+          "label": "ABC alert, 3:33 p.m. ET: “BREAKING: The Chinese immigrant chef who was viciously assaulted on a Brooklyn, New York, subway platform last week has succumbed to his injuries, the Brooklyn District Attorney's office said.” 6,956,675 views at FNN's read (X API); a second post at 3:36 p.m. ET used the same words",
+          "source": "X, @ABC",
+          "url": "https://x.com/ABC/status/2128950918351646866",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "date_label": "Friday, Dec. 4, 3:36 p.m. ET",
+          "label": "Second ABC post, same wording, 1.38 million views",
+          "source": "X, @ABC",
+          "url": "https://x.com/ABC/status/2128951531693392109",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "ABC's article: “declared dead Friday”; suspects, all minors, “allegedly punched and kicked him and stomped on his head while he lay unconscious” (NYPD); DA Gonzalez: “I mourn the senseless loss of life”; after the medical examiner's report the DA will seek second-degree murder charges; DA: not ruling out a hate crime but “not sufficient evidence” bias was the motive; “no doubt in my mind” the suspects were the aggressors",
+          "source": "ABC News (CeFaan Kim, Ivan Pereira, Aaron Katersky)",
+          "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "ABC's X post used “succumbed to his injuries”; the linked report did not; Qu's ultimatum drew over 4 million views; Fox News Digital reached out to ABC for comment",
+          "source": "Fox News (Lindsay Kornick)",
+          "url": "https://www.foxnews.com/media/abc-news-draws-backlash-reporting-chinese-chef-succumbed-injuries-after-subway-beating",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 5:59 p.m. ET",
+          "label": "Qu: “He didn't succumb to his injuries. He got murdered.” 24-hour ultimatum to ABC",
+          "source": "X, @quxiaoyin",
+          "url": "https://x.com/quxiaoyin/status/2129349926530499016",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "date_label": "Sunday, Dec. 6, 6:39 p.m. ET",
+          "label": "Qu: ABC “stayed silent”; posts steps for advertisers to exclude ABC sites",
+          "source": "X, @quxiaoyin",
+          "url": "https://x.com/quxiaoyin/status/2129722379555516567",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/abc-succumbed-to-his-injuries-brooklyn-subway-chef-media-watch.jpg",
+        "alt": "FNN graphic: he didn't just succumb",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "ABC's alert said a Brooklyn chef beaten on a subway platform “succumbed to his injuries.” The DA calls it a “senseless loss of life.” Founder Xiaoyin Qu: “He got murdered.”",
+        "caption": "MEDIA WATCH: “SUCCUMBED”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "nbc-mutes-christopher-columbus-frosty-the-snowman-snopes-true",
+      "section": "freedom",
+      "kicker": "MEDIA WATCH · BURIED",
+      "headline": "NBC Muted “Christopher Columbus” in “Frosty the Snowman.” Snopes Checked: “The Rumor Is True”",
+      "deck": "The girl's lips move. No sound, no caption. Then a kid answers “Oh, no” to nothing. NBC's own listing calls it “the cherished original holiday special.”",
+      "body": "In the 1969 “Frosty the Snowman,” the kids pitch names: “Harold,” “Bruce,” “Christopher Columbus,” “Oatmeal.” On NBC's Dec. 3 broadcast, the girl's lips move on the Columbus line, but there's no sound and no English or Spanish caption. Then a kid says “Oh, no” to nothing.\n\nSnopes reviewed a recording: “The rumor is true.” Older posts suggest the same edit aired in 2024 and 2025. Snopes asked NBCUniversal who made the call and why. The Italian American Civil Rights League: “NBC must apologize.” The encore airs Dec. 16.",
+      "pull_quote": "The rumor is true.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "Snopes reviewed a YouTube TV recording of NBC's Dec. 3 broadcast: the girl's line was muted and is missing from English and Spanish captions; “The rumor is true”; older posts appear to show the same edit in 2024 and 2025; Snopes has not confirmed who decided or why and emailed NBCUniversal; NBC's listing: “The cherished original holiday special”; encore Dec. 16; Peacock posted the unedited scene in December 2025",
+          "source": "Snopes (Jordan Liles)",
+          "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Same finding, citing Snopes",
+          "source": "TV Insider",
+          "url": "https://www.tvinsider.com/1307470/frosty-the-snowman-christopher-columbus-muted-nbc/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Same finding, citing Snopes",
+          "source": "Just The News",
+          "url": "https://justthenews.com/nation/culture/nbc-mutes-christopher-columbus-reference-frosty-snowman-broadcast",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "date_label": "Saturday, Dec. 5, 11:33 a.m. ET",
+          "label": "League statement, 11:33 a.m. ET: it “CONDEMNS @nbc for their censoring of the name ‘Christopher Columbus’”; “It is unacceptable and NBC must apologize.”",
+          "source": "X, @TheIACRL (Italian American Civil Rights League)",
+          "url": "https://x.com/TheIACRL/status/2129252824621965384",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nbc-mutes-christopher-columbus-frosty-the-snowman-snopes-true.jpg",
+        "alt": "FNN graphic: the muted line",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "NBC muted the “Christopher Columbus” line in its Dec. 3 “Frosty the Snowman.” Snopes: “The rumor is true.” A kid's “Oh, no” is left answering nothing.",
+        "caption": "MEDIA WATCH: FROSTY, EDITED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "mangione-letter-i-am-certainly-not-a-hero-brian-thompson",
+      "section": "freedom",
+      "kicker": "JUSTICE · NEW YORK",
+      "headline": "Luigi Mangione, in a Letter to the Judge: “I Am Certainly Not a Hero”",
+      "deck": "The man who killed UnitedHealthcare CEO Brian Thompson says the admiration is “unwarranted and misplaced.” Thompson was a husband and father of two.",
+      "body": "Luigi Mangione, who pleaded guilty in federal court in August in the 2024 killing of UnitedHealthcare CEO Brian Thompson, has a message for his online fan club. “I am certainly not a hero, and any admiration people have directed towards me is both unwarranted and misplaced,” he wrote in a letter filed Saturday with his sentencing memo.\n\nThompson, 50, was a husband and father of two. More than 42,000 people gave roughly $1.5 million to Mangione's defense fund, NPR reports. His lawyers seek 25 years; sentencing is Dec. 18. His last line: “I take full responsibility for my actions.”",
+      "pull_quote": "I am certainly not a hero.",
+      "record": [
+        {
+          "date": "2026-12-05",
+          "label": "Letter quote; Thompson, 50, “a husband and father of two”; online groups portrayed him as a folk hero; more than 42,000 people contributed roughly $1.5 million to the defense fund; sentencing Dec. 18 before Judge Margaret Garnett",
+          "source": "NPR (Brian Mann)",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Letter written Aug. 14, 2026, included in the memo; “I take full responsibility for my actions and accept whatever sentence this Court deems appropriate”; lawyers ask 25 years; pleaded guilty in the federal case in August",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Lawyers argue he does not deserve “the maximum punishment of life in prison”; sentencing Dec. 18; state case postponed",
+          "source": "FOX 5 New York (Joe Calabrese)",
+          "url": "https://www.fox5ny.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mangione-letter-i-am-certainly-not-a-hero-brian-thompson.jpg",
+        "alt": "FNN graphic: not a hero",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Luigi Mangione to the judge: “I am certainly not a hero, and any admiration people have directed towards me is both unwarranted and misplaced.” Brian Thompson was a father of two.",
+        "caption": "“CERTAINLY NOT A HERO”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-07"
+    },
     {
       "slug": "fort-hood-gunman-nidal-hasan-executed-firing-squad-act-of-justice",
       "section": "freedom",
@@ -11967,6 +12307,283 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-no-daylight-between-us-erika-and-the-children",
+      "date": "2026-12-07",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“No Daylight Between Us”: Erika Kirk on the Marriage Charlie Built, and the Children Who Keep “the First Thing First”",
+      "deck": "In a long October interview, Erika Kirk said Charlie never walled his family off from his work, and that their two children now point her back to Jesus.",
+      "byline": "By FNN Desk",
+      "body": "In a Chicks on the Right interview published Oct. 22, Erika Kirk described a marriage with “no daylight between us.” The family went to the office together, “with the kids loaded in the car and everything.” “There was never an understanding of this is my pocket of life in the sandbox and this is yours. This was our life,” she said.\n\nOn grief: “Joy and grief can live in the same household at the same time.” Her children, she said, “force you to keep the first thing first, which is Jesus.” She speaks at AmericaFest in Phoenix, Dec. 17-20.",
+      "pull_quote": "Joy and grief can live in the same household at the same time.",
+      "record": [
+        {
+          "date": "2026-10-22",
+          "label": "Full episode transcript: “no daylight between us”; “with the kids loaded in the car and everything”; “This was our life”; “Joy and grief can live in the same household at the same time”; “force you to keep the first thing first, which is Jesus” (machine-generated transcript, read through WebFetch; curl 429)",
+          "source": "Exa podcast library (Chicks on the Right, Ricochet Superfeed)",
+          "url": "https://exa.ai/library/podcast/010svknjmjf/episode/81m43f6cc41",
+          "role": null
+        },
+        {
+          "date": "2026-10-22",
+          "label": "Episode listing: title, date, runtime",
+          "source": "Spreaker",
+          "url": "https://www.spreaker.com/episode/you-think-you-know-erika-kirk-but-do-you-know-know-her--75929235",
+          "role": null
+        },
+        {
+          "date": "2026-10-08",
+          "label": "AmericaFest 2026, Dec. 17-20, Phoenix Convention Center; Erika Kirk among the speakers",
+          "source": "KTAR",
+          "url": "https://ktar.com/arizona-news/turning-point-usa-americafest-announced",
+          "role": null
+        },
+        {
+          "date": "2025-09-12",
+          "label": "Charlie Kirk assassinated Sept. 10, 2025, at Utah Valley University",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/us/charlie-kirk-answered-how-do-you-want-remembered-less-than-3-months-before-killing",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Erika Kirk leads Turning Point USA as CEO",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/erika-kirk-says-tpusa-fulfill-charlie-kirks-vision-campus-called-universal-studios-right",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Undated page",
+          "label": "Ecclesiastes 4:9-12; Matthew 18:3; Psalm 30:5 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A9-12%3BMatthew+18%3A3%3BPsalm+30%3A5%3BPsalm+15%3A1-4%3B2+Corinthians+12%3A9%3BLuke+10%3A36-37%3BPsalm+34%3A18%3BIsaiah+42%3A10%3B2+Timothy+2%3A3%3BRomans+10%3A15%3BPsalm+133%3A1%3BJohn+17%3A21&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-no-daylight-between-us-erika-and-the-children.jpg",
+        "alt": "FNN graphic: no daylight between us",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Erika Kirk on the marriage Charlie built: “no daylight between us.” And on the kids: they “force you to keep the first thing first, which is Jesus.”",
+        "caption": "NO DAYLIGHT BETWEEN US"
+      }
+    },
+    {
+      "slug": "korea-ulleungdo-churches-baptize-1000-soldiers-nonsan",
+      "date": "2026-12-07",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "“An Island That Preaches It”: Ulleungdo's Churches Cross the Sea to Baptize 1,000 Young Korean Soldiers",
+      "deck": "The gospel reached Ulleungdo in 1909. On Dec. 5, 51 of its pastors, elders and church women traveled by sea and land to baptize 1,000 soldiers at Nonsan.",
+      "byline": "By FNN Desk",
+      "body": "On Saturday, Dec. 5, 1,000 Korean soldiers were baptized at the Yeonmu Troop Church of the Army Training Center in Nonsan, CBS NoCut News reported. About 1,500 attended. The hosts: 51 pastors, elders and church women from Ulleungdo, an island at Korea's far eastern end, who sailed out Friday and were home for Sunday services.\n\nThe gospel reached Ulleungdo in 1909. “It marks a shift from an island that received the gospel to an island that preaches it,” said the Rev. Lee Gil-sang. His prayer: that the recruits stand “as soldiers of faith.”",
+      "pull_quote": "From an island that received the gospel to an island that preaches it.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Dec. 5 field baptism at Yeonmu Troop Church, Nonsan Army Training Center; 1,500 attended; 1,000 soldiers baptized; 51 participants (13 pastors, 18 elders, 20 women's association members); left by the Ulleung Cruise at noon Dec. 4, home 7 a.m. Sunday for services; gospel arrived 1909; Rev. Lee Gil-sang quotes",
+          "source": "CBS NoCut News (English)",
+          "url": "https://en.nocutnews.co.kr/news/6618179",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Same report, Korean original",
+          "source": "CBS NoCut News",
+          "url": "https://www.nocutnews.co.kr/news/6618179",
+          "role": null
+        },
+        {
+          "date": "2026-11-11",
+          "label": "684th field baptism at the same church, Nov. 7, about 2,500 trainees",
+          "source": "Hankook Sungkyul Shinmun (Korea Holiness Newspaper)",
+          "url": "https://www.kehcnews.co.kr/news/articleView.html?idxno=159598",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Undated page",
+          "label": "Isaiah 42:10; 2 Timothy 2:3; Romans 10:15 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A9-12%3BMatthew+18%3A3%3BPsalm+30%3A5%3BPsalm+15%3A1-4%3B2+Corinthians+12%3A9%3BLuke+10%3A36-37%3BPsalm+34%3A18%3BIsaiah+42%3A10%3B2+Timothy+2%3A3%3BRomans+10%3A15%3BPsalm+133%3A1%3BJohn+17%3A21&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/korea-ulleungdo-churches-baptize-1000-soldiers-nonsan.jpg",
+        "alt": "FNN graphic: an island that preaches it",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An island that got the gospel in 1909 sent 51 church members across the sea to baptize 1,000 Korean soldiers. “An island that preaches it.”",
+        "caption": "AN ISLAND THAT PREACHES IT"
+      }
+    },
+    {
+      "slug": "macalester-worship-overflow-four-ministries-one-chapel",
+      "date": "2026-12-07",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "“If All of Us Believe in the Same God”: Four Ministries Fill Macalester's Chapel for Its First Worship Overflow",
+      "deck": "A student asked why Macalester's Christian groups had never gathered as one. On Nov. 20 they did, in one of the campus's largest Christian gatherings in memory.",
+      "byline": "By FNN Desk",
+      "body": "At the start of the semester, InterVarsity student leader Laurice Jimu listened to Macalester College's Christian groups and realized they had never done anything together. “I had a sense of, wait, ‘Why is that if all of us believe in the same God?’” he told The Mac Weekly.\n\nOn Nov. 20, four ministries filled Weyerhaeuser Memorial Chapel for the first Worship Overflow, “one of the largest gatherings of Christians at Macalester in recent memory,” the paper said. Speaker Rue Musharu told of praying again after months: “he was just there to hug me.”",
+      "pull_quote": "Why is that if all of us believe in the same God?",
+      "record": [
+        {
+          "date": "2026-12-03",
+          "label": "First Worship Overflow, Friday, Nov. 20, Weyerhaeuser Memorial Chapel; four organizations (Macalester Christian Collective, FCA, the Salt Company, InterVarsity); Jimu, Dale and Musharu quotes (curl 200 with a browser user agent)",
+          "source": "The Mac Weekly (Ethan de Brauw)",
+          "url": "https://themacweekly.com/2026/12/macalester-hosts-its-first-ever-worship-overflow/",
+          "role": null
+        },
+        {
+          "date": "2026-09-15",
+          "label": "Survey of 3,049 adults 18-35: prayer the top spiritual reason for church, 45%",
+          "source": "Barna Group",
+          "url": "https://www.barna.com/research/young-adults-spiritual-reasons-church/",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Undated page",
+          "label": "John 17:21; Psalm 133:1 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A9-12%3BMatthew+18%3A3%3BPsalm+30%3A5%3BPsalm+15%3A1-4%3B2+Corinthians+12%3A9%3BLuke+10%3A36-37%3BPsalm+34%3A18%3BIsaiah+42%3A10%3B2+Timothy+2%3A3%3BRomans+10%3A15%3BPsalm+133%3A1%3BJohn+17%3A21&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/macalester-worship-overflow-four-ministries-one-chapel.jpg",
+        "alt": "FNN graphic: one chapel, four ministries",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Macalester student asked why the campus Christian groups never met as one. On Nov. 20, four ministries filled the chapel for its first Worship Overflow.",
+        "caption": "ONE CHAPEL, FOUR MINISTRIES"
+      }
+    },
+    {
+      "slug": "nigeria-plateau-barkin-ladi-imams-children-shelter-neighbors",
+      "date": "2026-12-07",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“His Children Did the Same Yesterday”: As Plateau Buries Up to 98 Dead, a Late Imam's Family Shelters Neighbors Again",
+      "deck": "Attacks on mostly Christian villages in Nigeria's Barkin Ladi began Dec. 3. The children of an imam who once hid 200 Christians sheltered neighbors again.",
+      "byline": "By FNN Desk",
+      "body": "Coordinated attacks on villages in Barkin Ladi, in Nigeria's Plateau State, began Dec. 3, DW reported. The council chairman counted about 80 bodies; a Berom youth group says 98 were killed and buried together, Premium Times reports. Who attacked is disputed: authorities blame bandits, Open Doors cites suspected Fulani militants, and a Fulani group says 40 Fulani also died.\n\nIn 2018, imam Abdullahi Abubakar hid about 200 Christians in his mosque and home. He died in January. Now, the chairman said, “his children did the same yesterday.”",
+      "pull_quote": "His children did the same yesterday.",
+      "record": [
+        {
+          "date": "2026-12-06",
+          "label": "Attacks Thursday into Friday; about 52 bodies in Gindi Akwati and 28 in Gashish (council chairman Stephen Gyang Pwajok); authorities blame bandits, no claim of responsibility; Miyetti Allah via AFP: 40 Fulani killed; accounts “often differ”",
+          "source": "DW",
+          "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Berom Youth Moulders Association: 98 killed, mass burial, 11 missing, 2,000+ houses; imam Abdullahi Abubakar sheltered about 200 Christians in 2018, died January 2026 at 92",
+          "source": "Premium Times",
+          "url": "https://www.premiumtimesng.com/news/headlines/930627-plateau-attacks-98-killed-2000-homes-destroyed-as-imams-children-shelter-fleeing-residents.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Pwajok: “In Gindi Akwati, the old man who saved the lives of 200 Christians in his mosque, his children did the same yesterday”",
+          "source": "TheCable",
+          "url": "https://www.thecable.ng/death-toll-from-attack-on-plateau-communities-rises-to-80-says-lga-chairman/",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Open Doors: raids continuing Dec. 5; “suspected armed Fulani militants”; Tiffany Barrans quotes",
+          "source": "Premier Christian News",
+          "url": "https://premierchristian.news/en/news/article/at-least-80-dead-and-no-sign-of-end-to-attacks-on-christian-communities-in-nigeria",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Undated page",
+          "label": "Luke 10:36-37; Psalm 34:18 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A9-12%3BMatthew+18%3A3%3BPsalm+30%3A5%3BPsalm+15%3A1-4%3B2+Corinthians+12%3A9%3BLuke+10%3A36-37%3BPsalm+34%3A18%3BIsaiah+42%3A10%3B2+Timothy+2%3A3%3BRomans+10%3A15%3BPsalm+133%3A1%3BJohn+17%3A21&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nigeria-plateau-barkin-ladi-imams-children-shelter-neighbors.jpg",
+        "alt": "FNN graphic: his children did the same",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "As Plateau State buries up to 98 dead, the children of an imam who once hid 200 Christians sheltered their neighbors again: “his children did the same yesterday.”",
+        "caption": "HIS CHILDREN DID THE SAME"
+      }
+    },
+    {
+      "slug": "sarah-jakes-roberts-woman-evolve-refunds-i-wont-let-them-down",
+      "date": "2026-12-07",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“I Won't Let Them Down”: Sarah Jakes Roberts, 38, Faces Millions in Refunds After Spine Surgery, and Vows to Pay",
+      "deck": "The Potter's House co-pastor chose surgery over her conference. Nearly 5,000 asked for refunds. In a Nov. 30 essay she wrote: “I'm a woman of my word.”",
+      "byline": "By FNN Desk",
+      "body": "Sarah Jakes Roberts, co-senior pastor of The Potter's House in Dallas, needed spine surgery after an April trampoline injury and postponed her Woman Evolve conference six weeks out. In a Nov. 30 Substack essay she wrote that a little under 5,000 registrants asked for refunds, and the totals went “from thousands to millions like with a M.”\n\nShe isn't dodging it. “I carry the weight of needing to get their hard-earned money back into their pockets every single day. They've trusted me, and that matters. I won't let them down.” And: “I'm a woman of my word.”",
+      "pull_quote": "They've trusted me, and that matters. I won't let them down.",
+      "record": [
+        {
+          "date": "2026-11-30",
+          "label": "The essay: “I needed the surgery 6 weeks before our annual conference”; “15K people maintained their registrations, but a little under 5,000” asked for refunds; “from thousands to millions like with a M”; “I won't let them down”; “I'm a woman of my word” (page shows Dec. 1)",
+          "source": "Sarah Jakes Roberts (Substack)",
+          "url": "https://sarahjakesroberts.substack.com/p/the-private-cost-of-choosing-me",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Essay posted Monday, Nov. 30; April trampoline accident; postponed six weeks before the event; co-senior pastor with Touré Roberts since 2025 (read through WebFetch; curl 403)",
+          "source": "Religion News Service (Adelle M. Banks)",
+          "url": "https://religionnews.com/2026/12/04/sarah-jakes-roberts-says-shes-lost-millions-after-injury-canceled-conference/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Conference postponed to July 2027 (paywalled: curl 402, WebFetch 406; not opened)",
+          "source": "USA TODAY",
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/03/sarah-jakes-roberts-woman-evolve-cancellation-spinal-injury/93074139007/",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Live page, read Dec. 7",
+          "label": "Born July 17, 1988; founded Woman Evolve",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarah_Jakes_Roberts",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "date_label": "Undated page",
+          "label": "Psalm 15:1-4; 2 Corinthians 12:9 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A9-12%3BMatthew+18%3A3%3BPsalm+30%3A5%3BPsalm+15%3A1-4%3B2+Corinthians+12%3A9%3BLuke+10%3A36-37%3BPsalm+34%3A18%3BIsaiah+42%3A10%3B2+Timothy+2%3A3%3BRomans+10%3A15%3BPsalm+133%3A1%3BJohn+17%3A21&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/sarah-jakes-roberts-woman-evolve-refunds-i-wont-let-them-down.jpg",
+        "alt": "FNN graphic: a woman of her word",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Sarah Jakes Roberts chose spine surgery over her conference. Nearly 5,000 asked for refunds. Her vow: “They've trusted me, and that matters. I won't let them down.”",
+        "caption": "A WOMAN OF HER WORD"
       }
     },
     {
