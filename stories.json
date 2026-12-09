@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-09-am1",
+  "edition": "2026-12-09-pm1",
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T08:05:26-05:00",
+  "updated_at": "2026-12-09T16:03:14-05:00",
   "lead": "house-intel-havana-syndrome-report-cia-mocked-victims-cover-up-criminal-referrals",
   "stories": [
     {
@@ -7941,6 +7941,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-calls-jack-dorsey-satoshi-report-fake-news",
+      "date": "2026-12-09",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Calls Report That He Unmasked Satoshi as Jack Dorsey “Fake News”",
+      "deck": "A day earlier, a different account said he would reveal Satoshi in two weeks. More than four million people saw that one.",
+      "byline": "By FNN Desk",
+      "body": "On Tuesday night, the account @liquidtrading announced that Clavicular “will reveal the identity of Satoshi Nakamoto in two weeks.” The post passed four million views.\n\nOn Wednesday afternoon, @kanavtwt announced the wait was over: “Clavicular confirms Jack Dorsey is Satoshi Nakamoto, ending 17 years of speculation.”\n\nClavicular personally reviewed the report at 3:52 p.m. Wednesday.\n\n“Fake news,” he wrote.\n\nNeither post linked to anything he had said. The reveal remains, as of press time, unconfirmed by the man doing the revealing.",
+      "pull_quote": "Fake news.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-calls-jack-dorsey-satoshi-report-fake-news.jpg",
+        "alt": "FNN graphic: Fake news",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "One account said Clavicular would reveal Satoshi in two weeks. Another said he named Jack Dorsey. Clavicular: “Fake news.”",
+        "caption": "“FAKE NEWS.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-08",
+          "date_label": "Tuesday, Dec. 8, 8:34 p.m. ET, post by @liquidtrading",
+          "label": "“JUST IN: Clavicular says that he will reveal the identity of Satoshi Nakamoto in two weeks.” 4,773 likes, 285 reposts, 775 replies, 4,190,708 views as of 4:05 p.m. ET Dec. 9. The post links to no statement by Clavicular.",
+          "source": "X, @liquidtrading",
+          "url": "https://x.com/liquidtrading/status/2130476140326424676",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Wednesday, Dec. 9, 1:19 p.m. ET, post by @kanavtwt",
+          "label": "“JUST IN: Clavicular confirms Jack Dorsey is Satoshi Nakamoto, ending 17 years of speculation.” 1,706 likes, 35 reposts, 61 replies, 234,839 views as of 4:05 p.m. ET.",
+          "source": "X, @kanavtwt",
+          "url": "https://x.com/kanavtwt/status/2130729153385361694",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Wednesday, Dec. 9, 3:52 p.m. ET, reply by @clavicular to @kanavtwt",
+          "label": "“Fake news” 80 likes, 1 repost, 11 replies as of 4:05 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2130767602783752580",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-declares-cloudflare-an-nsa-honeypot",
