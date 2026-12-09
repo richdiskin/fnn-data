@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-09-am",
+  "edition": "2026-12-09-am1",
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T04:44:55-05:00",
+  "updated_at": "2026-12-09T08:05:26-05:00",
   "lead": "house-intel-havana-syndrome-report-cia-mocked-victims-cover-up-criminal-referrals",
   "stories": [
     {
@@ -7941,6 +7941,36 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-declares-cloudflare-an-nsa-honeypot",
+      "date": "2026-12-09",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Declares Cloudflare an NSA Honeypot. “Fully Serious.”",
+      "deck": "His evidence is a story the Duel team told him about a site they ran around 10 years ago. More than a million people read it.",
+      "byline": "By FNN Desk",
+      "body": "At 12:28 a.m. Wednesday, Clavicular informed the internet that Cloudflare “is an NSA honeypot.”\n\n“Fully serious,” he added.\n\nHis evidence: a story the Duel team told him during “a technical meeting,” about DDoS attacks on a site they ran around 10 years ago that stopped whenever Cloudflare was switched on.\n\nHe conceded he finds it “hard to believe” Cloudflare employees would do anything “overtly illegal.” He reached a verdict anyway: “the conclusion is clear and undeniable.”\n\nBy morning the post had passed one million views. Cloudflare had not answered him on X.",
+      "pull_quote": "Add up all the pieces and the conclusion is clear and undeniable.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-declares-cloudflare-an-nsa-honeypot.jpg",
+        "alt": "FNN graphic: Fully serious",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular says Cloudflare “is an NSA honeypot. Fully serious.” His evidence: a story the Duel team told him about a site they ran around 10 years ago.",
+        "caption": "“FULLY SERIOUS.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-09",
+          "date_label": "Wednesday, Dec. 9, 12:28 a.m. ET, post by @clavicular (excerpts)",
+          "label": "“Cloudflare is an NSA honeypot. Fully serious.” … “During a technical meeting with the Duel team, they told me a story about a service they ran around 10 years ago (called \"CSGOEmpire\" …)” … “I personally find it hard to believe a company like Cloudflare would have employees doing something overtly illegal like that” … “Add up all the pieces and the conclusion is clear and undeniable.” 11,527 likes, 800 reposts, 772 replies, 1,062,011 views as of 8:04 a.m. ET. His claim; he offers no documents.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2130534978127642777",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-coinbase-security-chief-recommends-a-boulder-of-salt",
