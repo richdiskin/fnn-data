@@ -1,9 +1,398 @@
 {
-  "edition": "2026-12-08-am",
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T04:47:51-05:00",
-  "lead": "roberts-aztecs-incas-hypothetical-parents-standing-washington-runaway-law",
+  "edition": "2026-12-09-am",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T04:44:55-05:00",
+  "lead": "house-intel-havana-syndrome-report-cia-mocked-victims-cover-up-criminal-referrals",
   "stories": [
+    {
+      "slug": "house-intel-havana-syndrome-report-cia-mocked-victims-cover-up-criminal-referrals",
+      "section": "freedom",
+      "kicker": "PATRIOTS · HAVANA SYNDROME",
+      "headline": "They Served Overseas and Came Home Hurt. A House Probe Says the CIA Mocked Them, Then Tried to Cover It Up",
+      "deck": "Two criminal referrals. A “happy hour” where CIA staff pretended to have the symptoms. The CIA says it gave the committee “extraordinary access.”",
+      "body": "For a decade, American spies, diplomats and their families reported clicks, skull pressure and “grinding metal.” Tuesday, the Republican-led House Intelligence Committee released its unclassified report after a four-year probe: “The CIA and its select group of NIH collaborators engaged in highly questionable behaviors, which they then attempted to cover up.”\n\nOne officer described a “happy hour” where CIA attendees pretended to have the symptoms. The probe produced two criminal referrals to the Justice Department. The CIA says it gave “extraordinary access.” Chairman Rick Crawford: “I can assure you we are not finished.”",
+      "pull_quote": "The institutions turned their backs on these victims who we called on to do dangerous jobs, in often austere locations.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Chairman Rick Crawford's release: the unclassified report approved by the full committee Nov. 17; “The CIA and its select group of NIH collaborators engaged in highly questionable behaviors, which they then attempted to cover up”; “two criminal referrals to the U.S. Department of Justice”; Crawford: “The institutions turned their backs on these victims who we called on to do dangerous jobs, in often austere locations” and “I can assure you we are not finished”",
+          "source": "House Permanent Select Committee on Intelligence",
+          "url": "https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/",
+          "role": null
+        },
+        {
+          "date": "2026-11-17",
+          "label": "The unclassified report itself (scanned PDF, 16.9 MB; opened, findings quoted from the committee release and outlets)",
+          "source": "House Intelligence Committee report (PDF)",
+          "url": "https://intelligence.house.gov/wp-content/uploads/2026/12/2026.11.17-Second-Interim-AHI-Report__.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Symptoms including “grinding metal”; “One officer testified that a “happy hour” was planned where participants would pretend to have the illness”; CIA statement: “extraordinary access to information”; NIH Director Bhattacharya: findings “call into question the integrity of NIH's research on this subject”",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "AP: “The Republican-led intelligence committee”; the officer described a “happy hour” where CIA attendees “pretended they had the symptoms”; incoming chair Jim Himes (D): “These brave and patriotic officers deserved far better support from the intelligence community than they received” (read through WebFetch; curl 403)",
+          "source": "The Guardian (Associated Press)",
+          "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/house-intel-havana-syndrome-report-cia-mocked-victims-cover-up-criminal-referrals.jpg",
+        "alt": "FNN graphic: the CIA and Havana Syndrome",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A House Intelligence Committee report says the CIA and NIH collaborators “engaged in highly questionable behaviors, which they then attempted to cover up.” Two criminal referrals.",
+        "caption": "HAVANA SYNDROME: THE COVER-UP REPORT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "scotus-arizona-proof-of-citizenship-roberts-ineligible-receiver-youd-say-hes-a-fan",
+      "section": "freedom",
+      "kicker": "SUPREME COURT · YOUR VOTE",
+      "headline": "Is a Noncitizen an “Ineligible Voter”? Roberts: A Fan Who Runs Onto the Field Isn't a Receiver. “You'd Say He's a Fan”",
+      "deck": "The RNC and Trump's Justice Department want Arizona's proof-of-citizenship rules upheld. Gorsuch: “How can that person be a voter?”",
+      "body": "Arizona wants proof of citizenship from people registering to vote, and wants noncitizens cleared off its rolls even in the 90 days before an election. The RNC, backed by Trump's Justice Department, took that fight to the Supreme Court Tuesday.\n\nChief Justice Roberts asked whether a fan who runs onto the field and catches a pass is an “ineligible receiver.” His answer: “You'd say he's a fan.” Justice Gorsuch: “How can that person be a voter?” Justice Kagan called the RNC's reading “quite implausible,” and Justice Kavanaugh pressed on late purges. A ruling is expected by June.",
+      "pull_quote": "No, you wouldn't say he's a receiver at all. You'd say he's a fan.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Official transcript, Republican National Committee v. Mi Familia Vota, No. 25-1017: Roberts: “if you have in a football game a fan run out in the field and catch a pass, would you say he's an ineligible receiver? ... No, you wouldn't say he's a receiver at all. You'd say he's a fan.”; Gorsuch: “How can that person be a voter?”; Kagan: the reading “seems quite implausible to me”; Kavanaugh on the 90-day rule: “the background history of voter purges that, historically, it had removed eligible citizens from the rolls”",
+          "source": "Supreme Court of the United States (transcript PDF)",
+          "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_1bo2.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "The RNC, “backed by the Department of Justice,” asks the Court to overturn the Ninth Circuit; “A ruling from the Supreme Court is expected by the end of its term in June 2027”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/rnc-presses-supreme-court-uphold-proof-citizenship-push-protect-vote-2028",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Roberts' football analogy; Kagan to RNC lawyer Gilbert Dickey; Democratic AG Kris Mayes defends the proof-of-citizenship rule but not the purge policy",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Kagan gave the RNC “points for creativity”; Barrett and Kavanaugh questioned removals inside the 90-day window",
+          "source": "Votebeat",
+          "url": "https://www.votebeat.org/arizona/2026/12/08/supreme-court-rnc-mi-familia-vota-voter-registration-citizenship-nvra/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/scotus-arizona-proof-of-citizenship-roberts-ineligible-receiver-youd-say-hes-a-fan.jpg",
+        "alt": "FNN graphic: a fan on the field is not a receiver",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Roberts on whether a noncitizen is just an “ineligible voter”: a fan who runs on the field and catches a pass? “You'd say he's a fan.”",
+        "caption": "SCOTUS: “YOU'D SAY HE'S A FAN”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "trump-john-wayne-national-forest-after-orange-county-strips-airport-name",
+      "section": "freedom",
+      "kicker": "TRUMP · JOHN WAYNE",
+      "headline": "Orange County Democrats Took John Wayne's Name Off the Airport. Trump Put It on a National Forest and a Mountain",
+      "deck": "A 3-2 party-line vote on Dec. 1. An executive order on Dec. 4. Trump: “I like John Wayne. I didn't know him, never met him. I liked him. He was a real guy.”",
+      "body": "On Dec. 1, Orange County's Board of Supervisors voted 3-2 to strip John Wayne's name from the county airport and go back to “Orange County Airport.” The three Democrats voted yes; the two Republicans voted no. The fight began when his 1971 Playboy interview went viral in 2019.\n\nThree days later, President Trump signed an order: the San Bernardino National Forest is “hereby renamed” John Wayne National Forest, and Santiago Peak, Orange County's highest point, is to become John Wayne Peak. Trump: “I like John Wayne. ... He was a real guy.” Wayne's family joined him on stage.",
+      "pull_quote": "I like John Wayne. I didn't know him, never met him. I liked him. He was a real guy.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Supervisors voted 3-2 to restore the name Orange County Airport; “The vote split along party lines, with the board's three Democrats in favor and its two Republicans opposed”; debate began when Wayne's “1971 Playboy interview went viral in 2019”",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Executive order: “The San Bernardino National Forest in the State of California is hereby renamed “John Wayne National Forest.”” and Interior shall rename Santiago Peak “John Wayne Peak”",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Trump at the Reagan Library: “I like John Wayne. I didn't know him, never met him. I liked him. He was a real guy.”; Santiago Peak is “the highest point in Orange County”; “Members of Wayne's family joined Trump on stage for the signing”",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Rep. Ken Calvert's bill to keep the John Wayne name for federal purposes: “woke radicals are trying to strip away John Wayne's legacy”",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-01/john-waynes-name-to-be-stripped-from-orange-countys-airport",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-john-wayne-national-forest-after-orange-county-strips-airport-name.jpg",
+        "alt": "FNN graphic: John Wayne National Forest",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Orange County voted 3-2, along party lines, to take John Wayne's name off its airport. Three days later Trump renamed the San Bernardino National Forest for him.",
+        "caption": "JOHN WAYNE NATIONAL FOREST"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "fox-nation-patriot-of-the-year-marco-rubio-hannity-patriot-awards",
+      "section": "freedom",
+      "kicker": "PATRIOT OF THE YEAR · RUBIO",
+      "headline": "Marco Rubio, the Son of Cuban Immigrants, Is Fox Nation's 2026 Patriot of the Year. Hannity Hands It Over Thursday",
+      "deck": "The first two winners were President Trump and First Lady Melania Trump. Erika Kirk presents the Charlie Kirk Legacy Award the same night.",
+      "body": "Secretary of State Marco Rubio is Fox Nation's 2026 Patriot of the Year. Sean Hannity will present the award Thursday, Dec. 10, at DAR Constitution Hall in Washington, streaming live on Fox Nation at 7 p.m. ET.\n\nFox Nation says Rubio's rise “reflects a story spanning generations of sacrifice, perseverance and opportunity,” from his Cuban immigrant parents to the State Department. The first winners: President Trump in 2024 and First Lady Melania Trump in 2025. The same night, Erika Kirk will present the Charlie Kirk Legacy Award, for the second year in a row.",
+      "pull_quote": "A story spanning generations of sacrifice, perseverance and opportunity.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Fox Nation release: Rubio to receive the Patriot of the Year Award, presented by Sean Hannity, Thursday, Dec. 10, 7 PM ET, DAR Constitution Hall; Rubio's ascent “reflects a story spanning generations of sacrifice, perseverance and opportunity”; Trump won in 2024, Melania Trump in 2025; Charlie Kirk Legacy Award “presented by Erika Kirk”",
+          "source": "Fox News Network via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/fox-nation-to-honor-secretary-of-state-marco-rubio-with-annual-patriot-of-the-year-award-302960771.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Rubio follows Donald and Melania Trump as recipients",
+          "source": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/awards/fox-nation-marco-rubio-patriot-of-the-year-award/",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Fox Nation chooses Rubio for the award",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4826983/fox-nation-choose-rubio-patriot-of-the-year-award/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/fox-nation-patriot-of-the-year-marco-rubio-hannity-patriot-awards.jpg",
+        "alt": "FNN graphic: Patriot of the Year",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Secretary of State Marco Rubio is Fox Nation's 2026 Patriot of the Year, after President Trump (2024) and Melania Trump (2025). Hannity presents Thursday.",
+        "caption": "PATRIOT OF THE YEAR: RUBIO"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "nadler-gaza-genocide-then-chosen-not-to-use-this-term-now",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · JERRY NADLER",
+      "headline": "Monday Morning, in Print: Nadler Says Israel's Actions in Gaza “Meets the Definition of Genocide”",
+      "headline_now": "Monday Night: “I, However, Have Chosen Not to Use This Term”",
+      "deck": "The retiring New York Democrat walked the word back within a day, while still accusing Israel of “vicious war crimes.” And: “my position has not changed.”",
+      "body": "Monday, Dec. 7, City & State published its exit interview with retiring Rep. Jerry Nadler, D-N.Y., done Nov. 23 at an Upper West Side diner. On Israel: “I really do think that the actions they've taken in Gaza meets the definition of genocide.”\n\nThat night came a statement: “I want to clarify my comments on Israel's actions in Gaza, but my position has not changed.” He still condemned “vicious war crimes and crimes against humanity committed by Israel,” then: “I, however, have chosen not to use this term.”\n\nSame congressman. Same day. Same position, he says.",
+      "pull_quote": "I want to clarify my comments on Israel's actions in Gaza, but my position has not changed.",
+      "then": {
+        "text": "Its actions of the government over the last (few years), I mean, I really do think that the actions they've taken in Gaza meets the definition of genocide.",
+        "date": "2026-12-07",
+        "date_label": "Dec. 7, 2026 (interview Nov. 23)",
+        "source": "https://www.cityandstateny.com/personality/2026/12/exit-interview-jerry-nadler-wants-abolish-filibuster-and-senate/417593/",
+        "source_name": "City & State exit interview",
+        "who": "Rep. Jerry Nadler, D-N.Y., Upper West Side"
+      },
+      "now": {
+        "text": "I know that many have labeled these crimes genocide. I, however, have chosen not to use this term.",
+        "date": "2026-12-07",
+        "date_label": "Dec. 7, 2026, evening",
+        "source": "https://www.cityandstateny.com/politics/2026/12/jerry-nadler-now-says-israel-didnt-commit-genocide-gaza/417621/",
+        "source_name": "his statement to City & State",
+        "who": "Rep. Jerry Nadler, D-N.Y."
+      },
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Exit interview (conducted Nov. 23 at Old John's Diner): “The existence of Israel, I very much support. Its actions of the government over the last (few years), I mean, I really do think that the actions they've taken in Gaza meets the definition of genocide.” Editor's note: after publication, Nadler said he misspoke",
+          "source": "City & State New York",
+          "url": "https://www.cityandstateny.com/personality/2026/12/exit-interview-jerry-nadler-wants-abolish-filibuster-and-senate/417593/",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Statement: “I want to clarify my comments on Israel's actions in Gaza, but my position has not changed.” ... “I strongly condemn the vicious war crimes and crimes against humanity committed by Israel in Gaza. I know that many have labeled these crimes genocide. I, however, have chosen not to use this term.”",
+          "source": "City & State New York",
+          "url": "https://www.cityandstateny.com/politics/2026/12/jerry-nadler-now-says-israel-didnt-commit-genocide-gaza/417621/",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-08",
+          "label": "“Nadler backtracks”; quotes both the interview and the statement",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/house-dem-backtracks-after-using-word-genocide-describe-israels-actions-gaza",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nadler-gaza-genocide-then-chosen-not-to-use-this-term-now.jpg",
+        "alt": "FNN graphic: Nadler then and now",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Monday morning Nadler said Israel's actions in Gaza meet “the definition of genocide.” Monday night: “I, however, have chosen not to use this term.” His position “has not changed.”",
+        "caption": "NADLER: SAME DAY, TWO ANSWERS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "ferguson-asks-11-airlines-to-push-ice-out-of-airports-doj-please-violate-the-law",
+      "section": "freedom",
+      "kicker": "ICE · WASHINGTON STATE",
+      "headline": "Gov. Ferguson Asks 11 Airlines to Help Get ICE Out of Washington's Airports. The DOJ's Reply: “Please Violate the Law”",
+      "deck": "Ferguson calls ICE “a rogue agency.” ICE says the woman detained at Sea-Tac threw hot coffee at officers. The Justice Department answered him in his own voice.",
+      "body": "Washington Gov. Bob Ferguson sent a letter Dec. 7 to 11 airlines, asking them to request that ICE stop civil immigration enforcement at airports. “ICE has become a rogue agency. Its tactics are violent and chaotic,” he wrote.\n\nThe trigger: a Nov. 21 arrest of a father and daughter on a Sea-Tac jetway. ICE says both overstayed visas and that the woman hurled hot coffee at officers.\n\nThe Justice Department's rapid response account answered in Ferguson's voice: “please violate the law so I can pander to my radical left base. Much appreciated.”",
+      "pull_quote": "Please violate the law so I can pander to my radical left base. Much appreciated.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Ferguson: “Today, I sent a letter to the airlines operating domestic flights in Washington state. I'm calling on their leadership to request that ICE stop conducting civil immigration enforcement at airports.” (7:40 PM ET; read via the X API)",
+          "source": "Gov. Bob Ferguson on X",
+          "url": "https://x.com/GovBobFerguson/status/2130100057689256382",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Letter dated Dec. 7 to 11 airlines; “ICE has become a rogue agency. Its tactics are violent and chaotic”; the Nov. 21 Sea-Tac detention",
+          "source": "FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/news/furguson-airlines-ice-arrests-airports",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Same letter quotes; DOJ rapid response account mocked it; “ICE said the woman arrested hurled hot coffee at officers as they arrested a man from Mexico who had overstayed his visa. The agency identified the woman as a Mexican citizen who had also overstayed her visa”",
+          "source": "MyNorthwest (KIRO)",
+          "url": "https://mynorthwest.com/mynorthwest-politics/ferguson-airlines-ice/4309311",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "DOJ Rapid Response: “Dear, @AlaskaAir, @AmericanAir, @Delta, ... please violate the law so I can pander to my radical left base. Much appreciated.” -@GovBobFerguson (1:09 PM ET; read via the X API)",
+          "source": "DOJ Rapid Response on X",
+          "url": "https://x.com/DOJRR47/status/2130364122722439431",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "The 11 carriers named; ICE charges the woman with assaulting a federal officer, alleging hot coffee (an allegation)",
+          "source": "Lynnwood Times",
+          "url": "https://lynnwoodtimes.com/2026/12/07/ice-enforcement/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ferguson-asks-11-airlines-to-push-ice-out-of-airports-doj-please-violate-the-law.jpg",
+        "alt": "FNN graphic: ICE at the airport",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gov. Bob Ferguson asked 11 airlines to push ICE to stop civil immigration enforcement at airports. DOJ's account replied in his voice: “please violate the law so I can pander.”",
+        "caption": "FERGUSON VS. ICE: 11 AIRLINES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "wisconsin-magistrate-tosses-five-noncitizen-voting-cases-doj-appeals",
+      "section": "freedom",
+      "kicker": "ELECTIONS · NONCITIZEN VOTING",
+      "headline": "A Federal Magistrate Has Tossed Five Wisconsin Noncitizen-Voting Cases, Saying Congress Can't Ban It. DOJ Is Appealing",
+      "deck": "Her reasoning: the 1996 federal ban is unconstitutional because each state “has the exclusive right to define its federal electorate.” A Texas judge disagreed.",
+      "body": "U.S. Magistrate Judge Anita Marie Boor dismissed three more federal cases Monday against people accused of voting as noncitizens in Wisconsin, Votebeat reported. That makes five.\n\nHer reasoning: the 1996 federal law banning noncitizen voting in federal elections is unconstitutional, because each state “has the exclusive right to define its federal electorate.” Two of Monday's defendants are Canadian permanent residents accused of voting in 2024.\n\nThe Justice Department has appealed her first two dismissals. A Florida judge reached the same conclusion; a Texas judge rejected it.",
+      "pull_quote": "Each state “has the exclusive right to define its federal electorate.”",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Boor “has now dismissed a total of five cases”; the 1996 law is unconstitutional because it sets a voter qualification; each state “has the exclusive right to define its federal electorate”; two Canadian lawful permanent residents allegedly voted in November 2024; DOJ “has appealed both decisions”; Florida judge dismissed one case; Texas judge rejected the argument",
+          "source": "Votebeat",
+          "url": "https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Same dismissals reported",
+          "source": "Wausau Pilot & Review",
+          "url": "https://wausaupilotandreview.com/2026/12/08/federal-judge-dismisses-3-wisconsin-noncitizen-voter-cases-ruling-federal-law-is-unconstitutional/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/wisconsin-magistrate-tosses-five-noncitizen-voting-cases-doj-appeals.jpg",
+        "alt": "FNN graphic: noncitizen voting cases",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A federal magistrate in Wisconsin has now dismissed five noncitizen-voting prosecutions, ruling Congress can't ban noncitizen voting in federal elections. DOJ has appealed.",
+        "caption": "5 NONCITIZEN VOTING CASES TOSSED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "spacex-cfo-johnsen-starbase-louisiana-10000-launches-elon-might-say-too-slow",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX",
+      "headline": "SpaceX's CFO Says Louisiana Launches Start “Somewhere in '28.” Then: “Elon Might Tell Me I'm Going Way Too Slow”",
+      "deck": "Bret Johnsen says the 125,000-acre Starbase Louisiana site is “almost the size of Chicago,” and it's how SpaceX gets to “10,000 launches.”",
+      "body": "SpaceX's money man gave a timeline Tuesday, and he expects his boss to call it slow. At Wells Fargo's TMT Summit, CFO Bret Johnsen said the 125,000-acre Starbase Louisiana site is “almost the size of Chicago,” and the answer to “how do you get to 10,000 launches, right?”\n\nFirst launches there? “Somewhere in 28,” he guessed. “Elon might tell me I'm going way too slow on that.”\n\nOn Tesla, a day after merger talks ended: “I have a tremendous amount of respect for Tesla.” Hardware reflights, he said, come in the first half of next year.",
+      "pull_quote": "Elon might tell me I'm going way too slow on that.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Full video, “In Conversation with SpaceX at the 10th Annual TMT Summit” (posted 7:24 PM ET; read via the X API)",
+          "source": "Wells Fargo on X",
+          "url": "https://x.com/WellsFargo/status/2130458641606361313",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Same session (YouTube upload, 35:15), downloaded and transcribed by FNN: “I think it's almost the size of Chicago”; “how do you get to 10,000 launches, right?”; “somewhere in 28”; “Elon might tell me I'm going way too slow on that”; “I have a tremendous amount of respect for Tesla”; re-flights “really in the first half of next year”",
+          "source": "YouTube (FNN transcription)",
+          "url": "https://www.youtube.com/watch?v=UwGYw04hMRA",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "“SpaceX CFO Bret Johnsen says it could start launching from Louisiana in 2028” (7:54 PM ET; read via the X API)",
+          "source": "Fireside Alpha on X",
+          "url": "https://x.com/firesidealpha/status/2130466059920818314",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-cfo-johnsen-starbase-louisiana-10000-launches-elon-might-say-too-slow.jpg",
+        "alt": "FNN graphic: Starbase Louisiana",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX CFO Bret Johnsen: Starbase Louisiana is “almost the size of Chicago,” launches start “somewhere in '28,” and “Elon might tell me I'm going way too slow.”",
+        "caption": "SPACEX: LOUISIANA, 10,000 LAUNCHES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-09"
+    },
     {
       "slug": "roberts-aztecs-incas-hypothetical-parents-standing-washington-runaway-law",
       "section": "freedom",
@@ -12832,6 +13221,240 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "aaron-edwards-cliff-college-appeal-one-tweet",
+      "date": "2026-12-09",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“I Lost My Vocation, My Livelihood and Our Family Home”: A Theologian Fired Over One Tweet Takes His Case to Appeal",
+      "deck": "Cliff College dismissed Dr. Aaron Edwards, a father of seven, over a 2023 post on sexuality and the Church. His two-day appeal in London opened Dec. 8.",
+      "byline": "By FNN Desk",
+      "body": "Dr. Aaron Edwards, a theologian and father of seven, taught for seven years at Cliff College, an evangelical Bible college in England. In February 2023 he posted that “if sin is no longer sin, we no longer need a Saviour.” He refused to delete it and was dismissed for bringing the college into disrepute.\n\nHis two-day appeal opened Dec. 8. “I lost my vocation, my livelihood and our family home,” he said. His lawyers call the first ruling a “heckler's veto.” The college called his language “inappropriate and unacceptable.”",
+      "pull_quote": "Christian beliefs can be protected in theory but punished in practice whenever enough people react with hostility.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Two-day appeal from Tuesday, Dec. 8; father of seven; seven years at Cliff College; February 2023 posts; refused to delete; dismissed for bringing the college into disrepute; 2024 tribunal ruling; “heckler's veto”",
+          "source": "Christian Concern",
+          "url": "https://christianconcern.com/ccpressreleases/bible-college-lecturer-sacked-for-one-tweet-on-human-sexuality-takes-christian-free-speech-case-to-appeal-tribunal/",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "The posts (“If sin is no longer sin, we no longer need a Saviour.”); Cliff College: his language “is inappropriate and unacceptable”; Edwards: “I lost my vocation, my livelihood and our family home” and “Christian beliefs can be protected in theory but punished in practice whenever enough people react with hostility”",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/theologian-s-dismissal-over-homosexuality-tweet-faces-fresh-scrutiny-at-appeal",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Undated page",
+          "label": "Matthew 5:11 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%205%3A11&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/aaron-edwards-cliff-college-appeal-one-tweet.jpg",
+        "alt": "FNN graphic: one tweet, one appeal",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Bible college fired theologian Aaron Edwards over one 2023 tweet. His appeal opened Dec. 8: “I lost my vocation, my livelihood and our family home.”",
+        "caption": "FIRED OVER ONE TWEET"
+      }
+    },
+    {
+      "slug": "focus-ceo-jonathan-reyes-young-converts-on-fire",
+      "date": "2026-12-09",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“We Will See Something Amazing Happen”: New FOCUS Chief Jonathan Reyes Says Young Converts Are “On Fire”",
+      "deck": "FOCUS has missionaries on more than 200 campuses. Its new CEO says students are “tired of being isolated,” and SEEK expects some 30,000 in January.",
+      "byline": "By FNN Desk",
+      "body": "Jonathan Reyes took over FOCUS, the Fellowship of Catholic University Students, on Nov. 16. It has missionaries on more than 200 campuses. He told EWTN News that fewer Americans calling themselves Catholic is “not surprising.” What is “unexpected” is how many young people are converting, many of them “on fire.”\n\nThey are “tired of being isolated,” he said, and asking “real questions.” His method: “The way you spread the Gospel is one on one.” FOCUS's SEEK conference, Jan. 1-5, expects some 30,000 Catholics.",
+      "pull_quote": "I think weʼre at a moment when what we just need is more people willing to share their faith, and we will see something amazing happen.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Reyes to EWTN's Catherine Hadro (Dec. 4): “unexpected”; “on fire”; “not surprising”; “tired of being isolated”; “real questions”; “The way you spread the Gospel is one on one”; more than 200 campuses; SEEK Jan. 1-5, 2027, about 30,000 expected",
+          "source": "EWTN News",
+          "url": "https://www.ewtnnews.com/world/us/new-focus-president-jonathan-reyes-calls-cultural-moment-pivotal-as-young-people-convert",
+          "role": null
+        },
+        {
+          "date": "2026-10-07",
+          "label": "Reyes named CEO effective Nov. 16, succeeding founder Curtis Martin",
+          "source": "EWTN News",
+          "url": "https://www.ewtnnews.com/world/us/focus-names-jonathan-reyes-as-new-ceo",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Undated page",
+          "label": "1 Peter 3:15 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Peter%203%3A15&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/focus-ceo-jonathan-reyes-young-converts-on-fire.jpg",
+        "alt": "FNN graphic: young converts on fire",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "New FOCUS CEO Jonathan Reyes says young converts are “on fire” and “tired of being isolated.” SEEK expects some 30,000 in January.",
+        "caption": "FOCUS: YOUNG CONVERTS “ON FIRE”"
+      }
+    },
+    {
+      "slug": "kirk-cameron-adoption-glimpse-of-something-eternal",
+      "date": "2026-12-09",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“A Beautiful Glimpse of Something Eternal”: Kirk Cameron on Adopting Four Children, and What It Taught Him About God",
+      "deck": "Kirk and Chelsea Cameron, who was adopted herself, adopted four kids, then had two more. “Children are a gift from Heaven regardless of how they come to you.”",
+      "byline": "By FNN Desk",
+      "body": "Kirk Cameron and his wife, Chelsea, who was adopted herself, adopted four children before having two more, he said on a Dec. 2 podcast episode, The Christian Post reported. Adoption was never a “consolation prize.”\n\nHolding his son Jack the first time, he said, “I'm realizing this is my son. He's as much my son as if my wife had given birth to him.”\n\n“Children are a gift from Heaven regardless of how they come to you,” Cameron said. Through Jesus, “God offers adoption into his family to anyone and everyone who receives the Gospel by faith.”",
+      "pull_quote": "Children are a gift from Heaven regardless of how they come to you.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Dec. 2 podcast episode: four adopted children, then two biological; Chelsea adopted herself; “consolation prize”; “He's as much my son as if my wife had given birth to him”; “children are a gift from Heaven regardless of how they come to you”; “God offers adoption into his family to anyone and everyone who receives the Gospel by faith”",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/kirk-cameron-reveals-what-adoption-taught-him-about-god.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Undated page",
+          "label": "Psalm 68:6 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2068%3A6&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-cameron-adoption-glimpse-of-something-eternal.jpg",
+        "alt": "FNN graphic: a gift from Heaven",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Kirk Cameron on adopting four children: “Children are a gift from Heaven regardless of how they come to you.”",
+        "caption": "KIRK CAMERON ON ADOPTION"
+      }
+    },
+    {
+      "slug": "kirk-romans-8-28-there-is-a-god-and-i-am-not-him",
+      "date": "2026-12-09",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“There Is a God and I'm Not Him”: The Verse Charlie Kirk Named in His Last Interview, and the Family Living It Now",
+      "deck": "In his last Fox Nation interview, Kirk said Romans 8:28 set him free. This week Erika vowed she'll “never stop making my husband's dreams a reality.”",
+      "byline": "By FNN Desk",
+      "body": "Asked in his last Fox Nation interview for a quote he lives by, Charlie Kirk said, “I'm a Christian. I wear it on my sleeve.” Fox News says it was filmed hours before his assassination.\n\nHe named Romans 8:28: “God works all things for good for those who love him.” He called it “a very freeing and liberating verse,” even through “business closures or staff layoffs”: “there is a God and I'm not him and I surrender to his will.”\n\nOn Dec. 7, Erika Kirk wrote: “I'll never stop making my husband's dreams a reality.”",
+      "pull_quote": "There is a God and I'm not him and I surrender to his will.",
+      "record": [
+        {
+          "date": "2025-09-19",
+          "label": "Fox Nation, “Charlie Kirk: The Last Interview” (uploaded Sept. 19, 2025); FNN downloaded and transcribed the audio: “I'm a Christian. I wear it on my sleeve”; Romans 8:28, “which it says that God works all things for good for those who love him”; “a very freeing and liberating verse”; “business closures or staff layoffs”; “there is a God and I'm not him and I surrender to his will”",
+          "source": "YouTube (Fox Nation)",
+          "url": "https://www.youtube.com/watch?v=R0ukW4AzcSs",
+          "role": null
+        },
+        {
+          "date": "2026-09-10",
+          "label": "“In Charlie Kirk's final interview on @foxnation, filmed hours before his assassination, he opens up about the Bible verse that gives him peace”: Romans 8:28 (read via the X API; clip transcribed)",
+          "source": "Fox News on X",
+          "url": "https://x.com/FoxNews/status/2098071750714019899",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "“I'll never stop making my husband's dreams a reality, give our kids every opportunity to experience his incredible work, and make the mission of TPUSA known for generations.” (8:59 PM ET; read via the X API)",
+          "source": "Erika Kirk on X",
+          "url": "https://x.com/MrsErikaKirk/status/2130120144328503315",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Erika Kirk to present the Charlie Kirk Legacy Award at the 2026 Patriot Awards “for the second year in a row” (read via the X API)",
+          "source": "Fox Nation on X",
+          "url": "https://x.com/foxnation/status/2130089977296163055",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Erika Kirk on the planned Phoenix campus",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/erika-kirk-says-tpusa-fulfill-charlie-kirks-vision-campus-called-universal-studios-right",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Undated page",
+          "label": "Romans 8:28 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%208%3A28&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-romans-8-28-there-is-a-god-and-i-am-not-him.jpg",
+        "alt": "FNN graphic: Romans 8:28",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "In his last Fox Nation interview, Charlie Kirk named Romans 8:28: “there is a God and I'm not him and I surrender to his will.”",
+        "caption": "CHARLIE KIRK: ROMANS 8:28"
+      }
+    },
+    {
+      "slug": "sudan-church-of-christ-pastors-convicted-trespass-own-church",
+      "date": "2026-12-09",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "Convicted of Trespassing in Their Own Church: Sudan Fines Four Pastors and a Church Worker After a Nine-Year Case",
+      "deck": "An Omdurman court convicted the Sudanese Church of Christ leaders Nov. 30, ordered them evicted and fined each about $1,700. They paid and plan to appeal.",
+      "byline": "By FNN Desk",
+      "body": "On Nov. 30, a court in Omdurman, Sudan, convicted four pastors and a worker of the Sudanese Church of Christ of criminal trespass “for entering their own church property,” CSW reported. Each was fined about $1,700, Baptist Press said, and ordered evicted. They paid and plan to appeal.\n\nThe case began with 2017 arrests. They were acquitted in 2018 and again in 2020, but Sudan's Supreme Court overturned the acquittal in 2022, CSW said. Open Doors ranks Sudan fifth on its 2026 World Watch List.",
+      "pull_quote": "Remember them that are in bonds, as bound with them.",
+      "record": [
+        {
+          "date": "2026-12-01",
+          "label": "Nov. 30 conviction “for entering their own church property”; fine of 1 million Sudanese pounds (about GBP 1,280) each and “immediate eviction from the church premises”; 2017 arrests; 2018 and 2020 acquittals; 2022 Supreme Court reversal",
+          "source": "CSW",
+          "url": "https://www.csw.org.uk/press/four-reverends-and-employee-convicted-of-criminal-trespass-on-church-property/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "“the equivalent of nearly $1,700 each”; fines totaling $8,320 paid; appeal planned; Open Doors ranks Sudan fifth (read through WebFetch; curl 403)",
+          "source": "Baptist Press",
+          "url": "https://www.baptistpress.com/resource-library/news/pastors-worker-fined-for-trespassing-at-own-church-as-crisis-worsens-in-sudan/",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "date_label": "Undated page",
+          "label": "Hebrews 13:3 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2013%3A3&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/sudan-church-of-christ-pastors-convicted-trespass-own-church.jpg",
+        "alt": "FNN graphic: convicted in their own church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Sudan convicted four pastors and a church worker of trespassing “for entering their own church property.” They paid the fines and plan to appeal.",
+        "caption": "SUDAN: TRESPASSING IN THEIR OWN CHURCH"
       }
     },
     {
