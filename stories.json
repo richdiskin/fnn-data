@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-10-am",
+  "edition": "2026-12-10-pm1",
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T04:52:27-05:00",
+  "updated_at": "2026-12-10T13:57:47-05:00",
   "lead": "brandon-gill-32-freshman-top-republican-house-oversight-garcia-petty-investigations",
   "stories": [
     {
@@ -8361,6 +8361,68 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-says-satoshi-is-two-people",
+      "date": "2026-12-10",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Says Satoshi Nakamoto Is Two People, Claims He Has the Proof",
+      "deck": "He has also ruled out Peter Todd, Adam Back, Ossi Ketola, Craig Wright and Jack Dorsey. “All shall be told.”",
+      "byline": "By FNN Desk",
+      "body": "On Thursday afternoon, Clavicular responded to public demand for hints about the identity of Bitcoin’s creator.\n\n“No, Satoshi isn't Peter Todd, Adam Back, or Ossi Ketola,” he wrote.\n\nThen the twist: “Satoshi is actually two people, not one. One did the writing, the other helped with code. All shall be told.”\n\nHe went on to clear Craig Wright (“obviously a fraud”) and Jack Dorsey (“Not Jack either”).\n\nThe two names “will not be a surprise,” he said. “The level of proof I have” will be.\n\nHe did not give a date.",
+      "pull_quote": "Satoshi is actually two people, not one.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-says-satoshi-is-two-people.jpg",
+        "alt": "FNN graphic: Satoshi is actually two people",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular says Satoshi Nakamoto is two people, one who wrote and one who coded, and that he has the proof. “All shall be told.”",
+        "caption": "“SATOSHI IS ACTUALLY TWO PEOPLE.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-09",
+          "date_label": "Wednesday, Dec. 9, 3:52 p.m. ET, reply by @clavicular to @kanavtwt",
+          "label": "“Fake news,” his reply to a post saying he had confirmed Jack Dorsey as Satoshi.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2130767602783752580",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 1:08 p.m. ET, post by @clavicular",
+          "label": "“Lots of people want hints about Satoshi's identity before the reveal. No, Satoshi isn't Peter Todd, Adam Back, or Ossi Ketola. What has always thrown people off though: Satoshi is actually two people, not one. One did the writing, the other helped with code. All shall be told.” 2,218 likes, 92 reposts, 658 replies, 168,859 views as of 1:58 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131088736997757412",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 1:15 p.m. ET, reply by @clavicular to @Lithio31",
+          "label": "“Craig Wright is obviously a fraud” 281 likes, 13 reposts, 29 replies as of 1:56 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131090343474929719",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 1:15 p.m. ET, reply by @clavicular to @smoothmovee",
+          "label": "“Not Jack either” 54 likes as of 1:56 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131090402992075090",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 1:16 p.m. ET, reply by @clavicular to @lukecolaa",
+          "label": "“The names will not be a surprise, but it will be a surprise that they worked together pre-release, and the level of proof I have confirming the two names will be surprising. But it’s two names a lot of people have discussed as Satoshi candidates. This will just be the first time there is hard evidence.” 161 likes, 5 reposts, 27 replies as of 1:56 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131090782316605634",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-calls-jack-dorsey-satoshi-report-fake-news",
