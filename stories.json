@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-10-pm1",
+  "edition": "2026-12-10-pm2",
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T13:57:47-05:00",
+  "updated_at": "2026-12-10T15:59:54-05:00",
   "lead": "brandon-gill-32-freshman-top-republican-house-oversight-garcia-petty-investigations",
   "stories": [
     {
@@ -8361,6 +8361,60 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-robbed-of-time-person-of-the-year",
+      "date": "2026-12-10",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Reposts Claim He Was “Robbed” of TIME Person of the Year",
+      "deck": "TIME picked Anthropic CEO Dario Amodei. A fan made Clavicular a cover anyway. Clavicular would also like a new way of entering rooms.",
+      "byline": "By FNN Desk",
+      "body": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on Thursday morning.\n\nThirty-four minutes later, the account @Nicolasgrimoldi replied with an alternate cover, made by a fan: Clavicular, “AI researcher, content creator and market commentator.”\n\n“Clavicular got robbed,” the account wrote.\n\nClavicular reposted it at 2:56 p.m. Six minutes later, he addressed the matter personally.\n\n“I wish people still announced you like: ‘Here is Clavicular, mover of markets, king of looksmaxing, savior of crypto, the prophet’ Every time I walked into a room,” he wrote.\n\nAs of press time, the cover still says Amodei.",
+      "pull_quote": "Here is Clavicular, mover of markets, king of looksmaxing, savior of crypto, the prophet",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-robbed-of-time-person-of-the-year.jpg",
+        "alt": "FNN graphic: Clavicular got robbed",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "TIME named Dario Amodei Person of the Year. A fan account says Clavicular got robbed. Clavicular reposted it.",
+        "caption": "“CLAVICULAR GOT ROBBED.”"
+      },
+      "record": [
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 7:42 a.m. ET, post by @TIME",
+          "label": "“TIME’s new cover: Dario Amodei, the CEO of the world’s leading AI company Anthropic, is TIME’s 2026 Person of the Year.” 12,723 likes, 5,522,579 views as of 4 p.m. ET.",
+          "source": "X, @TIME",
+          "url": "https://x.com/TIME/status/2131006656469475441",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 8:16 a.m. ET, reply by @Nicolasgrimoldi to @TIME",
+          "label": "“Clavicular got robbed,” with a fan-made Person of the Year cover reading “CLAVICULAR, AI researcher, content creator and market commentator.” 1,123 likes, 95,546 views as of 4 p.m. ET.",
+          "source": "X, @Nicolasgrimoldi",
+          "url": "https://x.com/Nicolasgrimoldi/status/2131015192989319418",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 2:56 p.m. ET, repost by @clavicular",
+          "label": "Clavicular reposts the “Clavicular got robbed” post.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131115982110241086",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 3:02 p.m. ET, quote post by @clavicular",
+          "label": "“I wish people still announced you like: ‘Here is Clavicular, mover of markets, king of looksmaxing, savior of crypto, the prophet’ Every time I walked into a room.” 916 likes, 30 reposts, 138 replies, 39,816 views as of 3:59 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131117361285448136",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-says-satoshi-is-two-people",
