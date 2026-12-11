@@ -1,9 +1,287 @@
 {
-  "edition": "2026-12-10-pm3",
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T19:57:26-05:00",
-  "lead": "brandon-gill-32-freshman-top-republican-house-oversight-garcia-petty-investigations",
+  "edition": "2026-12-11-am",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T04:53:58-05:00",
+  "lead": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
   "stories": [
+    {
+      "slug": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · ARIZONA",
+      "headline": "SpaceX Wins in Cochise County: Zoning Commission Approves the $50 Billion Colossus 3 Data Center, 7-2",
+      "deck": "Most of 114 speakers asked for a no or a delay. The commission said yes late Wednesday, adding two water rules. A county development agreement is still needed.",
+      "body": "After more than nine hours, Cochise County's Planning and Zoning Commission voted 7-2 late Wednesday to approve SpaceX's special-use permit for the Colossus 3 AI data center campus. Most of the 114 speakers asked for a no or a delay.\n\nCommissioners kept the 13 conditions county staff recommended and added two: SpaceX must offset all the water the project uses, and can't use spray or mist cooling. \"I don't think that SpaceX is coming to town to blow $50,000,000,000 and then run off somewhere,\" Vice Chair Robert Montgomery said. Appeals to the Board of Supervisors are due within 15 days.",
+      "pull_quote": "I don't think that SpaceX is coming to town to blow $50,000,000,000 and then run off somewhere.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "Voted 7-2 late Wednesday; hearing of more than nine hours; 114 spoke, 81 opposed or asked to wait; 13 staff conditions plus two water rules (offset all water used; no spray or mist cooling); Montgomery: “I don't think that SpaceX is coming to town to blow $50,000,000,000 and then run off somewhere.”; appeal to supervisors within 15 days; SpaceX statement: “Cochise County approved the special use authorization for our planned campus in Arizona”",
+          "source": "Tucson Daily Brief (Nicholas De Leon)",
+          "url": "https://tucsondailybrief.com/news-reports/cochise-pzc-2026-12-09.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Approved SU26-22 for Colossus 3 by 7-2 after 11:30 p.m. Dec. 9; 13 staff conditions; net zero water use and ban on spray or misting cooling added; appeals within 15 calendar days; county development agreement needed before a building permit",
+          "source": "Energy News Beat (Clark Savage)",
+          "url": "https://energynewsbeat.co/ai/spacex-won-the-cochise-vote-the-3-6-billion-grid-pledge-is-still-a-pledge/",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Voted 7-2 late Wednesday “to approve the land use permit for SpaceX's proposed artificial intelligence data center campus”; almost 10-hour meeting; net-zero water use; evaporative spray cooling and misting banned; does not by itself allow construction",
+          "source": "Herald/Review, Sierra Vista (Matt Hickman)",
+          "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-05",
+          "label": "FNN, Dec. 5: county staff recommended approval with 13 conditions; $50 billion project “which Musk calls Colossus 3” (Arizona Daily Star)",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/spacex-colossus-3-cochise-staff-recommend-approval-13-conditions-dec-9/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cochise-county-approves-spacex-colossus-3-data-center-7-2-vote.jpg",
+        "alt": "FNN graphic: Cochise County approves Colossus 3, 7-2",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX wins in Cochise County: the zoning commission approved the $50 billion Colossus 3 data center 7-2, adding rules that SpaceX offset all the water it uses.",
+        "caption": "COLOSSUS 3: APPROVED 7-2"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-11"
+    },
+    {
+      "slug": "trump-executive-order-visa-screening-hostility-americans-extremism-fraud",
+      "section": "freedom",
+      "kicker": "BORDER · VISA SCREENING",
+      "headline": "Trump Orders Visa Officers to Screen for Hostility to Americans, and for Support of Sex Crimes, Trafficking and Fraud",
+      "deck": "The order tells the State Department and USCIS to keep out foreign nationals who back violence, fraud or extremism. The White House cites the Pensacola shooter.",
+      "body": "President Trump signed an executive order Thursday directing the State Department and U.S. Citizenship and Immigration Services to tighten screening of foreign nationals seeking to enter the country.\n\nOfficers must consider whether an applicant has engaged in or expressed support for sex crimes against women or children, human or sex trafficking, violence against law enforcement, or fraud against the U.S. government. They must also weigh “hostility to Americans as a group,” including toward U.S. culture, government and founding principles. The White House: “Our Nation should not welcome aliens who are likely to take hostile actions against” Americans.",
+      "pull_quote": "aliens who are likely to take hostile actions against the citizens, culture, Government, institutions, or founding principles",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Executive order “Protecting Americans from Foreign Extremism”: “Our Nation should not welcome aliens who are likely to take hostile actions against the citizens, culture, Government, institutions, or founding principles of the United States.”; Sec. 3 lists the considerations for visa issuance",
+          "source": "The White House (executive order)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Directs State and USCIS to prevent entry of aliens who “engage in nefarious conduct, espouse extremist beliefs”; “hostility to Americans as a group, nationality, or historical people, including its citizens, culture, government, institutions, or founding principles of our great Nation”",
+          "source": "The White House (fact sheet)",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Signed an executive order tightening vetting, “requiring visa officers to consider whether applicants harbor hostility toward Americans”; White House cites the Pensacola shooter and a child-exploitation case; White House spokeswoman Lauren Bis: “This action by President Trump puts the safety of the American people first.”",
+          "source": "Fox News (Jasmine Baehr)",
+          "url": "https://www.foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-executive-order-visa-screening-hostility-americans-extremism-fraud.jpg",
+        "alt": "FNN graphic: Trump visa screening order",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump ordered visa officers to weigh applicants' hostility to Americans and any support for sex crimes, trafficking, violence or fraud: “the safety of the American people first.”",
+        "caption": "VISA SCREENING: HOSTILITY COUNTS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-11"
+    },
+    {
+      "slug": "iran-war-powers-passed-213-208-all-nine-massachusetts-democrats-voted-yes",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · IRAN WAR POWERS",
+      "headline": "All Nine Massachusetts House Democrats Voted to Pull U.S. Forces From the Iran Fight. Trump: Democrats Want Us to “Quit”",
+      "deck": "The House passed Massie's war powers resolution 213-208 Thursday; four Republicans voted yes. Trump, a day earlier: the U.S. is “in the process of winning.”",
+      "body": "The House voted 213-208 Thursday to direct President Trump to remove U.S. forces from hostilities with Iran absent Congress's authorization. All nine Massachusetts Democrats voted yes, the clerk's roll call shows. Four Republicans joined them.\n\nThe day before, Trump wrote on Truth Social: “We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!” The White House said the measure would “legislate away essential Article II authority.”",
+      "pull_quote": "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Roll call 354, H.Con.Res. 126, 5:38 PM: Passed 213-208; Massachusetts: Auchincloss, Clark (MA), Keating, Lynch, McGovern, Moulton, Neal, Pressley, Trahan, all Yea; R 4-207, D 209-0",
+          "source": "Office of the Clerk, U.S. House",
+          "url": "https://clerk.house.gov/evs/2026/roll354.xml",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Fourth time the House voted to rebuke Trump on the conflict; Massie introduced it; Davidson, Fitzpatrick and Mace also voted yes",
+          "source": "CBS News (Caitlin Yilek)",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "White House urged lawmakers to oppose it, arguing it would “legislate away essential Article II authority and would create immediate, material risks to U.S. forces and missions”",
+          "source": "Just the News (Misty Severi)",
+          "url": "https://justthenews.com/government/congress/four-house-republicans-vote-democrats-rebuke-trump-over-iran-conflict",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Trump on Truth Social, Dec. 9, 6:58 PM ET: “We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!”",
+          "source": "IBTimes UK (Robert Gorgonio)",
+          "url": "https://www.ibtimes.co.uk/trump-us-troops-iran-war-withdrawal-1837949",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Trump: “the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!”",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Trump wrote Wednesday: “We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit”",
+          "source": "Stars and Stripes (Matthew Adams)",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/iran-war-powers-passed-213-208-all-nine-massachusetts-democrats-voted-yes.jpg",
+        "alt": "FNN graphic: all nine Massachusetts Democrats vote yes on Iran war powers",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "All nine Massachusetts House Democrats voted to direct Trump to pull U.S. forces from hostilities with Iran. Trump: “the Democrats are demanding that we bring home the troops, and quit.”",
+        "caption": "MASSACHUSETTS: 9 OF 9 VOTE YES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-11"
+    },
+    {
+      "slug": "omar-abolish-ice-post-day-of-chief-craig-bell-funeral",
+      "section": "freedom",
+      "kicker": "MINNESOTA · ILHAN OMAR · ICE",
+      "headline": "On the Day Minnesota Buried Slain Police Chief Craig Bell, Rep. Ilhan Omar Posted: “Abolish ICE”",
+      "deck": "Bell was shot Dec. 4 confronting people breaking into his vehicle. His funeral was Wednesday at noon. Omar's post came at 2:55 p.m. that day.",
+      "body": "Elko New Market Police Chief Craig Bell, 55, was shot and killed Dec. 4 outside his south Minneapolis home after confronting people breaking into his vehicle, MPR News reported. Mourners gathered for his funeral Wednesday, Dec. 9, at Mount Olivet Lutheran Church.\n\nAt 2:55 p.m. ET that day, Rep. Ilhan Omar posted on X: “ICE is a rogue agency beyond reform.” Then: “We need to shut this facility down and abolish ICE.” Five days earlier she posted condolences to Bell's family. Federal officials say a suspect entered the country illegally; the sheriff says ICE issued no detainer before Bell's death.",
+      "pull_quote": "We need to shut this facility down and abolish ICE.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "Omar on X, Dec. 9, 2:55 PM ET: “ICE is a rogue agency beyond reform. I hosted a field hearing with @RepAnalilia and @LtGovFlanagan to share an update on the inhumane conditions we observed in ICE's recently opened detention center in Appleton. We need to shut this facility down and abolish ICE.”",
+          "source": "Rep. Ilhan Omar on X",
+          "url": "https://x.com/Ilhan/status/2130753138353230222",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Funeral at Mount Olivet Lutheran Church in Minneapolis Wednesday; service set for noon; Bell, 55, shot and killed Friday, off duty, when he confronted people breaking into his vehicle outside his south Minneapolis home",
+          "source": "MPR News",
+          "url": "https://www.mprnews.org/story/2026/12/09/craig-bell-elko-new-market-police-chief-funeral-draws-friends-family-colleagues",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Omar on X, Dec. 4: “This morning, Elko New Market Police Chief Craig Bell was killed in a horrific act of violence while off duty in Minneapolis. My condolences are with his family and loved ones.”",
+          "source": "Rep. Ilhan Omar on X",
+          "url": "https://x.com/Ilhan/status/2128951396171145282",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "DHS and ICE say suspect entered the U.S. illegally; Hennepin County Sheriff's Office: “ICE did not issue civil immigration detainers or judicial warrants in any of Mr. Nicholas-Rodriguez's previous ten bookings”; detainer issued only after Bell's death",
+          "source": "WDIO",
+          "url": "https://www.wdio.com/top-stories/federal-state-authorities-clash-over-immigration-questions-in-chief-bell-killing-investigation/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/omar-abolish-ice-post-day-of-chief-craig-bell-funeral.jpg",
+        "alt": "FNN graphic: Omar posts abolish ICE on the day of Chief Bell's funeral",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "On the day Minnesota buried slain Police Chief Craig Bell, Rep. Ilhan Omar posted: “We need to shut this facility down and abolish ICE.”",
+        "caption": "“ABOLISH ICE,” ON FUNERAL DAY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-11"
+    },
+    {
+      "slug": "hoax-musk-scholarship-spacex-job-jacky-liang-son-fake-statement",
+      "section": "hoax",
+      "kicker": "HOAX FILES · THE RECORD",
+      "headline": "The “Elon Musk Official Statement” Offering a Scholarship and SpaceX Job to Jacky Liang's Son? Fake, Fact-Checkers Find",
+      "deck": "A Dec. 7 X post pitched a long, emotional “statement” as Musk's own. Lead Stories: “There is no evidence Musk made such an offer.”",
+      "body": "On Dec. 7, an X account posted what it called an “ELON MUSK OFFICIAL STATEMENT”: a long, emotional message offering slain chef Jacky Liang's 11-year-old son “a fully funded scholarship through university” and a SpaceX job at 18. It spread widely.\n\nFake, fact-checkers say. Lead Stories: “There is no evidence Musk made such an offer.” IBTimes UK called the claim false; Meaww called the post “fabricated.” What Musk did post: “I will too,” replying to Changpeng Zhao, who said he was donating to the family's fundraiser. No scholarship, no job offer.",
+      "pull_quote": "There is no evidence Musk made such an offer.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Post labeled “ELON MUSK OFFICIAL STATEMENT”: “I am offering him a fully funded scholarship through university. I am also offering him an opportunity to join SpaceX when he turns 18”; about 948,700 views when read Dec. 11",
+          "source": "Post by @jimmieX07 on X",
+          "url": "https://x.com/jimmieX07/status/2129942630737793238",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "“No, that's not true: There is no evidence Musk made such an offer.”; Musk replied “I will too” to Changpeng Zhao's post about donating to the family's GoFundMe",
+          "source": "Lead Stories (Ed Payne)",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-elon-musk-did-not-say-he-would-give-jacky-liangs-son-a-fully-funded-college-scholarship-and-spacex-job.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "“a viral claim that Elon Musk offered Liang's 11-year-old son a scholarship and future SpaceX job is false”; “No statement from Musk or SpaceX confirms either offer.”",
+          "source": "IBTimes UK (James RJ Florentino)",
+          "url": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "“Fact Check: The claim is false”; “The viral post is fabricated.”; the post “carries a Community Note stating that Musk did not make such an offer”",
+          "source": "Meaww (Shanmugapriya Murugesan)",
+          "url": "https://news.meaww.com/fact-check-did-elon-musk-offer-jacky-liangs-son-a-scholarship-and-a-job-at-spacex",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Musk's reply to Zhao “said only ‘I will too.’ It gave no amount and made no mention of tuition or employment.”",
+          "source": "CanMen",
+          "url": "https://canmen.ca/en/news/jacky-liang-elon-musk-donation-scholarship-fact-check-december-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Musk reply to @cz_binance, Dec. 8, 12:52 AM ET: “@cz_binance I will too”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2130178708506132830",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Zhao: donating in Liang's memory “to support his wife, 11-year-old son and 75-year-old mother”",
+          "source": "Changpeng Zhao on X",
+          "url": "https://x.com/cz_binance/status/2130168915754156081",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/hoax-musk-scholarship-spacex-job-jacky-liang-son-fake-statement.jpg",
+        "alt": "FNN graphic: fake Musk scholarship statement",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The viral “Elon Musk official statement” offering a scholarship and SpaceX job to Jacky Liang's son? Fake, fact-checkers find. Musk's actual reply about donating: “I will too.”",
+        "caption": "FAKE “MUSK STATEMENT”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-11"
+    },
     {
       "slug": "brandon-gill-32-freshman-top-republican-house-oversight-garcia-petty-investigations",
       "section": "freedom",
@@ -13871,6 +14149,251 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-lets-pick-up-the-mic-utah-students-legacy-award",
+      "date": "2026-12-11",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“Let's Pick Up the Mic”: Two Utah Students Who Would Not Stay Quiet Receive the Charlie Kirk Legacy Award From Erika",
+      "deck": "New overnight: Erika Kirk gave the Charlie Kirk Legacy Award to two University of Utah students, Rylie Barnes and Riley Beesley, who spoke up for Charlie.",
+      "byline": "By FNN Desk",
+      "body": "At Fox Nation's Patriot Awards in Washington on Thursday night, Dec. 10, Erika Kirk presented the second annual Charlie Kirk Legacy Award to University of Utah students Rylie Barnes and Riley Beesley. Fox News said they “spoke out in defense of Charlie Kirk following his assassination.”\n\nErika: “Tonight's recipients proved him right.” Beesley: Kirk's death “was my turning point. It was America's turning point.” A student in the video package had a message for those afraid to speak: “be not afraid, be willing to push back.” And: “let's pick up the mic.”",
+      "pull_quote": "be not afraid, be willing to push back.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Fox News video, “Patriot Awards honor two Utah students carrying on Charlie Kirk's legacy” (audio transcribed by FNN, faster-whisper medium.en): Erika: “Tonight's recipients proved him right.”; Beesley: “His death, as I witnessed it at Utah Valley University on September 10, 2025 was my turning point. It was America's turning point”; student: “be not afraid, be willing to push back.” ... “let's pick up the mic. Let's do what Charlie Kirk did. Let's be like Charlie Kirk.”",
+          "source": "Fox News Video",
+          "url": "https://www.foxnews.com/video/6409540668112",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Barnes and Beesley “accepted the second annual ‘Charlie Kirk Legacy Award’”; Erika hired an attorney for the pair; investigation dismissed; Utah College Republicans holding “Prove Me Wrong” events",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/list-honorees-8th-annual-fox-nation-patriot-awards",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Fox News on X, 8:48 PM ET: “Two University of Utah students who spoke out in defense of Charlie Kirk following his assassination are now being honored with an award bearing his name.” ... “for publicly expressing their conservative beliefs on campus.”",
+          "source": "Fox News on X",
+          "url": "https://x.com/FoxNews/status/2131204434986143930",
+          "role": null
+        },
+        {
+          "date": "2026-09-18",
+          "label": "University notified Barnes and Beesley they may have violated its “Threatening or Endangering Behavior” standard; post drew 6.3 million views; Erika retained legal counsel; inquiries dismissed",
+          "source": "Deseret News (Brigham Tomco)",
+          "url": "https://www.deseret.com/politics/2026/09/16/university-of-utah-investigates-students-over-charlie-kirk-cake-x-post/",
+          "role": null
+        },
+        {
+          "date": "2026-09-17",
+          "label": "University dismissed the inquiries; “neither student ever faced expulsion”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/university-drops-probe-into-campus-republicans-accused-of-doxxing-in-viral-post-against-political-violence",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Undated page",
+          "label": "Joshua 1:9 (KJV): “be not afraid, neither be thou dismayed”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9%3BMatthew+19%3A14%3BPsalm+127%3A3%3BActs+4%3A29%3BPsalm+34%3A8%3BIsaiah+61%3A3%3BPsalm+68%3A6&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-lets-pick-up-the-mic-utah-students-legacy-award.jpg",
+        "alt": "FNN graphic: let's pick up the mic",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Erika Kirk gave the Charlie Kirk Legacy Award to two Utah students who spoke up for Charlie: “let's pick up the mic.”",
+        "caption": "“LET'S PICK UP THE MIC”"
+      }
+    },
+    {
+      "slug": "harvard-catholic-conversion-classes-triple-holy-spirit",
+      "date": "2026-12-11",
+      "section": "faith",
+      "kicker": "REVIVAL ON CAMPUS",
+      "headline": "“It Is Good That You Exist”: Harvard's Catholic Conversion Classes Have More Than Tripled",
+      "deck": "Classes for students exploring Catholicism grew from 15 to 50 or 60 in three years. Weekly dinners now top 200. The chaplain credits the Holy Spirit.",
+      "byline": "By FNN Desk",
+      "body": "Harvard's Catholic chaplain, Father Nathaniel Sanders, says about 60 students are expected to enter the Church or complete initiation this year, up from just over 40 last year, Fox News reported Dec. 10. “So we have about 50 to 60 students in the class this year. Three years ago, that was 15,” he said. Weekly dinners now draw more than 200.\n\nAsked why: “The short answer is the Holy Spirit, grace, God is at work in people's souls.” And: “It is good that you exist, and we want to tell you you're also meant for something far beyond this world.”",
+      "pull_quote": "The short answer is the Holy Spirit, grace, God is at work in people's souls.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Roughly 60 expected to enter or complete initiation this year, up from just over 40; “So we have about 50 to 60 students in the class this year. Three years ago, that was 15.”; dinners from 50-75 to more than 200; “The short answer is the Holy Spirit, grace, God is at work in people's souls.”; “It is good that you exist, and we want to tell you you're also meant for something far beyond this world.”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/harvard-catholic-conversion-classes-triple-students-search-lasting-meaning-campus",
+          "role": null
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Over 40 students and faculty baptized or received into the Catholic Church last year, with 60 expected now",
+          "source": "Fox News (Madison Colombo)",
+          "url": "https://www.foxnews.com/media/harvard-chaplain-sees-holy-spirit-work-catholic-conversions-surge-among-students-faculty",
+          "role": null
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Sanders counts more than 40 conversions in the past year and expects at least 60 this year",
+          "source": "InfoVaticana",
+          "url": "https://infovaticana.com/en/2026/12/06/harvards-catholic-chaplain-counts-more-than-40-conversions-in-the-past-year-and-expects-at-least-60-this-year/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/harvard-catholic-conversion-classes-triple-holy-spirit.jpg",
+        "alt": "FNN graphic: Harvard Catholic conversion classes more than triple",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Harvard's Catholic conversion classes grew from 15 to 50 or 60 in three years. The chaplain: “The short answer is the Holy Spirit.”",
+        "caption": "HARVARD: “THE HOLY SPIRIT”"
+      }
+    },
+    {
+      "slug": "summit-church-fourth-circuit-chatham-county-rluipa",
+      "date": "2026-12-11",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Not a Place to Call Home for That Size of a Church”: Appeals Court Backs North Carolina Congregation",
+      "deck": "The 4th Circuit ruled Thursday that federal religious land-use law covers Chatham County's denial of The Summit Church's rezoning request. Injunction stands.",
+      "byline": "By FNN Desk",
+      "body": "When The Summit Church sought to rezone land in Chatham County, North Carolina, for a new campus, the county Board chair said: “Chatham County is not a place to call home for that size of a church.” Commissioners denied the request.\n\nOn Thursday, the 4th U.S. Circuit Court of Appeals upheld a preliminary injunction barring the county from further action against the church's plan. “Here, the County's denial of the Church's conditional rezoning application is plainly within the scope of RLUIPA,” Judge Barbara Milano Keenan wrote. The injunction is preliminary; the lawsuit continues.",
+      "pull_quote": "Chatham County is not a place to call home for that size of a church.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Opinion, No. 25-1832, decided Dec. 10, 2026, Keenan writing: Board Chair: “Chatham County is not a place to call home for that size of a church”; “Here, the County's denial of the Church's conditional rezoning application is plainly within the scope of RLUIPA.”; affirmed",
+          "source": "U.S. Court of Appeals for the 4th Circuit",
+          "url": "https://www.ca4.uscourts.gov/opinions/251832.U.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Panel upheld a preliminary injunction barring the county from taking further action against the church's plan; Judge Osteen issued the injunction in June 2025",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/appeals-court-sides-with-summit-church-over-land-use-for-campus.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "First Liberty release: DOJ participated in oral argument supporting the church; Gardner and Lin quotes",
+          "source": "First Liberty Institute",
+          "url": "https://firstliberty.org/media/summitchurch/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "4th Circuit upheld the church's injunction against Chatham County",
+          "source": "Carolina Journal",
+          "url": "https://www.carolinajournal.com/4th-circuit-upholds-churchs-injunction-against-chatham-county/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/summit-church-fourth-circuit-chatham-county-rluipa.jpg",
+        "alt": "FNN graphic: appeals court backs Summit Church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A county board chair said Chatham County “is not a place to call home for that size of a church.” The 4th Circuit backed The Summit Church.",
+        "caption": "4TH CIRCUIT BACKS THE CHURCH"
+      }
+    },
+    {
+      "slug": "china-ding-xingan-house-church-formal-arrest-indonesia-training",
+      "date": "2026-12-11",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "Arrested After a Week of Bible Training Abroad: A Chinese House Church Leader Faces Charges Over a Trip to Indonesia",
+      "deck": "Prosecutors approved the formal arrest of Ding Xing'an, held since police broke up a Sunday service in Jiangxi in October. His family's petition was rejected.",
+      "byline": "By FNN Desk",
+      "body": "Chinese authorities have formally arrested house church leader Ding Xing'an in Jiangxi province, ChinaAid reported Dec. 9. A Nov. 24 notice says prosecutors approved his arrest for suspected “organizing others to illegally cross national borders.” The accusation stems from a September trip to Indonesia for a weeklong evangelism training course.\n\nPolice broke up a Sunday service Oct. 18; Ding has been held since. Lawyers' appeal and the family's petition were rejected. The Free China Movement: the charge “has not been tried and it has not been proven,” and it calls on authorities to “drop the charge, or try it openly.”",
+      "pull_quote": "An accusation is not a verdict.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "Formally arrested; Nov. 24 notice: suspicion of “organizing others to illegally cross national borders”; Oct. 18 raid on a Sunday service; criminal detention from Oct. 19; Indonesia trip for “a weeklong evangelism training course”; Nov. 20 legal opinion and family petition rejected",
+          "source": "ChinaAid (Gao Zhensai)",
+          "url": "https://chinaaid.org/news/chinese-authorities-formally-arrest-house-church-leader-over-overseas-christian-training/",
+          "role": null
+        },
+        {
+          "date": "2026-10-27",
+          "label": "Ding and Liang Youping still held after raids that detained 27 Christians; trip to Indonesia for a seven-day theological training course; Bob Fu quote",
+          "source": "ChinaAid",
+          "url": "https://chinaaid.org/news/two-chinese-house-church-leaders-detained-after-police-raids/",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "label": "“The charge has not been tried and it has not been proven.” ... “an accusation is not a verdict”; “Drop the charge, or try it openly.”; one-week Bible-training trip",
+          "source": "Free China Movement (statement)",
+          "url": "https://freechina.live/english/english-press-releases-statements/free-china-movement-statement-formal-arrest-pingxiang-preacher-ding-xingan-november-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Undated page",
+          "label": "Acts 4:29 (KJV)",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9%3BMatthew+19%3A14%3BPsalm+127%3A3%3BActs+4%3A29%3BPsalm+34%3A8%3BIsaiah+61%3A3%3BPsalm+68%3A6&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/china-ding-xingan-house-church-formal-arrest-indonesia-training.jpg",
+        "alt": "FNN graphic: Chinese house church leader formally arrested",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Chinese authorities formally arrested house church leader Ding Xing'an over a week of evangelism training in Indonesia. “An accusation is not a verdict.”",
+        "caption": "ARRESTED OVER BIBLE TRAINING"
+      }
+    },
+    {
+      "slug": "revel-couple-70s-adopt-four-siblings-forsyth",
+      "date": "2026-12-11",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“They Came From My Own Womb”: After Losing Their Son, a North Carolina Couple in Their 70s Adopted Four Siblings",
+      "deck": "Bernard and Brenda Revel waited 11 years to foster, then opened their home to a sister and her three little brothers. Brenda says God led them to adopt.",
+      "byline": "By FNN Desk",
+      "body": "After losing their only biological son to gun violence in 2010, Bernard and Brenda Revel of Forsyth County, North Carolina, registered to become foster parents. “For 11 years, they waited,” a GoFundMe for the family says, “and then they opened their hearts to 4 young children,” a sister and her three little brothers. Brenda is 70; Bernard is 77.\n\nWXII reported that Brenda felt strongly that God was leading them to adopt. “I love them,” she said. “I may not have given birth to them, but I feel like they came from my own womb.”",
+      "pull_quote": "I may not have given birth to them, but I feel like they came from my own womb.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Couple in their 70s; lost only biological son to gun violence; raising four siblings; Brenda “felt strongly that God was leading her and her husband to adopt the children”; “I love them. I may not have given birth to them, but I feel like they came from my own womb,” Brenda said.",
+          "source": "WXII 12 News",
+          "url": "https://www.wxii12.com/article/western-nc-couple-opens-home-to-four-siblings-after-tragedy/74668955",
+          "role": null
+        },
+        {
+          "date": "2026-11-07",
+          "label": "Brenda 70, Bernard 77; son died in 2010; “Instead of becoming bitter and enraged, they registered to become foster parents.”; “For 11 years, they waited, and then they opened their hearts to 4 young children”; children ages 8 months to 6 years",
+          "source": "GoFundMe campaign",
+          "url": "https://www.gofundme.com/f/a-minivan-for-brenda-and-bernards-family",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/revel-couple-70s-adopt-four-siblings-forsyth.jpg",
+        "alt": "FNN graphic: they came from my own womb",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "After losing their son, Bernard and Brenda Revel, in their 70s, adopted four siblings. Brenda: “I feel like they came from my own womb.”",
+        "caption": "“CAME FROM MY OWN WOMB”"
       }
     },
     {
