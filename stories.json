@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-11-mog1",
+  "edition": "2026-12-11-mog2",
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T08:02:42-05:00",
+  "updated_at": "2026-12-11T18:02:06-05:00",
   "lead": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
   "stories": [
     {
@@ -8639,6 +8639,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "sam-altman-tells-clavicular-we-mogged",
+      "date": "2026-12-11",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Sam Altman Tells Clavicular: “We Mogged”",
+      "deck": "Clavicular gave OpenAI’s new model a review. OpenAI’s CEO answered in Clavicular’s own vocabulary.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has reviewed an AI model.\n\nOpenAI calls the model “our best coding model ever.” At 4:17 p.m. Friday, about two hours after OpenAI began rolling out GPT-6.3 Astra, Clavicular wrote: “Can confirm 6.3 is an amazing model. Well done OpenAI.”\n\nThirty-four minutes later, OpenAI CEO Sam Altman replied: “!” Then: “we mogged.”\n\nClavicular reposted the reply at 5:39 p.m.\n\nBy evening, Clavicular’s review had 7,396 likes and 312,296 views. Altman’s reply had 5,889 likes and 135,402 views.\n\nNeither man said what Clavicular used the model for.",
+      "pull_quote": "we mogged",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/sam-altman-tells-clavicular-we-mogged.jpg",
+        "alt": "FNN graphic: We Mogged",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular praised OpenAI’s new model. Sam Altman replied: “we mogged.”",
+        "caption": "WE MOGGED"
+      },
+      "record": [
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 4:17 p.m. ET, post by @clavicular",
+          "label": "“Can confirm 6.3 is an amazing model. Well done OpenAI.” 7,396 likes, 265 reposts, 287 replies, 312,296 views as of about 6 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131498515415355899",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 4:51 p.m. ET, reply by @sama",
+          "label": "Sam Altman replied to Clavicular: “!” and “we mogged.” 5,889 likes, 234 reposts, 252 replies, 135,402 views as of about 6 p.m. ET. Clavicular reposted it at 5:39 p.m. ET.",
+          "source": "X, @sama",
+          "url": "https://x.com/sama/status/2131507140171030579",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 2:11 p.m. ET, post by @OpenAI",
+          "label": "OpenAI announced GPT-6.3 Astra: “Rolling out today.” In a follow-up post at 2:57 p.m. ET (https://x.com/OpenAI/status/2131478545449046096), OpenAI wrote: “It’s our best coding model ever.”",
+          "source": "X, @OpenAI",
+          "url": "https://x.com/OpenAI/status/2131466959531442389",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "hasan-piker-answers-clavicular-confidencemaxx",
