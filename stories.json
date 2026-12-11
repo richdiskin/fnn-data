@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-11-am",
+  "edition": "2026-12-11-mog1",
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T04:53:58-05:00",
+  "updated_at": "2026-12-11T08:02:42-05:00",
   "lead": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
   "stories": [
     {
@@ -8639,6 +8639,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "hasan-piker-answers-clavicular-confidencemaxx",
+      "date": "2026-12-11",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Hasan Piker Answers Clavicular With One Word: “Confidencemaxx”",
+      "deck": "Overnight, Piker replied to Clavicular’s rejection of confidence advice. The reply is one word.",
+      "byline": "By FNN Desk",
+      "body": "Hasan Piker has answered.\n\nAt 12:44 a.m. Friday, Piker replied to Clavicular with a single word: “confidencemaxx.”\n\nThe post he answered was Clavicular’s review of advice from a stream clip. In the clip, Piker said confidence matters “almost as much” as “your physical looks.” At 7:27 p.m. Thursday, Clavicular wrote: “‘Just be confident’ yea f*** you.”\n\nBy Friday morning, Piker’s one-word reply had 23,229 likes and 154,952 views. Clavicular’s post had 20,829 likes and 939,616 views.\n\nClavicular has not answered the answer.",
+      "pull_quote": "confidencemaxx",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/hasan-piker-answers-clavicular-confidencemaxx.jpg",
+        "alt": "FNN graphic: Confidencemaxx",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Hasan Piker replied to Clavicular with one word: “confidencemaxx.”",
+        "caption": "CONFIDENCEMAXX"
+      },
+      "record": [
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 7:27 p.m. ET, quote post by @clavicular",
+          "label": "“‘Just be confident’ yea f*** you.” (expletive masked by FNN) 20,829 likes, 512 reposts, 710 replies, 939,616 views as of about 8:03 a.m. ET Friday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131184038282973320",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 12:44 a.m. ET, reply by @hasanthehun",
+          "label": "Hasan Piker replied to Clavicular: “confidencemaxx.” 23,229 likes, 236 reposts, 48 replies, 154,952 views as of about 8:03 a.m. ET.",
+          "source": "X, @hasanthehun",
+          "url": "https://x.com/hasanthehun/status/2131263947479392391",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 6:51 p.m. ET, post by @TheClavCel",
+          "label": "Clip of Hasan Piker: “...your confidence is what matters almost as much as your physical looks... your aesthetic presentation, he’s just doubling down.” Piker does not say Clavicular’s name in the clip.",
+          "source": "X, @TheClavCel",
+          "url": "https://x.com/TheClavCel/status/2131175048320791024",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-hasan-piker-just-be-confident",
