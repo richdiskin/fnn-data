@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-11-mog2",
+  "edition": "2026-12-11-mog3",
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T18:02:06-05:00",
+  "updated_at": "2026-12-11T20:00:24-05:00",
   "lead": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
   "stories": [
     {
@@ -8639,6 +8639,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-jaw-surgery-is-now-double-jaw-surgery",
+      "date": "2026-12-11",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular’s Jaw Surgery Is Now Two Jaw Surgeries",
+      "deck": "After a full clinical workup, the plan was upgraded from one jaw to both. Clavicular is “hyped to ascend.”",
+      "byline": "By FNN Desk",
+      "body": "Clavicular’s jaw surgery has been upgraded to two jaws.\n\nOn Friday evening, JawHacks, whom Clavicular has said is guiding his jaw surgery journey, posted that the two “met with the jaw surgeon for a full clinical workup.”\n\nThe verdict: “It will be a double jaw surgery, not a single.”\n\nThe listed findings included a “maxillary cant and yaw” and a “resting lip toothshow deficiency of ~2mm.” JawHacks wrote that Clavicular was “staring down the barrel of the segmental Lefort that awaits him.”\n\nOne minute later, Clavicular replied: “Hyped to ascend.”\n\nNeither post gives a surgery date.",
+      "pull_quote": "Hyped to ascend",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-jaw-surgery-is-now-double-jaw-surgery.jpg",
+        "alt": "FNN graphic: Double Jaw",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular’s jaw surgery is now a double jaw surgery. His reply: “Hyped to ascend.”",
+        "caption": "DOUBLE JAW"
+      },
+      "record": [
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 7:28 p.m. ET, post by @JawHacks",
+          "label": "“Today Clav and I met with the jaw surgeon for a full clinical workup.” ... “It will be a double jaw surgery, not a single.” ... “Clav staring down the barrel of the segmental Lefort that awaits him.” 97 likes, 3 reposts, 10 replies, 6,245 views as of about 8 p.m. ET.",
+          "source": "X, @JawHacks",
+          "url": "https://x.com/JawHacks/status/2131546640037069301",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "date_label": "Friday, Dec. 11, 7:29 p.m. ET, reply by @clavicular",
+          "label": "“Hyped to ascend” 141 likes, 2 reposts, 12 replies, 3,502 views as of about 8 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131546975241937406",
+          "role": null
+        },
+        {
+          "date": "2026-11-29",
+          "date_label": "Sunday, Nov. 29, post by @clavicular",
+          "label": "“Have to fly to NJ tmr to meet with a Doctor. Jawhacks is guiding me on my BSSO journey.”",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2127147057622528254",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "sam-altman-tells-clavicular-we-mogged",
