@@ -1,9 +1,288 @@
 {
-  "edition": "2026-12-11-mog4",
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T21:57:36-05:00",
-  "lead": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
+  "edition": "2026-12-12-am",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T04:48:44-05:00",
+  "lead": "shotwell-2-million-spacex-shares-finally-flowing-kids-trump-accounts-bravo-gwynne",
   "stories": [
+    {
+      "slug": "shotwell-2-million-spacex-shares-finally-flowing-kids-trump-accounts-bravo-gwynne",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · TRUMP ACCOUNTS",
+      "headline": "“Finally Flowing!”: Gwynne Shotwell's Gift of More Than 2 Million SpaceX Shares Is Landing in Kids' Trump Accounts",
+      "deck": "The SpaceX president and her husband, Robert, are giving a share apiece to kids 11 to 17 in lower-income ZIP codes. Elon Musk: “Bravo, Gwynne!”",
+      "body": "SpaceX President Gwynne Shotwell had news for parents Thursday evening: “Robert's and my SpaceX shares are finally flowing! Yay!”\n\nThe couple's gift of more than 2 million shares goes a share apiece to Trump Account holders ages 11 to 17 in ZIP codes with median family incomes of $57,000 or less, CNBC reported. “Please sign your children up for their Accounts,” Shotwell wrote. “I want every share in a child's control — not sitting in a black hole!”\n\nElon Musk's reply: “Bravo, Gwynne!” SpaceX closed at $139.22 a share Thursday, Tesla North reported.",
+      "pull_quote": "I want every share in a child's control — not sitting in a black hole!",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Shotwell on X, 6:49 PM ET (X API created_at 2026-12-10T23:49:47Z): “Robert’s and my SpaceX shares are finally flowing ! Yay! If you haven’t already — please sign your children up for their Accounts. I want every share in a child’s control — not sitting in a black hole !”",
+          "source": "Gwynne Shotwell (@Gwynne_Shotwell), X post (read through the X API)",
+          "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Musk, quoting Shotwell's post, 11:07 PM ET: “Bravo, Gwynne!”",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2131239442853892562",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Brad Gerstner (Invest America backer), 6:06 PM ET: “The amazing gift of 2 M shares to some of America’s neediest kids from @Gwynne_Shotwell & Robert is landing. 2 MILLION new shareholders! This is separate & on top of the share gift from the company & @elonmusk.”",
+          "source": "Brad Gerstner (@altcap), X post (read through the X API)",
+          "url": "https://x.com/altcap/status/2131163644968763788",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Shares “now landing” in Trump Accounts; initial gift covers 11- to 17-year-olds in ZIP codes with median family income of $57,000 or less; second gift planned for overseas military families, foster children and Texas kids; “SpaceX went public at $135 USD a share in June and closed at $139.22 USD on Thursday”",
+          "source": "Tesla North (Alex Diaz)",
+          "url": "https://teslanorth.com/2026/12/11/shotwell-spacex-shares-trump-accounts-flowing/",
+          "role": null
+        },
+        {
+          "date": "2026-11-02",
+          "label": "Gift “will provide a share apiece to around 2 million Trump Accounts holders ages 11 to 17 who live in ZIP codes with median family incomes of $57,000 or less”; Shotwell: “Robert and I are thrilled that our gift of over 2 million shares of SpaceX stock will be distributed to children's Trump accounts in December!”",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/02/trump-accounts-spacex-shares-shotwell.html",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "FNN, Nov. 26: SpaceX and Musk's one-share-per-kid promise",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/musk-spacex-shares-every-kid-promise-kept/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/shotwell-2-million-spacex-shares-finally-flowing-kids-trump-accounts-bravo-gwynne.jpg",
+        "alt": "FNN graphic: Shotwell's SpaceX shares land in kids' Trump Accounts",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX President Gwynne Shotwell: “Robert's and my SpaceX shares are finally flowing!” More than 2 million shares, one per kid, into Trump Accounts. Musk: “Bravo, Gwynne!”",
+        "caption": "2 MILLION SHARES, ONE PER KID"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
+    {
+      "slug": "texas-parks-starts-boca-chica-sale-process-spacex-premium-price-new-state-park",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · TEXAS",
+      "headline": "Texas Starts the Process to Sell Boca Chica State Park to SpaceX. The Offer: A “Premium Price” to Fund a New State Park",
+      "deck": "The parks chairman ordered public notice Friday. SpaceX says the beach stays public and 600 acres stay protected. Gov.-elect Hinojosa had asked for a pause.",
+      "body": "Texas Parks and Wildlife Chairman Paul Foster on Friday directed staff to begin the public notice and input process on selling the roughly 1,300-acre Boca Chica State Park, which surrounds SpaceX's Starbase launch site, the Texas Tribune reported. Gov.-elect Gina Hinojosa had asked the agency not to act during her transition.\n\nSpaceX says it is offering a “premium price,” with the money going to a new Rio Grande Valley state park, plus $5 million in grants for local parks. It would conserve about 600 acres. Boca Chica Beach is not part of the sale.",
+      "pull_quote": "SpaceX has not and is not proposing to buy Boca Chica Beach. The beach is, and will remain, public.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Foster “on Friday directed the state agency to begin the public notice and input process” for selling about 1,300 acres; Hinojosa had asked the agency not to act during her transition (takes office Jan. 19); Foster: “There's a lot of work and due diligence that needs to be done before this commission would move forward with any kind of disposition of land”; SpaceX offering a “premium price,” proceeds to a new Rio Grande Valley state park, $5 million grant program, about 600 acres under permanent conservation easement; beach not part of the sale; Nature Conservancy asked for a pause",
+          "source": "The Texas Tribune (Berenice Garcia)",
+          "url": "https://www.texastribune.org/2026/12/11/boca-chica-state-park-sale-gina-hinojosa-spacex/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Agenda: “SpaceX has requested that TPWD sell Boca Chica State Park to it”; agency: no decision at the Dec. 11 meeting; a source said no vote until the Jan. 27, 2027 meeting at the earliest; SpaceX: “SpaceX has not and is not proposing to buy Boca Chica Beach. The beach is, and will remain, public.”",
+          "source": "Texas Monthly (Forrest Wilder)",
+          "url": "https://www.texasmonthly.com/news-politics/boca-chica-state-park-sale-spacex/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/texas-parks-starts-boca-chica-sale-process-spacex-premium-price-new-state-park.jpg",
+        "alt": "FNN graphic: Boca Chica sale process begins",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Texas started the public notice process Friday on selling Boca Chica State Park to SpaceX. SpaceX's offer: a “premium price” to pay for a new state park. The beach stays public.",
+        "caption": "BOCA CHICA: THE CLOCK STARTS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
+    {
+      "slug": "markey-votes-no-government-funding-82-14-refuse-to-give-a-nickel-warren-yes",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · ED MARKEY",
+      "headline": "The Senate Kept the Government Open, 82-14. Ed Markey Voted No: “I Refuse to Give a Nickel”",
+      "deck": "The bill funds the government through March 19 and gives veterans affairs a full year of money. Markey objected to funding the Iran war. Warren voted yes.",
+      "body": "The Senate voted 82-14 Friday night to keep the government funded through March 19, hours before a midnight shutdown deadline. The bill also carries full-year funding for veterans affairs, military construction and the legislative branch, Roll Call and NPR reported.\n\nMassachusetts Sen. Ed Markey was one of the 14 no votes, the Senate roll call shows. Sen. Elizabeth Warren voted yes. Markey's office said he voted “against continued funding” for the Iran war. “I refuse to give a nickel to an authoritarian administration that starts unnecessary wars and funds the lifestyles of billionaires,” Markey said.",
+      "pull_quote": "I refuse to give a nickel to an authoritarian administration that starts unnecessary wars and funds the lifestyles of billionaires",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Roll call vote 305, 8:41 PM, motion to concur in the House amendment to H.R. 1520: Agreed to 82-14; Markey (D-MA) Nay; Warren (D-MA) Yea",
+          "source": "U.S. Senate",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Statement “after voting against continued funding for Donald Trump and Pete Hegseth’s illegal, reckless war of choice in Iran”; Markey: “I refuse to give a nickel to an authoritarian administration that starts unnecessary wars and funds the lifestyles of billionaires, while working families can’t afford groceries.”",
+          "source": "Office of Sen. Edward J. Markey",
+          "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-votes-to-stop-funding-trumps-illegal-unwinnable-iran-war",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "“On a vote of 82-14, the Senate sent to President Donald Trump's desk a continuing resolution that would keep most of the government funded through March 19. It also would provide full-year funding for the Department of Veterans Affairs, legislative branch operations and military construction projects”; no funding restrictions on the Iran war",
+          "source": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Passed 82 to 14 “just hours ahead of a midnight deadline”; full-year funding for veterans affairs, military construction and the legislative branch",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Stopgap funds the government through March 19; passed 82-14",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/markey-votes-no-government-funding-82-14-refuse-to-give-a-nickel-warren-yes.jpg",
+        "alt": "FNN graphic: Markey votes no on keeping the government open",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Senate kept the government open 82-14, with a full year of veterans affairs funding. Ed Markey voted no: “I refuse to give a nickel.” Elizabeth Warren voted yes.",
+        "caption": "MARKEY: “I REFUSE TO GIVE A NICKEL”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
+    {
+      "slug": "wes-moore-third-soldier-redlin-that-did-not-happen-combat-claims",
+      "section": "freedom",
+      "kicker": "MARYLAND · WES MOORE",
+      "headline": "A Third Soldier Who Served With Wes Moore Disputes His Firefight Story: “No, That Did Not Happen, as Far as I Know”",
+      "deck": "Retired Maj. Eric Redlin says Moore mostly worked on a computer at a base in Afghanistan. Moore's team points to his Combat Action Badge. DISPUTED.",
+      "body": "Retired Army Maj. Eric Redlin is the third soldier who served directly with Maryland Gov. Wes Moore in Afghanistan to dispute Moore's combat stories, the Free Beacon reported.\n\nOn the firefight in Moore's 2015 memoir, Redlin said: “No, that did not happen, as far as I know.” He said Moore's main job was “working on a computer in a building” at Forward Operating Base Salerno. “Our desks were 20 feet apart.”\n\nMoore's team cites his Combat Action Badge, which the Free Beacon says was for an on-base rocket attack. Moore's office did not answer Fox News.",
+      "pull_quote": "Our desks were 20 feet apart. I remember him always being there. We weren't on patrol or anything like that.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Redlin: “No, that did not happen, as far as I know.”; “Wes Moore was an augmentee whose primary function was working on a computer in a building in Forward Operating Base Salerno”; “Our desks were 20 feet apart. I remember him always being there. We weren't on patrol or anything like that.”; third soldier after Lt. Col. Jamie Gottschling and Lt. Col. James Patton; Moore's team cites his Combat Action Badge, which the Free Beacon says recognizes an on-base indirect-fire incident in late 2005",
+          "source": "Washington Free Beacon (Andrew Kerr)",
+          "url": "https://freebeacon.com/democrats/that-did-not-happen-third-soldier-who-served-with-wes-moore-in-afghanistan-disputes-his-war-stories-about-fierce-firefight-leading-troops-in-combat/",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Same quotes from Redlin; Moore served in Afghanistan August 2005 to March 2006; “A spokesperson for Moore did not return a comment request before publication”; statement from Anthony Del Signore provided by the governor's office: “Wes did his job, took the risks, and served honorably”",
+          "source": "Fox News (Peter D'Abrosca)",
+          "url": "https://www.foxnews.com/politics/dem-governors-combat-tale-shredded-yet-another-veteran-who-served-him-did-not-happen",
+          "role": null
+        },
+        {
+          "date": "2026-11-12",
+          "label": "FNN, Nov. 12: Gottschling: “I like to say that we’re combat veterans, but we’re not veterans of combat.” Moore's office cites his Combat Action Badge",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/moore-not-veterans-of-combat/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/wes-moore-third-soldier-redlin-that-did-not-happen-combat-claims.jpg",
+        "alt": "FNN graphic: a third soldier disputes Moore's account",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A third soldier who served with Gov. Wes Moore in Afghanistan on Moore's firefight story: “No, that did not happen, as far as I know.” Moore's team points to his Combat Action Badge.",
+        "caption": "THIRD SOLDIER: “DID NOT HAPPEN”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
+    {
+      "slug": "daily-beast-desecrated-rose-garden-george-washington-statue-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "An 11-Foot Bronze George Washington Goes Up at the White House. The Daily Beast: “Desecrated Rose Garden”",
+      "deck": "It appeared at this summer's Freedom 250 Grand Prix. The Smithsonian declined it, so the President put it in the Rose Garden. A White House lawyer: “EPIC.”",
+      "body": "President Trump has installed an 11-foot bronze statue of George Washington in the White House Rose Garden after the Smithsonian declined to display it, The Daily Beast and Raw Story reported, citing The Washington Post. A White House official tied it to the 300th anniversary of Washington's birth, in 2032, Raw Story reported.\n\nThe Daily Beast's headline: “Trump Installs Addition to Desecrated Rose Garden.” Raw Story called the statue a “massive Smithsonian reject.” OMB general counsel Mark Paoletta saw it differently: “GOAT: President Trump installs EPIC George Washington statue in Rose Garden!”",
+      "pull_quote": "Trump Installs Addition to Desecrated Rose Garden",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Headline on the article page: “Trump Installs Addition to Desecrated Rose Garden”; “Donald Trump couldn’t get the Smithsonian to display his 11-foot George Washington statue, so he stuck it in the White House Rose Garden instead”; cast by Atelier Missor; debuted at the Freedom 250 Grand Prix; “But the Smithsonian said no.”",
+          "source": "The Daily Beast (Briana Charles)",
+          "url": "https://www.thedailybeast.com/trump-installs-new-addition-to-his-rose-garden-collection",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Headline: “Founders forced to make room as Trump crams massive Smithsonian reject into Rose Garden”; a White House official confirmed the installation, “tying it to Trump's push to celebrate the 300th anniversary of Washington's birth in 2032”; citing The Washington Post",
+          "source": "Raw Story",
+          "url": "https://www.rawstory.com/donald-trump-rose-garden/",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Paoletta, 9:38 PM ET: “GOAT: President Trump installs EPIC George Washington statue in Rose Garden! Bonus: He also put up first Christmas tree ever in Rose Garden!”",
+          "source": "Mark Paoletta (@MarkPaoletta), X post (read through the X API)",
+          "url": "https://x.com/MarkPaoletta/status/2130854555634327804",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/daily-beast-desecrated-rose-garden-george-washington-statue-media-watch.jpg",
+        "alt": "FNN graphic: the Desecrated Rose Garden headline",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The White House put up an 11-foot bronze George Washington in the Rose Garden. The Daily Beast's headline: “Trump Installs Addition to Desecrated Rose Garden.”",
+        "caption": "WASHINGTON “DESECRATED”?"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
+    {
+      "slug": "kaitlan-collins-tucker-carlson-actually-recommended-me-cnn-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · UNMASKED",
+      "headline": "CNN's Kaitlan Collins on How She Got to CNN: “Tucker Carlson Actually Recommended Me for My Job”",
+      "deck": "She started at The Daily Caller, the outlet Carlson founded. When CNN came calling, she told Jon Stewart, Carlson phoned the network he used to work for.",
+      "body": "CNN anchor Kaitlan Collins began her career at The Daily Caller, the outlet Tucker Carlson founded. On Jon Stewart's podcast this week, she said who helped her get to CNN.\n\n“Tucker Carlson actually recommended me for my job,” Collins said. “After he'd heard that CNN was interested in talking to me, he called someone at CNN because obviously he used to work there.”\n\nShe said she told CNN “that I was not personally political, that I was a neutral reporter,” OK! magazine reported. The phone call that helped open CNN's door came from Tucker Carlson.",
+      "pull_quote": "Tucker Carlson actually recommended me for my job.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Collins on Jon Stewart's The Weekly Show: “Tucker Carlson actually recommended me for my job. After he’d heard that CNN was interested in talking to me, he called someone at CNN because obviously he used to work there.”; began at The Daily Caller in 2014; joined CNN in 2017",
+          "source": "Barrett Media (Garrett Searight)",
+          "url": "https://barrettmedia.com/2026/12/10/kaitlan-collins-tucker-carlson-cnn-job/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Same quote; Collins: “I made clear to them that I was not personally political, that I was a neutral reporter”",
+          "source": "OK! (Lesley Abravanel)",
+          "url": "https://okmagazine.com/p/kaitlan-collins-tucker-carlson-cnn-hired-changed-life/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kaitlan-collins-tucker-carlson-actually-recommended-me-cnn-media-watch.jpg",
+        "alt": "FNN graphic: Collins says Carlson recommended her",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "CNN's Kaitlan Collins tells Jon Stewart how she got to CNN: “Tucker Carlson actually recommended me for my job.”",
+        "caption": "CNN STAR: TUCKER VOUCHED FOR ME"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-12"
+    },
     {
       "slug": "cochise-county-approves-spacex-colossus-3-data-center-7-2-vote",
       "section": "freedom",
@@ -14325,6 +14604,282 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-of-course-im-going-to-talk-to-him-newsom-man-of-faith",
+      "date": "2026-12-12",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“Of Course I'm Going to Talk to Him”: Newsom Would Host Charlie Kirk Again, Calls Him a “Man of Faith and Conviction”",
+      "deck": "Newly reported: California's governor would sit down with Charlie again “without hesitation.” Charlie never ducked a debate, or let Jesus' name go by lightly.",
+      "byline": "By FNN Desk",
+      "body": "California Gov. Gavin Newsom would host Charlie Kirk on his podcast again “without hesitation,” The Christian Post reported Dec. 11, citing Newsom's Nov. 23 Sacramento Press Club remarks. The Post said he described Charlie as “a man of faith and conviction.”\n\nCharlie took heat for doing Newsom's first episode in March 2025. His answer, in Fox News: “Are those people nuts? ... Of course, I'm going to talk to him if he asks!”\n\nNewsom later recalled saying “Jesus!” lightly during their talk, and “he got offended.” His takeaway: “I didn't understand how deeply held his faith was.”",
+      "pull_quote": "Of course, I'm going to talk to him if he asks!",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Newsom at a Nov. 23 Sacramento Press Club event would host Kirk (and Steve Bannon) again “without hesitation”; “He described Kirk as “a man of faith and conviction,” while noting deep disagreements”; “I had not one follower. Who’s platforming whom?”; family grace: “my wife insists on it. The kids can’t stand it. I completely understand.”",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/gavin-newsom-reflects-on-charlie-kirk.html",
+          "role": null
+        },
+        {
+          "date": "2025-03-13",
+          "label": "Kirk: “To that, I bluntly say: Are those people nuts? Gavin Newsom isn't an oddball college professor or an obscure blogger. ... Of course, I'm going to talk to him if he asks!”; “I'm under no illusions about why I was invited”",
+          "source": "Fox News (Charlie Kirk, opinion)",
+          "url": "https://www.foxnews.com/opinion/charlie-kirk-heres-what-i-learned-after-talking-gavin-newsom-gop-beware",
+          "role": null
+        },
+        {
+          "date": "2025-03-13",
+          "label": "Background on Kirk's column and the criticism he took for doing the show",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/politics/2025/03/13/charlie-kirk-fox-news-gavin-newsom-podcast/",
+          "role": null
+        },
+        {
+          "date": "2025-09-17",
+          "label": "Newsom to Brian Tyler Cohen: Kirk “was gracious enough, to not only say, yes, he flew out, to do it in person”; “Obviously, we have deep differences of opinion”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/newsom-says-he-kept-touch-charlie-kirk-since-podcast-called-him-gracious",
+          "role": null
+        },
+        {
+          "date": "2025-12-10",
+          "label": "Newsom to Ezra Klein: “I lazily said, 'Jesus!' and he got offended”; “I didn't understand how deeply held his faith was and how much of an organizing principle it was for him as well”; “I think there's grace in that”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/gavin-newsom-reflects-his-interview-charlie-kirk-sincerity-grace-slain-conservative",
+          "role": null
+        },
+        {
+          "date": "2026-10-08",
+          "label": "AmericaFest Dec. 17-20, Phoenix Convention Center; Erika Kirk among speakers",
+          "source": "AZFamily",
+          "url": "https://www.azfamily.com/2026/10/08/turning-point-usas-americafest-returns-phoenix-december-vp-vance-more-expected-attend/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "date_label": "Undated page",
+          "label": "1 Peter 3:15: “be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8%3B1+Corinthians+15%3A10%3BJames+1%3A27%3BPsalm+82%3A3%3B1+Peter+3%3A15%3BMark+10%3A14&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-of-course-im-going-to-talk-to-him-newsom-man-of-faith.jpg",
+        "alt": "FNN graphic: of course I'm going to talk to him",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Newsom would host Charlie Kirk again “without hesitation.” Charlie's answer to critics back then: “Of course, I'm going to talk to him if he asks!”",
+        "caption": "“OF COURSE I'M GOING TO TALK TO HIM”"
+      }
+    },
+    {
+      "slug": "t-mobile-manager-sabbath-13-years-eeoc-first-liberty",
+      "date": "2026-12-12",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Don't Give Up Your Religion for the World”: A Texas T-Mobile Manager Fights to Keep Her Sundays After 13 Years",
+      "deck": "Linda Gyimah-Dorsey never worked a Sunday at T-Mobile. Then her accommodation records were lost and her new request was denied. She filed an EEOC charge.",
+      "byline": "By FNN Desk",
+      "body": "For 13 years, Dallas-area T-Mobile store manager Linda Gyimah-Dorsey never worked a Sunday. Now, she told Fox News Digital, the company has revoked her Sabbath accommodation. First Liberty Institute has filed an EEOC charge for her.\n\nFirst Liberty says the accommodation, documented in 2019, was lost in a records upgrade, and her new request was denied because all managers must work one Sunday a month. Her parents' advice when she started working: “Don't give up your religion for the world.” T-Mobile told Fox it has “nothing to add at this time.”",
+      "pull_quote": "Sabbath is all I essentially know.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Gyimah-Dorsey: “Sabbath is all I essentially know.”; parents' advice: “Like, don't give up your religion for the world.”; First Liberty's Madison Krause: “T-Mobile is unfortunately forcing her to choose between her faith and her job, which is illegal. That violates Title VII.”; T-Mobile: “nothing to add at this time”",
+          "source": "Fox News Digital",
+          "url": "https://www.foxnews.com/media/t-mobile-manager-says-company-forcing-work-sundays-honoring-faith-13-years",
+          "role": null
+        },
+        {
+          "date": "2026-11-23",
+          "label": "Accommodation documented in early 2019, lost in a system upgrade (“no record”), new request denied because all managers must work one Sunday per month; 13 years without a Sunday shift; store in the top 25 percent nationwide; Cliff Martin: “like a 'dropped call'”",
+          "source": "First Liberty Institute",
+          "url": "https://firstliberty.org/media/t-mobile-drops-texas-employees-sabbath-accommodation-after-13-years/",
+          "role": null
+        },
+        {
+          "date": "2023-06-29",
+          "label": "Groff v. DeJoy: an employer must show an accommodation “would result in substantial increased costs in relation to the conduct of its particular business”",
+          "source": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "date_label": "Undated page",
+          "label": "Exodus 20:8: “Remember the sabbath day, to keep it holy.”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8%3B1+Corinthians+15%3A10%3BJames+1%3A27%3BPsalm+82%3A3%3B1+Peter+3%3A15%3BMark+10%3A14&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/t-mobile-manager-sabbath-13-years-eeoc-first-liberty.jpg",
+        "alt": "FNN graphic: don't give up your religion for the world",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "For 13 years she never worked a Sunday. Now T-Mobile has revoked her Sabbath accommodation. Her parents' advice: “Don't give up your religion for the world.”",
+        "caption": "13 YEARS OF SUNDAYS"
+      }
+    },
+    {
+      "slug": "heisman-finalists-dampier-lopez-faith-before-football",
+      "date": "2026-12-12",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“My Relationship With God Means Everything to Me”: Two Heisman Finalists Head to New York Talking About Jesus",
+      "deck": "Utah's Devon Dampier and Wake Forest's Gio Lopez are two of four finalists for the trophy awarded Saturday night. Both talk openly about their faith.",
+      "byline": "By FNN Desk",
+      "body": "Two of the four Heisman Trophy finalists, Utah quarterback Devon Dampier and Wake Forest quarterback Gio Lopez, have been open about Jesus. The winner will be announced Saturday at 7 p.m. ET on ABC, the Heisman Trust says.\n\n“Football isn't my No. 1 priority. My relationship with God means everything to me,” Dampier told the Deseret News in August.\n\nLopez, who transferred after a 4-8 season at North Carolina, credits “just giving it to God,” Sports Spectrum reported, quoting his interview with “The Leap.” He is Wake Forest's first Heisman finalist ever.",
+      "pull_quote": "Football isn't my No. 1 priority. My relationship with God means everything to me.",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Finalists Dampier, Lopez, Mensah and Smith; ceremony Saturday, Dec. 12, 7 p.m. ET on ABC from the Appel Room at Jazz at Lincoln Center",
+          "source": "Heisman Trust",
+          "url": "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/",
+          "role": null
+        },
+        {
+          "date": "2026-08-29",
+          "label": "Dampier: “I'm a Christian. I put all my faith into Christ ... Football isn't my No. 1 priority. My relationship with God means everything to me.”; “I want to be more Christlike.”",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/sports/2026/08/29/utah-quarterback-devon-dampier-faith-family-adversity/",
+          "role": null
+        },
+        {
+          "date": "2026-11-12",
+          "label": "Dampier played the 2025 season through two sports hernias and an ankle injury; “life gets hectic and God's always been there for me every step of the way”",
+          "source": "Sports Spectrum (Cole Claybourn)",
+          "url": "https://sportsspectrum.com/sport/football/2026/11/12/devon-dampier-utah-aims-more-christlike/",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Lopez to “The Leap”: “Just giving it to God and being understanding of, 'Hey, there's an opportunity to do this.'”; 4-8 season at North Carolina, transferred in January; first Demon Deacon ever to be a finalist; 1 Corinthians 15:10",
+          "source": "Sports Spectrum (Kevin Mercer)",
+          "url": "https://sportsspectrum.com/sport/football/2026/12/08/heisman-trophy-finalist-gio-lopez-god-wake-forest/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "date_label": "Undated page",
+          "label": "1 Corinthians 15:10: “But by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8%3B1+Corinthians+15%3A10%3BJames+1%3A27%3BPsalm+82%3A3%3B1+Peter+3%3A15%3BMark+10%3A14&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/heisman-finalists-dampier-lopez-faith-before-football.jpg",
+        "alt": "FNN graphic: my relationship with God means everything",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Two Heisman finalists, two quarterbacks, one message. Devon Dampier: “Football isn't my No. 1 priority. My relationship with God means everything to me.”",
+        "caption": "HEISMAN FINALISTS, FAITH FIRST"
+      }
+    },
+    {
+      "slug": "pakistan-khyber-pakhtunkhwa-marriage-age-18-christian-girls",
+      "date": "2026-12-12",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "A Shield for Christian Girls: Pakistan's Last Province Allowing Marriage at 16 Moves to Raise the Age to 18",
+      "deck": "Khyber Pakhtunkhwa's governor approved a draft ordinance Dec. 4. A Catholic leader says it would help protect minority girls from forced marriage. Not yet law.",
+      "byline": "By FNN Desk",
+      "body": "Khyber Pakhtunkhwa, the only Pakistani province where girls can legally marry at 16, is moving to raise the minimum age to 18. Gov. Faisal Karim Kundi approved a draft ordinance Dec. 4, officials reportedly said, Morning Star News reported.\n\nA Catholic leader, Naeem Yousaf Gill, said it would help protect girls, including Christians, from underage marriage and forced conversions. Registrars would have to check original ID cards. But it is not law yet. “The approval of a legislative proposal by the governor does not, in itself, constitute promulgation,” a petitioners' lawyer told the Peshawar High Court, Dawn reported.",
+      "pull_quote": "A landmark moment for every girl child across Pakistan",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Draft ordinance would raise KP's marriage age to 18; governor approved it Dec. 4 and forwarded it for promulgation, “officials reportedly said”; Gill (NCJP): would “mark a landmark moment for every girl child across Pakistan”; registrars to check original ID cards; Jubilee Campaign: 210 verified cases 2019-2025",
+          "source": "Christian Daily International–Morning Star News",
+          "url": "https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan/",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Peshawar High Court issued notices; lawyer Imran Ali: “The approval of a legislative proposal by the governor does not, in itself, constitute promulgation of an ordinance or confer upon it the force of law”; 14 days to reply",
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2049928",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "date_label": "Undated page",
+          "label": "Psalm 82:3: “Defend the poor and fatherless: do justice to the afflicted and needy.”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8%3B1+Corinthians+15%3A10%3BJames+1%3A27%3BPsalm+82%3A3%3B1+Peter+3%3A15%3BMark+10%3A14&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/pakistan-khyber-pakhtunkhwa-marriage-age-18-christian-girls.jpg",
+        "alt": "FNN graphic: a shield for Christian girls",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Pakistan's last province allowing girls to marry at 16 is moving to raise the age to 18. A Catholic leader: it would help protect Christian girls. Not law yet.",
+        "caption": "16 TO 18: A SHIELD FOR GIRLS"
+      }
+    },
+    {
+      "slug": "manchester-christian-couple-fostering-court-of-appeal-smiths",
+      "date": "2026-12-12",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“Our Faith Is the Reason We Wanted to Foster”: Turned Away in Manchester, Christian Couple Heads to the Court of Appeal",
+      "deck": "Matt and Michelle Smith say they would love any child placed with them. The council says two courts backed it. Appeal judges hear the case in May 2027.",
+      "byline": "By FNN Desk",
+      "body": "Matt and Michelle Smith wanted to foster because of their Christian faith. Manchester City Council would not progress their application. Now England's Court of Appeal will hear their case, with a two-day hearing set for May 2027, the Christian Legal Centre and Premier Christian News report.\n\nIn a recording quoted by the Centre, an official said the council expected carers to be “very, very proactive in promoting a very diverse view of the world.” The couple: “Our faith is the reason we wanted to foster.” The council says two courts upheld its decision.",
+      "pull_quote": "Our faith is the reason we wanted to foster.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "Permission to appeal granted; recorded official: carers expected to be “very, very proactive in promoting a very diverse view of the world”; the Smiths: “Our faith is the reason we wanted to foster.”; Lord Justice Dove: grounds “have a real prospect of success”",
+          "source": "Christian Legal Centre (Christian Concern)",
+          "url": "https://christianconcern.com/ccpressreleases/christian-fostering-couple-take-manchester-city-council-to-court-of-appeal-amid-growing-calls-for-public-inquiry/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Two-day hearing May 2027; Mr Justice Turner found “abundant evidence of their impressive parenting skills”",
+          "source": "Premier Christian News",
+          "url": "https://premierchristian.news/en/news/article/christian-couple-blocked-from-fostering-over-biblical-beliefs-take-council-to-court",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Council: its decision “has been upheld by both the County Court and the High Court”",
+          "source": "Manchester Evening News",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christian-couple-rejected-as-foster-35031698",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "date_label": "Undated page",
+          "label": "James 1:27: “Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction”",
+          "source": "Bible Gateway (KJV)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8%3B1+Corinthians+15%3A10%3BJames+1%3A27%3BPsalm+82%3A3%3B1+Peter+3%3A15%3BMark+10%3A14&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/manchester-christian-couple-fostering-court-of-appeal-smiths.jpg",
+        "alt": "FNN graphic: our faith is the reason we wanted to foster",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Turned away by Manchester City Council, a Christian couple who wanted to foster takes their case to England's Court of Appeal: “Our faith is the reason we wanted to foster.”",
+        "caption": "“OUR FAITH IS THE REASON”"
       }
     },
     {
