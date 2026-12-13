@@ -1,9 +1,210 @@
 {
-  "edition": "2026-12-12-mog2",
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T20:02:35-05:00",
-  "lead": "shotwell-2-million-spacex-shares-finally-flowing-kids-trump-accounts-bravo-gwynne",
+  "edition": "2026-12-13-am",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T04:46:37-05:00",
+  "lead": "spacex-164-billion-four-supercomputer-campuses-7000-jobs-we-pay-for-the-power-we-use",
   "stories": [
+    {
+      "slug": "spacex-164-billion-four-supercomputer-campuses-7000-jobs-we-pay-for-the-power-we-use",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · JOBS",
+      "headline": "SpaceX Lays Out $164 Billion for Four U.S. Supercomputer Campuses and 7,000 More Jobs: “We Pay for the Power We Use”",
+      "deck": "The company says 10,500 construction and contractor jobs already exist and it will fund $3.6 billion in Arizona grid upgrades. Company projections; REPORTED.",
+      "body": "SpaceX said Thursday it plans $164 billion across four U.S. supercomputer campuses (Memphis, Southaven, Cochise County and Starbase) and 7,000 more jobs, Benzinga reported. The company says 10,500 construction and contractor jobs already exist and it expects $1.6 billion in taxes.\n\n“We pay for the power we use and don't raise residential electric bills,” SpaceX said, pledging $3.6 billion in Arizona grid upgrades. These are company projections. The Sandstone Group notes the grid promises are “not in the county's conditions,” and the permit alone does not allow construction.",
+      "pull_quote": "We pay for the power we use and don't raise residential electric bills.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "SpaceX, 1:42 AM ET: “We build the world's largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity. We're committed to delivering long-lasting value for the communities where we build our supercomputer”",
+          "source": "SpaceX (@SpaceX), X post (read through the X API; text cut off at the link)",
+          "url": "https://x.com/SpaceX/status/2130916077756457356",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "$164 billion across Memphis, Southaven, Cochise County and Starbase; “another 7,000 jobs”; 10,500 construction and contractor jobs already created; 700 full-time positions in Memphis and Southaven by end of 2026; Arizona: 5,500 construction jobs and 1,000 permanent; Starbase: 500 permanent; $1.6 billion in tax contributions; “We pay for the power we use and don't raise residential electric bills”; $3.6 billion Arizona grid upgrades; 24-gigawatt-hour battery; projected 10% to 40% decline for Sulphur Springs Valley Electric Cooperative members (all company figures)",
+          "source": "Benzinga, via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "“SpaceX's grid, bill and payment promises are not in the county's conditions”; “The authorization does not allow construction”; a county development agreement is still needed",
+          "source": "Sandstone Group",
+          "url": "https://sandstonegroup.us/spacex-won-the-cochise-vote-the-3-6-billion-grid-pledge-is-still-a-pledge/",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "FNN, Dec. 11: Cochise County zoning commission approves Colossus 3, 7-2",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/cochise-county-approves-spacex-colossus-3-data-center-7-2-vote/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-164-billion-four-supercomputer-campuses-7000-jobs-we-pay-for-the-power-we-use.jpg",
+        "alt": "FNN graphic: SpaceX's $164 billion supercomputer plan",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX says it will put $164 billion into four U.S. supercomputer campuses and add 7,000 jobs: “We pay for the power we use and don't raise residential electric bills.” Company projections.",
+        "caption": "$164 BILLION, 7,000 JOBS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-13"
+    },
+    {
+      "slug": "trump-signs-bill-government-open-through-march-19-no-shutdown-senate-democrats-blocked-bigger-package",
+      "section": "freedom",
+      "kicker": "TRUMP · GOVERNMENT FUNDING",
+      "headline": "Trump Signs the Bill That Keeps the Government Open Through March 19: “There'll Be No Shutdown”",
+      "deck": "AP: Senate Democrats blocked a bigger year-end package, so Republicans moved a narrower House bill. Veterans affairs gets a full year of money.",
+      "body": "President Trump on Saturday signed the bill that funds most federal agencies through March 19, the Associated Press reported. The Senate passed it Friday night, hours before a midnight deadline. It gives the VA, military construction and the legislative branch a full year of money.\n\n“There'll be no shutdown,” Trump told reporters. AP said Senate Democrats blocked a broader year-end package, so Republican leaders turned to narrower House legislation. Republicans had hoped to add the defense bill, but Democrats demanded limits on offensive money for the Iran war. Democrats take both chambers in January.",
+      "pull_quote": "There'll be no shutdown.",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "“President Donald Trump on Saturday signed legislation that averted a potential government shutdown and funds most federal agencies through March 19”; “There'll be no shutdown”; “The Senate had tried to assemble a package that included multiple year-end priorities before Democrats take over in January. But Senate Democrats blocked that effort, forcing Republican leaders to turn to narrower House legislation to keep the government open”; Democrats “demanded restrictions on money for offensive operations in the Iran war”",
+          "source": "Associated Press, via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-keeps-government-185253361.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Same AP report: a full year of money for the Department of Veterans Affairs, military construction and the legislative branch; Democrats take the majorities when the new Congress is sworn in Jan. 3",
+          "source": "Associated Press, via El Dorado News-Times",
+          "url": "https://www.eldoradonews.com/news/2026/dec/12/trump-signs-bill-that-keeps-the-government-open/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "“The Senate voted to avert a government shutdown in the eleventh hour Friday night, passing a stopgap that will continue most government funding through March. Senators voted 82-14”",
+          "source": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "FNN, Dec. 12: the Senate's 82-14 vote, with Markey voting no",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/markey-votes-no-government-funding-82-14-refuse-to-give-a-nickel-warren-yes/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-bill-government-open-through-march-19-no-shutdown-senate-democrats-blocked-bigger-package.jpg",
+        "alt": "FNN graphic: Trump signs the funding bill",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed the bill funding the government through March 19: “There'll be no shutdown.” AP: Senate Democrats blocked a bigger year-end package.",
+        "caption": "“THERE'LL BE NO SHUTDOWN”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-13"
+    },
+    {
+      "slug": "healey-education-freedom-tax-credit-jan-1-deadline-still-evaluating-25-of-31-states-republican",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · MAURA HEALEY",
+      "headline": "Healey on Trump's Education Freedom Tax Credit, Jan. 1 Deadline Ahead: “I'm Still Evaluating”",
+      "deck": "Of the 31 states in, 25 have Republican governors. Her challenger Mike Minogue made it a campaign issue. If she does nothing, Massachusetts is out.",
+      "body": "Gov. Maura Healey has until Jan. 1 to decide whether Massachusetts joins the Education Freedom Tax Credit, and she is not saying. “I'm still evaluating,” she told reporters Tuesday, the Boston Globe reported Dec. 9.\n\nThe program, in the One Big Beautiful Bill, offers a dollar-for-dollar federal credit of up to $1,700 for gifts to scholarship groups. Of 31 states in, 25 have Republican governors. Doing nothing opts Massachusetts out. Supporters estimate more than $333 million a year if 15 percent of taxpayers give; teachers unions say no.",
+      "pull_quote": "I'm still evaluating.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "“I'm still evaluating,” Healey told reporters Tuesday; she will “make a decision” by the January deadline; “If she doesn't take any action, Massachusetts is automatically opted out for next year”; credit of up to $1,700 a year; “Of the 31 states that have opted in, 25 are led by Republican governors”; Minogue pitched it as “free money,” Healey said he was “making up numbers”; coalition estimate of more than $333 million a year if 15 percent of taxpayers give; AFT Massachusetts' Jessica Tang: “We strongly believe public funds should be invested in public schools”",
+          "source": "The Boston Globe (The Scrum)",
+          "url": "https://www.bostonglobe.com/2026/12/09/newsletters/healey-scholarship-tax-credit-decision-the-scrum/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-education-freedom-tax-credit-jan-1-deadline-still-evaluating-25-of-31-states-republican.jpg",
+        "alt": "FNN graphic: Healey and the education tax credit deadline",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gov. Healey on Trump's Education Freedom Tax Credit, with a Jan. 1 deadline: “I'm still evaluating.” 25 of the 31 states that opted in have Republican governors.",
+        "caption": "HEALEY: “STILL EVALUATING”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-13"
+    },
+    {
+      "slug": "healey-pause-in-ai-scares-the-hell-out-of-me-beacon-hill-four-months-gridlock",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · MAURA HEALEY",
+      "headline": "Healey Wants a “Pause in AI”: “It Scares the Hell Out of Me.” Beacon Hill Has Been Stuck on the Bill for Four Months",
+      "deck": "In September she asked Washington for “guardrails.” On GBH this week she said governors will lead. State House News Service calls it a shift in emphasis.",
+      "body": "Gov. Maura Healey called Tuesday for a pause in artificial intelligence, telling GBH: “It scares the hell out of me.” “I'd like to see a pause in AI,” she said, adding that governors will lead until “we have a federal administration that is acting in the interests of the American public once again.”\n\nState House News Service called it a shift from September, when she sought “federal action to put guardrails on AI development before it's too late.” It also reported that Beacon Hill lawmakers have spent more than four months at loggerheads over the bill.",
+      "pull_quote": "It scares the hell out of me.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Healey on GBH Tuesday: “It scares the hell out of me. It's the thing that actually scares me the most right now, as governor”; “I'd like to see a pause in AI”; governors “will be leading on this front until, you know, we have a federal administration that is acting in the interests of the American public once again”; “as recently as September called for ‘federal action to put guardrails on AI development before it's too late’”; lawmakers “have now spent more than four months at loggerheads over legislation”; “While she has not filed her own AI bill”",
+          "source": "State House News Service (Colin A. Young), via the Greenfield Recorder",
+          "url": "https://recorder.com/2026/12/10/healey-calls-ai-pause/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-pause-in-ai-scares-the-hell-out-of-me-beacon-hill-four-months-gridlock.jpg",
+        "alt": "FNN graphic: Healey calls for a pause in AI",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gov. Healey on AI: “It scares the hell out of me.” “I'd like to see a pause in AI.” Her own Beacon Hill has spent four months at loggerheads over the bill, per State House News Service.",
+        "caption": "HEALEY: “A PAUSE IN AI”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-13"
+    },
+    {
+      "slug": "louisiana-republicans-win-final-two-house-runoffs-firment-5th-district-57-9-percent",
+      "section": "freedom",
+      "kicker": "REPUBLICANS · LOUISIANA",
+      "headline": "Louisiana Closes the 2026 Midterms With Two Republican Wins: Gabe Firment Takes the 5th District, 57.9% to 42.1%",
+      "deck": "Blake Miguez led in the redrawn 6th, per AP. Roll Call calls it a “bright spot.” The final House count is still 260 Democrats to 175 Republicans.",
+      "body": "Republicans won both Louisiana House runoffs Saturday, the last races of the 2026 midterms. In the 5th District, state Rep. Gabe Firment beat Democrat Pat Moore, 57.9% to 42.1%, with all 791 precincts reporting, the Louisiana Secretary of State's results show.\n\nIn the redrawn 6th, state Sen. Blake Miguez led Democrat Chauna Banks 56% to 44% with more than 95% counted, per AP via Roll Call. Roll Call called the wins “a bright spot” for the GOP. The final House count is 260 Democrats to 175 Republicans. Firment succeeds Julia Letlow, who is headed to the Senate.",
+      "pull_quote": "Republicans have won a pair of House runoffs in Louisiana.",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "Roll Call: “Republicans have won a pair of House runoffs in Louisiana, a bright spot to close out a midterm election cycle that saw Democrats claim sweeping majorities in Congress”; Firment 58% to Moore 42%; Miguez 56% to Banks 44% with more than 95% in, per AP; leaves Republicans with 175 seats to 260 for Democrats",
+          "source": "Roll Call",
+          "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "U.S. Representative, 5th District: Firment (R) 83,499, 57.9%; Moore (D) 60,718, 42.1%; all 791 precincts reported (unofficial)",
+          "source": "Louisiana Secretary of State results (Kingfish)",
+          "url": "https://results.kingfish.la/2026-12-12/71423/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Firment defeated Moore “according to a race call by The Associated Press”; he succeeds Rep. Julia Letlow, “who was elected to the Senate”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/louisiana-republicans-win-final-two-house-runoffs-firment-5th-district-57-9-percent.jpg",
+        "alt": "FNN graphic: Louisiana Republican runoff wins",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Louisiana Republicans won both House runoffs Saturday. Gabe Firment took the 5th District, 57.9% to 42.1%; Blake Miguez led the 6th, per AP. Final House: 260 D, 175 R.",
+        "caption": "LOUISIANA GOP SWEEPS RUNOFFS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-13"
+    },
     {
       "slug": "shotwell-2-million-spacex-shares-finally-flowing-kids-trump-accounts-bravo-gwynne",
       "section": "freedom",
@@ -14767,6 +14968,294 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-live-like-kirk-john-11-25-spirit-rock-gabby-stout",
+      "date": "2026-12-13",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "Live Like Kirk—John 11:25“: The Teen Who Painted Charlie's Hope on a School Rock, and Why Her Story Is Spreading Again",
+      "deck": "Gabby Stout got permission to honor Charlie with a Bible verse. Her school painted over it and called it vandalism. Snopes confirms the $95K settlement.",
+      "byline": "By FNN Desk",
+      "body": "Three days after Charlie Kirk was killed, North Carolina junior Gabby Stout, with the school's permission according to her complaint, painted “Live Like Kirk—John 11:25” on her school's spirit rock, Fox News Digital reported. Officials painted over it within hours and called it vandalism, the complaint says.\n\nIn June the Charlotte-Mecklenburg board settled with Alliance Defending Freedom: a new speech policy, a statement of “regret that the student had this experience,” and $95,000 in damages and fees. Snopes rated the settlement claim True on Dec. 4. Board Vice Chair Dee Rankin said the district lacked a consistent policy.",
+      "pull_quote": "Charlie Kirk boldly defended open and respectful discourse on school grounds literally until his last breath",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "Snopes rates “True” the viral claim that a Charlotte district paid $95K after accusing a student of vandalism over a Kirk tribute; claim circulated in early December; CMS board did not respond",
+          "source": "Snopes",
+          "url": "https://www.snopes.com/fact-check/charlie-kirk-memorial-lawsuit-charlotte/",
+          "role": null
+        },
+        {
+          "date": "2026-06-12",
+          "label": "Settlement reached; Sept. 12 call for permission; Sept. 13 painting (“Freedom 1776,” “Live Like Kirk—John 11:25”); Principal Susan Nichols' Sept. 14 message; revised rock code; 2020 BLM repainting; Stout quotes",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/north-carolina-student-wins-95k-school-accused-vandalizing-spirit-rock-charlie-kirk-tribute",
+          "role": null
+        },
+        {
+          "date": "2025-12-09",
+          "label": "Lawsuit filed; statement and phone search; Oct. 11 district clarification; “Die like Kirk” messages per complaint",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/north-carolina-teen-sues-school-after-tribute-charlie-kirk-sparked-criminal-investigation-censorship",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page (2026 (undated release))",
+          "label": "Settlement terms: new speech policy, statement of regret, $95,000; Barham quote; case name G.S. v. Charlotte-Mecklenburg Board of Education",
+          "source": "ADF Media",
+          "url": "https://adfmedia.org/press-release/nc-school-district-pays-95k-after-censoring-students-charlie-kirk-tribute/",
+          "role": null
+        },
+        {
+          "date": "2025-12-12",
+          "date_label": "updated after June 2026 settlement",
+          "label": "Explainer: flowers at the base of the rock; case timeline",
+          "source": "Alliance Defending Freedom",
+          "url": "https://adflegal.org/article/gabby-stout-explainer/",
+          "role": null
+        },
+        {
+          "date": "2026-06-15",
+          "label": "CMS board settles; Barham and Dee Rankin quotes",
+          "source": "WSOC-TV",
+          "url": "https://www.wsoctv.com/news/local/cms-board-settles-lawsuit-over-spirit-rock-tribute-charlie-kirk/Z2OH5BTT7VE4FAQEZMQMAQB4UY/",
+          "role": null
+        },
+        {
+          "date": "2025-09-11",
+          "label": "Franklin Graham tribute quoting John 11:25-26",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/lifestyle/christian-leaders-honor-charlie-kirks-purpose-conviction-after-fatal-shooting",
+          "role": null
+        },
+        {
+          "date": "2025-09-11",
+          "label": "Kirk on how he wanted to be remembered; Russon account via CBS",
+          "source": "Catholic World Report (CNA)",
+          "url": "https://www.catholicworldreport.com/2025/09/11/charlie-kirk-before-death-i-want-to-be-remembered-for-courage-for-my-faith/",
+          "role": null
+        },
+        {
+          "date": "2026-10-09",
+          "label": "Club America 3,500 chapters, self-reported and not independently audited",
+          "source": "Newsweek",
+          "url": "https://www.newsweek.com/turning-point-usa-campus-expansion-conservative-politics-12549269",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page",
+          "label": "John 11:25 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A25-26%3BLuke+1%3A37%3BJohn+8%3A12%3BActs+2%3A8%3B2+Corinthians+5%3A17%3BRomans+1%3A16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-live-like-kirk-john-11-25-spirit-rock-gabby-stout.jpg",
+        "alt": "FNN graphic: Live Like Kirk, John 11:25",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gabby Stout painted “Live Like Kirk—John 11:25” on her school's spirit rock, with permission. Her district called it vandalism, then settled for $95,000. Snopes: True.",
+        "caption": "“LIVE LIKE KIRK—JOHN 11:25”"
+      }
+    },
+    {
+      "slug": "denver-supervisor-of-the-year-fired-bible-verse-email-signature",
+      "date": "2026-12-13",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "I Am My Father's Daughter and I Will Not Deny Him“: Denver Schools Fired Supervisor of the Year Over a Bible Verse",
+      "deck": "Andrea Garcia's email signature said “For With God Nothing Will Be Impossible.” She would not delete it and was fired 56 days after her award. She forgives.",
+      "byline": "By FNN Desk",
+      "body": "Denver Public Schools named Andrea Garcia Supervisor of the Year on Aug. 21 and fired her 56 days later over her email signature, Fox News Digital reported Saturday. One line read “For With God Nothing Will Be Impossible,” Luke 1:37.\n\nThe district's warning cited “an inaccurate perception” of religious preference; Garcia's termination letter said the verse “unacceptably creates legal exposure for the District.” The Center for American Liberty sent a $1 million demand letter. Denver Public Schools did not respond to Fox. Garcia: “I forgive you and I forgive human resources.”",
+      "pull_quote": "I told them I am my Father's daughter and I will not deny Him",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "Exclusive: Garcia named Supervisor of the Year Aug. 21, fired 56 days later (Oct. 16); 13+ years, about 50 crossing guards; signature verse; Oct. 8 complaint; Oct. 15 warning; Barrientos deadline; Wehrli termination letter and reasons; missed-meeting dispute; Coleman pronoun signature; $1M demand letter sent Wednesday by Center for American Liberty; Kennedy v. Bremerton argument; lost insurance; forgiveness quotes; DPS did not respond",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/lifestyle/exclusive-christian-school-worker-loses-job-over-bible-verse-says-forgives-officials-fired-her",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page",
+          "label": "Luke 1:37; Romans 1:16 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A25-26%3BLuke+1%3A37%3BJohn+8%3A12%3BActs+2%3A8%3B2+Corinthians+5%3A17%3BRomans+1%3A16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/denver-supervisor-of-the-year-fired-bible-verse-email-signature.jpg",
+        "alt": "FNN graphic: Denver supervisor fired over a Bible verse",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Denver Public Schools named Andrea Garcia Supervisor of the Year, then fired her 56 days later over a Bible verse in her email signature, Fox reports. She says: “I forgive you.”",
+        "caption": "“I WILL NOT DENY HIM”"
+      }
+    },
+    {
+      "slug": "ku-students-baptized-campus-ministries-is-christianity-growing",
+      "date": "2026-12-13",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "I Want to Find This Kind of Happiness“: At the University of Kansas, Students Are Finding Jesus and Getting Baptized",
+      "deck": "A lonely freshman found a ministry, a best friend and baptism. KU's Catholic center went from 18 newcomers to 107 young people walking with it this year.",
+      "byline": "By FNN Desk",
+      "body": "The University Daily Kansan, KU's student newspaper, asks in a Dec. 10 report: “Is Christianity growing at KU?” Freshman Landon Graham, anxious on arrival, found the Salt Company ministry and was baptized Oct. 11. “I want to find this kind of happiness that these people have in the Lord,” he said.\n\nThe Rev. Luke Doyle says KU's Catholic center welcomed 18 students into the Church his first year, 64 the next (17 baptized), and now walks with 107. Attendance figures are leaders' estimates, and a professor says college spiritual formation is “certainly not always through Christianity.”",
+      "pull_quote": "I want to find this kind of happiness that these people have in the Lord",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "“Is Christianity growing at KU?”: Landon Graham baptized Oct. 11; Salt Company about 300 members; Late Nite Dec. 2, 100+ students; Hedstrom estimate of about 1,000 students; St. Lawrence Center 18, 64 (17 baptized), 107; Vrana baptized in February; Smith Robert's caution; Pew June 2026 41% vs 33%",
+          "source": "The University Daily Kansan",
+          "url": "https://www.kansan.com/news/is-christianity-growing-at-ku/article_78888355-22e4-4435-8c0f-bfb08744f7a1.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page",
+          "label": "2 Corinthians 5:17 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A25-26%3BLuke+1%3A37%3BJohn+8%3A12%3BActs+2%3A8%3B2+Corinthians+5%3A17%3BRomans+1%3A16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ku-students-baptized-campus-ministries-is-christianity-growing.jpg",
+        "alt": "FNN graphic: KU students finding Jesus",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At the University of Kansas, a lonely freshman found a ministry, a best friend and baptism. KU's Catholic center reports 107 young people walking with it this year, per the student paper.",
+        "caption": "“THIS KIND OF HAPPINESS”"
+      }
+    },
+    {
+      "slug": "shine-your-light-uk-streets-johns-gospel-christingle-young-adults",
+      "date": "2026-12-13",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "Who Are We Not Reaching?“: Britain's Churches Take Christmas to the Streets, and Young Adults Are Showing Up",
+      "deck": "UK churches were offered 25,000 free Gospels of John for Christmas street outreach. A new poll finds under-30s likelier than boomers to attend Christingle.",
+      "byline": "By FNN Desk",
+      "body": "Churches across Britain spent the weekend on Christmas street outreach through Shine Your Light, Christian Today and Premier reported. Pocket Testament League offered 25,000 free Gospels of John; organisers said 7,000 were ordered in four days.\n\nThe campaign's goal is 500,000 Christians from 5,000 churches reaching five million people. Those are targets, not results. A Children's Society poll found 18% of 18-to-29s attended a Christingle in three years, against 11% of baby boomers. A separate OnePoll survey for Tempcover found only 49% of 18-to-24s were confident they could name “Silent Night.”",
+      "pull_quote": "But we must ask ourselves: who are we not reaching?",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "Pocket Testament League and Shine Your Light offer 25,000 free Gospels of John; 7,000 ordered in four days; 100+ denominations and organisations; focus weekend Dec. 11-13; BibleLad (Merlin Kraft) ordered 500, baptism event for 500 at St Ives on New Year's Eve",
+          "source": "Premier Christian News",
+          "url": "https://www.premierchristian.news/en/news/article/churches-offered-25-000-free-copies-of-john-s-gospel-for-christmas-outreach",
+          "role": null
+        },
+        {
+          "date": "2026-11-14",
+          "label": "Fourth year; goal of 500,000 Christians from 5,000 churches reaching five million; 2,000+ churches signed up; events through Christmas Day; Oloyede quote",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/campaign-aims-to-mobilise-500-000-christians-for-christmas-outreach",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page (2026-11)",
+          "label": "Expansions to the lonely, homeless, estates and 55,000 people in prisons; Bedworth and Eastleigh stories; Oloyede quote",
+          "source": "Churches Together in England",
+          "url": "https://cte.org.uk/shine-your-light-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Children's Society research: 18% of 18-29s vs 11% of boomers attended Christingle in last three years; 51% vs 37% feel closer to community; 2,000+ events; Christingle symbolism; Mark Russell quote",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/christingle-events-more-popular-among-young-people",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "OnePoll/Tempcover survey on recognising “Silent Night” by age",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/only-half-of-young-adults-confident-they-could-name-silent-night",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page",
+          "label": "John 8:12 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A25-26%3BLuke+1%3A37%3BJohn+8%3A12%3BActs+2%3A8%3B2+Corinthians+5%3A17%3BRomans+1%3A16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/shine-your-light-uk-streets-johns-gospel-christingle-young-adults.jpg",
+        "alt": "FNN graphic: UK churches take Christmas to the streets",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "UK churches spent the weekend on Christmas street outreach, with 25,000 free Gospels of John on offer. Children's Society poll: 18% of 18-29s have attended a Christingle, vs. 11% of boomers.",
+        "caption": "“WHO ARE WE NOT REACHING?”"
+      }
+    },
+    {
+      "slug": "tim-keller-sermons-30-languages-global-reach-project",
+      "date": "2026-12-13",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "It Brings Tears to My Eyes“: Tim Keller's Sermons Are Going Out to the World in 30 Languages, in His Own Voice",
+      "deck": "Gospel in Life is translating 500 Keller sermons with native-speaker teams and an AI voice. Kathy Keller ties it to Pentecost. A critic warns of Babel.",
+      "byline": "By FNN Desk",
+      "body": "Christianity Today reported Dec. 7 that Gospel in Life's $15 million Global Reach Project aims to publish 500 Tim Keller sermons in 30 languages over about 10 years, in an AI voice built on his own. Native-speaker translators review each text, and each sermon says the voice is a clone.\n\nKathy Keller, who has “many concerns about AI usage,” wrote that hearing Tim preach in Mandarin or Spanish “brings tears to my eyes.” Writer Hannah Anderson argues on X that it is “what Tower of Babel warns us against.” Gospel in Life says concerns have come mostly from Americans.",
+      "pull_quote": "Every time I play the translation demo for someone, and hear Tim preaching in Mandarin or Spanish or Indonesian, it brings tears to my eyes",
+      "record": [
+        {
+          "date": "2026-12-07",
+          "label": "Global Reach Project: $15M, launched October, 500 sermons in 30 languages, AI voice, about 10 years; five languages released incl. Spanish, five more next year, Thai years away; review process; clone-voice introduction (Cooke); Kathy Keller wept at demo; Hannah Anderson critique; Fulgenzi response; Cruz and Natee quotes",
+          "source": "Christianity Today",
+          "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page (n/a (project site))",
+          "label": "500 sermons; English reaches about 20% of world, 30 languages about 70%; over 20 sermons in each of first five languages",
+          "source": "The Global Reach Project (Gospel in Life)",
+          "url": "https://theglobalreachproject.com/",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page (2026 (Fall quarterly))",
+          "label": "Kathy Keller on Pentecost, AI concerns, tears at demo",
+          "source": "Gospel in Life",
+          "url": "https://gospelinlife.com/article/going-into-all-the-world-with-the-gospel/",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Undated page",
+          "label": "Acts 2:8 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A25-26%3BLuke+1%3A37%3BJohn+8%3A12%3BActs+2%3A8%3B2+Corinthians+5%3A17%3BRomans+1%3A16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tim-keller-sermons-30-languages-global-reach-project.jpg",
+        "alt": "FNN graphic: Tim Keller sermons in 30 languages",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gospel in Life is translating 500 Tim Keller sermons into 30 languages with native-speaker teams and an AI voice. Kathy Keller: “it brings tears to my eyes.” One critic cites Babel.",
+        "caption": "“IT BRINGS TEARS TO MY EYES”"
       }
     },
     {
