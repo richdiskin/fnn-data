@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-14-mog1",
+  "edition": "2026-12-14-mog2",
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T08:07:43-05:00",
+  "updated_at": "2026-12-14T13:58:02-05:00",
   "lead": "spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made",
   "stories": [
     {
@@ -9334,6 +9334,60 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-calls-off-satoshi-reveal",
+      "date": "2026-12-14",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Calls Off Satoshi Reveal, Citing a Message From Satoshi’s Family",
+      "deck": "Four days after promising “All shall be told,” Clavicular says a relative of one half of Satoshi asked him not to. He has agreed.",
+      "byline": "By FNN Desk",
+      "body": "The identity of Satoshi Nakamoto will not be confirmed by Clavicular.\n\nOn Thursday, Clavicular announced that Satoshi “is actually two people” and promised: “All shall be told.”\n\nAt 12:48 p.m. Monday, he reported an “unexpected message” from “a family member of one half of Satoshi (the one who contributed to pre-release code).”\n\nThe family, he wrote, fears harassment would “tenfold” if he confirmed the name.\n\n“Therefore I am deciding that I will not be confirming Satoshi's identity.”\n\n“Maybe one day the evidence will be declassified, but not today.”\n\nHe did not say who sent the message.",
+      "pull_quote": "Maybe one day the evidence will be declassified, but not today.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-calls-off-satoshi-reveal.jpg",
+        "alt": "FNN graphic: Let Satoshi Rest",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular says he will not confirm Satoshi's identity after a message from “a family member of one half of Satoshi.”",
+        "caption": "LET SATOSHI REST"
+      },
+      "record": [
+        {
+          "date": "2026-12-10",
+          "date_label": "Thursday, Dec. 10, 1:08 p.m. ET, post by @clavicular",
+          "label": "“Lots of people want hints about Satoshi's identity before the reveal. No, Satoshi isn't Peter Todd, Adam Back, or Ossi Ketola. What has always thrown people off though: Satoshi is actually two people, not one. One did the writing, the other helped with code. All shall be told.” 2,218 likes, 168,859 views as of about 2 p.m. ET Dec. 10.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2131088736997757412",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "date_label": "Sunday, Dec. 13, 7:04 p.m. ET, post by @clavicular",
+          "label": "“Live w/ @nic_carter” (stream link).",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132250211041099982",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 12:08 p.m. ET, post by @nic_carter",
+          "label": "“something interesting that @clavicular pointed out to me during our convo yesterday.. crypto/bitcoin is now an \"underdog\" sector.” 368 likes, 23,472 views as of about 2 p.m. ET.",
+          "source": "X, @nic_carter",
+          "url": "https://x.com/nic_carter/status/2132523165003714734",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 12:48 p.m. ET, post by @clavicular",
+          "label": "“Got an unexpected message after yesterday's podcast and my recent Satoshi posts. It was from a family member of one half of Satoshi (the one who contributed to pre-release code). They asked me not to name Satoshi, and they elaborated on privacy reasons. Their family has been subject to harassment in the past and they fear this would tenfold if I confirm Satoshi's identity. Therefore I am deciding that I will not be confirming Satoshi's identity. … Maybe one day the evidence will be declassified, but not today. Long live Satoshi Nakamoto.” 2,732 likes, 92 reposts, 1,092 replies, 193 quotes, 309,443 views as of about 2 p.m. ET.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132533241047310417",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-tells-zherka-game-is-a-spectrum",
