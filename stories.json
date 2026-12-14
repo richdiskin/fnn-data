@@ -1,9 +1,224 @@
 {
-  "edition": "2026-12-13-mog1",
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T19:58:49-05:00",
-  "lead": "spacex-164-billion-four-supercomputer-campuses-7000-jobs-we-pay-for-the-power-we-use",
+  "edition": "2026-12-14-am",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T04:39:01-05:00",
+  "lead": "spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made",
   "stories": [
+    {
+      "slug": "spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · STARSHIP",
+      "headline": "Booster 23 Clears Its Full-Duration Static Fire. Musk: “Most Powerful Vehicle of Any Kind Ever Made by Humans”",
+      "deck": "Flight 16 is next. Booster 24 just reached Kennedy Space Center for Starship's first Florida launch, from the pad that sent Apollo and the Shuttle up.",
+      "body": "SpaceX posted video Saturday of a full-duration static fire of Super Heavy Booster 23, one of the last big tests before Starship Flight 16. Elon Musk quoted the post: “Most powerful vehicle of any kind ever made by humans.”\n\nFlight 16 has airspace hazard windows from Dec. 16 through Dec. 22, Drive Tesla reported; SpaceX's post gave no launch date. Booster 24 also reached Kennedy Space Center by barge, bound for Launch Complex 39A, which once supported Apollo and Space Shuttle launches. All 15 Starship flights so far have launched from Texas.",
+      "pull_quote": "Most powerful vehicle of any kind ever made by humans",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "SpaceX, 11:54 AM ET: “Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16” (two videos)",
+          "source": "SpaceX (@SpaceX), X post (read through the X API)",
+          "url": "https://x.com/SpaceX/status/2131794819584491979",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Elon Musk, 1:21 PM ET, quoting SpaceX's post: “Most powerful vehicle of any kind ever made by humans”",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2131816697417924914",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Booster 23 “completed its full-duration static fire”; “Flight 16 currently has airspace hazard windows scheduled from December 16 through December 22”; Booster 24 arrived at Kennedy Space Center Saturday aboard the barge You'll Thank Me Later, bound for Launch Complex 39A, which “previously supported Apollo missions and Space Shuttle launches”; “All 15 Starship flights to date have launched from Starbase in South Texas”",
+          "source": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/spacex-booster-23-static-fire-florida-booster-24-arrives/",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Reports a no-earlier-than Flight 16 date of Dec. 20 (a reported target); Booster 23 fired Dec. 11 after a Dec. 5 deluge failure was repaired; Ship 43 to carry about 26 Starlink V3 satellites",
+          "source": "SciBeat",
+          "url": "https://scibeat.com/articles/starship-flight-16-targets-launch-as-booster-24-reaches-florida",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made.jpg",
+        "alt": "FNN graphic: Starship Booster 23 static fire",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX fired Super Heavy Booster 23 for full duration ahead of Starship Flight 16. Musk: “Most powerful vehicle of any kind ever made by humans.”",
+        "caption": "BOOSTER 23: FULL DURATION"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "ms-now-analyst-mosque-shooter-writings-indistinguishable-vice-president-ceo-of-twitter-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · UNMASKED",
+      "headline": "MS NOW Analyst on the Mosque Shooter's Writings: “Indistinguishable From Things We Hear From the Vice President”",
+      "deck": "Former FBI official Michael Feinberg also named “the CEO of Twitter” and “the chief of staff.” In the aired clip, he quoted none of them.",
+      "body": "On MS NOW's The Weekend on Saturday, analyst Michael Feinberg, a former FBI assistant special agent in charge, discussed writings reportedly tied to the 19-year-old who attacked Milwaukee's Islamic Dawah Center on Friday.\n\n“I hate to be this blunt, but they're indistinguishable from things we hear from the vice president or the CEO of Twitter or the chief of staff,” he said. NewsBusters read that as JD Vance, Elon Musk and Stephen Miller. In the clip, he quoted none of them. Police say a witness shot the gunman; a 21-year-old security guard was killed.",
+      "pull_quote": "I hate to be this blunt, but they're indistinguishable from things we hear from the vice president",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "MS NOW, The Weekend, 7:01 AM ET (clip, 4:02): Feinberg: “I hate to be this blunt, but they're indistinguishable from things we hear from the vice president or the CEO of Twitter or the chief of staff. I mean, if this is how the leadership of America talks to the public, of course it's going to trickle down to impressionable and violent minds.” FNN transcribed the clip; no statement by Vance, Musk or Miller is quoted in it",
+          "source": "MS NOW clip, posted by Mark Finkelstein (@markfinkelstein) on X",
+          "url": "https://x.com/markfinkelstein/status/2131828017479708698",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Transcript and write-up: Feinberg said the writings are “indistinguishable” from statements by “Vice President JD Vance, X owner Elon Musk, and White House Chief of Staff Stephen Miller” (NewsBusters' reading of “the CEO of Twitter” and “the chief of staff”)",
+          "source": "NewsBusters (Mark Finkelstein)",
+          "url": "https://newsbusters.org/blogs/nb/mark-finkelstein/2026/12/13/ms-now-analyst-hates-say-it-mosque-shooter-sounds-just-vance",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Police: a 19-year-old suspect opened fire outside the Islamic Dawah Center; “A witness who observed the shooting engaged and shot the male suspect, stopping the threat and preventing further casualties”; the person killed was a 21-year-old security guard, per FOX 6; Chief Jeffrey Norman: “We believe this was a targeted attack on the Muslim community”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ms-now-analyst-mosque-shooter-writings-indistinguishable-vice-president-ceo-of-twitter-media-watch.jpg",
+        "alt": "FNN graphic: MS NOW analyst's claim",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "MS NOW analyst Michael Feinberg on the Milwaukee mosque shooter's writings: “indistinguishable from things we hear from the vice president or the CEO of Twitter or the chief of staff.” He quoted none.",
+        "caption": "NAMED THREE, QUOTED NONE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "boston-council-8-3-percent-property-tax-hike-homeowners-570-after-13-and-10-5-wu",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · BOSTON",
+      "headline": "Boston Approves an 8.3% Property Tax Hike on Homeowners, Due Right After the Holidays: After 13% and 10.5%, Year Three",
+      "deck": "About $570 more for the average single-family home, WBUR says. Councilor Ed Flynn wants Mayor Michelle Wu to make “significant” budget cuts instead.",
+      "body": "The Boston City Council voted unanimously to approve an 8.3% property tax hike for homeowners, the Boston Herald reported, and it lands right after the holidays. WBUR puts it at about $570 for the average single-family home, after a 13% jump last winter and 10.5% the year before.\n\nCommercial values keep falling, so homeowners carry more. Property taxes fund over 70% of the city's $4.9 billion budget. Councilor Ed Flynn has called for “significant” cuts. Ways and Means Chair Ben Weber: “this is what we're allowed to do under state law.”",
+      "pull_quote": "We have to take every tool we have to reduce the tax burden on residents, and this is what we're allowed to do under state law.",
+      "record": [
+        {
+          "date": "2026-12-09",
+          "label": "“The Boston City Council voted unanimously to approve an 8.3% property tax hike that's expected to hit homeowners soon after the holidays, as plummeting commercial values continue to shift more of the tax burden onto residents” (rest of article behind a subscriber wall)",
+          "source": "Boston Herald (Gayla Cawley)",
+          "url": "https://www.bostonherald.com/2026/12/09/happy-holidays-boston-city-council-approves-8-3-property-tax-hike-for-homeowners/",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Average single-family bill up 8.3%, “or about $570”; last winter “a 13% year-over-year tax hike”; “The year before it was a 10.5% rise”; property taxes fund “more than 70% of the city's $4.9 billion budget”; Wu has pushed the Legislature to let the city shift more of the burden onto corporate landlords, “but was unsuccessful”",
+          "source": "WBUR (Eve Zuckoff)",
+          "url": "https://www.wbur.org/news/2026/12/04/boston-homeowners-property-taxes-commercial-property",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Weber: “We have to take every tool we have to reduce the tax burden on residents, and this is what we're allowed to do under state law”; residential exemption set at 35%; “Councilor Ed Flynn has called for Wu to make ‘significant’ cuts to the $4.9 billion city budget”",
+          "source": "Boston Herald editorial",
+          "url": "https://www.bostonherald.com/2026/12/11/editorial-remember-this-property-tax-hike-when-next-budget-is-up-for-vote/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/boston-council-8-3-percent-property-tax-hike-homeowners-570-after-13-and-10-5-wu.jpg",
+        "alt": "FNN graphic: Boston's 8.3% homeowner tax hike",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Boston's City Council voted unanimously for an 8.3% property tax hike on homeowners, about $570 for the average single-family home, after 13% and 10.5% the past two years.",
+        "caption": "BOSTON HOMEOWNERS: +8.3%"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "dnc-picks-philadelphia-2028-convention-over-boston-donors-per-capita-pitch-healey-wu",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · DEMOCRATS",
+      "headline": "Democrats Pass Over Boston for Their 2028 Convention, After a Pitch That Bay State Donors Give the Most “Per Capita”",
+      "deck": "Philadelphia gets Aug. 7-10, 2028. Gov. Healey and Mayor Wu made the case this spring; the DNC pointed to Philly's battleground state.",
+      "body": "The Democratic National Committee picked Philadelphia over Boston and Denver on Sunday to host its 2028 convention, Aug. 7-10. Gov. Maura Healey and Mayor Michelle Wu had made Boston's case to DNC leaders this spring, WBUR reported.\n\nThe pitch included money. “We've demonstrated Boston and Massachusetts donors have given more to Democratic causes and candidates than any other region in the country per capita,” state party chair Steve Kerrigan said then. The DNC noted Philadelphia sits in a battleground state. Massachusetts hasn't voted for a Republican president in decades. Republicans picked Houston.",
+      "pull_quote": "Boston and Massachusetts donors have given more to Democratic causes and candidates than any other region in the country per capita",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "Philadelphia chosen over finalists Boston and Denver, Aug. 7-10 at Xfinity Mobile Arena; “Gov. Maura Healey, Mayor Michelle Wu and others tried to make a case for Boston during a DNC leadership visit to the city this spring”; Steve Kerrigan, Massachusetts Democratic Party chair: “We've demonstrated Boston and Massachusetts donors have given more to Democratic causes and candidates than any other region in the country per capita”; the party “noted that the diverse city sits in a battleground state”; Republicans chose Houston, per AP",
+          "source": "WBUR (Eve Zuckoff)",
+          "url": "https://www.wbur.org/news/2026/12/13/boston-loses-philadelphia-democratic-national-convention",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "DNC Chair Ken Martin: “I'm thrilled Philadelphia will host the 2028 Democratic National Convention”; Kerrigan, for Boston 2028: “We extend our sincere congratulations to Philadelphia”; the Boston City Council had circulated a letter of support",
+          "source": "Boston Herald (Joe Dwinell)",
+          "url": "https://www.bostonherald.com/2026/12/13/philadelphia-wins-dnc-convention-rejecting-bostons-bid/",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Wu asked the City Council to back the bid, with “no public price tag” for city costs; Boston 2028 claimed up to $400 million in economic benefit",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/03/wu-boston-dnc-bid-city-council-taxpayers-cost",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dnc-picks-philadelphia-2028-convention-over-boston-donors-per-capita-pitch-healey-wu.jpg",
+        "alt": "FNN graphic: DNC passes over Boston",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The DNC picked Philadelphia over Boston for 2028. Boston's pitch: Massachusetts donors have given more to Democrats “than any other region in the country per capita.”",
+        "caption": "DNC TO BOSTON: NO THANKS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "tsarnaev-death-sentence-stands-judge-otoole-rejects-juror-bias-claim",
+      "section": "freedom",
+      "kicker": "BOSTON · JUSTICE",
+      "headline": "The Boston Marathon Bomber's Death Sentence Stands: Judge Finds Neither Juror Was Biased",
+      "deck": "Judge George O'Toole ruled Dec. 11 after an appeals court ordered a closer look. The 2013 attack killed three people and wounded 260.",
+      "body": "Dzhokhar Tsarnaev stays on death row. U.S. District Judge George O'Toole on Dec. 11 rejected his claim that two jurors were biased and should not have been seated, Reuters reported.\n\nThe 1st Circuit had ordered a closer look in 2024, saying the earlier review “fell short of what was constitutionally required.” After sealed hearings this year, O'Toole found neither juror was biased or knowingly dishonest. One had posted about jury selection on Facebook, NBC Boston reported. The 2013 bombing killed three people and wounded 260; an MIT police officer was killed days later.",
+      "pull_quote": "fell short of what was constitutionally required",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "O'Toole “rejected on Dec 11 his arguments that two jurors were biased and should not have been seated”; the 1st Circuit said in 2024 the earlier inquiry “fell short of what was constitutionally required”; after sealed hearings in 2026 he “concluded on Dec 11 that neither juror was biased or knowingly dishonest”; the attack “killed three people and wounded 260 others”",
+          "source": "Reuters, via The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/boston-marathon-bomber-loses-bid-to-overturn-death-sentence-over-juror-bias",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "“one juror admitted violating the judge's instructions by posting about jury selection on Facebook”; the judge found neither juror disqualified by bias after a two-year investigation; “an MIT police officer was killed days later during the manhunt”",
+          "source": "NBC Boston",
+          "url": "https://www.nbcboston.com/news/local/dzhokhar-tsarnaev-loses-bid-to-overturn-death-sentence/4063461/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tsarnaev-death-sentence-stands-judge-otoole-rejects-juror-bias-claim.jpg",
+        "alt": "FNN graphic: Tsarnaev death sentence stands",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Boston Marathon bomber Dzhokhar Tsarnaev stays on death row: Judge George O'Toole found neither challenged juror was biased.",
+        "caption": "DEATH SENTENCE STANDS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-14"
+    },
     {
       "slug": "spacex-164-billion-four-supercomputer-campuses-7000-jobs-we-pay-for-the-power-we-use",
       "section": "freedom",
@@ -15062,6 +15277,308 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-god-is-not-done-with-america-last-americafest",
+      "date": "2026-12-14",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“God Is Not Done With America”: What Charlie Kirk Said at His Last AmericaFest, as Turning Point Gathers Again Thursday",
+      "deck": "In December 2024, Charlie gave God the credit in front of 20,000 people in Phoenix. AmericaFest opens Thursday, the second one without him.",
+      "byline": "By FNN Desk",
+      "body": "In December 2024, Charlie Kirk opened AmericaFest in Phoenix before a crowd The Guardian put at 20,000, fresh off an election win, and gave the credit away. “We cannot take credit for what happened on November 5,” he said. “Who deserves credit is God Almighty.”\n\nHe closed with a question: “Is God done with this country? Now I can say confidently, no, God is not done with America.” Neither The Guardian nor Religion News Service came to praise him. Both wrote it down. AmericaFest 2026 opens Thursday in Phoenix, the second without him.",
+      "pull_quote": "Is God done with this country? Now I can say confidently, no, God is not done with America.",
+      "record": [
+        {
+          "date": "2026-10-08",
+          "label": "AmericaFest 2026 set for Dec. 17-20 at the Phoenix Convention Center; theme “Restore the Culture”; speakers include Vance, Erika Kirk and Franklin Graham; breakout sessions on religious faith",
+          "source": "KTAR",
+          "url": "https://ktar.com/arizona-news/turning-point-usa-americafest-announced",
+          "role": null
+        },
+        {
+          "date": "2024-12-23",
+          "label": "Kirk's AmericaFest 2024 speech: crowd of 20,000, credit to “God Almighty,” “God is not done with America”; Faith Night",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2024/dec/23/americafest-trump-turning-point-usa",
+          "role": null
+        },
+        {
+          "date": "2025-01-07",
+          "label": "Longer version of Kirk's opening, “by the grace of God that we did not earn”; Kirk, 31, at the Phoenix Convention Center; reporter Katherine Stewart",
+          "source": "Religion News Service",
+          "url": "https://religionnews.com/2025/01/07/at-turning-point-usas-amfest-charlie-kirk-takes-a-victory-lap-for-trump-election/",
+          "role": null
+        },
+        {
+          "date": "2025-12-22",
+          "label": "AmericaFest 2025: more than 10,000 attended; “put faith at the center”; Faith Night; Sunday church service; 8,000+ partner churches; attendee, Watters, Vance and Kolvet quotes; Make Heaven Crowded tour",
+          "source": "The Daily Signal",
+          "url": "https://www.dailysignal.com/2025/12/22/how-americafest-celebrated-charlie-kirks-legacy/",
+          "role": null
+        },
+        {
+          "date": "2025-12-19",
+          "label": "Erika Kirk's AmericaFest 2025 remarks; defense of her media tour; Charlie shot while debating students at UVU; Charlie audio intro; 80% first-time attendees; Make Heaven Crowded Tour and campus debate program",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/news/politics/2025/12/19/erika-kirk-americafest-speech-arizona-turning-point/87844780007/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-god-is-not-done-with-america-last-americafest.jpg",
+        "alt": "FNN graphic: God is not done with America",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At his last AmericaFest, Charlie Kirk told 20,000 people: “Who deserves credit is God Almighty.” AmericaFest 2026 opens Thursday, the second without him.",
+        "caption": "“GOD IS NOT DONE WITH AMERICA”"
+      }
+    },
+    {
+      "slug": "john-tesh-connie-sellecca-talk-to-sickness-about-god",
+      "date": "2026-12-14",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“Talk to Sickness About God”: John Tesh on the Wife Who Would Not Let Him Quit, and the Verse That Turned Him Around",
+      "deck": "Given 18 months to live in 2015, Tesh says he relied on painkillers and scotch until Connie Sellecca told him to fight. Eleven years on, they pray together.",
+      "byline": "By FNN Desk",
+      "body": "Doctors gave John Tesh 18 months in 2015. He told Fox News Digital what came next was his biggest mistake: “I became a cancer patient.” Oxycodone, scotch, self-pity. Then, after a studio argument, Connie Sellecca's ultimatum: “Hey, if you're not going to fight, then I quit.”\n\nThat ended what the family calls his “pity party.” Sellecca, his wife since 1992, connected him with MD Anderson doctors, ABC reported. More than ten years on, Tesh says he is symptom-free. The house motto: “don't talk to God about your sickness, talk to sickness about God.”",
+      "pull_quote": "Don't talk to God about your sickness, talk to sickness about God.",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "Exclusive interview: former TV host; 1989 NBA theme “Roundball Rock”; Tesh, 74; “Epic Christmas”; 2015 diagnosis and 18-month prognosis; surgeries, chemo, lost kidney; painkillers and scotch; studio argument and Sellecca's ultimatum; “pity party”; MD Anderson; married April 1992; symptom-free “outlier” with checkups every four months; Mark 11:23; prayer with Sellecca; testimony after concerts",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/entertainment/john-tesh-admits-biggest-mistake-cancer-diagnosis-nearly-ended-marriage",
+          "role": null
+        },
+        {
+          "date": "2025-11-21",
+          "label": "GMA interview: Sellecca connected him with MD Anderson doctors; married 1992; still living with cancer, condition stable; three grandchildren",
+          "source": "ABC News",
+          "url": "https://abcnews.com/culture/story/john-tesh-wife-saved-life-amid-10-year/?id=127744590",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Undated page",
+          "label": "Mark 11:22-24 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A22-24&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/john-tesh-connie-sellecca-talk-to-sickness-about-god.jpg",
+        "alt": "FNN graphic: Talk to sickness about God",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Given 18 months in 2015, John Tesh says Connie Sellecca told him: “If you're not going to fight, then I quit.” Their motto now: “talk to sickness about God.”",
+        "caption": "“TALK TO SICKNESS ABOUT GOD”"
+      }
+    },
+    {
+      "slug": "uttar-pradesh-advent-arrests-182-christians-jailed-conversion-law",
+      "date": "2026-12-14",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“What Is the Crime if They Gather at a House and Pray?”: India's Most Populous State Has Jailed 182 Christians This Year",
+      "deck": "Ten were jailed after a house prayer meeting in Amethi, five more in Pratapgarh during Advent. Police allege a conversion racket. Church leaders deny it.",
+      "byline": "By FNN Desk",
+      "body": "Police in Uttar Pradesh arrested five Christians at a house prayer gathering in Pratapgarh on Dec. 10, UCA News reported, weeks after ten were jailed after a prayer meeting in Amethi. Police allege a conversion racket using inducements. Church leaders call the case false.\n\n“What is the crime if they gather at a house and pray?” asked Pastor Joy Mathew. Church leaders count 182 Christians jailed on conversion charges in the state this year, 34 still behind bars. The Pratapgarh group identified as Jehovah's Witnesses, UCA reported.",
+      "pull_quote": "What is the crime if they gather at a house and pray?",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Pratapgarh arrests on Dec. 10 at a house prayer gathering; names; same-day remand; Bhuker quote; Mathew and unnamed leader quotes; 182 jailed in 2026, 34 still behind bars; 0.18% Christian; BJP since 2017",
+          "source": "UCA News",
+          "url": "https://www.ucanews.com/news/5-christians-jailed-for-running-conversion-racket-in-indias-uttar-pradesh/116661",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Police account of Pratapgarh case: Jehovah's Witnesses of India / Watch Tower banners; alleged inducements; Zoom and WhatsApp Bible sessions; seized books, diaries, attendance records, nine phones, motorcycle; “further legal proceedings are underway”",
+          "source": "Siasat",
+          "url": "https://www.siasat.com/5-christians-held-attempted-to-convert-dalits-up-police-3598471/",
+          "role": null
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Amethi: ten Protestant Christians jailed after Nov. 23 prayer gathering in Sindurwa; complaint by Ashwini Pandey; Bibles seized; Revival Church; income tax scrutiny; Mathew quotes, including arrests “on mere allegation or suspicion”; 177 jailed, 32 in custody; church leaders on poverty and long detention",
+          "source": "UCA News",
+          "url": "https://www.ucanews.com/news/10-christians-jailed-over-conversion-allegation-in-indias-uttar-pradesh/116389",
+          "role": null
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Amethi: names and ages of the ten; police search of a house where 20-25 had gathered for a two-day program; Sections 3 and 5(1); police allegations of money, medical and educational inducements",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/cities/lucknow/amethi-religious-conversion-campaign-money-medical-10976046/",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "Amethi case summary; Kamrauli police station; Christian activists dispute the police account",
+          "source": "Catholic Connect",
+          "url": "https://catholicconnect.in/news/ten-christians-including-four-women-sent-to-judicial-custody-in-up-conversion-case",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Undated page",
+          "label": "Hebrews 13:3 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A3&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/uttar-pradesh-advent-arrests-182-christians-jailed-conversion-law.jpg",
+        "alt": "FNN graphic: Uttar Pradesh prayer-meeting arrests",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "India's most populous state has jailed 182 Christians on conversion charges this year, church leaders say. Pastor Joy Mathew: “What is the crime if they gather at a house and pray?”",
+        "caption": "“WHAT IS THE CRIME?”"
+      }
+    },
+    {
+      "slug": "forrest-frank-jesus-generation-stadium-tour-top-christian-artist",
+      "date": "2026-12-14",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“Jesus Is the Only One Who Satisfies”: At 31, Forrest Frank Is Taking the Gospel From Arenas to Wrigley Field",
+      "deck": "Billboard's top Christian artist again, a No. 1 album on iTunes and a 2027 stadium tour. His tour pastor says more than 50,000 began following Christ.",
+      "byline": "By FNN Desk",
+      "body": "Forrest Frank, 31, repeated as Billboard's top Christian artist, and his album The Jesus Generation hit No. 1 on iTunes across all genres, Rapzilla reported. “Who let a Christian album go #1 all genres?” he posted.\n\nNext summer he takes the gospel to stadiums, Wrigley Field among them. “Jesus is the only one who satisfies,” he told a Louisville crowd, The Christian Post reported. His tour pastor, Jonathan Pokluda, says he watched “more than 50,000 people begin a relationship with Christ.” That count is Pokluda's own.",
+      "pull_quote": "Jesus is the only one who satisfies.",
+      "record": [
+        {
+          "date": "2026-12-04",
+          "label": "2027 stadium tour dates (Raleigh June 9 to Houston Sept. 24), Wickham on all dates, select-date guests; Billboard's year-end Top Christian Artist; “only three years ago” he played 2,000-5,000 seaters; album out Dec. 4 on River House; Lionsgate/Kingdom Story Company film",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/forrest-frank-2027-tour-dates-1236395854/",
+          "role": null
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Year-end Christian charts: repeat Top Christian Artist; Child of God II 49 of 52 weeks at No. 1, most since at least 2020, ahead of Donda's 44; both albums in the top 10 all year",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/forrest-frank-year-end-christian-charts-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "No. 1 on iTunes all-genre albums above NITROUS; 20 tracks; “My Little Miracle” about parenthood; track list incl. “Malachi 4:6” and “Revival's in the Air”; Pokluda opens album",
+          "source": "Rapzilla",
+          "url": "https://rapzilla.com/2026-12-forrest-franks-the-jesus-generation-goes-no-1-itunes-all-genres/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "2026 tour: 29 cities, 519,000+ per TPR; Pollstar 470,000+ by December; No. 5 on LIVE75; Globe Life Field 35,000+; Fulshear, Surfaces, “Sunday Best”; 32-show 2027 tour; Frank says on Instagram it is selling out",
+          "source": "Rapzilla",
+          "url": "https://rapzilla.com/2026-12-forrest-frank-tickets-how-christian-artist-sold-pop/",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Age 31; husband and father of two; measures his music by its faithfulness to the Gospel; tickets Dec. 11; Frank, Smith quotes; Louisville July 28",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/forrest-frank-taking-gospel-to-biggest-stadiums-with-2027.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Stadium list incl. Wrigley Field; Target Field first contemporary Christian concert per Pioneer Press",
+          "source": "RELEVANT",
+          "url": "https://relevantmagazine.com/culture/forrest-franks-next-tour-wont-be-arenas-itll-be-stadiums/",
+          "role": null
+        },
+        {
+          "date": "2026-08-04",
+          "label": "Pokluda of Harris Creek Baptist Church, Waco: up to 5,000 responses some nights, 50,000+ total by his count",
+          "source": "CBN News",
+          "url": "https://cbn.com/news/entertainment/im-going-call-it-revival-forrest-frank-tour-pastor-reports-50000-students-saved",
+          "role": null
+        },
+        {
+          "date": "2026-10-28",
+          "label": "Film teaser quotes from Frank",
+          "source": "CBN News",
+          "url": "https://cbn.com/news/entertainment/forrest-franks-2027-film-jesus-generation-points-spiritual-awakening",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/forrest-frank-jesus-generation-stadium-tour-top-christian-artist.jpg",
+        "alt": "FNN graphic: Forrest Frank's stadium tour",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Forrest Frank, 31, is Billboard's top Christian artist again, with a No. 1 iTunes album and a 2027 stadium tour: “Jesus is the only one who satisfies.”",
+        "caption": "“THE ONLY ONE WHO SATISFIES”"
+      }
+    },
+    {
+      "slug": "australia-mass-attendance-up-nearly-a-third-parishes-alive",
+      "date": "2026-12-14",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "“Parish Communities Are Alive”: Australia Counts 137,000 More Catholics at Mass Than in 2021, and More of Them Young",
+      "deck": "Australia's bishops counted 554,400 people at Mass on an average weekend this year, up almost a third. In one diocese, parishes nearly tripled.",
+      "byline": "By FNN Desk",
+      "body": "Australia's bishops counted about 554,400 people at Mass on an average weekend this year, up just over 137,000 from 2021, the National Centre for Pastoral Research reported Dec. 2. In the Diocese of Parramatta, attendance rose 54%, and Kellyville's parish nearly tripled.\n\nIt “tells us that parish communities are alive,” said Archbishop Timothy Costelloe. Bishop Vincent Long: “These numbers are tremendously encouraging.” The caveats stay in: 2021 was a pandemic year, attendance is still below 2001, and researchers await Census data to measure rates.",
+      "pull_quote": "These numbers are tremendously encouraging.",
+      "record": [
+        {
+          "date": "2026-12-02",
+          "label": "National Count first figures: 554,400 vs 417,349; +137,000; archdiocese and diocese growth rates; eparchies; gender and age profile; 41 languages (35 in 2001); Melbourne 26 other languages; caveats; final reports 2028",
+          "source": "National Centre for Pastoral Research release (hosted by Catholic Diocese of Sale)",
+          "url": "https://www.cdsale.org.au/news/release-of-first-figures-from-national-count-of-attendance",
+          "role": null
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Same figures reported; Costelloe and Dantis quotes; below early-2000s levels",
+          "source": "EWTN News",
+          "url": "https://www.ewtnnews.com/world/asia-pacific/mass-attendance-in-australia-up-almost-one-third-since-2021-bishops-count-finds",
+          "role": null
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Count conducted every five years, over four consecutive weekends in May 2026",
+          "source": "Christian Today",
+          "url": "https://www.christiantoday.com/news/catholic-mass-attendance-in-australia-rises-by-nearly-a-third-new-figures-reveal",
+          "role": null
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Parramatta: 27,871 to just over 43,000 (+54%); parish increases; younger profile; Bishop Vincent Long quotes",
+          "source": "Catholic Outlook",
+          "url": "https://catholicoutlook.org/mass-attendance-soars-in-parramatta-diocese-as-the-faithful-return-to-sunday-services-report-finds/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Undated page",
+          "label": "Acts 2:46-47 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A46-47&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/australia-mass-attendance-up-nearly-a-third-parishes-alive.jpg",
+        "alt": "FNN graphic: Australia's Mass attendance count",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Australia's bishops counted about 554,400 people at Mass on an average weekend this year, up just over 137,000 since 2021. “Parish communities are alive.”",
+        "caption": "“PARISH COMMUNITIES ARE ALIVE”"
       }
     },
     {
