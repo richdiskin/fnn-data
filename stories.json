@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-15-mog1",
+  "edition": "2026-12-15-mog2",
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T08:06:00-05:00",
+  "updated_at": "2026-12-15T12:03:41-05:00",
   "lead": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
   "stories": [
     {
@@ -9704,6 +9704,84 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-asks-x-to-add-looksmaxing-to-dictionary",
+      "date": "2026-12-15",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Asks X to Add “Looksmaxing” to Its Dictionary. X Refers Him to Apple.",
+      "deck": "An X leader says the fix must happen “at the OS level.” Clavicular will “have a chat with apples team.” Also: one x, not two.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has asked X to fix its spelling.\n\nHe asked Elon Musk and Peter Sellis to “pls add to X dictionary ‘Looksmaxing,’” posting a screenshot of the word underlined in red.\n\nSellis, whose profile reads “Leadership, X,” replied that X would do it “if it was in our power,” but “you’ll need to do it at the OS level.” He attached screenshots from an iPhone.\n\n“Ill have a chat with apples team, thanks,” Clavicular said.\n\nHe then issued guidance: “Its maxing, not maxxing.”\n\nTold to try Apple software chief Craig Federighi, he replied: “Apple is in my debts.”",
+      "pull_quote": "Its maxing, not maxxing.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-asks-x-to-add-looksmaxing-to-dictionary.jpg",
+        "alt": "FNN graphic: Maxing, Not Maxxing",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular asked X to add “Looksmaxing” to its dictionary. X’s Peter Sellis: “you’ll need to do it at the OS level.” Clavicular: “Ill have a chat with apples team.”",
+        "caption": "MAXING, NOT MAXXING"
+      },
+      "record": [
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:11 a.m. ET, post by @clavicular (screenshot attached)",
+          "label": "“Also @elonmusk @petersellis can you pls add to X dictionary “Looksmaxing” this is the correct spelling.” Screenshot shows his draft post with “Looksmaxing” underlined in red. 1,524 likes, 35 reposts, 92 replies, 20 quotes, 110,807 views as of about noon ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132855965372608556",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:14 a.m. ET, reply by @petersellis (profile: “Leadership, X.”)",
+          "label": "“We would obviously do this if it was in our power but unfortunately you’ll need to do it at the OS level.” Screenshots show the iPhone Text Replacement screen with “looksmaxing” and a draft post reading “Looksmaxing like every single day.” 215 likes, 15,080 views as of about noon ET Tuesday.",
+          "source": "X, @petersellis",
+          "url": "https://x.com/petersellis/status/2132856893358186523",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:15 a.m. ET, reply by @clavicular",
+          "label": "“Ill have a chat with apples team, thanks.” 440 likes, 5 replies, 10,300 views as of about noon ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132857065131430340",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:17 a.m. ET, reply by @petersellis",
+          "label": "“I think if you get ahold of Craig Federighi he should be responsive if you also suggest “hairmaxing”” 84 likes as of about noon ET Tuesday.",
+          "source": "X, @petersellis",
+          "url": "https://x.com/petersellis/status/2132857642645426454",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:19 a.m. ET, reply by @clavicular",
+          "label": "“Who do you think he learned about hair loss prevention protocols from? Apple is in my debts.” 160 likes, 5,606 views as of about noon ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132858048548892888",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:32 a.m. ET, post by @clavicular",
+          "label": "“Its maxing, not maxxing. … Maxing is a generic English suffix. Any English word + maxing must be added to the dictionary as a general rule.” 2,447 likes, 47 reposts, 185 replies, 43 quotes, 121,615 views as of about noon ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132861404055212316",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Tuesday, Dec. 15, 10:33 a.m. ET, reply by @clavicular",
+          "label": "“Maxxing is still valid, though its just informal. If you are being tera serious abt a topic you need to make that clear by using the correct spelling of the suffix “maxing”.” 536 likes, 53 replies, 22,795 views as of about noon ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132861715796971654",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-only-artist-at-art-basel",
