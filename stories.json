@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-15-am",
+  "edition": "2026-12-15-mog1",
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T04:46:09-05:00",
+  "updated_at": "2026-12-15T08:06:00-05:00",
   "lead": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
   "stories": [
     {
@@ -9704,6 +9704,68 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-only-artist-at-art-basel",
+      "date": "2026-12-15",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular Declares Himself the Only Artist at Art Basel, Clarifies It Was About His “Artistic Taste”",
+      "deck": "“These people are not artists,” he told The Spectator. Those who “get it,” he later said on X, will understand.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has clarified his position on Art Basel.\n\nWalking the Miami fair with Rob Henderson for The Spectator, he said: “I can’t stand Art Basel. These people are not artists. I’m the only artist here.”\n\nHe added: “Well, modern art is certainly cancer.”\n\nAt 10:22 p.m. Monday, after the quote circulated on X, he explained.\n\n“I was more so commenting on my artistic taste. Those who ‘get it’ will understand.”\n\nA minute later, he thanked PlaqueBoyMax “for the kind words.”\n\nHenderson reported he took long pulls from a vape throughout. Clavicular once told TMZ vaping is “the ultimate evil.”",
+      "pull_quote": "These people are not artists. I’m the only artist here.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-only-artist-at-art-basel.jpg",
+        "alt": "FNN graphic: The Only Artist Here",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular at Art Basel: “These people are not artists. I’m the only artist here.”",
+        "caption": "THE ONLY ARTIST HERE"
+      },
+      "record": [
+        {
+          "date": "2026-12-14",
+          "date_label": "The Spectator, “My day with Clavicular at Art Basel,” by Rob Henderson",
+          "label": "Henderson writes that as they walked the Art Basel fair in Miami, Clavicular said “I can’t stand Art Basel” and “These people are not artists. I’m the only artist here.” He also quotes him: “Well, modern art is certainly cancer,” and that artists tell “some elaborate LARP story to add hidden ethos to the piece.” Henderson notes Clavicular told TMZ three months ago “vaping is the ultimate evil,” and that throughout their conversation he “repeatedly clenched a vape and took several long pulls.”",
+          "source": "The Spectator",
+          "url": "https://spectator.com/article/day-clavicular-art-basel/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 10:19 p.m. ET, post by @BCC_Mitchell",
+          "label": "Quotes the Spectator piece: “‘I can’t stand Art Basel,’ @clavicular said. ‘These people are not artists. I’m the only artist here.’” 56 likes, 3 reposts, 2 replies, 39,928 views as of about 8 a.m. ET Tuesday.",
+          "source": "X, @BCC_Mitchell",
+          "url": "https://x.com/BCC_Mitchell/status/2132676851155767650",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 10:22 p.m. ET, quote post by @clavicular",
+          "label": "“I was more so commenting on my artistic taste. Those who “get it” will understand.” 338 likes, 10 reposts, 29 replies, 38,785 views as of about 8 a.m. ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132677717682425990",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 10:05 p.m. ET, post by @itscoltongroves (47-second video)",
+          "label": "“PlaqueBoyMax says Clavicular might be one of the most influential people of this decade and says he doesn’t care if people don’t agree with him.” 393 likes, 7 reposts, 12 replies, 116,259 views as of about 8 a.m. ET Tuesday.",
+          "source": "X, @itscoltongroves",
+          "url": "https://x.com/itscoltongroves/status/2132673442759803343",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "Monday, Dec. 14, 10:23 p.m. ET, quote post by @clavicular",
+          "label": "“Thank you for the kind words @PlaqueBoyMax.” 2,093 likes, 29 reposts, 48 replies, 88,098 views as of about 8 a.m. ET Tuesday.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2132678006946902264",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-calls-off-satoshi-reveal",
