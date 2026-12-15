@@ -1,9 +1,379 @@
 {
-  "edition": "2026-12-14-mog2",
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T13:58:02-05:00",
-  "lead": "spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made",
+  "edition": "2026-12-15-am",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T04:46:09-05:00",
+  "lead": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
   "stories": [
+    {
+      "slug": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
+      "section": "freedom",
+      "kicker": "MUSK · TEXAS",
+      "headline": "Texas Democrats Head Into Power Eyeing Elon Musk: “He's Going to Have to Meet Some New People”",
+      "deck": "Reuters counts close to $1.9 billion in state tax breaks and grants, most already locked in. SpaceX, the same morning: 817 tons of dumped junk, gone.",
+      "body": "Democrats are about to run Texas, and some are already circling Elon Musk. “All these things are up for review,” state Rep. Trey Martinez Fischer told Reuters. “For him to continue to work in the state of Texas, he's going to have to meet some new people who are now in the majority.”\n\nReuters counts close to $1.9 billion in state tax breaks and grants to Musk's companies, about $1.8 billion already finalized. Rice's Mark Jones warned against “pushing Musk so far” that he invests elsewhere. SpaceX, that morning, said it hauled 817 tons of dumped debris off Starbase land.",
+      "pull_quote": "For him to continue to work in the state of Texas, he's going to have to meet some new people who are now in the majority.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "Reuters review: Musk's companies got “close to $1.9 billion in tax breaks and grants” from Texas over a decade; “roughly $1.8 billion in incentives have already been finalized,” about $145 million pending; Rep. Trey Martinez Fischer: “All these things are up for review... he's going to have to meet some new people who are now in the majority”; Rice's Mark Jones on avoiding “pushing Musk so far that he starts to feel compelled to invest elsewhere”; Tesla, SpaceX and Musk didn't respond (Reuters returned 401 to curl; read in full on Yahoo Finance)",
+          "source": "Reuters (Chris Kirkham), via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/texas-gave-musks-companies-1-133848144.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Original Reuters page",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/texas-gave-musks-companies-19-billion-democrats-have-questions-2026-12-14/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "SpaceX, 8:47 AM ET: “Cleanup is complete at the Starbase supercomputer campus”; “approximately 817 tons of debris,” “more than 13,900 tires and about 8 tons of scrap metal” sent to Texas recyclers; “There have been some questions about developing this site, but here is what we have already delivered”",
+          "source": "SpaceX (@SpaceX), X post (read through the X API)",
+          "url": "https://x.com/SpaceX/status/2132472493109588240",
+          "role": null
+        },
+        {
+          "date": "2026-11-12",
+          "label": "SpaceX: portions of the property “were used for unauthorized dumping dating back to the 1960s”",
+          "source": "SpaceX (@SpaceX), X post (read through the X API)",
+          "url": "https://x.com/SpaceX/status/2120911969087607288",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup.jpg",
+        "alt": "FNN graphic: Texas Democrats and Musk",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Incoming Texas Democrats on Elon Musk: “He's going to have to meet some new people.” Reuters: about $1.8 billion of his $1.9 billion in incentives is already locked in.",
+        "caption": "“MEET SOME NEW PEOPLE”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "spacex-starship-flight-16-december-20-try-to-catch-booster-and-ship-on-one-flight",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · STARSHIP",
+      "headline": "Starship Flight 16 Targets Sunday, Dec. 20, and SpaceX Will Try to Catch the Booster and the Ship on One Flight",
+      "deck": "“One month since the first Starship catch,” SpaceX posted. Backup days are Dec. 21 and 22; after that, Space.com says, the team stands down until Jan. 4.",
+      "body": "“One month since the first Starship catch,” SpaceX posted Monday. “Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval.”\n\nSpace.com reports Dec. 21 and 22 as backups; miss those and SpaceX stands down until Jan. 4. The plan: deploy 24 Starlink V3 satellites, then try to catch both Super Heavy and the Ship, something SpaceX has never done on one mission. Flight 15 caught the Ship for the first time on Nov. 13. Booster 24 is now in Kennedy Space Center's Gigabay, prepping for Florida's first Starship launch.",
+      "pull_quote": "Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "SpaceX, 1:59 PM ET: “One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval”",
+          "source": "SpaceX (@SpaceX), X post (read through the X API)",
+          "url": "https://x.com/SpaceX/status/2132551060375933140",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "SpaceX's Flight 16 preview confirms Dec. 20, with Dec. 21 and 22 as backups; if it doesn't fly by Dec. 22, “the company will stand down until Jan. 4”; aims to deploy 24 Starlink V3 satellites; “will also try to catch both Super Heavy and Ship on Flight 16, something it has never done on a single mission”; Flight 15 (Nov. 13) caught the Ship “for the first time ever”",
+          "source": "Space.com (Mike Wall)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Booster 24 rolled from its barge to SpaceX's Gigabay at Kennedy Space Center Sunday; Starship's first Florida launch from Launch Complex 39A not yet dated; Flight 16 “tentatively scheduled for Dec. 20”",
+          "source": "Spaceflight Now (Houston Harwood)",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-starship-flight-16-december-20-try-to-catch-booster-and-ship-on-one-flight.jpg",
+        "alt": "FNN graphic: Starship Flight 16 double catch",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX: Starship Flight 16 is targeting Sunday, Dec. 20, pending regulatory approval. The plan includes catching both the booster and the Ship on one flight, a first.",
+        "caption": "FLIGHT 16: DEC. 20"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "healey-veto-question-1-yes-then-never-seen-or-discussed-now",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · MAURA HEALEY",
+      "headline": "October, Gov. Healey, Asked if She'd Veto Any Bill Watering Down Question 1: “Yes”",
+      "headline_now": "Dec. 14: “It's Hard for Me to Comment on Something I've Never Seen”",
+      "deck": "Voters passed the public records measure with 86%. Now negotiators are exploring a narrower version behind closed doors, and the pledge has gone soft.",
+      "body": "Oct. 20, on Boston 25, about Question 1, which puts the Legislature and the governor's office under the public records law: “Would you veto any legislation that looks to mitigate the language in it?” Gov. Maura Healey: “Yes.”\n\nDec. 14, at the State House, as negotiators explore a narrower records law that could also curtail the voter-backed audit law: “I don't know what the Legislature is working on.” Would she sign it? “It's hard for me to comment on something I've never seen or discussed with anyone.” She added that she intends “to follow the will of the voters.”\n\nNoted.",
+      "pull_quote": "It's hard for me to comment on something I've never seen or discussed with anyone.",
+      "then": {
+        "text": "“Would you veto any legislation that looks to mitigate the language in it?” Boston 25 reporter Kerry Kavanaugh asked Healey of Question 1. “Yes,” Healey replied.",
+        "date": "2026-10-20",
+        "date_label": "Oct. 20, 2026, Boston 25 interview (aired Tuesday night)",
+        "source": "https://www.yahoo.com/news/politics/articles/gov-healey-says-she-veto-170232142.html",
+        "source_name": "Boston 25 News, via Yahoo News",
+        "who": "Gov. Maura Healey, D-Mass."
+      },
+      "now": {
+        "text": "I voted for Question 1. I don't know what the Legislature is working on. Obviously I'd have to take a look at anything, but I intend to follow the will of the voters.",
+        "date": "2026-12-14",
+        "date_label": "Dec. 14, 2026, State House hallway",
+        "source": "https://www.nbcboston.com/news/local/healey-will-sign-social-media-cellphone-healthcare-worker-bills/4063987/",
+        "source_name": "State House News Service, via NBC10 Boston",
+        "who": "Gov. Maura Healey, D-Mass."
+      },
+      "record": [
+        {
+          "date": "2026-10-21",
+          "label": "Healey “would veto any legislation that looks to mitigate the language of Question 1,” she said in an interview that aired Tuesday night; Kavanaugh: “Would you veto any legislation that looks to mitigate the language in it?” Healey: “Yes.”",
+          "source": "Boston 25 News (Ella Adams), via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/gov-healey-says-she-veto-170232142.html",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "“Look, I've been clear on this.” “I voted for Question 1... I don't know what the Legislature is working on. Obviously I'd have to take a look at anything, but I intend to follow the will of the voters.” On a package that “could also curtail the voter-backed audit law”: “It's hard for me to comment on something I've never seen or discussed with anyone.” She “appeared to drop that veto threat in a radio interview last week”",
+          "source": "State House News Service (Sam Drysdale, Alison Kuznitz), via NBC10 Boston",
+          "url": "https://www.nbcboston.com/news/local/healey-will-sign-social-media-cellphone-healthcare-worker-bills/4063987/",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-09",
+          "label": "“Maura Healey declined to reaffirm her pledge to veto legislation weakening the public records ballot measure that 86 percent of Massachusetts voters supported” (subscriber story; summary and first paragraph read)",
+          "source": "State House News Service, via NewBostonPost",
+          "url": "https://www.newbostonpost.com/maura-healey-public-records-ballot-question-veto/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-veto-question-1-yes-then-never-seen-or-discussed-now.jpg",
+        "alt": "FNN graphic: Healey then and now",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "October: would Gov. Healey veto any bill watering down Question 1? “Yes.” Dec. 14: “It's hard for me to comment on something I've never seen or discussed with anyone.”",
+        "caption": "FROM “YES” TO “NEVER SEEN”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "ap-gas-prices-slight-reprieve-at-8-5-percent-then-uncomfortable-at-3-7-percent-now",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · THE ASSOCIATED PRESS",
+      "headline": "2022, AP on 8.5% Inflation Under Biden: “Lower Prices Offer Americans Slight Reprieve From Inflation”",
+      "headline_now": "2026, at 3.7% Under Trump: “Inflation Lingers at Uncomfortable Levels”",
+      "deck": "Same AP economics writer, same falling gas prices, less than half the inflation rate. NewsBusters caught the headline flip.",
+      "body": "Aug. 10, 2022: consumer prices up 8.5% from a year earlier, flat for the month, gas falling. AP economics writer Christopher Rugaber's story ran under “Lower prices offer Americans slight reprieve from inflation,” calling the report “welcome news” for Democrats and President Biden, though inflation was near a 40-year high.\n\nDec. 10, 2026: inflation at 3.7%, prices down 0.1% for the month on an 8.6% drop in gas. Same writer. The headline: “Inflation lingers at uncomfortable levels, challenging consumers and the Fed.” The story said the figures undercut President Trump's “no inflation” claim.",
+      "pull_quote": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed.",
+      "then": {
+        "text": "Lower prices offer Americans slight reprieve from inflation",
+        "date": "2022-08-10",
+        "date_label": "Aug. 10, 2022, AP (headline as run by The Denver Post)",
+        "source": "https://www.denverpost.com/2022/08/10/lower-prices-offer-americans-slight-reprieve-from-inflation/",
+        "source_name": "The Associated Press, via The Denver Post",
+        "who": "AP economics writer Christopher Rugaber"
+      },
+      "now": {
+        "text": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+        "date": "2026-12-10",
+        "date_label": "Dec. 10, 2026, AP (headline as run by The Philadelphia Inquirer)",
+        "source": "https://www.inquirer.com/wires/ap/inflation-remained-high-last-month-despite-retreating-gas-prices-challenging-consumers-fed-20261210.html",
+        "source_name": "The Associated Press, via The Philadelphia Inquirer",
+        "who": "AP economics writer Christopher Rugaber"
+      },
+      "record": [
+        {
+          "date": "2022-08-10",
+          "label": "“Lower prices offer Americans slight reprieve from inflation”: “Consumer prices jumped 8.5% in July compared with a year earlier”; “prices were unchanged from June to July”; “The report offered welcome news for congressional Democrats and President Joe Biden”; also: inflation “still running at close to its highest level in four decades”",
+          "source": "The Associated Press (Christopher Rugaber), via The Denver Post",
+          "url": "https://www.denverpost.com/2022/08/10/lower-prices-offer-americans-slight-reprieve-from-inflation/",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-10",
+          "label": "“Inflation lingers at uncomfortable levels, challenging consumers and the Fed”: CPI “increased 3.7% in November from a year ago”; “An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1%”; “The figures undercut President Donald Trump's claim... that there is ‘no inflation’”; also: inflation-adjusted weekly earnings “dropped 0.4%”",
+          "source": "The Associated Press (Christopher Rugaber), via The Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/wires/ap/inflation-remained-high-last-month-despite-retreating-gas-prices-challenging-consumers-fed-20261210.html",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Same AP story, same headline and text",
+          "source": "The Associated Press, via The Dallas Morning News",
+          "url": "https://www.dallasnews.com/business/article/inflation-likely-stayed-high-last-month-even-as-22573919.php",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "“AP Spins Inflation: 'Uncomfortable Level' with Trump, 'Slight Reprieve' for Much Higher Level for Biden”",
+          "source": "NewsBusters (Joseph Vazquez)",
+          "url": "https://newsbusters.org/blogs/business/joseph-vazquez/2026/12/13/ap-spins-inflation-uncomfortable-level-trump-slight",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ap-gas-prices-slight-reprieve-at-8-5-percent-then-uncomfortable-at-3-7-percent-now.jpg",
+        "alt": "FNN graphic: AP inflation headlines then and now",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "AP at 8.5% inflation in 2022: “Lower prices offer Americans slight reprieve.” AP at 3.7% in 2026: “Inflation lingers at uncomfortable levels.” Same writer.",
+        "caption": "8.5% “REPRIEVE,” 3.7% “UNCOMFORTABLE”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "nbc-6-rewrites-cybercab-crash-headline-police-say-pickup-hit-tesla-musk-more-fake-news-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "NBC 6 Rewrites Its Cybercab Crash Headline Hours After Musk's “More Fake News”: Police Say the Pickup Hit the Tesla",
+      "deck": "Police said the Cybercab was turning from the correct lane when a pickup made an improper left turn. The first headline had them simply colliding.",
+      "body": "Sunday in Miami, police say, a pickup truck made an improper left turn and crashed into a Tesla Cybercab that was turning from the correct lane. No injuries were reported.\n\nNBC 6's first post on X said the Cybercab “collided with a pickup truck,” EVXL reported, and LearnMyEV says the first headline read “Cybercab and pickup truck collide in Miami, police say.” At 4:15 p.m., Elon Musk: “More fake news.” By 8:10 p.m., a new headline and an editor's note, “to make clear that the pickup collided with the cybercab.” The story text had the police account all along.",
+      "pull_quote": "More fake news",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "Current headline “Pickup truck makes improper turn, collides with Cybercab in Miami, police say”; editor's note: “The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the cybercab”; police: the Cybercab “was making a left turn from the correct lane when the pickup truck made an improper left turn and crashed into it”; updated 8:10 PM; the page address still reads “cybercab-and-pickup-truck-collided”",
+          "source": "NBC 6 South Florida",
+          "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Elon Musk, 4:15 PM ET: “More fake news,” quoting Katie Miller's post",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2132222880838561898",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Katie Miller, 3:32 PM ET: screenshot of NBC 6's police account, highlighting “the pickup truck made an improper left turn and crashed into it,” quoting NBC 6's original post (that post now returns not found)",
+          "source": "Katie Miller (@KatieMiller), X post (read through the X API)",
+          "url": "https://x.com/KatieMiller/status/2132212156758376882",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "NBC 6's “original post on X said the Cybercab collided with a pickup truck”; by Sunday night the station “had replaced the post and updated its headline”",
+          "source": "EVXL (Haye Kesteloo)",
+          "url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "NBC 6 first published at 2:22 p.m. ET under “Cybercab and pickup truck collide in Miami, police say”; “The article's body text did not change the police account”; WSVN reported police cited the pickup driver",
+          "source": "LearnMyEV",
+          "url": "https://www.learnmyev.com/post/tesla-cybercab-miami-crash-pickup-truck-improper-left-turn",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "NBC 6's replacement post, 8:15 PM ET: “A pickup truck that made an improper turn collided with a Tesla Cybercab...”",
+          "source": "NBC 6 (@nbc6), X post (read through the X API)",
+          "url": "https://x.com/nbc6/status/2132283377399013752",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Musk “took umbrage with an NBC6 social media post”",
+          "source": "CBS12",
+          "url": "https://cbs12.com/news/local/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nbc-6-rewrites-cybercab-crash-headline-police-say-pickup-hit-tesla-musk-more-fake-news-media-watch.jpg",
+        "alt": "FNN graphic: NBC 6 Cybercab headline",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Police: a pickup made an improper left turn and hit a Tesla Cybercab. NBC 6's first headline had them just colliding. Musk: “More fake news.” Then came the rewrite.",
+        "caption": "WHO HIT WHOM"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "mbta-spent-2-6-million-fare-enforcement-zero-dollars-fines-inspector-general-complete-waste",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · MBTA",
+      "headline": "MBTA Spent $2.6 Million on Fare Enforcement and Collected $0 in Fines. State Watchdog: “A Complete Waste of Money”",
+      "deck": "Fifteen months, 16 fare reps and three managers, more than 300 warnings, NBC10 Boston found. The T says more riders tap when the reps are aboard.",
+      "body": "Fifteen months after the MBTA started checking fares, NBC10 Boston found, it has collected zero dollars in fines. The records NBC10 obtained show more than 300 warnings and no citations; MassLive counted three citations back in October. The program, 16 fare engagement representatives and three managers, cost $2.6 million.\n\n“I think it's a complete waste of money,” said state Inspector General Jeffrey Shapiro, calling it “window dressing.” Fines can reach $150. The T says it sees “a trend of higher taps” on Green Line trains when the reps are aboard.",
+      "pull_quote": "I think it's a complete waste of money.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "“15 months after fare checks began, NBC10 Boston found a total of zero dollars in fines have been collected”; “more than 300 warnings were issued but no citations”; 16 fare engagement representatives and 3 managers “costing $2.6 million”; fines up to $150; Inspector General Jeffrey Shapiro: “I think it's a complete waste of money,” “window dressing”; MBTA statement: “a trend of higher taps onboard Green Line vehicles in which Fare Engagement Reps are present”",
+          "source": "NBC10 Boston (Jeff Saperstone)",
+          "url": "https://www.nbcboston.com/news/local/mbta-fare-enforcement-program-evasion-fines/4063880/",
+          "role": null
+        },
+        {
+          "date": "2026-10-04",
+          "label": "Citing MassLive's full-year totals: “200 formal written warnings and three citations since checks began in September 2025”; team costs “roughly $2.39 million a year” (MassLive's own page returned 403 and was not read)",
+          "source": "Hoodline (Will O'Brien), citing MassLive",
+          "url": "https://hoodline.com/2026/10/mbta-fare-checkers-wrote-200-warnings-just-3-tickets-in-a-year/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mbta-spent-2-6-million-fare-enforcement-zero-dollars-fines-inspector-general-complete-waste.jpg",
+        "alt": "FNN graphic: MBTA fare enforcement",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The MBTA spent $2.6 million on fare enforcement and collected $0 in fines in 15 months, NBC10 Boston found. The state inspector general: “a complete waste of money.”",
+        "caption": "$2.6 MILLION, $0 IN FINES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "boston-globe-editorial-wu-cut-20-percent-affordable-housing-rule-to-5-or-10-percent",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · BOSTON",
+      "headline": "Even the Boston Globe Tells Mayor Wu to Cut Her 20% Affordable-Housing Rule to 5 or 10 Percent, for Now",
+      "deck": "The editorial board, Dec. 11: “Setting standards that are too high to meet doesn't yield housing for anyone, of any income.”",
+      "body": "The Boston Globe's editorial board says Mayor Michelle Wu should “temporarily dial back” Boston's 20% affordable-housing requirement “to 5 or 10 percent,” with a firm deadline to snap back.\n\nIts case: new growth hit the lowest level in at least 10 years, and the city approved just 432 units in this year's first quarter. “Setting standards that are too high to meet doesn't yield housing for anyone, of any income,” the board wrote. San Francisco cut to 5%. Councilor Ed Flynn: “In this economy, 20% produces zero affordable housing.” Wu's office didn't answer Mass Daily News.",
+      "pull_quote": "Setting standards that are too high to meet doesn't yield housing for anyone, of any income.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Editorial: “Wu should temporarily dial back requirements to 5 or 10 percent, but with a firm deadline for when they will snap back to 20 percent”; “In fiscal 2027, new growth reached the lowest levels in at least 10 years”; “the city approved only 432 housing units” in the first quarter; San Francisco “cut its inclusionary development requirement to 5 percent this summer”; “Setting standards that are too high to meet doesn't yield housing for anyone, of any income”; it also credits Wu's accelerator fund and tax breaks as “useful, incremental measures”",
+          "source": "The Boston Globe Editorial Board",
+          "url": "https://www.bostonglobe.com/2026/12/11/opinion/wu-inclusionary-zoning/",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "“Editorial: Michelle Wu should temporarily dial back lower-income housing requirements to 5 or 10 percent, but with a firm deadline for when they will snap back to 20 percent”",
+          "source": "Boston Globe Opinion (@GlobeOpinion), X post (read through the X API)",
+          "url": "https://x.com/GlobeOpinion/status/2131431146319720935",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Councilor Ed Flynn: “In this economy, 20% produces zero affordable housing”; rule raised from 13% to 20% (effective October 2024); “Wu's press office did not respond to a request for comment”",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/11/even-boston-globe-tells-wu-slash-her-20-affordable-housing",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/boston-globe-editorial-wu-cut-20-percent-affordable-housing-rule-to-5-or-10-percent.jpg",
+        "alt": "FNN graphic: Globe tells Wu to cut 20% rule",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Boston Globe's editorial board tells Mayor Wu to cut Boston's 20% affordable-housing rule to 5 or 10 percent for now: standards “too high to meet” yield no housing.",
+        "caption": "EVEN THE GLOBE SAYS CUT IT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-15"
+    },
     {
       "slug": "spacex-booster-23-full-duration-static-fire-flight-16-musk-most-powerful-vehicle-ever-made",
       "section": "freedom",
@@ -15369,6 +15739,303 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-ephesians-5-25-how-can-i-better-serve-you",
+      "date": "2026-12-15",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“How I Can Better Serve You as a Husband”: The Verse Erika Says Charlie Loved, and the Question He Asked Every Saturday",
+      "deck": "Erika named Ephesians 5:25 as one of Charlie's favorite verses. His weekly love notes to her ended with one question. AmericaFest opens Thursday.",
+      "byline": "By FNN Desk",
+      "body": "Two days after Charlie Kirk was killed, Erika Kirk named one of his favorite verses, Ephesians 5:25: “Husbands, love your wives as Christ loved the church and gave himself up for her.” Then: “My husband laid down his life for me, for our nation, for our children.”\n\nAt his memorial she told their secret. “Every Saturday, Charlie wrote one for me. And he never missed a Saturday.” Every love note ended with the same line: “Please let me know how I can better serve you as a husband.” AmericaFest 2026 opens Thursday, promising “Faith and family.”",
+      "pull_quote": "Please let me know how I can better serve you as a husband.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "AmericaFest 2026 starts Thursday; event website's “Faith and family”; Erika Kirk, who runs TPUSA, among scheduled speakers",
+          "source": "Baptist News Global",
+          "url": "https://baptistnews.com/article/turning-point-usa-to-stream-americafest-with-jd-vance/",
+          "role": null
+        },
+        {
+          "date": "2025-09-13",
+          "label": "Erika Kirk's Sept. 12 televised address beside Charlie's empty chair; more than 16 minutes; Ephesians 5:25 as one of his favorite verses; “laid down his life”; reviving the American family",
+          "source": "Catholic News Agency (via Catholic World Report)",
+          "url": "https://www.catholicworldreport.com/2025/09/13/faith-family-and-gods-mercy-highlights-from-erika-kirks-tv-address/",
+          "role": null
+        },
+        {
+          "date": "2025-08-28",
+          "label": "Charlie Kirk on Ephesians 5: husbands must be willing to die for their wives; “captain and first mate”; “submit does not mean abuse”",
+          "source": "Charlie Kirk (YouTube)",
+          "url": "https://www.youtube.com/watch?v=ZWD7aKjIL9E",
+          "role": null
+        },
+        {
+          "date": "2025-09-22",
+          "label": "Erika Kirk's memorial speech: Saturday love notes; “how I can better serve you as a husband”; challenge to men; “a leader worth following”",
+          "source": "Rev",
+          "url": "https://www.rev.com/transcripts/erika-kirk-speaks-at-memorial",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Undated page",
+          "label": "Ephesians 5:25 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A25&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-ephesians-5-25-how-can-i-better-serve-you.jpg",
+        "alt": "FNN graphic: How can I better serve you",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Every Saturday, Charlie Kirk wrote Erika a love note. Every one ended: “Please let me know how I can better serve you as a husband.”",
+        "caption": "THE SATURDAY QUESTION"
+      }
+    },
+    {
+      "slug": "supreme-court-leaves-ten-commandments-texas-louisiana-classrooms",
+      "date": "2026-12-15",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Put These Challenges to Bed”: Supreme Court Leaves the Ten Commandments on Texas and Louisiana Classroom Walls",
+      "deck": "The Supreme Court turned away three challenges Monday without comment or noted dissent. It set no national precedent, but the 5th Circuit's rulings stand.",
+      "byline": "By FNN Desk",
+      "body": "The Ten Commandments stay on classroom walls in Texas and Louisiana. On Monday the Supreme Court declined to hear the challenges, with no noted dissents or written explanation, the AP reported. Becket, which represents Louisiana, counts three cases turned away.\n\n“Nothing in the Constitution requires governments to hide America's religious heritage just because the ACLU cries foul,” said Becket's Joseph Davis. “We're glad the Court put these challenges to bed.” Texas plaintiff Rabbi Mara Nathan said families were “devastated.” Even a supporter, Georgetown's Stephanie Barclay, noted the order “sets no nationwide precedent.”",
+      "pull_quote": "We're glad the Court put these challenges to bed.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "Court leaves Texas and Louisiana laws in place; no noted dissents or explanation; 2022 coach-prayer decision; Meiser and Barclay; incoming AG Johnson won't defend; Alabama and Arkansas laws, Arkansas blocked",
+          "source": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/us/articles/supreme-court-rebuffs-challenges-laws-150647466.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "9-8 5th Circuit vote; Rabbi Nathan, ACLU/Americans United, Becket and Barclay quotes",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-14/supreme-court-rebuffs-challenges-to-laws-in-2-states-requiring-ten-commandments-in-public-schools",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Three cases turned away; Davis quotes; Louisiana context statement and displays alongside other documents",
+          "source": "Becket",
+          "url": "https://becketfund.org/media/supreme-court-leaves-ten-commandments-laws-in-place/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "5th Circuit reasoning (“jettisoned,” founding-era test); Louisiana challenge ruled premature in February",
+          "source": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "HB 71 (2024, Landry) and SB 10 (June 2025, Abbott, 16-by-20-inch); Judge Duncan quote",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/scotus-allows-texas-louisiana-to-display-decalogue-in-schools.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "More than two dozen Texas families sued; Murrill and Cruz reactions",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Undated page",
+          "label": "Deuteronomy 6:6-7 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/supreme-court-leaves-ten-commandments-texas-louisiana-classrooms.jpg",
+        "alt": "FNN graphic: Ten Commandments stay on the wall",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Supreme Court turned away the challenges. Texas and Louisiana keep the Ten Commandments in classrooms. Becket: “We're glad the Court put these challenges to bed.”",
+        "caption": "THE COMMANDMENTS STAY UP"
+      }
+    },
+    {
+      "slug": "desean-bishop-burlsworth-trophy-tried-it-my-way-christ-is-king",
+      "date": "2026-12-15",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“I Tried It My Way, and I Failed Tremendously”: Walk-On DeSean Bishop Wins the Burlsworth Trophy and Points to Christ",
+      "deck": "After a 2023 run-in with police nearly cost him his spot, the SEC's top rusher says Jesus turned him around. Saturday, the Vols host Iowa in the Playoff.",
+      "byline": "By FNN Desk",
+      "body": "Tennessee never offered DeSean Bishop a scholarship, so he walked on. On Dec. 7 in Bentonville, Arkansas, the SEC's leading rusher accepted the Burlsworth Trophy, given to the nation's most outstanding player who began as a walk-on, and opened with Jesus.\n\n“I tried it my way, and I failed tremendously. I tried it His way, and obviously it's the greatest way,” he said, per Sports Illustrated's full transcript. He told the room “God is the way and Christ is King” and “He's pursuing you.” Saturday, the No. 6 Vols host No. 11 Iowa in the Playoff.",
+      "pull_quote": "I tried it my way, and I failed tremendously.",
+      "record": [
+        {
+          "date": "2026-12-08",
+          "label": "Full text of Bishop's acceptance speech; ceremony Monday night at Crystal Bridges in Bentonville",
+          "source": "Sports Illustrated (Tennessee Volunteers On SI)",
+          "url": "https://www.si.com/college/tennessee/football/desean-bishop-s-burlsworth-trophy-acceptance-speech-in-full-01m9aw8v1a70",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "2023 run-in with law enforcement and coaches' warning; Karns 8,000+ yards and two Mr. Football awards; Coastal Carolina/App State offers; 455/1,076 yards; CFP game vs. No. 11 Iowa Dec. 19 in Knoxville; walk-on advice",
+          "source": "Crosswalk",
+          "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/christ-is-king-tennessees-desean-bishop-declares-after-winning-burlsworth-trophy.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Award announcement; SEC-leading 1,215 yards and 13 TDs; first Tennessee Burlsworth winner; Brandon Burlsworth biography and foundation",
+          "source": "University of Tennessee Athletics",
+          "url": "https://utsports.com/news/2026/12/7/football-desean-bishop-named-2026-burlsworth-trophy-winner",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Recruiting order (committed to Coastal Carolina, turned down App State); put on scholarship early in 2025",
+          "source": "RELEVANT",
+          "url": "https://relevantmagazine.com/culture/sports/christ-is-king-tennessee-walk-on-desean-bishop-won-the-burlsworth-trophy-and-told-the-room-to-pursue-jesus/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Undated page",
+          "label": "Matthew 6:33 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A33&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/desean-bishop-burlsworth-trophy-tried-it-my-way-christ-is-king.jpg",
+        "alt": "FNN graphic: Christ is King",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tennessee walk-on DeSean Bishop won the Burlsworth Trophy and opened with Jesus: “I tried it my way, and I failed tremendously.” He signed off: “Christ is King.”",
+        "caption": "“CHRIST IS KING”"
+      }
+    },
+    {
+      "slug": "myanmar-chin-mangnu-baptist-church-drone-strike-before-christmas",
+      "date": "2026-12-15",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“We Condemn This Suicide Drone Attack”: Rights Group Says a Drone Destroyed a Baptist Church in Myanmar's Chin State",
+      "deck": "A rights group says a military drone hit Mangnu Baptist Church on Dec. 11 as members planned a celebration. A curfew in Hakha has silenced the carols.",
+      "byline": "By FNN Desk",
+      "body": "A suicide drone struck Mangnu Baptist Church in Myanmar's Chin State around noon on Dec. 11, destroying it and wounding a church leader and members, the Burma Research Institute reported. BRI's local source, unnamed for security, said members were planning the village's 10th anniversary and blamed a military battalion about two miles away. FNN could not independently confirm the account.\n\n“We condemn this suicide drone attack in the strongest terms,” said BRI president Zo Tum Hmung. A curfew in Hakha has banned evening worship, choir practice and youth carol singing, BRI said.",
+      "pull_quote": "We condemn this suicide drone attack in the strongest terms.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "Dec. 11 suicide drone strike on Mangnu Baptist Church, Hakha Township; church destroyed; church leader and members wounded; meeting to plan 10th anniversary; LIB 266 about two miles away; no fighting at the time (local source); Hakha curfew bans evening worship, choir practice and carols; January 2026 report on holy-day attacks; IRFA appeal; Zo Tum Hmung quote",
+          "source": "Burma Research Institute",
+          "url": "https://burmari.org/2026/12/14/bri-urges-the-trump-administration-to-condemn-the-burmese-militarys-suicide-drone-strike-on-mangnu-baptist-church-in-chin-state/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "KNLA statement: Dec. 12 airstrike on Kalawday village, Mutraw (Hpapun), church and 11 homes heavily damaged; concern over strikes near religious buildings",
+          "source": "Khaosod English",
+          "url": "https://www.khaosodenglish.com/news/international/2026/12/15/myanmar-airstrikes-damage-church-and-11-homes-in-karen-area-knla-says/",
+          "role": null
+        },
+        {
+          "date": "2026-10-20",
+          "label": "October bombing of Mindat Presbyterian church and burning of Htingnan Kachin Baptist Church; CSW's Mervyn Thomas; churches as shelters, schools and aid points; Myanmar Witness count of 300+ strikes on religious sites, nearly 90% by the air force",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/myanmar-military-destroys-churches-accused-violating-law.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Undated page",
+          "label": "John 1:5 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A5&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/myanmar-chin-mangnu-baptist-church-drone-strike-before-christmas.jpg",
+        "alt": "FNN graphic: Mangnu Baptist Church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A rights group says a military drone destroyed Mangnu Baptist Church in Myanmar's Chin State on Dec. 11, two weeks before Christmas. FNN could not independently confirm it.",
+        "caption": "A CHURCH LOST BEFORE CHRISTMAS"
+      }
+    },
+    {
+      "slug": "jason-kelce-candlelight-processional-mom-church-christmas-eve",
+      "date": "2026-12-15",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“I Thank Her for It Now”: Jason Kelce Tears Up Over the Mom Who Took Her Boys to Church on Christmas Eve",
+      "deck": "At EPCOT's Candlelight Processional, the retired Eagles center read Luke 2, recalled his dad's second job and thanked his mom, who sat in the audience.",
+      "byline": "By FNN Desk",
+      "body": "Narrating EPCOT's Candlelight Processional on Dec. 8, retired Eagles center Jason Kelce choked up over Christmas growing up. His mom, he said, “would drag my brother and I to church on Christmas Eve. Sometimes my father. And I thank her for it now,” per the Kansas City Star; ChurchLeaders heard “forever grateful.”\n\nHis dad took a second job selling candy for the gifts: “The smell of peanut brittle still puts me in the holiday spirit.” He read from Luke 2 and said the Prince of Peace “was not only the Son of God. He was also a man.”",
+      "pull_quote": "I thank her for it now.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Kelce narrated Dec. 8 and 9; read from Luke 2; remarks on Jesus; Beatitudes; mother “would drag my brother and I”; wife Kylie, four daughters and mother Donna in the audience; 13 seasons with the Eagles, retired 2024",
+          "source": "ChurchLeaders",
+          "url": "https://churchleaders.com/news/2226722-jason-kelce-epcot-christmas-show-jesus-incarnation.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Alternate transcription of the church remark; father's second job selling candy in Cleveland; Kelce paused as the audience applauded",
+          "source": "The Kansas City Star",
+          "url": "https://www.kansascity.com/news/local/article318474725.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "“Behind the sofa” memory; Disney ornament club since 1987; daughters' names and ages; “Benny” and the 1987 Mickey",
+          "source": "People",
+          "url": "https://people.com/jason-kelce-tears-up-remembering-his-dad-taking-second-job-to-pay-for-christmas-presents-12360269",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "51-piece orchestra, Voices of Liberty, choir of 150+; fans lined up as early as 10 a.m.; standing ovation",
+          "source": "WDW News Today",
+          "url": "https://wdwnt.com/2026/12/video-jason-kelce-narrates-the-candlelight-processional-at-epcot/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "date_label": "Undated page",
+          "label": "Proverbs 22:6 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A6&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jason-kelce-candlelight-processional-mom-church-christmas-eve.jpg",
+        "alt": "FNN graphic: Kelce at the Candlelight Processional",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jason Kelce, narrating EPCOT's Candlelight Processional, on the mom who took her boys to church every Christmas Eve: “I thank her for it now.”",
+        "caption": "“I THANK HER FOR IT NOW”"
       }
     },
     {
