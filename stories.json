@@ -1,9 +1,411 @@
 {
-  "edition": "2026-12-15-mog3",
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T13:58:58-05:00",
-  "lead": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
+  "edition": "2026-12-16-am",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T04:41:52-05:00",
+  "lead": "trump-g20-doral-undisputed-leader-625-billion-first-summit-text-without-climate-change",
   "stories": [
+    {
+      "slug": "trump-g20-doral-undisputed-leader-625-billion-first-summit-text-without-climate-change",
+      "section": "freedom",
+      "kicker": "TRUMP · G20 DORAL",
+      "headline": "Trump Closes the Doral G20: “America Once Again Stands as the Undisputed Leader of the World”",
+      "deck": "$625 billion in announced deals, India and Vietnam on board, and the first G20 summit text in history with no mention of climate change.",
+      "body": "President Trump closed the G20 at his Doral resort Tuesday with a victory lap. “America once again stands as the undisputed leader of the world,” he said, touting $625 billion in announced investments and purchases, $58 billion of it in the final day and a half.\n\nIndia agreed to cut tariffs on U.S. industrial goods and buy at least $500 billion in American products, Trump said. Vietnam's package includes a $13.2 billion Boeing order. And dpa reports the Doral Declaration is the first G20 summit text ever with no mention of climate change. Brazil refused to endorse it.",
+      "pull_quote": "America once again stands as the undisputed leader of the world.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Trump at the closing news conference: “America once again stands as the undisputed leader of the world”; “And they know that we're the boss”; $625 billion in announced investments and purchases, $58 billion in the preceding day and a half; India to reduce or eliminate tariffs on U.S. industrial goods and buy at least $500 billion in U.S. products, “according to Trump”; $13.2 billion Boeing sale to Vietnam; 106 countries per Trump",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "White House release: the Doral Declaration; “For the first time in G20 history, the declaration contains zero mention of “climate change.””; India and Vietnam deal terms; $625 billion figure; holiday ceasefire claim",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“For the first time in the history of G20 summits, the final text... made no mention of climate change”; issued as the “Doral Declaration” because Brazil refused to endorse the text; all other G20 members present backed it",
+          "source": "dpa (Ansgar Haase)",
+          "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261215-930-154445/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "CNN analysis headline: “Trump bristles at corruption question and offers a big pro-Putin talking point”",
+          "source": "CNN (Aaron Blake)",
+          "url": "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-g20-doral-undisputed-leader-625-billion-first-summit-text-without-climate-change.jpg",
+        "alt": "FNN graphic: Trump closes the Doral G20",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump closes the Doral G20: “America once again stands as the undisputed leader of the world.” $625 billion in announced deals, and zero mention of climate change.",
+        "caption": "“THE UNDISPUTED LEADER”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "cybertruck-bolivia-ambush-13-hits-father-and-daughter-survive-tesla-tough-stainless",
+      "section": "freedom",
+      "kicker": "MUSK · TESLA · CYBERTRUCK",
+      "headline": "Gunmen Hit a Cybertruck 13 Times in Bolivia. The Father and Daughter Inside Survived. Tesla: “Tough Stainless”",
+      "deck": "Prosecutors opened an attempted-murder case. The honest caveat, from Santa Cruz's security chief: this truck apparently carried extra armor.",
+      "body": "Monday night outside Santa Cruz, Bolivia, five armed men jumped out of a white Toyota Fortuner and opened fire on businessman Rafael Paz Aguilera's Tesla Cybertruck as he pulled up to his home with his young daughter.\n\nThe truck took 13 hits, four in the body and the rest in the tires, prosecutor Rose María Barrientos said, per El Deber. His daughter was unhurt; he got minor cuts from glass. Prosecutors opened an attempted-murder case. Tesla's Cybertruck account: “Tough stainless.” The caveat: Santa Cruz's security chief said this truck apparently had extra armor.",
+      "pull_quote": "Tough stainless",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Prosecutor Rose María Barrientos: the Cybertruck “recibió 13 disparos” (four struck the body, the rest the tires); case opened for attempted murder (tentativa de asesinato); five attackers in a white Toyota Fortuner; his underage daughter unhurt (ilesa); minor injuries to his left arm from glass; kidnapping hypothesis raised by the family not ruled out",
+          "source": "El Deber",
+          "url": "https://eldeber.com.bo/santa-cruz/rafael-paz-declara-ataque-armado-fiscalia-revela-vehiculo-recibio-13-disparos_1797371171",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Police sweep after the attack on Rafael Paz and his daughter in the Urubó area; vehicle “aparentemente blindado” made it into the property",
+          "source": "Unitel",
+          "url": "https://unitel.bo/noticias/seguridad/policia-despliega-operativo-en-busca-de-los-pistoleros-que-atacaron-a-rafael-paz-y-su-hija-CB25531506",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "English account: Paz drove through the gate; Cybertruck account's “Tough stainless”; Santa Cruz citizen-security secretary Jorge Santistevan, per eju.tv, said “apparently this vehicle had additional armor”; Tesla has never sold the Cybertruck as an armored vehicle",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Cybertruck (@cybertruck), 10:15 PM ET: “Tough stainless”",
+          "source": "Cybertruck (@cybertruck), X post (read through the X API)",
+          "url": "https://x.com/cybertruck/status/2133038395379347625",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cybertruck-bolivia-ambush-13-hits-father-and-daughter-survive-tesla-tough-stainless.jpg",
+        "alt": "FNN graphic: Cybertruck, 13 hits",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gunmen hit a Cybertruck 13 times in Bolivia. The father and daughter inside survived. Tesla: “Tough stainless.” (Officials say this one apparently had extra armor.)",
+        "caption": "“TOUGH STAINLESS”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "musk-hoping-to-start-distributing-spacex-shares-to-kids-this-week-sign-up-your-child",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · TRUMP ACCOUNTS",
+      "headline": "Musk: “Hoping to Start Distributing @SpaceX Shares to Kids in America This Week”",
+      "deck": "Gwynne and Robert Shotwell's gift already landed in about two million kids' accounts on Dec. 14. Treasury: more than $10 billion contributed so far.",
+      "body": "Elon Musk, Tuesday evening: “Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!”\n\nHe'd be second in line. On Dec. 14, Trump Accounts announced the first deposit of SpaceX shares donated by Gwynne and Robert Shotwell, into about two million accounts for kids 11 to 17 in lower-income areas. Treasury says 70 million accounts exist and more than $10 billion has been contributed. Parents still have to claim them. “Our goal is for every share to be in a child's control,” Shotwell said.",
+      "pull_quote": "Make sure to sign up your child as soon as possible!",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Elon Musk, 5:59 PM ET: “Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!” (links the Treasury's Trump Accounts app)",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2132973758302548014",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "First deposit of SpaceX shares donated by Gwynne and Robert Shotwell into approximately two million accounts, children 11 to 17 in areas with lower than average household incomes; 70 million accounts created; more than $10 billion in contributions; Shotwell: “Our goal is for every share to be in a child's control”; parents or guardians must claim accounts",
+          "source": "Trump Accounts (U.S. Treasury)",
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "SpaceX shares are hitting kids' Trump Accounts: what families need to know",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-hoping-to-start-distributing-spacex-shares-to-kids-this-week-sign-up-your-child.jpg",
+        "alt": "FNN graphic: SpaceX shares for kids",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elon Musk: “Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!”",
+        "caption": "“SIGN UP YOUR CHILD”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "faa-clears-starship-flight-16-license-published-december-20-booster-and-ship-catch",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · STARSHIP",
+      "headline": "Cleared: The FAA Signs Off on Starship Flight 16, Set for Sunday's First Try at Catching the Booster and the Ship",
+      "deck": "Monday it was “pending regulatory approval.” Tuesday the license modification was published. Launch is no earlier than Dec. 20.",
+      "body": "Monday, SpaceX said Flight 16 was targeting Dec. 20, “pending regulatory approval.” Tuesday, it got it.\n\n“Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License,” NASASpaceflight posted. Mach33 reports the license modification was signed Dec. 14 and published Dec. 15. The plan: deploy 24 Starlink V3 satellites, then try to catch both Super Heavy and the Ship. Ars Technica reports the booster's main engines will cut off one second earlier than on Flight 15, after Musk said the booster “is meant to land with tiny residuals.”",
+      "pull_quote": "Starship Flight 16 has its regulatory approval!",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "NASASpaceflight, 1:36 PM ET: “Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License. Launch is NET December 20.”",
+          "source": "NASASpaceflight (@NASASpaceflight), X post (read through the X API)",
+          "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“The FAA published SpaceX's updated Starship launch and reentry license on December 15”; modification (revision 11) signed December 14; plan to catch both Super Heavy and Starship and deploy 24 Starlink V3 satellites",
+          "source": "Mach33 (33FG Space Intelligence)",
+          "url": "https://research.33fg.com/news/faa-grants-starship-flight-16-launch-license-ahead-of-dec-20-double-catch-attempt",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "SpaceX: Flight 16 “as early as Sunday, December 20, pending regulatory approval”; published timeline puts main-engine cutoff one second earlier than on Flight 15; Musk after Flight 15: “The booster is meant to land with tiny residuals...”; window opens 3 pm Texas time Sunday, backups Dec. 21 and 22",
+          "source": "Ars Technica (Eric Berger)",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/faa-clears-starship-flight-16-license-published-december-20-booster-and-ship-catch.jpg",
+        "alt": "FNN graphic: Starship Flight 16 cleared",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Starship Flight 16 has its FAA license. Sunday, Dec. 20, SpaceX tries to catch both the Super Heavy booster and the Ship on one flight.",
+        "caption": "CLEARED FOR FLIGHT 16"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "newsom-tried-to-commute-all-548-death-sentences-california-supreme-court-blocks-382-for-now",
+      "section": "freedom",
+      "kicker": "CALIFORNIA · GAVIN NEWSOM",
+      "headline": "Newsom Tried to Commute All 548 Death Sentences. California's Supreme Court Blocked 382 of Them, for Now",
+      "deck": "The vote was 3-2 for the governor, one short of the four the state constitution requires. His office: the court “has NOT issued a final decision.”",
+      "body": "Days after the midterms, Gov. Gavin Newsom announced he would commute every death sentence in California, all 548. Monday, the state Supreme Court said not so fast.\n\nFor 382 inmates who are multi-time convicted felons, the constitution requires four justices to agree. Newsom got three yes votes and two no, with one justice recused and one seat vacant, the California Post and Bloomberg Law reported. Los Angeles DA Nathan Hochman: “What Gov. Newsom has effectively done is trump the rule of law.” Newsom's office said the court “has NOT issued a final decision.”",
+      "pull_quote": "What Gov. Newsom has effectively done is trump the rule of law.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "Chief Justice Patricia Guerrero's letter: three justices for recommending commutation, two against; one recused, one seat vacant; 382 of 548 cases involve two or more felonies and need the court; only 166 converted to life; further submissions until Dec. 18; Newsom's office: “The California Supreme Court has NOT issued a final decision on the Governor's request”; Hochman: “What Gov. Newsom has effectively done is trump the rule of law”",
+          "source": "New York Post / California Post (Joel Pollak)",
+          "url": "https://nypost.com/2026/12/14/us-news/cali-supremes-block-most-gavin-newsom-death-row-reprieves/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Three unnamed justices voted for Newsom's request on behalf of 382 multi-time convicted felons, two against; the California Constitution requires a four-vote majority (rest of article paywalled)",
+          "source": "Bloomberg Law (Quinn Wilson)",
+          "url": "https://news.bloomberglaw.com/litigation/shorthanded-california-court-may-fell-newsoms-commutation-plan",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/newsom-tried-to-commute-all-548-death-sentences-california-supreme-court-blocks-382-for-now.jpg",
+        "alt": "FNN graphic: Newsom's death row plan blocked",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Newsom tried to commute all 548 California death sentences. The state Supreme Court blocked 382 of them, for now. Vote: 3-2, one short of the four required.",
+        "caption": "ONE VOTE SHORT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "warren-bill-tax-ai-data-centers-up-to-20-cents-kilowatt-hour-440-billion-no-republican",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · ELIZABETH WARREN",
+      "headline": "Warren's Next Big Idea: A Tax of Up to 20 Cents a Kilowatt-Hour on the Data Centers Powering American AI",
+      "deck": "She says it would raise “$440 BILLION.” TIME reports zero Republican co-sponsors, and Warren is in line to chair Senate Banking next month.",
+      "body": "“TODAY: I'm introducing a new bill in Congress to tax AI data centers,” Sen. Elizabeth Warren posted Tuesday. “It's time to make AI companies pay their fair share.”\n\nPer TIME, data centers peaking at 20 megawatts or more would pay 10 cents per kilowatt-hour of electricity, and 20 cents above 500 megawatts. Yale's Budget Lab projects more than $440 billion over a decade. It has no Republican co-sponsor. Warren is set to chair Senate Banking when Democrats take over next month. Some Democrats want more: Senator-elect Abdul El-Sayed wants AI regulated “as a public utility.”",
+      "pull_quote": "It's time to make AI companies pay their fair share.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Sen. Elizabeth Warren, 1:20 PM ET: “TODAY: I'm introducing a new bill in Congress to tax AI data centers. It's time to make AI companies pay their fair share. My bill would raise $440 BILLION that we can invest in families and workers.”",
+          "source": "Elizabeth Warren (@SenWarren), X post (read through the X API)",
+          "url": "https://x.com/SenWarren/status/2132903625274102094",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "10 cents per kilowatt-hour on data centers with peak demand of at least 20 megawatts, 20 cents above 500 megawatts; more than $440 billion over a decade per the Yale Budget Lab; “It does not have a Republican co-sponsor”; Warren “will chair the powerful Senate Banking Committee” when Democrats take over Congress next month; El-Sayed: “regulate it as a public utility, straight up”",
+          "source": "TIME (Nik Popli)",
+          "url": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/warren-bill-tax-ai-data-centers-up-to-20-cents-kilowatt-hour-440-billion-no-republican.jpg",
+        "alt": "FNN graphic: Warren's data center tax",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elizabeth Warren wants to tax AI data centers up to 20 cents a kilowatt-hour: “It's time to make AI companies pay their fair share.” Republican co-sponsors: zero.",
+        "caption": "WARREN TAXES THE POWER"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "doj-withdraws-1988-memo-census-must-count-illegal-aliens-apportionment-olc",
+      "section": "freedom",
+      "kicker": "TRUMP · DOJ · CENSUS",
+      "headline": "Trump's DOJ Scraps the 1988 Memo That Said the Census Must Count Illegal Aliens When Dividing Up House Seats",
+      "deck": "“You should not continue to rely upon the 1988 Memorandum,” the Office of Legal Counsel told Commerce. It stopped short of a new answer.",
+      "body": "For 38 years, a Justice Department memo said illegal aliens “cannot be excluded” when House seats are divided among the states. On Dec. 11, the Office of Legal Counsel withdrew it.\n\n“You should not continue to rely upon the 1988 Memorandum as reflecting the current views of this Office,” the opinion told the Commerce Department, citing changes in controlling law since 1988. It is signed by Assistant Attorney General T. Elliot Gaiser, DocketQuant reports. OLC did not announce a new rule, citing a pending census rulemaking and a Louisiana lawsuit. The next census is in 2030.",
+      "pull_quote": "You should not continue to rely upon the 1988 Memorandum as reflecting the current views of this Office.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "OLC opinion: the 1988 memo advised illegal aliens “cannot be excluded” for apportionment; changes in controlling law “certainly cast its advice into doubt”; “you should not continue to rely upon the 1988 Memorandum as reflecting the current views of this Office”; declines further answer for “prudential reasons” given the Sept. 10, 2026 census rulemaking and Louisiana v. U.S. Dep't of Commerce",
+          "source": "U.S. Department of Justice, Office of Legal Counsel (slip opinion PDF)",
+          "url": "https://www.justice.gov/olc/media/1477016/dl?inline",
+          "role": null
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Withdrawal of the May 16, 1988, Memorandum (OLC opinion page)",
+          "source": "U.S. Department of Justice",
+          "url": "https://www.justice.gov/olc/opinion/withdrawal-may-16-1988-memorandum-concerning-application-apportionment-clause",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Three-page opinion to the Commerce Department, signed by Assistant Attorney General T. Elliot Gaiser; does not decide what the Apportionment Clause requires",
+          "source": "DocketQuant",
+          "url": "https://docketquant.com/news/doj-olc-withdraws-1988-memo-census-apportionment-count-illegal-immigrants/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/doj-withdraws-1988-memo-census-must-count-illegal-aliens-apportionment-olc.jpg",
+        "alt": "FNN graphic: the 1988 census memo, withdrawn",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump's Justice Department withdrew the 1988 memo that said illegal aliens “cannot be excluded” when House seats are divided among the states.",
+        "caption": "THE 1988 MEMO IS GONE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "house-passes-protect-college-sports-act-218-205-second-try-cruz-end-to-the-chaos",
+      "section": "freedom",
+      "kicker": "CONGRESS · COLLEGE SPORTS",
+      "headline": "Second Try's the Charm: House Republicans Pass the College Sports Overhaul, 218-205",
+      "deck": "The bill Trump backs caps coach buyouts, bars pros from college rosters and protects women's and Olympic sports. It goes back to the Senate.",
+      "body": "Last week a dozen Republicans joined almost all Democrats to sink it. Tuesday, after changes, the House passed the Protect College Sports Act 218-205; 184 Democrats and 21 Republicans voted no, CBS News reports. President Trump supports it.\n\nThe bill writes the 2025 revenue-sharing settlement into law, sets NIL rules, bans coach buyouts bigger than a year's salary, bars pro athletes from college teams and caps international players at 20% of varsity rosters. It also stops big schools from cutting women's and Olympic sports. Sen. Ted Cruz says it “puts an end to the chaos plaguing college athletics.”",
+      "pull_quote": "puts an end to the chaos plaguing college athletics",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Passed 218 to 205, with 184 Democrats and 21 Republicans voting no; heads back to the Senate; “President Trump supports the legislation”; formalizes the 2025 settlement; NIL rules; bans buyouts larger than annual salary; bars pro athletes; caps international students on varsity teams at 20%; bans larger Division I schools from cutting scholarships and roster spots in non-revenue sports, including women's and Olympic sports; Cruz: “puts an end to the chaos plaguing college athletics”; opponents' antitrust objections",
+          "source": "CBS News (Joe Walsh)",
+          "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "S. 4668, Protect College Sports Act: passed 218-205 (Roll no. 364); Republicans 191 yea, 21 nay; Democrats 26 yea, 184 nay",
+          "source": "House Republican Cloakroom",
+          "url": "https://repcloakroom.house.gov/floor/tuesday-december-15th-2026/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/house-passes-protect-college-sports-act-218-205-second-try-cruz-end-to-the-chaos.jpg",
+        "alt": "FNN graphic: College sports bill passes",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Second try: House Republicans pass the Protect College Sports Act, 218-205. Caps coach buyouts, bars pros, protects women's and Olympic sports.",
+        "caption": "SECOND TRY, 218-205"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "trump-bbc-panorama-lawsuit-seven-hours-under-oath-january-19-20-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · THE BBC",
+      "headline": "Trump vs. the BBC: Seven Hours Under Oath Set for Jan. 19-20 After the BBC Lost Its Bids to Kill the Panorama Suit",
+      "deck": "The BBC apologized for an edit that gave “the mistaken impression that Trump made a direct call for violent action.” Now the $10 billion case moves ahead.",
+      "body": "Panorama edited together two different sections of Donald Trump's Jan. 6, 2021 speech. The BBC later apologized, saying the broadcast gave “the mistaken impression that Trump made a direct call for violent action.” Trump sued for $10 billion.\n\nThe BBC tried to get it thrown out and lost, then lost again on appeal Dec. 1. Tuesday, Trump agreed to answer questions under oath on Jan. 19 and 20, seven hours “on the record,” under an order from Judge Jeffrey T. Kuntz. The judge did toss Trump's Florida trade-practices claim. The BBC press office had nothing to add.",
+      "pull_quote": "the mistaken impression that Trump made a direct call for violent action",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Trump agreed to answer questions under oath on Jan. 19 in his $10bn defamation suit; deposition “will consist of seven hours 'on the record'” split over Jan. 19-20, per Judge Jeffrey T. Kuntz's order; Panorama “edited together two different sections” of his speech; the BBC apologized, saying the broadcast gave “the mistaken impression that Trump made a direct call for violent action”; dismissal denied, appeal rejected Dec. 1; the Florida trade-practices claim was thrown out; BBC press office had nothing to add",
+          "source": "BBC News (Nardine Saad)",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-bbc-panorama-lawsuit-seven-hours-under-oath-january-19-20-media-watch.jpg",
+        "alt": "FNN graphic: Trump vs. the BBC",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The BBC apologized for a Panorama edit that gave “the mistaken impression that Trump made a direct call for violent action.” Now Trump's $10 billion suit moves ahead: deposition Jan. 19-20.",
+        "caption": "TRUMP vs. THE BBC"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "60-minutes-asks-ecuador-anti-cartel-ally-noboa-permanent-dictatorship-70-percent-cocaine-media-watch",
+      "section": "fake",
+      "kicker": "MEDIA WATCH · SPIN",
+      "headline": "60 Minutes Grills America's Anti-Cartel Ally on a “Permanent Dictatorship” as Up to 70% of Cocaine Runs Through Ecuador",
+      "deck": "CBS says cocaine kills about 20,000 Americans a year. The man who invited U.S. forces in to fight it got the dictator question. Hegseth: “no stronger partner.”",
+      "body": "CBS's own report says cocaine kills about 20,000 Americans a year, and a U.S. attorney says up to 70% of the trafficking may now run through Ecuador. Its president, Daniel Noboa, invited U.S. forces in to fight the cartels.\n\nSo 60 Minutes' Matt Gutman asked him: “At what point do these temporary emergency laws lead to a permanent dictatorship?” Noboa: “I have no intention on having a military dictatorship or me being a dictator.” Human rights groups do criticize his rolling emergencies. Defense Secretary Pete Hegseth, in the same report: “We've had no stronger partner.”",
+      "pull_quote": "At what point do these temporary emergency laws lead to a permanent dictatorship?",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "Transcript: Gutman, “a drug that kills about 20,000 Americans a year”; “There've been controversial drone attacks”; U.S. Attorney Jamie McDonald: “up to 70% runs through Ecuador”; human rights groups have criticized Noboa's rolling states of emergency; Gutman: “At what point do these temporary emergency laws lead to a permanent dictatorship?”; Noboa: “I have no intention on having a military dictatorship or me being a dictator”; Hegseth: “We've had no stronger partner in getting, going after narco-terrorists”",
+          "source": "CBS News, 60 Minutes transcript (Matt Gutman)",
+          "url": "https://www.cbsnews.com/news/ecuador-new-frontier-of-trump-administrations-war-on-cocaine-60-minutes-transcript/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "NewsBusters on the segment's framing: “controversial,” “in the shadows,” the dictatorship question",
+          "source": "NewsBusters (Nicholas Spinnato)",
+          "url": "https://newsbusters.org/blogs/nb/nicholas-spinnato/2026/12/14/60-minutes-slams-us-militarys-partnership-ecuador-war-cocaine",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/60-minutes-asks-ecuador-anti-cartel-ally-noboa-permanent-dictatorship-70-percent-cocaine-media-watch.jpg",
+        "alt": "FNN graphic: 60 Minutes and Ecuador",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Up to 70% of cocaine may run through Ecuador. Its president invited U.S. forces in. 60 Minutes asked him when he becomes a “permanent dictatorship.”",
+        "caption": "60 MINUTES' DICTATOR QUESTION"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-16"
+    },
     {
       "slug": "texas-democrats-review-musk-incentives-meet-some-new-people-spacex-starbase-cleanup",
       "section": "freedom",
@@ -15981,6 +16383,275 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-erika-never-questioned-why-me-god-use-me",
+      "date": "2026-12-16",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“I've Never Questioned, 'Why Me?'”: Erika Kirk's Prayer After Charlie, and the Purpose He Preached to Young Men",
+      "deck": "Erika told Fox News Sunday she asks God to use her and heal her heart. Charlie told young men that purpose leads to joy. AmericaFest opens Thursday.",
+      "byline": "By FNN Desk",
+      "body": "Last December, Shannon Bream asked Erika Kirk on “Fox News Sunday” what her conversations with God had been like since Charlie was killed. “Quite frankly, they're kind of the same,” she said. “I've never questioned, ‘Why me?’”\n\nHer prayer: “God, use me. God, heal my heart.” Charlie had told young men in July 2025: “If the most important thing is DOING good, you will end up purposeful. And purpose leads to joy.” AmericaFest 2026 opens Thursday in Phoenix, and the event website promises “Faith and family.”",
+      "pull_quote": "God, use me. God, heal my heart.",
+      "record": [
+        {
+          "date": "2025-12-27",
+          "label": "Erika Kirk on “Fox News Sunday” with Shannon Bream: conversations with God “kind of the same”; never questioned “Why me?”; her prayer; God's will; named CEO after Charlie's death; TPUSA Faith doubled its church network and added 200,000+ Christians (October 2025)",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/erika-kirk-says-her-conversations-god-same-since-charlies-death-doesnt-ask-why-me",
+          "role": null
+        },
+        {
+          "date": "2025-07-17",
+          "label": "Charlie Kirk's “My message to young men” post: feeling good vs. doing good; “purpose leads to joy”",
+          "source": "X (@charliekirk11)",
+          "url": "https://x.com/charliekirk11/status/1945943831444357448",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Kolvet: AmericaFest Dec. 17-20 at the Phoenix Convention Center; 18,000 to possibly 20,000+; over a third aged 15-26; 5,000+ chapter members; debates “front and center”; why left-leaning debaters were invited",
+          "source": "The Charlie Kirk Show (Audioscrape transcript)",
+          "url": "https://www.audioscrape.com/podcast/the-charlie-kirk-show/episode/amfest-week-2026-jacky-liangs-legacy-88567",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“Fifteen months after” Charlie Kirk's murder; AmericaFest starts Thursday night; event website's “Faith and family”; Erika Kirk, who runs TPUSA, among scheduled speakers",
+          "source": "Baptist News Global",
+          "url": "https://baptistnews.com/article/turning-point-usa-to-stream-americafest-with-jd-vance/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "date_label": "Undated page",
+          "label": "Psalm 34:18 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+34%3A18&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-erika-never-questioned-why-me-god-use-me.jpg",
+        "alt": "FNN graphic: God, use me",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Erika Kirk on her prayers since Charlie was killed: “I've never questioned, ‘Why me?’” Her prayer: “God, use me. God, heal my heart.”",
+        "caption": "“GOD, USE ME”"
+      }
+    },
+    {
+      "slug": "sbc-baptisms-rise-new-churches-lifeway-analysis",
+      "date": "2026-12-16",
+      "section": "faith",
+      "kicker": "REVIVAL",
+      "headline": "“Behind Every One of Those Numbers Is a Person Who Has Met Jesus”: Southern Baptist Baptisms Keep Climbing",
+      "deck": "A new Lifeway analysis finds SBC baptisms up 70% since 2021, led by city churches and congregations planted since 2000, even as membership slides.",
+      "byline": "By FNN Desk",
+      "body": "Southern Baptist baptisms rose 5% from 2024 to 2025 and 70% since 2021, a new Lifeway Research analysis finds. Five years ago, almost half of churches (45%) reported no baptisms; now fewer than a quarter (23%) do. Churches founded since 2000 lead the way, averaging 12.5 baptisms.\n\n“Behind every one of those numbers is a person who has met Jesus,” said Kevin Ezell of the North American Mission Board. The hard part: membership fell more than 3% in 2025, to 12,331,954, the 19th straight year of decline. Lifeway's May count: 263,075 baptisms.",
+      "pull_quote": "Behind every one of those numbers is a person who has met Jesus.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "New analysis of the 2025 ACP: baptisms up 5% from 2024 and 70% since 2021; per-100 rate 2.77 to 5.90; churches with no baptisms 45% to 23%; 10+ baptisms 8% to 22%; urban 18.1 / suburban 9.5 / rural 4.8; West 11.6; post-2000 churches 12.5 baptisms, 9.6 per 100, membership +16%, 47% growing; small-group findings; 1,080 congregations no longer active (726 closed, 328 left); almost 4 million fewer members than 2006 peak; 81% of new commitments become active; Ezell and McConnell quotes",
+          "source": "Lifeway Research",
+          "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+          "role": null
+        },
+        {
+          "date": "2026-05-05",
+          "label": "2025 ACP: 263,075 baptisms, up 4.96%; first five straight years of growth in 75 years; surpassed 2017 levels; membership down more than 3% to 12,331,954; 19th straight year of decline",
+          "source": "Lifeway Research",
+          "url": "https://research.lifeway.com/2026/05/05/southern-baptists-see-attendance-and-baptism-gains-amid-membership-declines/",
+          "role": null
+        },
+        {
+          "date": "2026-08-13",
+          "label": "2025 baptisms by age: adults 30+ 33%; young adults 18-29 at 51,615, most since 2012, share up from 15% (2022) to 20%",
+          "source": "Lifeway Research",
+          "url": "https://research.lifeway.com/2026/08/13/adults-account-for-most-baptisms-in-sbc-congregations/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Jennie Allen on students seeking baptism at UniteUS gatherings; Pew figures (41% of 18-22 monthly attendance; 27% of 23-26); too early to call a lasting shift",
+          "source": "RELEVANT",
+          "url": "https://relevantmagazine.com/faith/jennie-allen-believes-gen-zs-spiritual-awakening-is-just-getting-started/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "date_label": "Undated page",
+          "label": "Acts 2:41 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A41&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/sbc-baptisms-rise-new-churches-lifeway-analysis.jpg",
+        "alt": "FNN graphic: Baptisms keep climbing",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Southern Baptist baptisms are up 70% since 2021, Lifeway finds, led by churches planted since 2000. “Behind every one of those numbers is a person who has met Jesus.”",
+        "caption": "THE BAPTISTERY IS BUSY"
+      }
+    },
+    {
+      "slug": "open-doors-arise-africa-million-signatures-un",
+      "date": "2026-12-16",
+      "section": "faith",
+      "kicker": "PERSECUTED CHURCH",
+      "headline": "“There Is Only One Church: The Persecuted Church”: A Million Signatures for Africa's Christians Reach the U.N.",
+      "deck": "Open Doors says 12 Christians are killed daily on average in sub-Saharan Africa. Its petition, signed in 224 nations and territories, has gone to the U.N.",
+      "byline": "By FNN Desk",
+      "body": "More than a million people signed Open Doors' “Arise Africa” petition, and last week delegates carried it into the United Nations in New York. Open Doors' 2026 World Watch List says 12 Christians are killed each day on average in sub-Saharan Africa.\n\nA Somali believer named Aweis said nearly all of his house church had been killed for their faith, Open Doors US reports. “In Somalia, all the killings happen in the south. And that is where the church is growing the most.” Nigeria's Rev. James Akinyele: “There is only one church: the persecuted church.”",
+      "pull_quote": "There is only one church: the persecuted church.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Petition delivered to the U.N. Dec. 8-9, 2026; delegation incl. Tiffany Barrans and three African believers; Dec. 8 diplomatic reception; Rev. James Akinyele, executive secretary of the Nigerian Evangelical Fellowship, and his quotes",
+          "source": "Open Doors UK & Ireland",
+          "url": "https://www.opendoorsuk.org/news/latest-news/un-petition-hand-in/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Presented with the World Evangelical Alliance; 1 million+ signatures; 12 Christians killed daily on average (2026 World Watch List); meetings with U.N. missions of Italy, U.S., Ghana, U.K., EU and the SRSG on Sexual Violence in Conflict; earlier hand-ins at the U.K. Parliament and EU; speakers Kamencu, Aweis, Akinyele and their quotes",
+          "source": "Open Doors US",
+          "url": "https://www.opendoorsus.org/stories/open-doors-presents-1-million-signatures-to-united-nations",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "1 million+ signatures from 224 nations and territories; petition's demands; a Christian killed every two hours; 16.2 million displaced; 13 of top 20 WWL countries; Barrans on U.N. assessments, clergy risks, discrimination, 81% trust in faith leaders; Somalia No. 2 with fewer than 1,000 Christians",
+          "source": "Religion Unplugged",
+          "url": "https://religionunplugged.com/news/2026/12/15/in-response-to-africa-christian-persecution-crisis-open-doors-submits-million-signature-petition-to-un",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "date_label": "Undated page",
+          "label": "1 Corinthians 12:26 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+12%3A26&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/open-doors-arise-africa-million-signatures-un.jpg",
+        "alt": "FNN graphic: One church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A million signatures for Africa's persecuted Christians reached the U.N. Nigeria's Rev. James Akinyele: “There is only one church: the persecuted church.”",
+        "caption": "“ONLY ONE CHURCH”"
+      }
+    },
+    {
+      "slug": "jeremiah-smith-heisman-thank-god-keep-god-first-mom",
+      "date": "2026-12-16",
+      "section": "faith",
+      "kicker": "YOUNG CHRISTIAN LEADERS",
+      "headline": "“First Off, I Want to Thank God”: Heisman Winner Jeremiah Smith Tells Kids to Keep God First, and Honors His Mom",
+      "deck": "Ohio State's star receiver opened his speech by thanking God, revealed his mother's two-year fight with cancer and told young kids: “Just keep God first.”",
+      "byline": "By FNN Desk",
+      "body": "Ohio State receiver Jeremiah Smith won the Heisman Trophy on Dec. 12 and opened his speech with God: “First off, I want to thank God. Without Him, none of this is possible.”\n\nThen he revealed that his mother, Lativia Newberry, has been fighting cancer for two years. “That made me strong,” he told her. His last words were for the kids watching at home: “Just keep God first, keep pushing, and it'll take you a long way. Thank y'all. God bless. Go Bucks.” FOX Sports, citing On3, says he appeared on 96.35% of ballots, a Heisman record.",
+      "pull_quote": "First off, I want to thank God. Without Him, none of this is possible.",
+      "record": [
+        {
+          "date": "2026-12-12",
+          "label": "Smith named 92nd Heisman winner; first full-time receiver since DeVonta Smith (2020); 94 catches, 1,572 yards, 20 TDs; led nation in receiving yards; Big Ten TD-catch record; beat Dampier, Lopez, Mensah; 2,341 points, 618 first-place votes; 96.35% of ballots per On3",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/stories/college-football/jeremiah-smith-inspires-next-generation-emotional-heisman-acceptance-speech",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Mother Lativia Newberry battling cancer for two years; father Chris Smith; mother first opposed football; full speech transcript",
+          "source": "Eleven Warriors",
+          "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166258/jeremiah-smith-reveals-his-mother-is-battling-cancer-in-emotional-heisman-speech-i-knew-i-had-to-put-it-all-on-the-line-for-you",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Eighth Ohio State winner; first time he revealed the illness publicly; about five-minute speech; full transcript",
+          "source": "The Sporting News",
+          "url": "https://www.sportingnews.com/us/ncaa-football/ohio-state/news/jeremiah-smith-heisman-speech-ohio-state-dedicates-win-mother-cancer/facb5c1709ecaaaa76a85241",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "date_label": "Undated page",
+          "label": "Proverbs 3:5-6 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A5-6&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jeremiah-smith-heisman-thank-god-keep-god-first-mom.jpg",
+        "alt": "FNN graphic: Keep God first",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Heisman winner Jeremiah Smith opened with “First off, I want to thank God,” honored his mom's cancer fight and told kids: “Just keep God first.”",
+        "caption": "“JUST KEEP GOD FIRST”"
+      }
+    },
+    {
+      "slug": "tucson-winterhaven-evangelist-david-hoffman-injunction",
+      "date": "2026-12-16",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“Our Client Simply Wants to Share His Faith”: Judge Orders Tucson Police to Stop Banishing a Christmas Evangelist",
+      "deck": "Police sent David Hoffman to a barricaded zone for sharing Jesus at Tucson's Winterhaven Festival of Lights. A federal judge has now granted an injunction.",
+      "byline": "By FNN Desk",
+      "body": "For about 10 years, David Hoffman has shared the Gospel at Tucson's Winterhaven Festival of Lights. Last year, police warned that if he kept at it inside the event he would be ticketed and arrested, and sent him to a barricaded “Designated Space for Peaceful Messaging and Literature Distribution.”\n\nA federal judge has granted a preliminary injunction against the officers, First Liberty Institute announced. “Our client simply wants to share his faith. The government cannot ban his religious speech,” said senior counsel Nate Kellum. First Liberty says the festival dropped its religious-speech restrictions, so Hoffman can return this year.",
+      "pull_quote": "Our client simply wants to share his faith.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Preliminary injunction granted by the U.S. District Court for the District of Arizona against Tucson police officers; festival policy explicitly banned religious speech; barricaded zone near Fort Lowell Road; festival removed restrictions after the challenge; December 2025 demand letter; October 2026 complaint and PI motion; Hoffman free to share faith at this year's festival; counsel; Kellum and Scorcio quotes (release dated 12.14.26)",
+          "source": "First Liberty Institute",
+          "url": "https://firstliberty.org/media/arizona-city-police-ordered-to-cease-discrimination-against-resident-banned-from-sharing-faith-at-christmas-festival/",
+          "role": null
+        },
+        {
+          "date": "2026-11-13",
+          "label": "Hoffman's ministry Kingdom Enterprises; attended for about 10 years; threatened with ticket and arrest; went to the zone; Bell on “designated speech area”; 2025 first year of permit with the policy; city did not respond to demand letter or CBN",
+          "source": "CBN News",
+          "url": "https://cbn.com/news/us/evangelist-says-police-threatened-arrest-him-preaching-christ-christmas-festival",
+          "role": null
+        },
+        {
+          "date": "2026-10-15",
+          "label": "Lawsuit allegations: officers on “preaching” and “sermonizing,” arrest threat, “permit thing,” four-officer escort; festival FAQ ban; “free and open” public streets; city did not respond to Just the News",
+          "source": "Just the News",
+          "url": "https://justthenews.com/nation/free-speech/city-sued-criminalizing-evangelism-public-christmas-event-forcing-it-offsite",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "date_label": "Undated page",
+          "label": "Luke 2:10 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A10&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tucson-winterhaven-evangelist-david-hoffman-injunction.jpg",
+        "alt": "FNN graphic: Free to share the Gospel",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tucson police sent a Christmas evangelist to a barricaded zone. A federal judge has now granted an injunction. First Liberty: “Our client simply wants to share his faith.”",
+        "caption": "FREE TO SHARE THE GOSPEL"
       }
     },
     {
