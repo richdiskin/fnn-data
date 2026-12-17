@@ -1,9 +1,439 @@
 {
-  "edition": "2026-12-16-mog1",
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T08:06:37-05:00",
-  "lead": "trump-g20-doral-undisputed-leader-625-billion-first-summit-text-without-climate-change",
+  "edition": "2026-12-17-am",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T04:44:20-05:00",
+  "lead": "melania-trump-fostering-the-future-act-senate-passes-foster-youth-chafee-first-modernization-since-1999",
   "stories": [
+    {
+      "slug": "melania-trump-fostering-the-future-act-senate-passes-foster-youth-chafee-first-modernization-since-1999",
+      "section": "freedom",
+      "kicker": "CHAMPION · FIRST LADY MELANIA TRUMP",
+      "headline": "Melania's Win for Foster Kids: Senate Passes Her Fostering the Future Act, the First Chafee Overhaul Since 1999",
+      "deck": "Unanimous in the Senate, unanimous in the House. The first lady: “Congress put America's children above politics.” A signing ceremony is being planned.",
+      "body": "First Lady Melania Trump spent 2026 pushing one bill for America's foster youth, and it has now cleared Congress. The Senate passed the Fostering the Future Act by unanimous consent Monday, after the House approved it unanimously.\n\n“Congress put America's children above politics,” she said. The White House calls it the first comprehensive modernization of the Chafee foster care program since 1999, and the second bill she has championed into law, after the TAKE IT DOWN Act. It is headed to President Trump; her office will organize a signing ceremony.",
+      "pull_quote": "Congress put America's children above politics.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "White House headline: “First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law”; “The United States Senate passed the Fostering the Future Act”; Melania: “Congress put America's children above politics, acknowledging our nation's moral duty to empower our most vulnerable youth.”; “following unanimous approval by the U.S. House of Representatives”; “the first comprehensive modernization of the John H. Chafee Foster Care Program for Successful Transition to Adulthood since its establishment in 1999”; “The Office of First Lady Melania Trump will organize a signing ceremony”; “the second piece of legislation First Lady Melania Trump has successfully championed, following the TAKE IT DOWN Act”",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“The measure cleared the Senate by unanimous consent on Monday after previously passing in the House back in May.” Melania on X: “Next stop — the President's desk”; Rep. Jason Smith: “I look forward to President Trump signing the Fostering the Future Act into law”",
+          "source": "Fox News (Alex Nitzberg)",
+          "url": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "CNSNews headline: the act “Heads for President's Desk”; “passed the Senate Monday with unanimous support, and is now heading to the President's desk to be signed”; scholarship money for foster youth “from $5,000 to $12,000”",
+          "source": "CNSNews (Aidan Tetreault), via NewsBusters",
+          "url": "https://newsbusters.org/blogs/cnsnews/aidan-tetreault/2026/12/16/first-lady-melania-trumps-fostering-our-future-act-heads",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/melania-trump-fostering-the-future-act-senate-passes-foster-youth-chafee-first-modernization-since-1999.jpg",
+        "alt": "FNN graphic: Melania's win for foster kids",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Melania Trump's win for foster kids: the Senate passed her Fostering the Future Act, the first overhaul of the Chafee program since 1999. “Congress put America's children above politics.”",
+        "caption": "MELANIA'S WIN FOR FOSTER KIDS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "house-passes-major-richard-star-take-care-of-americas-veterans-act-372-51-combat-injured-retirees",
+      "section": "freedom",
+      "kicker": "PATRIOTS · VETERANS",
+      "headline": "Promise Kept for Combat-Wounded Retirees: House Passes the Veterans Benefits Package 372-51, Sending It to Trump",
+      "deck": "More than 59,000 combat-injured retirees could collect full retirement pay and full VA disability pay. Only 5 Republicans voted no. Clark and Pressley did too.",
+      "body": "The House voted 372-51 Wednesday night to send the Major Richard Star Take Care of America's Veterans Act to President Trump. It would, for the first time, let veterans medically retired with qualifying combat-related disabilities collect full military retirement pay and full VA disability pay, Military Times reports. More than 59,000 retirees would benefit.\n\nOnly five Republicans voted no. Massachusetts Democrats Katherine Clark and Ayanna Pressley voted no, too. DAV's national commander: “a huge victory for America's veterans.” Critics, including a VA employees' union, warn other sections speed up privatizing VA care.",
+      "pull_quote": "a huge victory for America's veterans, their families, caregivers and survivors",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Roll Call 378, H.R. 9237, “On Motion to Suspend the Rules and Concur in the Senate Amendment Take Care of America's Veterans Act”: Passed, yea 372, nay 51; Republican 209-5, Democratic 162-46. The five Republican nays: Biggs (AZ), Rose, Roy, Schweikert, Self. Massachusetts: Clark Nay, Pressley Nay; Auchincloss, Keating, Lynch, McGovern, Moulton, Neal, Trahan Yea",
+          "source": "Office of the Clerk, U.S. House of Representatives",
+          "url": "https://clerk.house.gov/Votes/2026378",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "“would for the first time allow veterans medically retired with qualifying combat-related disabilities to collect both their full military retirement pay and full Department of Veterans Affairs disability compensation”; “more than 59,000 combat-injured military retirees”; House vote 372-51; Senate passed Dec. 11; DAV's John Donovan: “a huge victory for America's veterans, their families, caregivers and survivors”",
+          "source": "Military Times (Natalie Oliverio)",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/congress-sends-sweeping-veterans-benefits-bill-to-trump-for-signature/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "House passed Dec. 16 by 372-51, “will head to the president's desk”; compromise removes proposed changes to sleep apnea and tinnitus ratings",
+          "source": "MOAA",
+          "url": "https://www.moaa.org/content/publications-and-media/news-articles/2026-news-articles/benefits/sweeping-veterans-benefits-bill-passes-house,-moves-to-presidents-desk/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Critics: AFGE's Daniel Horowitz: “As written, the bill would speed up the privatization of the VA”; Takano backed the compromise while sharing privatization concerns",
+          "source": "Government Executive (Erich Wagner)",
+          "url": "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/house-passes-major-richard-star-take-care-of-americas-veterans-act-372-51-combat-injured-retirees.jpg",
+        "alt": "FNN graphic: promise kept for combat-wounded retirees",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The House passed the veterans benefits package 372-51, sending it to Trump. More than 59,000 combat-injured retirees could get full retirement and full disability pay. Only 5 Republicans voted no.",
+        "caption": "PROMISE KEPT FOR VETERANS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "musk-treasury-most-likely-distribute-spacex-shares-kids-tuesday-december-22",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · TRUMP ACCOUNTS",
+      "headline": "Musk on the SpaceX Shares for Kids: “Looks Like @USTreasury Will Most Likely Distribute the Shares on Tuesday”",
+      "deck": "Tuesday is Dec. 22, three days before Christmas. On Tuesday he was “hoping” for this week. The catch: families have to claim their child's account.",
+      "body": "Tuesday, Elon Musk said he was “hoping to start distributing @SpaceX shares to kids in America this week.” Late Wednesday he narrowed it down: “Looks like @USTreasury will most likely distribute the shares on Tuesday.”\n\nThat's Dec. 22, three days before Christmas. Teslarati notes neither SpaceX nor Treasury has confirmed the date, and “most likely” leaves room for it to slip. The shares come from SpaceX's pledge of one newly issued share to every active Trump Account. Families must claim their child's account to receive them.",
+      "pull_quote": "Looks like @USTreasury will most likely distribute the shares on Tuesday",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Elon Musk, 11:35 PM ET, quoting his Dec. 15 post: “Looks like @USTreasury will most likely distribute the shares on Tuesday”",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2133420759271997677",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Elon Musk, 5:59 PM ET: “Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!”",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2132973758302548014",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "“which would put the first SpaceX issued shares into kids' Trump Accounts on December 22”; SpaceX's November 25 pledge “to contribute one newly issued Class A share to every currently active Trump Account”; families must claim the account through the app (Gerstner); “Neither SpaceX nor the Treasury has confirmed Tuesday as the date”",
+          "source": "Teslarati (Gene)",
+          "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-treasury-most-likely-distribute-spacex-shares-kids-tuesday-december-22.jpg",
+        "alt": "FNN graphic: SpaceX shares for kids, Tuesday",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk on SpaceX shares for kids: “Looks like @USTreasury will most likely distribute the shares on Tuesday.” That's Dec. 22, three days before Christmas.",
+        "caption": "SPACEX SHARES BY CHRISTMAS?"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "spacex-booster-24-vertical-gigabay-florida-first-propellant-loading-39a",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · FLORIDA STARSHIP",
+      "headline": "Standing Tall in Florida: SpaceX's Booster 24 Is Vertical in the Gigabay, Headed to 39A for Its First Propellant Test",
+      "deck": "The booster bound for Starship's first Florida launch is “undergoing pre-test processing.” Next: a vertical trip to Starship's 39A pad.",
+      "body": "The Super Heavy booster SpaceX sent to Florida for Starship's first launch there is standing up. “Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida,” SpaceX posted Wednesday.\n\n“Next up, the vehicle will be transported vertically to Starship's 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad,” the company said. Booster 24 arrived at Kennedy Space Center aboard a barge the weekend of Dec. 12, Spaceflight Now reported. Out at Starbase, Starship Flight 16 is targeting no earlier than Sunday, Dec. 20.",
+      "pull_quote": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida.",
+      "record": [
+        {
+          "date": "2026-12-14",
+          "label": "“booster targeted for a Florida launch in early 2027”; Booster 24 arrived at Kennedy's turn basin Saturday aboard the barge You'll Thank Me Later and was wheeled to the Gigabay Sunday morning",
+          "source": "Spaceflight Now (Houston Harwood)",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "NASASpaceflight, 1:36 PM ET: “Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License. Launch is NET December 20.”",
+          "source": "NASASpaceflight (@NASASpaceflight), X post (read through the X API)",
+          "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "SpaceX, 12:21 PM ET: “Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship's 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad”",
+          "source": "SpaceX (@SpaceX), X post (read through the X API)",
+          "url": "https://x.com/SpaceX/status/2133251222199275728",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-booster-24-vertical-gigabay-florida-first-propellant-loading-39a.jpg",
+        "alt": "FNN graphic: Booster 24 stands tall in Florida",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX: “Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida.” Next stop: Pad 39A, for its first propellant test.",
+        "caption": "BOOSTER 24 STANDS TALL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "musk-not-true-reuters-spacex-broadcom-ai-chip-report-anonymous-sources",
+      "section": "freedom",
+      "kicker": "MUSK · SPACEX · MEDIA WATCH",
+      "headline": "Reuters: SpaceX Is Building an AI Chip With Broadcom, Citing Anonymous Sources. Musk: “Not true”",
+      "deck": "Two unnamed “people briefed on the plans.” Reuters itself said the plan “is in the early stages and could change.” Musk gave no further detail.",
+      "body": "Reuters reported Wednesday, “citing two people briefed on the plans,” that SpaceX is developing an AI chip with Broadcom to reduce its reliance on Nvidia, with production possibly as early as mid-2028. The sources were anonymous, and the claim is REPORTED, not confirmed.\n\nMusk's reply on X: “Not true.” Reuters' own story added his denial, “without providing additional details,” and said “The AI chip plan is in the early stages and could change.” SpaceX, Broadcom and Nvidia did not immediately respond to Reuters; TSMC declined to comment.",
+      "pull_quote": "Not true",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Reuters (via AOL): “Elon Musk's SpaceX is developing an AI chip with Broadcom, according to two people briefed on the plans”; “SpaceX plans to produce the chip as early as mid-2028, one of the people said”; “Shortly after Reuters published its report, SpaceX CEO Elon Musk replied to a post on X saying that the story was ‘not true,’ without providing additional details.”; “The AI chip plan is in the early stages and could change, the people said.”; SpaceX, Broadcom and Nvidia did not immediately respond; TSMC declined to comment",
+          "source": "Reuters (Max A. Cherney and Akash Sriram), via AOL",
+          "url": "https://www.aol.com/articles/exclusive-spacex-developing-house-ai-210541000.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "“Musk replied ‘Not true’ on X to a post citing the Reuters report and gave no other details”; Reuters original returned 401 to FNN",
+          "source": "MLQ.ai",
+          "url": "https://mlq.ai/news/spacex-is-reportedly-developing-its-own-ai-chip-with-broadcom/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Musk, 9:32 PM ET, replying to a post headlined “SPACEX IS BUILDING ITS OWN AI CHIP WITH BROADCOM: REUTERS”: “Not true”",
+          "source": "Elon Musk (@elonmusk), X post (read through the X API)",
+          "url": "https://x.com/elonmusk/status/2133389870076936305",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-not-true-reuters-spacex-broadcom-ai-chip-report-anonymous-sources.jpg",
+        "alt": "FNN graphic: Musk says Not true",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Reuters reported SpaceX is building an AI chip with Broadcom, citing two anonymous sources. Musk's reply: “Not true.” Reuters itself: the plan “could change.”",
+        "caption": "MUSK: “NOT TRUE”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "trump-us-mediated-russia-ukraine-prisoner-swap-2004-largest-witkoff-kushner",
+      "section": "freedom",
+      "kicker": "TRUMP · PEACE EFFORT",
+      "headline": "Home for Christmas: 2,004 Prisoners Returned in the Largest Swap of the Russia-Ukraine War, With Trump's Envoys Watching",
+      "deck": "Witkoff and Kushner were at the Belarus border on Trump's behalf. Trump: “There is no greater Christmas gift than bringing a loved one home.”",
+      "body": "Over two days, 2,004 prisoners of war went home in what President Trump called “the largest prisoner exchange since this terrible War began,” with “another 1,400 to follow before the end of the year.”\n\nU.S. envoys Steve Witkoff and Jared Kushner watched Wednesday's exchange at the Belarus border. “Thank you to President Putin and President Zelenskyy for working with us to make this possible,” Trump posted. “There is no greater Christmas gift than bringing a loved one home.” Kushner: “we hope the next time we're back here is for the final POW exchange.”",
+      "pull_quote": "There is no greater Christmas gift than bringing a loved one home.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Trump on Truth Social, 11:46 PM: “Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year. Thank you to President Putin and President Zelenskyy for working with us to make this possible, and to Steve Witkoff and Jared Kushner, who were there today on my behalf to witness these emotional reunions. There is no greater Christmas gift than bringing a loved one home.”",
+          "source": "Truth Social post, via the Trump's Truth / trump.fm archive",
+          "url": "https://trump.fm/date/2026-12-16",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Kushner and Witkoff met Russian and Ukrainian teams at the Novaya Guta crossing; 502 from each side Wednesday per Russia's ambassador to Belarus; Kushner: “The United States is an ally of Ukraine.”; “we hope the next time we're back here is for the final POW exchange”",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Biggest swap of the war; Zelensky: 502 Ukrainians returned Wednesday after 500 Tuesday",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "“the largest prisoner swap between the two countries since the full-scale invasion”; Kushner: “it is really critical to get this war finished”",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-us-mediated-russia-ukraine-prisoner-swap-2004-largest-witkoff-kushner.jpg",
+        "alt": "FNN graphic: home for Christmas",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "2,004 prisoners of war went home in the largest swap of the Russia-Ukraine war, with Trump's envoys watching. Trump: “There is no greater Christmas gift than bringing a loved one home.”",
+        "caption": "HOME FOR CHRISTMAS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "trump-amazon-microsoft-allowed-sign-white-house-accord-super-intelligence-musk-spacexsi",
+      "section": "freedom",
+      "kicker": "TRUMP · SUPER INTELLIGENCE",
+      "headline": "Two More Giants Sign On: Trump Says Amazon and Microsoft Can Join the White House Super Intelligence Accord",
+      "deck": "Six companies signed in September, including Musk for SpaceX's AI unit. CNBC: the pact calls for safety monitoring, outside auditors and board oversight.",
+      "body": "President Trump says two more tech giants can join his White House Accord on Super Intelligence. “I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord,” he posted Wednesday night.\n\nHe called the accord, signed in September, “a resounding success.” The original signers: Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI, the SpaceX AI unit Elon Musk signed for, CNBC reports. The voluntary pact calls for safety monitoring, outside auditors and board oversight.",
+      "pull_quote": "I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Trump on Truth Social, 6:49 PM ET: “The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success.”; “Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI”; “I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord”",
+          "source": "Truth Social post, via Trump's Truth archive",
+          "url": "https://www.trumpstruth.org/statuses/43965",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "“Amazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September.”; “Google, Anthropic, Meta, OpenAI and Nvidia signed the accord on Sep. 29, along with Elon Musk, who signed for SpaceX's AI unit.”; pact calls for monitoring safety risks, internal teams, independent auditors and board committee oversight; Microsoft's Brad Smith: added as a signatory",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-amazon-microsoft-allowed-sign-white-house-accord-super-intelligence-musk-spacexsi.jpg",
+        "alt": "FNN graphic: two more giants sign on",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump: “I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord” on Super Intelligence. Musk signed in September for SpaceXSI.",
+        "caption": "TWO MORE GIANTS SIGN ON"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "michlewitz-420k-campaign-cash-dinners-outings-colleagues-since-2011-next-massachusetts-house-speaker",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · BEACON HILL",
+      "headline": "The Next Speaker's Tab: Michlewitz Spent About $420K in Campaign Cash on Dinners, Outings Tied to Colleagues",
+      "deck": "Plus about 100 checks of exactly $100 to 72 fellow legislators or candidates, a State House News Service review found. Legal on its face, the reports say.",
+      "body": "Rep. Aaron Michlewitz says he has the votes to be the next speaker of the Massachusetts House. A State House News Service review of his campaign filings found that since 2011 he “has spent about $420,000” on “dinners, conventions, sporting events and other outings tied to fellow lawmakers.”\n\nAbout $350,000 of it, across more than 830 payments, is labeled as involving a “colleague.” His campaign also wrote about 100 checks of exactly $100 to 72 fellow legislators or legislative candidates. OCPF allows campaign-paid meals that serve a political purpose. He “was not available to reporters Tuesday.”",
+      "pull_quote": "has spent about $420,000 since 2011 on dinners, conventions, sporting events and other outings tied to fellow lawmakers",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "State House News Service review: “Michlewitz has spent about $420,000 since 2011 on dinners, conventions, sporting events and other outings tied to fellow lawmakers”; “About $350,000 of that, across more than 830 payments, is explicitly labeled as involving at least one ‘colleague.’”; “About 100 of those checks went to 72 different fellow state legislators or legislative candidates, each one for exactly $100.”; OCPF guidance on meals; “Michlewitz was not available to reporters Tuesday.”",
+          "source": "State House News Service (Colin A. Young)",
+          "url": "https://www.statehousenews.com/news/legislature/on-rise-to-top-michlewitz-showered-campaign-cash-on-colleagues/article_ee8c0e2c-135e-4d0c-983f-1a2fdb365e9c.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "“None of that breaks the rules on its face.”; MDN review: 834 payments with “colleague” in the stated purpose, $348,547; Michlewitz statement: “deeply grateful for the trust and confidence my colleagues have placed in me.”",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/16/aaron-michlewitz-campaign-spending-colleagues-speaker",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Republication of the State House News Service analysis",
+          "source": "New Bedford Guide",
+          "url": "https://www.newbedfordguide.com/presumptive-massachusetts-house-speaker-has-spent-about-420k-on-meals-and-outings-tied-to-colleagues-since-2011/2026/12/16",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/michlewitz-420k-campaign-cash-dinners-outings-colleagues-since-2011-next-massachusetts-house-speaker.jpg",
+        "alt": "FNN graphic: the next speaker's tab",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The man who says he has the votes to be Massachusetts' next House speaker spent about $420K in campaign cash on dinners and outings tied to colleagues since 2011, a State House News review found.",
+        "caption": "THE NEXT SPEAKER'S TAB"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "mbta-sued-pulling-bps-is-failing-ads-150-signs-first-amendment-wu-cynical-billboards",
+      "section": "freedom",
+      "kicker": "MASSACHUSETTS · BOSTON · FREE SPEECH",
+      "headline": "“BPS Is Failing”: The MBTA Pulled About 150 Ads Criticizing Boston Schools. Now It's Being Sued in Federal Court",
+      "deck": "The suit says the ads were approved, then yanked about a day later. The T says its rules are “viewpoint-neutral.” Mayor Wu called them “cynical billboards.”",
+      "body": "In October, ads went up on the MBTA showing a child and a message criticizing Boston Public Schools: “BPS is failing,” the Globe reports. About a day later, the T pulled about 150 of them, the lawsuit says.\n\nThe Goodnation Foundation, fiscal sponsor of the education group MassPotential, sued in federal court on Dec. 14, alleging the removal was “an effort to suppress expression merely because public officials oppose Goodnation's views.” The Globe reports Mayor Wu had called the ads “cynical billboards.” The MBTA says its guidelines are “clear, viewpoint-neutral restrictions.”",
+      "pull_quote": "an effort to suppress expression merely because public officials oppose Goodnation's views",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Complaint filed Monday in federal court in Boston; Goodnation a “fiscal sponsor” for MassPotential; removal of 150 signs from the Green, Orange and Red lines and two commuter rail lines alleged to be “an effort to suppress expression merely because public officials oppose Goodnation's views.”; about a day after going up Oct. 1, the MBTA removed the ads; alternate signs rejected",
+          "source": "WBUR (Suevon Lee)",
+          "url": "https://www.wbur.org/news/2026/12/15/education-nonprofit-sues-mbta-eng-subway-train-boston-school",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“The controversial ad blitz has drawn the ire of Mayor Michelle Wu, who in an October education speech decried the ‘cynical billboards’ as an attack on Boston schools”; MBTA's Joe Pesaturo: “The MBTA's advertising guidelines establish clear, viewpoint-neutral restrictions that apply to all advertisements.”",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/mbta-sued-bps-is-failing-ads/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Filed in U.S. District Court in Boston on Monday; within a day, about 150 ads removed; ads appeared “pursuant to MBTA approval,” per the complaint; Tamer: “we are being held to a different standard”",
+          "source": "State House News Service",
+          "url": "https://www.statehousenews.com/news/transportation/publictransit/bps-is-failing-them-ads-land-mbta-in-federal-court/article_4d73a8e6-1ced-4dd8-a6b8-233f88bf65e0.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mbta-sued-pulling-bps-is-failing-ads-150-signs-first-amendment-wu-cynical-billboards.jpg",
+        "alt": "FNN graphic: BPS is failing ads pulled",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Ads on the MBTA criticized Boston Public Schools: “BPS is failing,” the Globe reports. About 150 were pulled a day later. The education group behind them is now suing the T in federal court.",
+        "caption": "PULLED: “BPS IS FAILING”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "tesla-assisted-driving-eu-wide-approval-vote-member-states-27-countries-fsd-supervised",
+      "section": "freedom",
+      "kicker": "MUSK · TESLA · EUROPE",
+      "headline": "Tesla Wins the EU-Wide Vote: Member States Back Assisted Driving, Formerly FSD, for All 27 Countries",
+      "deck": "Eight months after the Dutch regulator's approval, a qualified majority said yes. Not live yet: rollout starts once the Commission publishes the approval.",
+      "body": "Tesla's driver-assistance system can now head across the EU. On Dec. 15, EU member states voted in favor of an EU-wide approval for Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the U.S., Electrek reports. A European Commission spokesperson confirmed to Bloomberg that a qualified majority backed it.\n\nIt took eight months from the Dutch regulator's provisional approval in April. Germany, France and Sweden had raised safety concerns. Tesla dropped the “Full Self-Driving” branding in Europe in October. “Rollout will begin once the European Commission publishes approval,” Tesla said. “The software is ready to go.”",
+      "pull_quote": "Rollout will begin once the European Commission publishes approval—the software is ready to go",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "“Tesla Assisted Driving, the system Tesla sells as ‘Full Self-Driving (Supervised)’ in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today”; “It took eight months from the Dutch regulator’s provisional approval in April.”; Tesla Europe: EU countries voted to approve Assisted Driving “across the continent”; “a Commission spokesperson confirmed to Bloomberg that a qualified majority backed it”; “It's not live yet. Tesla says the rollout starts once the Commission publishes the approval”",
+          "source": "Electrek (Fred Lambert)",
+          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "“a qualified majority of member states voted to approve the SAE Level 2 Tesla Assisted Driving system”; “Germany, France and Sweden raised safety concerns”; “In October, Tesla dropped the ‘Full Self-Driving’ branding in Europe, following German pressure”; Tesla: “Rollout will begin once the European Commission publishes approval—the software is ready to go”",
+          "source": "Automotive World",
+          "url": "https://www.automotiveworld.com/news/eu-member-states-approve-teslas-fsd-in-europe/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-assisted-driving-eu-wide-approval-vote-member-states-27-countries-fsd-supervised.jpg",
+        "alt": "FNN graphic: Tesla wins the EU-wide vote",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tesla wins the EU-wide vote: member states backed Assisted Driving, formerly FSD, for all 27 countries. Tesla: “Rollout will begin once the European Commission publishes approval.”",
+        "caption": "TESLA WINS THE EU VOTE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-17"
+    },
     {
       "slug": "trump-g20-doral-undisputed-leader-625-billion-first-summit-text-without-climate-change",
       "section": "freedom",
@@ -16437,6 +16867,255 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-chairman-of-the-board-of-your-life-texas-am",
+      "date": "2026-12-17",
+      "section": "faith",
+      "kicker": "CHARLIE KIRK REFLECTION",
+      "headline": "“Make Jesus Christ the Chairman of the Board of Your Life”: Charlie Kirk's Gospel Call at Texas A&M, Heard Again",
+      "deck": "At what he called Turning Point's biggest campus event, Charlie told Aggies the most important decision is giving your life to Christ. It aired again Sunday.",
+      "byline": "By FNN Desk",
+      "body": "AmericaFest 2026 opens today in Phoenix with Erika Kirk on the main stage. On Sunday, The Charlie Kirk Show replayed one of Charlie's campus speeches, from Texas A&M on April 22, 2025.\n\n\"I wanna talk about the most important thing that someone can do in their life, which is the decision of whether or not you make Jesus Christ the chairman of the board of your life,\" he told the crowd. Then the Gospel: \"God sent his son on a rescue mission to save us from our broken nature.\" The Battalion reported a sold-out 2,500; Kirk posted \"Over 2,800.\"",
+      "pull_quote": "the decision of whether or not you make Jesus Christ the chairman of the board of your life",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "“From the Archive: Charlie on 'The Necessity of Believing in God'”: spring 2025 campus speech re-aired; show notes; Texas A&M intro and “chairman of the board” opening (AI-generated transcript preview)",
+          "source": "The Charlie Kirk Show (Audioscrape)",
+          "url": "https://www.audioscrape.com/podcast/the-charlie-kirk-show/episode/from-the-archive-charlie-on-the-necessity-of-believing-in-god-85305",
+          "role": null
+        },
+        {
+          "date": "2025-05-11",
+          "label": "Full transcript of “How Conservatives Embody Biblical Values — Live at Texas A&M”: “chairman of the board,” Gospel message, “relationship as much as it is a religion,” “aim at Jesus,” “cut flowers”",
+          "source": "The Charlie Kirk Show (Exa transcript)",
+          "url": "https://exa.ai/library/podcast/lbg5wrlblv9/episode/zfgzk68rxgs",
+          "role": null
+        },
+        {
+          "date": "2025-04-23",
+          "label": "April 22, 2025 at Rudder Auditorium; sold-out crowd of 2,500; fifth stop of the American Comeback Tour; A&M shirt; “in the world but not of the world”; Q&A topics",
+          "source": "The Battalion",
+          "url": "https://thebatt.com/news/moral-confusion-charlie-kirk-speaks-at-am/",
+          "role": null
+        },
+        {
+          "date": "2025-04-23",
+          "label": "Kirk's post: “Over 2,800 Texas A&M patriots SHOWED UP tonight”",
+          "source": "Human Events",
+          "url": "https://humanevents.com/news/charlie-kirks-texas-a-m-campus-visit-draws-massive-crowd-as-american-youth-veers-right",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "AmericaFest opens Thursday in Phoenix; nearly 20,000 expected; Erika Kirk runs Turning Point; more prominent billing for debates; Bowyer quote",
+          "source": "Associated Press via WTOP",
+          "url": "https://wtop.com/national/2026/12/turning-point-opens-americafest-as-it-confronts-a-post-trump-republican-party/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Agenda: Erika Kirk, main stage, Thursday, Dec. 17, 4:45-5:20 p.m. (Phoenix)",
+          "source": "AmericaFest 2026 (Turning Point USA)",
+          "url": "https://amfest.com/agenda",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Colossians 1:18 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+1%3A18&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-chairman-of-the-board-of-your-life-texas-am.jpg",
+        "alt": "FNN graphic: Chairman of the board of your life",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "As AmericaFest opens, hear Charlie Kirk at Texas A&M: \"the decision of whether or not you make Jesus Christ the chairman of the board of your life.\"",
+        "caption": "“CHAIRMAN OF THE BOARD”"
+      }
+    },
+    {
+      "slug": "northstar-church-pryor-1100-foster-kids-how-big-is-our-god",
+      "date": "2026-12-17",
+      "section": "faith",
+      "kicker": "FAMILY",
+      "headline": "“How Big Is Our God?”: An Oklahoma Church Shops One by One for 1,100 Foster Kids This Christmas",
+      "deck": "Northstar Church in Pryor began 16 years ago with 75 children. This year it took on 1,100 foster kids in 11 counties, with every gift picked for one child.",
+      "byline": "By FNN Desk",
+      "body": "Behind Northstar Church in Pryor, Oklahoma, a storehouse is Santa's workshop for foster kids. It started 16 years ago with 75 kids; this year the church committed to 1,100 across 11 counties, News On 6 reported.\n\nAdding Tulsa County brought 700 more children. \"A lot of people said, 'Man, Tulsa County is big.' I said, 'How big is our God?'\" said Megan Evans, who directs the program. \"Every child is shopped for individually. There's nothing generic about what they're being given.\" \"If they need a coat and their favorite color is blue, we want to find them a blue coat.\"",
+      "pull_quote": "A lot of people said, 'Man, Tulsa County is big.' I said, 'How big is our God?'",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Northstar Church, Pryor: started 16 years ago with 75 kids at a DHS worker's request; 1,100 children in 11 counties this year; Tulsa County added (700 more); collecting from September, lists from October; seven other counties; individual shopping; about 6,000 Oklahoma children in state custody; Holiday Hope served 5,300+ last year; donations through Dec. 26",
+          "source": "News On 6",
+          "url": "https://www.newson6.com/tulsa-oklahoma-news/pryor-church-packs-christmas-gifts-1100-oklahoma-foster-kids",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Matthew 25:40 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A40&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/northstar-church-pryor-1100-foster-kids-how-big-is-our-god.jpg",
+        "alt": "FNN graphic: How big is our God?",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An Oklahoma church shops one by one for 1,100 foster kids this Christmas. \"A lot of people said, 'Man, Tulsa County is big.' I said, 'How big is our God?'\"",
+        "caption": "“HOW BIG IS OUR GOD?”"
+      }
+    },
+    {
+      "slug": "southern-adventist-peer-bible-studies-no-barnabas-no-paul",
+      "date": "2026-12-17",
+      "section": "faith",
+      "kicker": "FAITH ON CAMPUS",
+      "headline": "“If There Is No Barnabas, There Is No Paul”: Students Lead 57 Bible Studies for Classmates at Southern Adventist",
+      "deck": "So many students asked to study Scripture that the Tennessee university trained 27 peers to teach them. Every request was met, and the program is growing.",
+      "byline": "By FNN Desk",
+      "body": "At Southern Adventist University in Tennessee, too many students wanted to study the Bible. So the university trained students to lead studies for their classmates. During the 2025-2026 school year, 57 peer Bible studies launched, and 27 student instructors were trained, the North American Division reported Dec. 10.\n\nGraduate student Sharon Edwin nearly quit after unexpected medical news: \"I am alone in this country.\" Her instructor reached out to reschedule. \"It's been three weeks now, and I feel more connected to Jesus.\" Associate chaplain Manuel Gomez: \"If there is no Barnabas, there is no Paul.\"",
+      "pull_quote": "If there is no Barnabas, there is no Paul.",
+      "record": [
+        {
+          "date": "2026-12-10",
+          "label": "Southern Adventist University peer Bible studies: 57 launched in 2025-2026; framework by Velbis and Emde; training each semester; 27 student instructors; every request met; Edwin's story; Elias; Barnabas model; added coordinator position this year",
+          "source": "North American Division of Seventh-day Adventists",
+          "url": "https://www.nadadventist.org/news/peer-bible-studies-gain-momentum-at-southern-adventist-university/",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Acts 4:36 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A36&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Acts 9:27 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+9%3A27&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/southern-adventist-peer-bible-studies-no-barnabas-no-paul.jpg",
+        "alt": "FNN graphic: No Barnabas, no Paul",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Students lead 57 Bible studies for classmates at Southern Adventist. \"If there is no Barnabas, there is no Paul.\"",
+        "caption": "NO BARNABAS, NO PAUL"
+      }
+    },
+    {
+      "slug": "jerusalem-patriarchs-christmas-message-darkness-has-not-overcome-it",
+      "date": "2026-12-17",
+      "section": "faith",
+      "kicker": "THE CHURCH WORLDWIDE",
+      "headline": "“The Darkness Has Not Overcome It”: Jerusalem's Church Leaders Send a Christmas Message of Light After Three Dark Years",
+      "deck": "From the land of Jesus' birth, the Patriarchs and Heads of the Churches in Jerusalem call believers to repentance, reconciliation and the work of peace.",
+      "byline": "By FNN Desk",
+      "body": "The Patriarchs and Heads of the Churches in Jerusalem released their Christmas Message 2026 on Dec. 15. It is honest about the dark: \"Over these past three years, such a deep darkness of death and destruction has indeed engulfed our beloved Holy Land, its effects rippling far beyond our region.\"\n\nBut they refuse to let the dark win, quoting John: a light that \"shines in the darkness, and the darkness has not overcome it.\" They call everyone, \"especially\" those in authority, to repentance, and close: \"Christ is born, alleluia! Christ is born, glorify Him!\"",
+      "pull_quote": "the darkness has not overcome it",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "Full text of the Christmas Message 2026 of the Patriarchs and Heads of the Churches in Jerusalem",
+          "source": "Latin Patriarchate of Jerusalem",
+          "url": "https://www.lpj.org/en/news/the-patriarchs-and-heads-of-churches-in-jerusalem-christmas-message",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Group described as an umbrella body of leading Roman Catholic, Eastern Catholic, Orthodox and other church figures; background on Oct. 7, 2023, the regional wars and the past year's ceasefires",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/ahead-of-christmas-heads-of-jerusalem-churches-lament-death-and-destruction-in-region-laud-movement-away-from-warfare/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Summary of the message's call to justice, peace and repentance; first published by ACI MENA",
+          "source": "EWTN News",
+          "url": "https://www.ewtnnews.com/world/middle-east/jerusalem-church-leaders-call-for-justice-and-peace-in-christmas-message",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Isaiah 9:2 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A2&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jerusalem-patriarchs-christmas-message-darkness-has-not-overcome-it.jpg",
+        "alt": "FNN graphic: The darkness has not overcome it",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jerusalem's church leaders send a Christmas message of light after three dark years: \"the darkness has not overcome it.\"",
+        "caption": "“THE DARKNESS HAS NOT OVERCOME IT”"
+      }
+    },
+    {
+      "slug": "cities-church-st-paul-year-of-protests-wont-hide-our-light",
+      "date": "2026-12-17",
+      "section": "faith",
+      "kicker": "RELIGIOUS LIBERTY",
+      "headline": "“We're Not Going to Do That”: A Year After Protesters Stormed Cities Church, Its Pastor Won't Hide the Light",
+      "deck": "Pastor Jonathan Parnell says up to 40 demonstrators gather outside the St. Paul church every Sunday and families are targeted. The congregation won't scatter.",
+      "byline": "By FNN Desk",
+      "body": "In January, anti-ICE protesters entered a Sunday service at Cities Church in St. Paul, and it ended early. Pastor Jonathan Parnell says up to 40 demonstrators still gather outside weekly. \"Coming to our building, you kind of have to run the gauntlet,\" he told Fox News Digital.\n\nFox reports federal prosecutors have charged dozens; MPR said in January that nine were indicted. Parnell says families with young children have been targeted. His answer: \"they want us to scatter and leave and hide our light under a bushel, so to say. And that's just, defiantly, we're not going to do that.\"",
+      "pull_quote": "we're not going to do that",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Parnell interview: up to 40 demonstrators weekly; Jan. 18, 2026 disruption ended the service early; binoculars and license plates; families targeted; security team and ID checks; children's fears; restraining orders; no “repentance”; St. Paul City Attorney's June statement; dozens federally charged, all pleading not guilty",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/culture/minnesota-pastor-refuses-back-down-after-nearly-year-weekly-anti-ice-harassment-outside-church",
+          "role": null
+        },
+        {
+          "date": "2026-01-30",
+          "label": "Nine indicted; Lemon and Fort charged with conspiracy and interfering with worshipers' First Amendment rights; organizers' stated reason (a church pastor leads a local ICE field office)",
+          "source": "MPR News",
+          "url": "https://www.mprnews.org/story/2026/01/30/journalists-don-lemon-and-georgia-fort-arrested-after-filming-minnesota-church-protest",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "date_label": "Undated page",
+          "label": "Matthew 5:14-16 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A14-16&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cities-church-st-paul-year-of-protests-wont-hide-our-light.jpg",
+        "alt": "FNN graphic: We won't hide our light",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A year after protesters stormed Cities Church, pastor Jonathan Parnell says weekly demonstrations continue. \"We're not going to do that.\"",
+        "caption": "“WE'RE NOT GOING TO DO THAT”"
       }
     },
     {
