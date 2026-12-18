@@ -1,9 +1,376 @@
 {
-  "edition": "2026-12-17-am",
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T04:44:20-05:00",
-  "lead": "melania-trump-fostering-the-future-act-senate-passes-foster-youth-chafee-first-modernization-since-1999",
+  "edition": "2026-12-18-am",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T04:48:48-05:00",
+  "lead": "migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data",
   "stories": [
+    {
+      "slug": "migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data",
+      "section": "freedom",
+      "kicker": "Border Security",
+      "headline": "A Secure Border Saves Lives: Migrant Deaths Along the Southern Border Plunge 75% Under Trump",
+      "deck": "An analysis of U.N. Missing Migrants Project data shows border fatalities fell from 561 in 2024 under Biden to 160 in 2025 under Trump.",
+      "body": "For four years, Washington was told an open border was the compassionate choice. The U.N.'s own numbers just blew that pitch to pieces.\n\nAverage annual migrant deaths and disappearances along the U.S.-Mexico border dropped 75% during President Donald Trump's second term compared with Joe Biden's administration, according to a Center for Immigration Studies analysis of the U.N. International Organization for Migration's Missing Migrants Project.\n\nFatalities plunged from 561 in Biden's final year, 2024, to 160 in 2025 — the lowest rate across the Americas since documentation began. \"A safe and secure border saves lives,\" the White House posted Thursday.",
+      "pull_quote": "A safe and secure border saves lives.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "White House post on 75% drop in migrant deaths at the border",
+          "source": "The White House on X",
+          "url": "https://x.com/WhiteHouse/status/2133747865155723716",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "White House says Trump's border crackdown is saving migrant lives",
+          "source": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/17/white-house-says-trumps-border-crackdown-is-saving-migrant-lives/",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Migrant deaths in Americas hit record low as border crossings plunge (CIS / UN IOM data)",
+          "source": "Big Country News / The Center Square",
+          "url": "https://www.bigcountrynewsconnection.com/migrant-deaths-in-americas-hit-record-low-as-border-crossings-plunge/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data.jpg",
+        "alt": "FNN graphic: Migrant deaths drop 75%",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "U.N. IOM data analyzed by CIS: migrant deaths along the southern border fell 75% under Trump, from 561 in 2024 to 160 in 2025.",
+        "caption": "MIGRANT DEATHS DOWN 75%"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "scotus-agrees-hear-doj-appeal-e-jean-carroll-83-million-verdict-trump",
+      "section": "freedom",
+      "kicker": "Supreme Court",
+      "headline": "Supreme Court Steps In: Justices Agree to Hear DOJ's Appeal of the $83.3 Million E. Jean Carroll Verdict",
+      "deck": "The high court granted the Justice Department's petition under the Westfall Act of 1988, putting the massive defamation award back in play.",
+      "body": "The $83.3 million defamation judgment against President Donald Trump is headed to the United States Supreme Court.\n\nIn an order list released Wednesday, the justices agreed to hear the Justice Department's appeal seeking to substitute the federal government for Trump under the Westfall Act of 1988, which shields federal employees from personal lawsuits over actions taken within the scope of their official duties.\n\nBecause federal law generally bars defamation suits against the government, a DOJ win could wipe out the 2024 award over Trump's 2019 remarks. A Justice Department spokesperson said it was \"pleased\" the court granted review.",
+      "pull_quote": "A Justice Department spokesperson said it was “pleased” the court granted review.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Court adds major cases to oral argument docket",
+          "source": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/scotus-agrees-hear-doj-appeal-e-jean-carroll-83-million-verdict-trump.jpg",
+        "alt": "FNN graphic: Supreme Court takes up Carroll appeal",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The U.S. Supreme Court agreed to hear the DOJ's Westfall Act appeal of E. Jean Carroll's $83.3 million defamation verdict against President Trump.",
+        "caption": "SCOTUS TAKES CARROLL APPEAL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "musk-spacex-lock-up-waiver-class-a-shares-trump-accounts-us-children",
+      "section": "freedom",
+      "kicker": "Elon Musk",
+      "headline": "Waiver Signed: Goldman Sachs Clears Musk's SpaceX Lock-Up So Every U.S. Child Can Get a Share",
+      "deck": "Effective today, Dec. 18, the waiver lets Elon Musk contribute Class A SpaceX shares to Trump Accounts for roughly 72 million eligible children.",
+      "body": "Elon Musk just cleared the last paperwork hurdle to put SpaceX stock in the hands of every kid in America.\n\nGoldman Sachs agreed to waive Musk's SpaceX lock-up agreement so he can contribute Class A shares to provide one share to every eligible child born on or before Dec. 31, 2026, with a claimed Trump Account, SpaceX announced. The waiver takes effect today, Dec. 18.\n\nSpaceX also pledged one share for every currently active Trump Account. With about 72 million U.S. children per Census estimates, Bloomberg values the initial combined donation at roughly $21.2 billion.",
+      "pull_quote": "With about 72 million U.S. children, the initial combined donation is valued at roughly $21.2 billion.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Elon Musk gets SpaceX lock-up waiver to give stock to every US child",
+          "source": "Business Standard / Bloomberg",
+          "url": "https://www.business-standard.com/world-news/elon-musk-gets-spacex-lock-up-waiver-to-give-stock-to-every-us-child-126121700372_1.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-spacex-lock-up-waiver-class-a-shares-trump-accounts-us-children.jpg",
+        "alt": "FNN graphic: SpaceX lock-up waiver signed",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Goldman Sachs waived Elon Musk's SpaceX lock-up effective Dec. 18 so he can contribute Class A shares to Trump Accounts for every eligible U.S. child.",
+        "caption": "SPACEX WAIVER SIGNED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "google-record-1-billion-ftc-settlement-gemini-ai-children-privacy-schools",
+      "section": "freedom",
+      "kicker": "Big Tech",
+      "headline": "Record $1 Billion Hit: Trump's FTC Forces Google to Pay for Pushing Gemini AI on Kids Without Consent",
+      "deck": "The largest children's privacy penalty in U.S. history forces Google to let parents and K-12 schools switch off AI features in Search.",
+      "body": "Big Tech just learned parents, not Silicon Valley, decide what reaches America's kids.\n\nGoogle agreed to pay a record $1 billion FTC settlement — the largest ever under the Children's Online Privacy Protection Act — over claims it turned on Gemini AI for children under 13 without parental consent.\n\nGoogle must also let parents and K-12 schools disable AI Overviews, AI Mode, and Lens in Search. The deal \"highlights the high price companies will pay when they try to take control away from parents,\" FTC official Christopher Mufarrige said.",
+      "pull_quote": "Highlights the high price companies will pay when they try to take control away from parents.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Google agrees to allow schools to turn off AI features in $1B settlement",
+          "source": "Fox Business",
+          "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "White House summary of record $1B FTC Google Gemini settlement",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/google-record-1-billion-ftc-settlement-gemini-ai-children-privacy-schools.jpg",
+        "alt": "FNN graphic: Google $1B FTC settlement",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Record $1B COPPA settlement: Trump's FTC forces Google to pay for pushing Gemini AI on kids under 13 and let parents and schools turn off AI in Search.",
+        "caption": "GOOGLE HIT FOR $1 BILLION"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "dhs-terminates-sudan-temporary-protected-status-29-years-mullin",
+      "section": "freedom",
+      "kicker": "Immigration",
+      "headline": "Temporary Means Temporary: DHS Ends Sudan's TPS Designation After 29 Years",
+      "deck": "Homeland Security Secretary Markwayne Mullin ends a nearly three-decade stretch of extensions, calling TPS a 'de facto amnesty program.'",
+      "body": "In Washington, \"temporary\" somehow stretched from 1997 to 2026. The Trump administration just put a stop to it.\n\nHomeland Security Secretary Markwayne Mullin announced Wednesday that DHS is terminating Sudan's Temporary Protected Status designation after 29 years.\n\n\"TPS was designed to be temporary, but has instead come to be used as a de facto amnesty program,\" Mullin said in DHS's official release. \"The Trump Administration is returning TPS to its original intent, which is temporary. In terminating Sudan's TPS designation, we are prioritizing our national security interests. That's what it means to put America First.\"",
+      "pull_quote": "TPS was designed to be temporary, but has instead come to be used as a de facto amnesty program.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "DHS Terminates Temporary Protected Status for Sudan",
+          "source": "U.S. Department of Homeland Security",
+          "url": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "DHS to end temporary protected status for Sudan after 29 years",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dhs-terminates-sudan-temporary-protected-status-29-years-mullin.jpg",
+        "alt": "FNN graphic: DHS ends Sudan TPS after 29 years",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "DHS Secretary Markwayne Mullin ends Sudan's Temporary Protected Status after 29 years: 'returning TPS to its original intent, which is temporary.'",
+        "caption": "29 YEARS OF 'TEMPORARY' ENDS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "congress-passes-sweeping-midair-collision-safety-bill-413-9-trumps-desk",
+      "section": "freedom",
+      "kicker": "Aviation Safety",
+      "headline": "413–9 in the House, Unanimous in the Senate: Sweeping Air-Safety Bill Heads to Trump's Desk",
+      "deck": "Nearly two years after the Jan. 29, 2025 Washington midair crash that killed 67, Congress advances all 50 NTSB safety recommendations.",
+      "body": "Washington rarely agrees on anything. Protecting American flyers just united both chambers.\n\nLate Wednesday night, the House voted 413–9 — drawing applause on the floor — to pass sweeping legislation designed to prevent midair collisions, sending the bill to President Donald Trump's desk after the Senate approved it unanimously last week.\n\nThe compromise comes nearly two years after an Army helicopter collided midair with a commercial jet outside Washington on Jan. 29, 2025, killing 67 people — the deadliest U.S. aviation crash since 2001. The final bill advances all 50 recommendations issued by the National Transportation Safety Board.",
+      "pull_quote": "The final bill advances all 50 recommendations issued by the National Transportation Safety Board.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Congress passes sweeping bill to prevent midair collisions",
+          "source": "The Columbian / NYT News Service",
+          "url": "https://www.columbian.com/news/2026/dec/17/congress-passes-sweeping-bill-to-prevent-midair-collisions/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/congress-passes-sweeping-midair-collision-safety-bill-413-9-trumps-desk.jpg",
+        "alt": "FNN graphic: Air-safety bill heads to Trump",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "House 413–9, Senate unanimous: Congress sends sweeping midair-collision safety bill advancing all 50 NTSB recommendations to President Trump's desk.",
+        "caption": "AIR-SAFETY BILL PASSES 413–9"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "tesla-applies-california-driverless-testing-permit-dmv-review",
+      "section": "freedom",
+      "kicker": "Tesla",
+      "headline": "Driverless in California: Tesla Applies for Unsupervised Testing Permit — the Only One Under DMV Review",
+      "deck": "California's DMV confirms it is reviewing Tesla Motors' application to test cars with no safety driver on public roads.",
+      "body": "Critics claimed Tesla's robotaxi push would stall in California. Tesla just filed the paperwork.\n\nThe California DMV confirmed Wednesday that Tesla applied for a permit to test driverless vehicles on public roads with no safety driver — a key step toward launching commercial robotaxi service in the state.\n\n\"The California DMV has received an application from Tesla Motors for a driverless testing permit and is currently reviewing the application,\" spokesperson Jonathan Groveman told TechCrunch, adding it is the only driverless testing application currently under review.",
+      "pull_quote": "The California DMV has received an application from Tesla Motors for a driverless testing permit.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-applies-california-driverless-testing-permit-dmv-review.jpg",
+        "alt": "FNN graphic: Tesla California driverless permit",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "California's DMV confirms it is reviewing Tesla's application for a driverless testing permit — the only such application currently under review.",
+        "caption": "TESLA FILES FOR CA DRIVERLESS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "x-money-opens-all-us-adults-free-accounts-apple-pay-support",
+      "section": "freedom",
+      "kicker": "Elon Musk",
+      "headline": "No Subscription Required: Elon Musk's X Money Opens to Every U.S. Adult, With Free Accounts and Apple Pay",
+      "deck": "After launching in July for Premium subscribers, X Money now lets any verified U.S. adult send money by X handle with a virtual Visa debit card.",
+      "body": "Elon Musk's everything-app just went nationwide — no subscription required.\n\nX announced Wednesday that X Money is now open to all U.S. users, including free accounts, expanding beyond the Premium subscribers who got access after its July launch.\n\nAny U.S. resident 18 or older with a verified U.S. phone number and an account in good standing can sign up, pay anyone by X handle, and add a virtual Visa debit card to Apple Wallet for Apple Pay. A physical card is optional and free.",
+      "pull_quote": "X Money is now open to all U.S. users, including free accounts.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "X Money expands to free accounts in the US with Apple Pay support",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/x-money-opens-all-us-adults-free-accounts-apple-pay-support.jpg",
+        "alt": "FNN graphic: X Money opens to all US adults",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elon Musk's X Money is now open to every U.S. adult — including free accounts — with handle-to-handle payments and Apple Pay support.",
+        "caption": "X MONEY OPENS TO ALL US ADULTS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "seniors-crash-healey-state-house-bill-signing-masshealth-asset-limit",
+      "section": "freedom",
+      "kicker": "Massachusetts",
+      "headline": "Crashed at the State House: Seniors Interrupt Gov. Healey's Bill-Signing Over Her Unkept MassHealth Promise",
+      "deck": "Massachusetts Senior Action Council protesters disrupted Healey's ceremony over MassHealth's $2,000 asset limit, drawing a testy shout-back.",
+      "body": "Gov. Maura Healey wanted a clean State House photo-op Thursday. Seniors had other plans.\n\nMassachusetts Senior Action Council protesters interrupted Healey's school cellphone-ban signing, chanting for her to \"fix\" MassHealth's $2,000 senior asset limit — what they called a \"pre-election promise,\" the Boston Herald reported.\n\nVisibly frustrated, Healey shouted back: \"Hey, Senior Care Action! I love you and your blue shirts. I've spent time with you. We've talked about your desire to see an increase in the asset limit for Medicaid. Okay?\" She later gave them a sit-down meeting.",
+      "pull_quote": "Hey, Senior Care Action! I love you and your blue shirts... Okay?",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Protesters crash Gov. Healey's bill-signing ceremony, get sit-down meeting",
+          "source": "Boston Herald / ArcaMax",
+          "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4367232?print",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Protesters crash Gov. Healey's bill signing ceremony, get sit down",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/17/protesters-crash-gov-healeys-bill-signing-ceremony-get-sit-down/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/seniors-crash-healey-state-house-bill-signing-masshealth-asset-limit.jpg",
+        "alt": "FNN graphic: Seniors crash Healey ceremony",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Massachusetts seniors crashed Gov. Maura Healey's State House bill-signing over MassHealth's $2,000 asset limit, prompting a testy shout-back.",
+        "caption": "SENIORS CRASH HEALEY CEREMONY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "john-cleese-elon-musk-bbc-shameful-bias-grooming-gang-inquiry-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Buried",
+      "headline": "“Shameful Bias at the BBC”: John Cleese and Elon Musk Call Out Britain's Public Broadcaster Over Grooming Inquiry",
+      "deck": "As Britain's Statutory Independent Inquiry into Grooming Gangs held Dec. 17 hearings, Cleese slammed the BBC's homepage omission — and Musk amplified it.",
+      "body": "Britain's Statutory Independent Inquiry into Grooming Gangs held National Accountability Hearings Thursday — two days after a victim testified she was \"prosecuted rather than protected.\" Yet viewers scanning the BBC News homepage said they found zero mention of it.\n\nJohn Cleese didn't hold back on X Thursday: \"This tells us all we need to know about the shameful bias at the BBC,\" he posted, quoting a user who checked the whole page. \"How care they select the news to promote their woke narrative.\"\n\nEarly Friday, Elon Musk retweeted Cleese's post.",
+      "pull_quote": "This tells us all we need to know about the shameful bias at the BBC.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "John Cleese X post calling out 'shameful bias at the BBC'",
+          "source": "John Cleese on X",
+          "url": "https://x.com/i/status/2133693958601802002",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Elon Musk retweet of John Cleese's BBC bias post",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/i/status/2133804051833729190",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Transcript of National Accountability Hearings AM on 17 December 2026",
+          "source": "Statutory Independent Inquiry into Grooming Gangs",
+          "url": "https://www.grooming-gangs.independent-inquiry.uk/evidence/transcript-of-national-accountability-hearings-am-on-17-december-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rkl178540o",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/john-cleese-elon-musk-bbc-shameful-bias-grooming-gang-inquiry-media-watch.jpg",
+        "alt": "FNN graphic: Cleese and Musk blast BBC bias",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "John Cleese blasts 'shameful bias at the BBC' over its homepage omission of the UK grooming-gangs inquiry — and Elon Musk amplifies it.",
+        "caption": "CLEESE & MUSK BLAST BBC BIAS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-18"
+    },
     {
       "slug": "melania-trump-fostering-the-future-act-senate-passes-foster-youth-chafee-first-modernization-since-1999",
       "section": "freedom",
@@ -16867,6 +17234,228 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-fall-in-love-get-married-love-jesus-americafest-erika",
+      "date": "2026-12-18",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"Fall in Love. Get Married. Love Jesus.\": Erika Kirk Closes AmericaFest's Opener With Charlie's Call to Family",
+      "deck": "Opening AmericaFest, Erika said Jesus Christ is Lord \"and we do not apologize for it,\" then sent young people home with the family message Charlie preached.",
+      "byline": "By FNN Desk",
+      "body": "Opening AmericaFest in Phoenix Thursday night, Erika Kirk made her foundation clear: \"We believe that Jesus Christ is our Lord and Savior, and we do not apologize for it. And we do not hide it,\" Fox News reported.\n\nShe closed with the family charge her late husband, Charlie Kirk, preached to young Americans, IBTimes UK reported: \"Fall in love. Get married. Have more kids than you can afford. Love Jesus. Fight with everything you have for America.\"\n\nThen two final words, per IBTimes: \"For Charlie.\" Psalm 127:3 calls children a heritage from the Lord.",
+      "pull_quote": "Fall in love. Get married. Have more kids than you can afford. Love Jesus.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Erika Kirk opens AmericaFest: 'Jesus Christ is our Lord and Savior, and we do not apologize for it'",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Erika Kirk closes AmericaFest opener with Charlie's call to marriage, children, and 'For Charlie'",
+          "source": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/erika-kirk-americafest-marriage-children-faith-1839486",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Psalm 127:3 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+127%3A3&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-fall-in-love-get-married-love-jesus-americafest-erika.jpg",
+        "alt": "FNN graphic: Fall in Love. Get Married. Love Jesus.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Erika Kirk opened AmericaFest declaring Jesus Christ is Lord, then closed with Charlie's charge: 'Fall in love. Get married. Have more kids than you can afford. Love Jesus.'",
+        "caption": "“LOVE JESUS.” — FOR CHARLIE"
+      }
+    },
+    {
+      "slug": "cody-united-methodist-alex-hunnes-26-preach-the-truth",
+      "date": "2026-12-18",
+      "section": "faith",
+      "kicker": "Young Christian Leaders",
+      "headline": "\"Preach the Truth, No Matter What\": At 26, Pastor Alex Hunnes Wins Over a Cody Church of Grandparents' Age",
+      "deck": "Fresh from seminary, Alex Hunnes leads a Wyoming church where many members have belonged longer than he's been alive. A greeter thinks he may be the best.",
+      "byline": "By FNN Desk",
+      "body": "At 26, fresh from seminary, Alex Hunnes leads Cody United Methodist Church in Wyoming, where many members have belonged longer than he's been alive, the Cody Enterprise reported Dec. 16.\n\n\"I do not have the life experience that many of my parishioners do, and so I do try to learn from them,\" Hunnes told the Cody Enterprise. Still, his charge is clear: \"Preach the truth, no matter what.\"\n\n\"He's so young, and yet to listen to his sermon, you would think he's been preaching for 50 years,\" a longtime member told the paper. First Timothy 4:12.",
+      "pull_quote": "He's so young, and yet to listen to his sermon, you would think he's been preaching for 50 years.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Young pastor, seasoned flock: 26-year-old leads Cody United Methodist Church",
+          "source": "Cody Enterprise",
+          "url": "https://www.codyenterprise.com/news/people/article_ce89c042-2340-4dae-b6c5-e01a7879924a.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "1 Timothy 4:12 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cody-united-methodist-alex-hunnes-26-preach-the-truth.jpg",
+        "alt": "FNN graphic: Preach the Truth, No Matter What",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At 26, Pastor Alex Hunnes leads a Cody, Wyoming church of grandparents' age — 'you would think he's been preaching for 50 years,' a member told the Cody Enterprise.",
+        "caption": "26 AND PREACHING THE TRUTH"
+      }
+    },
+    {
+      "slug": "nairobi-pulpit-kwa-street-dj-moz-young-kenyans-worship",
+      "date": "2026-12-18",
+      "section": "faith",
+      "kicker": "Revival",
+      "headline": "\"Music Was the Tool. I Didn't Walk Away From That.\": Young Kenyans Turn a Nairobi Street Into a Weekly Gospel Party",
+      "deck": "Former club DJ Moses Mathenge says God told him to reach his younger brothers and sisters. His Wednesday \"Pulpit Kwa Street\" draws thousands and an altar call.",
+      "byline": "By FNN Desk",
+      "body": "Every Wednesday outside Kenya's National Archives in Nairobi, former club DJ Moses Mathenge — DJ Moz — turns a downtown street into \"Pulpit Kwa Street,\" Swahili for \"pulpit on the street,\" RELEVANT and AP reported.\n\nThousands of young Kenyans gather for a weekly Gospel street party: \"There's a live band, a whole lot of dancing and, before the night is over, an invitation to follow Jesus,\" AP wrote.\n\nMathenge said God called him to reach his younger brothers and sisters: \"Music was the tool. I didn't walk away from that.\" Psalm 96:1–3.",
+      "pull_quote": "There's a live band, a whole lot of dancing and, before the night is over, an invitation to follow Jesus.",
+      "record": [
+        {
+          "date": "2026-12-13",
+          "label": "Young Kenyans find hope and a sense of belonging at a gospel street party",
+          "source": "Associated Press via The Independent",
+          "url": "https://www.independent.co.uk/news/god-nairobi-christian-christ-tanzania-b3101755.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Young Kenyans find hope and a sense of belonging at a gospel street party",
+          "source": "Associated Press via The Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/wires/ap/young-kenyans-find-hope-sense-belonging-gospel-street-party-20261213.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Thousands of Young Kenyans Are Turning a Downtown Street Into a Weekly Worship Party",
+          "source": "RELEVANT Magazine",
+          "url": "https://relevantmagazine.com/current/world/thousands-of-young-kenyans-are-turning-a-downtown-street-into-a-weekly-worship-party/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Psalm 96:1-3 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+96%3A1-3&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/nairobi-pulpit-kwa-street-dj-moz-young-kenyans-worship.jpg",
+        "alt": "FNN graphic: Pulpit Kwa Street in Nairobi",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Every Wednesday in downtown Nairobi, DJ Moz's 'Pulpit Kwa Street' draws thousands of young Kenyans for live worship and an invitation to follow Jesus.",
+        "caption": "PULPIT KWA STREET: NAIROBI"
+      }
+    },
+    {
+      "slug": "senate-resolution-blackburn-welch-persecution-christians-worldwide",
+      "date": "2026-12-18",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"We Must Work Urgently to Protect the Persecuted Church\": Seven Senators, Both Parties, Say America Will Not Stay Silent",
+      "deck": "A bipartisan Senate resolution condemns persecution of Christians worldwide, seeks release of believers jailed for their faith and urges sanctions.",
+      "byline": "By FNN Desk",
+      "body": "Seven bipartisan senators — led by Marsha Blackburn and Peter Welch — introduced a resolution Thursday condemning worldwide Christian persecution, demanding the release of jailed believers, and urging targeted sanctions.\n\nThe Washington Times noted Open Doors' estimate that over 380 million Christians face high persecution globally. The 17-page draft cites imprisonment, torture, and church attacks from North Korea to Nigeria.\n\n\"We must work urgently to protect the persecuted church,\" Blackburn said. Sen. Mike Lee quoted Matthew 5:10: \"Blessed are they which are persecuted for righteousness' sake.\"",
+      "pull_quote": "We must work urgently to protect the persecuted church.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Blackburn Introduces Resolution Condemning the Persecution of Christians Worldwide",
+          "source": "Office of Sen. Marsha Blackburn",
+          "url": "https://www.blackburn.senate.gov/2026/12/blackburn-introduces-resolution-condemning-the-persecution-of-christians-worldwide",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "17-page draft Senate Resolution condemning the persecution of Christians worldwide (PDF)",
+          "source": "U.S. Senate / Sen. Blackburn",
+          "url": "https://www.blackburn.senate.gov/services/files/EBFE2DA2-4888-484E-BC76-F1FE56D6A2BA",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Bipartisan Senate resolution urges U.S. sanctions to combat persecution of Christians",
+          "source": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/bipartisan-senate-resolution-urges-us-sanctions-combat-persecution/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/senate-resolution-blackburn-welch-persecution-christians-worldwide.jpg",
+        "alt": "FNN graphic: Protect the Persecuted Church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Seven bipartisan senators led by Marsha Blackburn and Peter Welch introduce a resolution condemning global persecution of Christians and urging sanctions.",
+        "caption": "SENATE: PROTECT THE PERSECUTED"
+      }
+    },
+    {
+      "slug": "chicago-settles-aclj-lawsuit-gospel-street-preachers-millennium-park",
+      "date": "2026-12-18",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "\"Public Sidewalks Belong to Everyone\": Chicago Agrees to Settle Lawsuit Over Arrests of Three Gospel Street Preachers",
+      "deck": "Brett Raio, Perez Ndi and Reetik Dhamala were arrested preaching near Millennium Park. The ACLJ says Chicago agreed to settle and pay its clients.",
+      "byline": "By FNN Desk",
+      "body": "Three Christian street preachers — Brett Raio, Perez Ndi, and Reetik Dhamala — were arrested by Chicago police near Millennium Park while sharing the Gospel, the American Center for Law and Justice said.\n\nAfter criminal charges were dismissed, the ACLJ sued in March 2025, alleging Ndi and Dhamala \"were held in jail for over seven hours for nothing more than preaching!\"\n\nOn Dec. 16, the ACLJ announced \"the city of Chicago has agreed to settle\" with \"a monetary payment to our clients.\" As the ACLJ declared: \"Public sidewalks belong to everyone.\"",
+      "pull_quote": "Public sidewalks belong to everyone.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "VICTORY: City of Chicago Agrees To Settle ACLJ Federal Lawsuit Over Arrests of Gospel Preachers",
+          "source": "American Center for Law and Justice (ACLJ)",
+          "url": "https://aclj.org/religious-liberty/victory-city-of-chicago-agrees-to-settle-aclj-federal-lawsuit-over-arrests-of-gospel-preachers",
+          "role": null
+        },
+        {
+          "date": "2026-02-12",
+          "label": "Windy City Victory: Court Rejects Chicago's Attempt To Dismiss Lawsuit",
+          "source": "ACLJ",
+          "url": "https://aclj.org/religious-liberty/windy-city-victory-aclj-secures-major-win-as-court-rejects-chicagos-attempt-to-dismiss-lawsuit-against-unlawful-arrests-of-christian-preachers",
+          "role": null
+        },
+        {
+          "date": "2025-03-14",
+          "label": "Chicago's War on Religious Freedom: ACLJ Files Major Lawsuit",
+          "source": "ACLJ",
+          "url": "https://aclj.org/religious-liberty/chicagos-war-on-religious-freedom-aclj-files-major-lawsuit-to-stop-unconstitutional-arrests-of-christian-preachers",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Acts 5:29 & Matthew 28:19-20 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+5%3A29%3BMatthew+28%3A19-20&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/chicago-settles-aclj-lawsuit-gospel-street-preachers-millennium-park.jpg",
+        "alt": "FNN graphic: Public Sidewalks Belong to Everyone",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The ACLJ says Chicago agreed to settle and pay three Gospel street preachers arrested near Millennium Park. 'Public sidewalks belong to everyone.'",
+        "caption": "CHICAGO SETTLES WITH PREACHERS"
       }
     },
     {
