@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-18-am",
+  "edition": "2026-12-18-mog1",
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T04:48:48-05:00",
+  "updated_at": "2026-12-18T22:04:49-05:00",
   "lead": "migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data",
   "stories": [
     {
@@ -10903,6 +10903,52 @@
         "line": "SpaceX posted notice of a $24 billion supercomputer in Starbase. Governor-elect Hinojosa promised “a ban” on data-center approvals.",
         "caption": "A $24 BILLION SUPERCOMPUTER"
       }
+    },
+    {
+      "slug": "clavicular-pretty-good-monetization-musk-creator-monetization-getting-better",
+      "date": "2026-12-18",
+      "section": "mogazine",
+      "kicker": "MOGAZINE · CLAVICULAR",
+      "headline": "Clavicular: X Monetization “Pretty Good,” Instagram Pays Nothing. Musk: “Creator Monetization Is Getting Better.”",
+      "deck": "He attached an X Money share card. Less than two hours later, Elon Musk quote-posted it. Clavicular then floated discounted $TSLA shares.",
+      "byline": "By FNN Desk",
+      "body": "Clavicular has reviewed his income on X.\n\n“Pretty good monetization here, instagram doesnt pay fuck all,” he wrote at 6:25 p.m. ET Friday, with an X Money share card. The card does not show the payout amount publicly.\n\nAt 8:11 p.m. ET, Elon Musk quote-posted it: “Creator monetization is getting better.”\n\nSeven minutes later, Clavicular quote-posted Musk: “What if X money earned from the creator program gave access to $TSLA shares at a discounted rate…”\n\nAs of Friday night, Clavicular’s post had 6,508 likes and about 1.04 million impressions. Musk’s quote post had 8,287 likes and about 1.19 million impressions.",
+      "pull_quote": "Pretty good monetization here, instagram doesnt pay f*** all.",
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/clavicular-pretty-good-monetization-musk-creator-monetization-getting-better.jpg",
+        "alt": "FNN graphic: Pretty Good Monetization",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Clavicular: “Pretty good monetization here, instagram doesnt pay f*** all.” Elon Musk: “Creator monetization is getting better.”",
+        "caption": "PRETTY GOOD MONETIZATION"
+      },
+      "record": [
+        {
+          "date": "2026-12-18",
+          "date_label": "Friday, Dec. 18, 6:25 p.m. ET, post by @clavicular",
+          "label": "“Pretty good monetization here, instagram doesnt pay fuck all.” With an X Money share card; the amount is not readable from the public API. 6,508 likes, 115 reposts, 300 replies, 104 quotes, about 1.04 million impressions as of Friday night.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2134067654038348200",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "date_label": "Friday, Dec. 18, 8:11 p.m. ET, quote post by @elonmusk",
+          "label": "“Creator monetization is getting better” (quoting Clavicular’s 6:25 p.m. post). 8,287 likes, 486 reposts, 1,367 replies, 257 quotes, about 1.19 million impressions as of Friday night.",
+          "source": "X, @elonmusk",
+          "url": "https://x.com/elonmusk/status/2134094308823159053",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "date_label": "Friday, Dec. 18, 8:18 p.m. ET, quote post by @clavicular",
+          "label": "“What if X money earned from the creator program gave access to $TSLA shares at a discounted rate…” (quoting Musk’s 8:11 p.m. post). 986 likes, 26 reposts, 116 replies, 17 quotes, 79,467 impressions as of Friday night.",
+          "source": "X, @clavicular",
+          "url": "https://x.com/clavicular/status/2134096114114764920",
+          "role": null
+        }
+      ]
     },
     {
       "slug": "clavicular-explains-halo-effect-to-man-calling-cops",
