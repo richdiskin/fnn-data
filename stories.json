@@ -1,9 +1,390 @@
 {
-  "edition": "2026-12-18-mog1",
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T22:04:49-05:00",
-  "lead": "migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data",
+  "edition": "2026-12-19-am",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T04:41:53-05:00",
+  "lead": "grassley-report-jack-smith-super-charged-weaponized-fishing-expedition-trump-republicans",
   "stories": [
+    {
+      "slug": "grassley-report-jack-smith-super-charged-weaponized-fishing-expedition-trump-republicans",
+      "section": "freedom",
+      "kicker": "Weaponized Justice",
+      "headline": "“Weaponized Fishing Expedition”: Grassley Report Says Jack Smith Targeted Trump and “the Entire Republican Apparatus”",
+      "deck": "The Senate Judiciary GOP majority report says Smith withheld 800 pages of records for about a year and that his team ignored protections for lawmakers.",
+      "body": "Senate investigators just published the receipts on the Trump prosecutions.\n\nFormer special counsel Jack Smith's criminal probe of President Trump went far beyond its boundaries and became a “super-charged weaponized fishing expedition” with the entire Republican political apparatus as its target, the Senate Judiciary Committee said in a report released Friday, the Washington Times reported.\n\nChairman Chuck Grassley said Smith and partisan officials “drove one of the most weaponized chapters in the history of the Department of Justice.” The report says Smith withheld 800 pages of records until October 2026.",
+      "pull_quote": "Smith’s true colors have been shown.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Grassley release of the majority staff report (dated 12.18.2026): Smith and partisan officials “drove one of the most weaponized chapters in the history of the Department of Justice”; “Smith’s true colors have been shown”; Smith “withheld 800 pages of records from the committee until October 2026”; FBI preservation requests to Apple for content of some congressmembers' accounts",
+          "source": "Sen. Chuck Grassley",
+          "url": "https://www.grassley.senate.gov/news/news-releases/grassley-report-how-jack-smith-and-the-biden-administration-weaponized-the-american-justice-system-against-thousands-of-republicans",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Smith's probe became a “super-charged weaponized fishing expedition” with the entire Republican political apparatus as its target; withholding 800 pages “is obstruction”; double standard vs. Biden and Clinton",
+          "source": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/18/grassley-report-says-jack-smith-led-super-charged-weaponized-fishing/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "The 164-page majority staff report; Smith “drove one of the most weaponized chapters in the history of the Department of Justice”",
+          "source": "The Federalist",
+          "url": "https://thefederalist.com/2026/12/18/senate-report-jack-smith-and-biden-doj-engaged-in-super-charged-weaponized-fishing-expedition/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/grassley-report-jack-smith-super-charged-weaponized-fishing-expedition-trump-republicans.jpg",
+        "alt": "FNN graphic: Grassley report on Jack Smith",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Grassley's Senate Judiciary report says Jack Smith's probe became a “super-charged weaponized fishing expedition” targeting Trump and “the entire Republican apparatus.”",
+        "caption": "SMITH'S “FISHING EXPEDITION,” EXPOSED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "spacex-starlink-bead-households-no-taxpayer-money-musk-subsidies-not-needed",
+      "section": "freedom",
+      "kicker": "Elon Musk",
+      "headline": "No Taxpayer Money Needed: SpaceX Says Starlink Will Serve BEAD Households for Free to the Treasury, and Musk Agrees",
+      "deck": "SpaceX says it will connect hundreds of thousands of BEAD-eligible households without federal subsidies, saving taxpayers more than $600 million.",
+      "body": "Washington spent years and billions trying to wire rural America. SpaceX says it will do the job without taking a dime.\n\n“Not only is SpaceX providing ubiquitous broadband connectivity in America today, we have agreed to go ‘above and beyond’ and provide it to BEAD-eligible households without taking any taxpayer money,” SpaceX posted Friday night. “Where states opt in, @Starlink will connect hundreds of thousands of BEAD households without federal subsidies and leave those funds for other priorities.”\n\nDrive Tesla reported the savings at more than $600 million. Musk quote-posted: “Taxpayer subsidies are not needed for Starlink.”",
+      "pull_quote": "Taxpayer subsidies are not needed for Starlink.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "SpaceX on X (7:03 PM ET Dec. 18): “we have agreed to go ‘above and beyond’ and provide it to BEAD-eligible households without taking any taxpayer money”; “Where states opt in, @Starlink will connect hundreds of thousands of BEAD households without federal subsidies”",
+          "source": "SpaceX on X",
+          "url": "https://x.com/SpaceX/status/2134077146549158116",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Musk quote-posts SpaceX (8:41 PM ET Dec. 18): “Taxpayer subsidies are not needed for Starlink”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2134101691779686578",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "SpaceX defends plan to serve roughly 400,000 BEAD locations without subsidies, saving taxpayers over $600 million; same service requirements as other BEAD providers",
+          "source": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/spacex-starlink-bead-no-subsidies/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-starlink-bead-households-no-taxpayer-money-musk-subsidies-not-needed.jpg",
+        "alt": "FNN graphic: Starlink without taxpayer money",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX says Starlink will connect hundreds of thousands of BEAD households without taking any taxpayer money. Musk: “Taxpayer subsidies are not needed for Starlink.”",
+        "caption": "STARLINK: NO TAXPAYER MONEY NEEDED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "musk-spacex-donate-incremental-shares-every-month-kids-trump-accounts-activated",
+      "section": "freedom",
+      "kicker": "Elon Musk",
+      "headline": "No Deadline for the Kids: Musk Says “SpaceX and I Will Donate Incremental Shares Every Month” for Trump Accounts",
+      "deck": "Asked whether parents must activate accounts before the first distribution, Musk said more shares will come every month as more families sign up.",
+      "body": "Worried your kid missed the window for a free SpaceX share? Musk says there is no window.\n\nOn Dec. 17, an X user asked Grok whether parents had to activate their kids' Trump Accounts before the upcoming distribution to receive the free SpaceX share. Musk answered himself: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.”\n\nMusk had said the same day that SpaceX shares “will be distributed a few days before Christmas.” TIKR noted SpaceX pledged one newly issued share per active account, with Musk matching it.",
+      "pull_quote": "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Musk (9:22 PM ET Dec. 17), quoting a user's question to Grok about activating kids' Trump accounts: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2133749787044540649",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Musk on X: “SpaceX shares will be distributed a few days before Christmas”",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2133653537037099196",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Musk said he and SpaceX will donate more shares every month as parents activate kids' Trump Accounts; SpaceX pledged one newly issued Class A share per active account, Musk matching from his stake",
+          "source": "TIKR",
+          "url": "https://www.tikr.com/blog/musk-spacex-and-i-will-donate-incremental-shares-every-month-spacex-holders-now-face-an-open-ended-giveaway",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-spacex-donate-incremental-shares-every-month-kids-trump-accounts-activated.jpg",
+        "alt": "FNN graphic: SpaceX shares for kids every month",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.” The first shares go out a few days before Christmas.",
+        "caption": "SPACEX SHARES FOR KIDS, EVERY MONTH"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "rubio-somali-refugees-without-green-cards-removal-4400-national-security",
+      "section": "freedom",
+      "kicker": "Immigration",
+      "headline": "Temporary Means Temporary: Rubio Clears the Way to Deport Somali Refugees Who Never Got Green Cards",
+      "deck": "About 4,400 Somali refugees have not obtained green cards, and Rubio determined they present “serious adverse foreign policy consequences.”",
+      "body": "Secretary of State Marco Rubio just acted on Somali refugees who never got green cards.\n\nRubio determined that Somali nationals admitted as refugees who have not obtained lawful permanent resident status “present serious adverse foreign policy consequences for the United States,” CBS News reported. Roughly 4,400 of the more than 150,000 Somalis admitted as refugees since 1991 have not qualified for green cards.\n\nThe State Department cited terrorism safe havens in Somalia and said “Somali refugees disproportionately take federal welfare.” Assistant Secretary Dylan Johnson: the determination “sets the stage for DHS to begin removal operations.”",
+      "pull_quote": "Somali refugees disproportionately take federal welfare.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Rubio determined Friday that Somali refugees without green cards “present serious adverse foreign policy consequences for the United States”; roughly 4,400 of more than 150,000 admitted since 1991; “Somali refugees disproportionately take federal welfare”",
+          "source": "CBS News (AP contributed)",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "About 4,400 Somali refugees in the U.S. more than a year without green cards; “sets the stage for DHS to begin removal operations against thousands of Somali nationals who have not integrated into American society”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "State Department says decision allows DHS to begin removal proceedings for all Somali refugees who have not become lawful permanent residents",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/rubio-somali-refugees-without-green-cards-removal-4400-national-security.jpg",
+        "alt": "FNN graphic: Rubio and Somali refugees without green cards",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Rubio determined Somali refugees without green cards, about 4,400 people, present “serious adverse foreign policy consequences,” clearing the way for DHS removal operations.",
+        "caption": "RUBIO ACTS ON SOMALI REFUGEES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "dhs-inspector-general-afghan-parolees-vetting-740-referrals-unreviewed-terrorism-record",
+      "section": "freedom",
+      "kicker": "Border Security",
+      "headline": "Red Flags, No Action: DHS Watchdog Finds 740+ Flagged Afghan Parolee Referrals Went Unreviewed",
+      "deck": "The DHS inspector general found inconsistent vetting of Afghans paroled in during the 2021 Kabul withdrawal, and only 11 removals from fiscal 2021 to 2025.",
+      "body": "The Homeland Security watchdog's report on the 2021 Kabul airlift tells a different story.\n\nDHS “conducted inconsistent recurrent vetting of Afghans paroled into the United States during Operation Allies Refuge/Operation Allies Welcome” and “took limited enforcement action even when derogatory information existed,” the inspector general found, Fox News reported.\n\nCBP flagged nearly 94,000 derogatory indicators on Afghan parolees. “We found that more than 740 referrals to ICE Enforcement and Removal Operations went unreviewed until we requested to meet in August 2025,” the report said, including one “with a terrorism record.” ICE removed 11 Afghan parolees from fiscal 2021 to 2025.",
+      "pull_quote": "We found an OAR/OAW parolee with a terrorism record who had been on the hotlist from February 2022 to September 2023",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "IG: inconsistent recurrent vetting of Afghan parolees; nearly 94,000 derogatory indicators; “more than 740 referrals to ICE Enforcement and Removal Operations went unreviewed”; parolee “with a terrorism record”; ICE removed only 11 Afghan parolees FY2021-2025",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
+          "role": null
+        },
+        {
+          "date": "2026-12-16",
+          "label": "DHS OIG summary: CBP identified nearly 94,000 derogatory information indicators from October 2021 through May 2026 and referred 2,950 cases; more than 740 referrals unreviewed",
+          "source": "The BayNet (OIG release text)",
+          "url": "https://thebaynet.com/dhs-did-not-consistently-vet-afghan-parolees-took-limited-enforcement-action-on-derogatory-information/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dhs-inspector-general-afghan-parolees-vetting-740-referrals-unreviewed-terrorism-record.jpg",
+        "alt": "FNN graphic: DHS IG on Afghan parolee vetting",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The DHS inspector general found more than 740 flagged referrals on Afghan parolees went unreviewed, including one parolee “with a terrorism record.” ICE removed 11 from FY2021 to 2025.",
+        "caption": "740+ RED FLAGS WENT UNREVIEWED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "senate-passes-farm-bill-88-9-first-since-2018-trumps-desk-year-round-e15",
+      "section": "freedom",
+      "kicker": "Farm Country",
+      "headline": "88–9: Senate Passes the First Farm Bill Since 2018, Sending Farmers Certainty and Year-Round E15 to Trump's Desk",
+      "deck": "The first full five-year farm bill since 2018 cleared the Senate. Some conservatives object that it has no outright ban on Chinese farmland purchases.",
+      "body": "Farm country waited eight years. Friday, the Senate delivered.\n\n“The Senate has passed the first new farm bill since 2018, clearing the bipartisan measure for President Trump's signature,” the Washington Times reported. “The 88-9 vote on Friday showed pent-up enthusiasm for overhauling agriculture and nutrition programs that have had little refresh in recent years.”\n\nThe bill funds crop insurance, reinstates country-of-origin labeling and allows year-round E15 sales. The White House posted: “VICTORY: The 2026 Farm Bill Passes Congress, Heads to President Trump's Desk.” Some Republicans objected that it lacks an outright ban on China buying U.S. farmland.",
+      "pull_quote": "VICTORY: The 2026 Farm Bill Passes Congress, Heads to President Trump's Desk.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Senate passes first new farm bill since 2018, 88-9, clearing it for Trump's signature; SNAP cost-sharing delayed two years; year-round E15; farmland reporting strengthened instead of ban",
+          "source": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/18/senate-clears-bipartisan-farm-bill-donald-trumps-signature/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "First farm bill since 2018 heads to Trump; no outright ban on China and other foreign adversaries purchasing farmland; price floors, crop insurance, country of origin labeling, year-round E15",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "White House on X (2:24 PM ET Dec. 18): “VICTORY: The 2026 Farm Bill Passes Congress, Heads to President Trump's Desk.”",
+          "source": "The White House on X",
+          "url": "https://x.com/WhiteHouse/status/2134006854694904012",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/senate-passes-farm-bill-88-9-first-since-2018-trumps-desk-year-round-e15.jpg",
+        "alt": "FNN graphic: Senate passes farm bill 88-9",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Senate passed the first farm bill since 2018 on an 88-9 vote, sending crop insurance, country-of-origin labeling and year-round E15 to President Trump's desk.",
+        "caption": "FARM BILL: 88–9 IN THE SENATE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "healey-no-whistleblower-fired-dta-employee-exposed-lamar-cook-snap-fraud",
+      "section": "freedom",
+      "kicker": "Massachusetts",
+      "headline": "“No Whistleblower Was Fired,” Says Healey. The DTA Employee Tied to Her Ex-Aide's SNAP Case Was Fired Anyway",
+      "deck": "Healey says a DTA employee was fired for illegally accessing client data. The Boston Herald says that employee helped expose ex-aide LaMar Cook's SNAP benefits.",
+      "body": "In Massachusetts, the employee who helped expose SNAP fraud is out of a job.\n\nThe Boston Herald reported Gov. Maura Healey faced criticism over her administration's firing of a Department of Transitional Assistance whistleblower who exposed “rampant” EBT abuse and the SNAP fraud scheme of her ex-aide LaMar Cook.\n\n“No whistleblower was fired,” Healey told the Herald Thursday. The employee, she said, “was illegally accessing people’s personal information... and then sharing it outside of the agency.” Cook “is being prosecuted,” she added. The DTA said the employee was terminated “for inappropriately accessing confidential information about numerous DTA clients.”",
+      "pull_quote": "No whistleblower was fired.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Healey: “No whistleblower was fired,”; “There was an individual fired at the DTA who, on multiple occasions, it turns out, was illegally accessing people’s personal information...” “Lamar Cook, I fired right away, and he is being prosecuted,”",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/17/healey-slammed-for-firing-whistleblower-who-exposed-lamar-cook-nap/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Healey rejected claims the employee was fired in retaliation: “No whistleblowers fired,” Healey said when asked Thursday; employee terminated for improperly accessing confidential information",
+          "source": "Boston 25 News",
+          "url": "https://www.boston25news.com/news/local/gov-healey-denies-whistleblower-firing-allegations-amid-ex-aides-criminal-case/ABANYFFZZFHH5FNG4GUQTXTIUE/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Editorial: DTA spokesperson Cecille Avila: “This individual was terminated for inappropriately accessing confidential information about numerous DTA clients.”",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/18/editorial-lamar-cook-whistleblower-gets-pink-slip-for-anti-fraud-efforts/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-no-whistleblower-fired-dta-employee-exposed-lamar-cook-snap-fraud.jpg",
+        "alt": "FNN graphic: Healey and the DTA whistleblower",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "“No whistleblower was fired,” Gov. Healey says. The DTA employee who helped the Boston Herald expose her ex-aide LaMar Cook's SNAP benefits was fired anyway.",
+        "caption": "HEALEY: “NO WHISTLEBLOWER WAS FIRED”"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "melania-trump-new-york-times-guest-essay-first-lady-done-something-remarkable-ukraine",
+      "section": "freedom",
+      "kicker": "First Lady",
+      "headline": "Even the New York Times Noticed: Guest Essay Says Melania Trump Has “Done Something Remarkable” as First Lady",
+      "deck": "A Times guest essay credited the first lady with helping broker a six-day ceasefire in the Ukrainian town of Oleshky that let hundreds of civilians escape.",
+      "body": "“First lady Melania Trump's humanitarian diplomacy has earned praise from an unexpected place: The New York Times,” Fox News reported. In a guest essay Thursday titled “The First Lady Has Done Something Remarkable,” contributing Opinion writer Azadeh Moaveni credited Mrs. Trump with reshaping the first lady's role through her Ukraine ceasefire efforts.\n\nThe essay described a six-day ceasefire in Oleshky that allowed hundreds of civilians to escape, and said her efforts helped reunite 43 children with their families. Moaveni wrote that Mrs. Trump was “quietly transforming the parameters of the first lady’s role.”\n\nAdvisor Marc Beckman: “the truth is undeniable.”",
+      "pull_quote": "The truth is undeniable.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Fox News exclusive: Times guest essay “The First Lady Has Done Something Remarkable” by Azadeh Moaveni; Oleshky six-day ceasefire; 43 children reunited; “quietly transforming the parameters of the first lady’s role”; Beckman: “the truth is undeniable” (NYT essay itself returned 403 and was not opened; quoted via Fox News)",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/melania-trump-new-york-times-guest-essay-first-lady-done-something-remarkable-ukraine.jpg",
+        "alt": "FNN graphic: Melania Trump and the New York Times essay",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A New York Times guest essay, “The First Lady Has Done Something Remarkable,” credited Melania Trump with helping broker a ceasefire that let hundreds of Ukrainian civilians escape.",
+        "caption": "EVEN THE NYT NOTICED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "ap-deletes-mangione-sentencing-post-galvanizing-anger-health-insurance-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Spin",
+      "headline": "Deleted: AP Pulls Its Mangione Sentencing Post That Said the Killing Was “Galvanizing Anger” at Health Insurers",
+      "deck": "Critics accused the AP of editorializing about the confessed killer of UnitedHealthcare CEO Brian Thompson. AP called the earlier post “incomplete.”",
+      "body": "A man confessed to shooting a father of two in the back. The AP made the story about anger at an industry.\n\nThe AP's X account posted that Luigi Mangione was set to be sentenced in “the killing of UnitedHealthcare CEO Brian Thompson, a point-blank execution that rattled corporate America while galvanizing anger at the health insurance [industry],” Fox News reported.\n\nAfter critics objected, AP deleted it and posted a version saying the killing “triggered an outpouring of anger.” AP: the earlier post “was incomplete and contained unclear wording.” A murdered father deserved better than a spin cycle.",
+      "pull_quote": "We published a new post, which replaces an earlier one that was incomplete and contained unclear wording.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "AP's deleted X post: “...a point-blank execution that rattled corporate America while galvanizing anger at the health insurance [industry]”; replacement: “...triggered an outpouring of anger at the U.S. health insurance industry”; AP spokesperson: “We published a new post, which replaces an earlier one that was incomplete and contained unclear wording.”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/ap-deletes-post-about-mangione-said-killing-thompson-galvanized-anger-toward-health-care-industry",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ap-deletes-mangione-sentencing-post-galvanizing-anger-health-insurance-media-watch.jpg",
+        "alt": "FNN graphic: AP deletes Mangione post",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The AP deleted its Mangione sentencing post that said the killing was “galvanizing anger” at health insurers, then said the post “was incomplete and contained unclear wording.”",
+        "caption": "AP DELETES ITS MANGIONE POST"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "apple-news-652-negative-trump-headlines-3-4-percent-positive-mrc-study-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Unmasked",
+      "headline": "The iPhone's Default News App: MRC Finds Apple News Ran 652 Negative Trump Headlines, With Just 3.4% Positive",
+      "deck": "The Media Research Center reviewed 1,199 Trump headlines in Apple News top stories from January through November. Fox News reported the findings.",
+      "body": "Every iPhone ships with a news app. A new study says its editors have a favorite target.\n\nApple News promoted stories painting President Trump positively only 3.4% of the time, according to a Media Research Center study, Fox News reported. Of 1,199 headlines containing “Trump” in Apple News top stories from Jan. 1 through Nov. 30, MRC classified 652 as negative, 506 as neutral and 41 as positive.\n\nMRC says it judged “the language and framing of the headlines” rather than the articles. MRC President David Bozell: “the default news app on the iPhone now works as a partisan weapon.”",
+      "pull_quote": "The default news app on the iPhone now works as a partisan weapon.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "MRC study: 1,199 “Trump” headlines, 652 negative, 506 neutral, 41 positive; 3.4% positive; Bozell: “the default news app on the iPhone now works as a partisan weapon.”",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/apple-news-ran-652-negative-trump-headlines-11-months-34-percent-positive-study-finds",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/apple-news-652-negative-trump-headlines-3-4-percent-positive-mrc-study-media-watch.jpg",
+        "alt": "FNN graphic: Apple News Trump headlines study",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "MRC study: Apple News ran 652 negative Trump headlines from January through November, and just 3.4% of Trump headlines were positive.",
+        "caption": "APPLE NEWS: 652 NEGATIVE HEADLINES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-19"
+    },
     {
       "slug": "migrant-deaths-southern-border-drop-75-percent-trump-un-iom-data",
       "section": "freedom",
@@ -17280,6 +17661,219 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-from-the-secular-to-the-sacred-americafest",
+      "date": "2026-12-19",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"From the Secular to the Sacred\": At AmericaFest, Hegseth Says Charlie Kirk Was Leading Young People Toward God",
+      "deck": "On Friday in Phoenix, Hegseth said Turning Point under Charlie was moving \"more to faith.\" Prager remembered a friend \"dedicated to truth.\"",
+      "byline": "By FNN Desk",
+      "body": "On Friday, Dec. 18, Defense Secretary Pete Hegseth addressed AmericaFest 2026. Religion News Service reported that he argued Turning Point under Charlie Kirk was moving \"from the secular to the sacred, more to faith, more to understanding who we are in relationship to our almighty God\" before Charlie was shot and killed last year.\n\nDennis Prager said, \"Charlie was dedicated to truth, and that's the first thing you have to do, is to combat lies in order to sustain truth,\" according to Fox News.\n\nPray for Erika and her children, and for every young person still searching.",
+      "full_body": "AmericaFest is in full swing in Phoenix this weekend, and the political fights are getting most of the headlines. But listen closely to what was said on the stage of the conference Charlie Kirk built, and another story comes through: the movement he founded keeps talking about Jesus.\n\nOn Friday, Dec. 18, the first full day of Turning Point USA's AmericaFest 2026, Defense Secretary Pete Hegseth addressed the crowd. Religion News Service reported that he argued Turning Point under Charlie Kirk was moving \"from the secular to the sacred, more to faith, more to understanding who we are in relationship to our almighty God\" before Charlie was shot and killed last year.\n\n\"From the secular to the sacred.\" It is a striking way to describe a man who spent his days on college campuses debating politics. And it fits the Charlie Kirk his friends and family have described since September 2025: a believer who saw every argument as a doorway, and every young person as a soul.\n\n## \"Charlie was dedicated to truth\"\n\nThe night before, on Thursday, Dec. 17, conservative author Dennis Prager took the AmericaFest stage in what Fox News described as a rare public speaking appearance since the 2024 accident that left him paralyzed from the shoulders down.\n\nPrager began with Charlie. \"Charlie was dedicated to truth, and that's the first thing you have to do, is to combat lies in order to sustain truth,\" he said, according to Fox News.\n\nFox News reported that Prager heralded Kirk as a \"legend\" and looked back fondly on his regular conversations with him \"just about every other week.\" Prager called Kirk's posthumous dedication of his final book to him \"one of the greatest honors I have ever received.\"\n\nThat friendship says something about Charlie. He sought out older men of faith and ideas, talked with them week after week, and honored one of them in his last book.\n\nPrager also spoke warmly of Charlie's widow. \"Erika is both a tower of strength and a tower of decency,\" he said. Then he added: \"That there are people who are cruel to a woman whose husband was murdered, who became a widow at age 36 with two children ages three and one, only provides further proof of the reality and ubiquity of evil in this world.\"\n\n## \"Christ is king\"\n\nErika opened AmericaFest on Thursday evening. Religion News Service reported that when she said, \"We believe that Jesus Christ is our Lord and Savior, and we do not apologize for it, and we do not hide it,\" the crowd cheered and chanted \"Christ is king.\"\n\nThink about that scene: a political conference crowd chanting the name of Jesus. That is the fruit of a movement whose founder kept pointing past politics to the Person who matters most.\n\nHegseth, for his part, opened his Friday remarks by saying he was standing on the shoulders of two men who belong on \"the Mount Rushmore of conservatism,\" Military.com reported. The second was Kirk. Hegseth also praised Charlie for telling college students that \"college is a scam.\"\n\n## \"The action is in the home\"\n\nFaith and family kept surfacing throughout the conference. Religion News Service reported that pastor Doug Wilson urged young men in the audience to \"propose, start having kids\" and then \"worship with those kids every Lord's Day.\"\n\n\"Political activism is great — I'm not knocking it,\" Wilson said, adding: \"But that's not where the action is. The action is in the home.\"\n\nCharlie spent years telling young Americans the same kinds of things: marry, have children, go to church, trust God. Hearing them repeated on the AmericaFest stage, in the second AmericaFest without him in the building, is a reminder that his message did not die with him.\n\n## A harvest still growing\n\nCharlie loved young people enough to walk into hostile rooms, hand them a microphone and tell them the truth about Jesus.\n\nThe Apostle Paul wrote that believers \"are being transformed into the same image from glory to glory, just as by the Spirit of the Lord\" (2 Corinthians 3:18, NKJV). That is what moving \"from the secular to the sacred\" looks like: not a slogan, but a life slowly changed by Christ, and a life that draws others toward Him.\n\nAs AmericaFest continues through Sunday, pray for Erika and her children, for the students who filled the Phoenix Convention Center, and for every young person still searching for something worth living for. May they find what Charlie found: a Savior who is Lord, and a love that never lets go.",
+      "pull_quote": "from the secular to the sacred, more to faith, more to understanding who we are in relationship to our almighty God",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Hegseth on Friday said TPUSA under Charlie Kirk was moving \"from the secular to the sacred, more to faith...\"; Erika's \"Christ is king\" moment Thursday; Wilson on family and worship; conference runs through midday Sunday",
+          "source": "Religion News Service",
+          "url": "https://religionnews.com/2026/12/18/at-turning-point-conference-leaders-waffle-between-spiritual-despair-and-defiance/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Prager at AmericaFest Thursday, Dec. 17: \"Charlie was dedicated to truth...\"; \"legend\"; conversations \"just about every other week\"; final book dedication; praise and defense of Erika",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/conservative-icon-dennis-prager-delivers-staunch-defense-israel-turning-point-usa-americafest",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Hegseth's Friday speech: \"Mount Rushmore of conservatism\"; Kirk and \"college is a scam\"; no Kirk without Trump, no Trump without Turning Point",
+          "source": "Military.com",
+          "url": "https://www.military.com/hegseth-pentagon-promotes-bibles-babies-borders-bullets-turning-point-event-speech",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Hegseth speech Friday, Dec. 18, in Phoenix; TPUSA led by Charlie Kirk until his September 2025 assassination",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/18/us-news/pete-hegseth-touts-four-bs-at-amfest-26-speech-bibles-babies-borders-and-bullets/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "2 Corinthians 3:18 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+3%3A18&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-from-the-secular-to-the-sacred-americafest.jpg",
+        "alt": "FNN graphic: From the Secular to the Sacred",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At AmericaFest, Hegseth said Turning Point under Charlie Kirk was moving \"from the secular to the sacred, more to faith.\" Prager: \"Charlie was dedicated to truth.\"",
+        "caption": "FROM THE SECULAR TO THE SACRED"
+      }
+    },
+    {
+      "slug": "houston-teen-cayden-berry-half-marathon-foster-children",
+      "date": "2026-12-19",
+      "section": "faith",
+      "kicker": "Young Christian Leaders",
+      "headline": "\"A Bridge of Hope\": Houston Teen Cayden Berry Runs a Half Marathon for Foster Kids, Inspired by the Family God Gave Him",
+      "deck": "Cayden's love for a friend's foster child helped lead his parents to foster and adopt. Now he is raising money for Presbyterian Children's Homes.",
+      "byline": "By FNN Desk",
+      "body": "The Presbyterian Outlook reported on Dec. 18 that Cayden, \"a straight-A student with a 4.0 GPA,\" will run the Houston Half Marathon on Jan. 17, 2027, to raise money for Presbyterian Children's Homes and Services, a nonprofit providing foster care, adoption services and transitional housing. In his first year being sponsored to run, he has raised more than $700.\n\n\"He has a God-given gift,\" his mother recalls.\n\n\"They might not really know what plans God has for them, but PCHAS can be a bridge of hope for families to get to the other side,\" he says.",
+      "full_body": "Some young people find their calling early. For Cayden Berry of Houston, it started with a simple gift: loving on a child who needed a family.\n\nThe Presbyterian Outlook reported on Dec. 18 that Cayden, \"a straight-A student with a 4.0 GPA,\" will run the Houston Half Marathon on Jan. 17, 2027, to raise money for Presbyterian Children's Homes and Services, a nonprofit that provides foster care, adoption services and transitional housing for vulnerable children and young adults. In his first year being sponsored to run, he has raised more than $700.\n\n## \"He has a God-given gift\"\n\nCayden's family's fostering journey began when his mother watched him effortlessly love on a friend's foster child.\n\n\"He has a God-given gift,\" she recalls. \"We began to pray every night as a family, and we quickly felt our hearts open to the idea of loving on hurting children.\"\n\nShe credits Cayden with helping motivate his parents to become foster parents. When he started sixth grade, with help from their local church, the family quickly raised the funds to adopt a newborn.\n\nThink about that. A boy's kindness toward a hurting child moved his parents to pray, and those prayers opened their home. That is faith at home in action, and it started with a child.\n\n## \"Someone that they can look up to\"\n\nCayden says the younger children in his home keep him grounded. \"They hold me accountable by showing me that I need to be someone that they can look up to,\" he explains.\n\nRunning is a more recent passion. The Presbyterian Outlook says Cayden began by running a quarter mile alongside his mom and initially hated it. Today he loves it, trains with his cross-country team and swims on a club team. He will run the half marathon with friends from his school and church.\n\n## Running for a reason\n\nCayden chose to run for Presbyterian Children's Homes and Services because he believes the organization offers hope to kids who may not otherwise have it.\n\n\"They might not really know what plans God has for them, but PCHAS can be a bridge of hope for families to get to the other side,\" he says.\n\nHe hopes his run will inspire others to see that \"they can make a difference.\"\n\nLooking ahead, Cayden hopes to keep running for a reason with the organization, and he sees himself fostering or adopting children once he has a family of his own.\n\nThe organization describes itself as \"a 501(c)(3) nonprofit dedicated to providing Christ-centered care and support to children and families in need,\" serving communities in Texas, Louisiana and Missouri.\n\n## A young man who noticed\n\nThere is something deeply Christian about Cayden's story. He noticed a child who needed love, and he loved that child. His family prayed. A church helped. A newborn found a home. And now a teenager is lacing up his running shoes so other children can find hope too.\n\nThe prophet Jeremiah wrote to God's people, \"For I know the thoughts that I think toward you, says the Lord, thoughts of peace and not of evil, to give you a future and a hope\" (Jeremiah 29:11, NKJV). Cayden put it in his own words: children in foster care \"might not really know what plans God has for them.\" His answer is to help build the bridge.\n\nAs the new year approaches, pray for Cayden as he trains, for his family and the children they have welcomed, and for every child in foster care waiting for a family to call their own.",
+      "pull_quote": "PCHAS can be a bridge of hope for families to get to the other side.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Cayden Berry to run Houston Half Marathon Jan. 17, 2027, for Presbyterian Children's Homes and Services; more than $700 raised; family began fostering and adopted a newborn with help from their local church; \"bridge of hope\"",
+          "source": "The Presbyterian Outlook",
+          "url": "https://pres-outlook.org/2026/12/houston-teen-runs-half-marathon-to-benefit-foster-children-and-families/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Jeremiah 29:11 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+29%3A11&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/houston-teen-cayden-berry-half-marathon-foster-children.jpg",
+        "alt": "FNN graphic: A Bridge of Hope",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Houston teen Cayden Berry will run the Houston Half Marathon for Presbyterian Children's Homes and Services: \"PCHAS can be a bridge of hope for families to get to the other side.\"",
+        "caption": "A BRIDGE OF HOPE"
+      }
+    },
+    {
+      "slug": "lcms-church-work-enrollment-rising-lord-of-the-harvest",
+      "date": "2026-12-19",
+      "section": "faith",
+      "kicker": "Faith on Campus",
+      "headline": "\"I Need a Thousand of You to Stand Up\": Young Lutherans Flock to Church Work as Enrollment Tops Pre-Pandemic Levels",
+      "deck": "Church work enrollment at the Missouri Synod's Concordia universities has climbed four straight years. Leaders credit praying families, pastors and churches.",
+      "byline": "By FNN Desk",
+      "body": "LCMS Reporter (Dec. 18, 2026) says enrollment in undergraduate church work programs across the Concordia University System is entering its fourth year of steady growth.\n\nIn 2025–2026, the programs enrolled 864 students, a 24% increase from the low of 697 in 2022–2023. Preliminary 2026–2027 numbers estimate enrollment at 919, \"handily surpassing numbers even from the 2018–2019 school year, which saw an enrollment of 883.\"\n\n\"I need a thousand of you to stand up to the call [to serve in church work] and go do it,\" Synod President Rev. Dr. Matthew C. Harrison preached.",
+      "full_body": "At the closing Divine Service of the 2025 Lutheran Church—Missouri Synod Youth Gathering in New Orleans, Synod President Rev. Dr. Matthew C. Harrison looked out at about 20,000 young people and made a bold appeal.\n\n\"I need a thousand of you to stand up to the call [to serve in church work] and go do it,\" he preached, according to LCMS Reporter. \"Go to a seminary, go to a Concordia, visit, talk to people. You will have the most wonderful career. [There are] many challenges, but you will help people who are in the furnace and don't know who's in there with them. Bring it to 'em.\"\n\nThis week, the Synod's news service reported that young people appear to be answering.\n\n## Four years of growth\n\nAccording to LCMS Reporter (Dec. 18, 2026), enrollment in undergraduate church work programs across the Concordia University System is entering its fourth year of steady growth. Those programs had dropped to an all-time low in 2022–2023, in the wake of the COVID-19 pandemic and several difficult closures of Concordia University System institutions.\n\nIn 2025–2026, the programs enrolled 864 students, a 24% increase from the low of 697 in 2022–2023.\n\nThe preliminary numbers for 2026–2027 look even better. LCMS Reporter says reporting from the Concordia University System and individual schools estimates enrollment at 919, \"handily surpassing numbers even from the 2018–2019 school year, which saw an enrollment of 883.\"\n\n\"From the data, it's clear that the rise in enrollment is not being driven by any single church work program; rather, a rising tide of students is lifting them all,\" LCMS Reporter wrote.\n\nIn 2025–2026, pre-seminary enrollment reached 196 men, up 53.1% from 128 in 2021–2022. Lutheran teacher enrollment reached 440 students, up 24.3% from 354 in 2022–2023. Concordia University Chicago welcomed its largest incoming class of undergraduate church work students since 2012, and Concordia University, St. Paul, has seen its church work population expand by 69.6% since 2018–2019.\n\n## \"Praying to the Lord of the harvest\"\n\nWhy the turnaround? Rev. Dr. James A. Baneck, executive director of the LCMS Office of Pastoral Education, pointed to prayer and partnership.\n\nHe sees the trend as a result of \"the entire Synod praying to the Lord of the harvest for laborers … and working together to intentionally form, encourage and recruit youth and adults for full-time church work,\" he said. He added that the Synod is working so \"that the Gospel of Jesus Christ would be preached, taught and shared to our children, grandchildren and all God's people for generations to come — even until the Lord returns.\"\n\nBaneck also pointed to the home. \"Church work formation begins in the Lutheran home, congregation and school,\" he said. \"Increased enrollments are due to pastors, commissioned workers, parents and laity having intentional conversations with our youth about considering full-time church work, leading them to a Concordia university or seminary, and supporting them all along the way.\"\n\nThat is a beautiful picture of faith at home: a parent at the dinner table, a pastor after church, a teacher in the hallway, asking a young person whether God might be calling them to serve.\n\n## Making the call affordable\n\nThe Concordia schools have also worked to make church work training affordable. LCMS Reporter says Concordia University, St. Paul, now has a $0 tuition guarantee for students preparing for full-time church work, and Concordia University Chicago has a tuition cap ensuring church work students pay no more than $5,000.\n\n\"When you average everything together,\" said Rev. Dr. Jamison Hardy, president of the Concordia University System, \"a church work student is paying roughly $5,000 or less for tuition at all five institutions.\"\n\nDr. Russell P. Dawn, president of Concordia University Chicago, gave God the credit. \"I give thanks to God for the growing number of students eager to serve Christ and His church,\" he said. \"It is a reminder that the Lord continues to raise up laborers for His harvest, and that the prayers and generosity of His people are bearing fruit.\"\n\n## Laborers for the harvest\n\nJesus told His disciples, \"The harvest truly is great, but the laborers are few; therefore pray the Lord of the harvest to send out laborers into His harvest\" (Luke 10:2, NKJV).\n\nA church that prays that prayer, and then watches classrooms fill with future pastors, teachers and church workers, has something to celebrate this Advent. These young men and women are choosing lives of service: preaching the Gospel, teaching children, making music for worship and walking with people \"in the furnace.\"\n\nPray for them. Pray for the families and congregations forming them. And pray that the Lord of the harvest keeps sending laborers, even until He returns.",
+      "pull_quote": "I need a thousand of you to stand up to the call [to serve in church work] and go do it.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Fourth year of steady growth in CUS undergraduate church work enrollment; 864 in 2025–2026, up 24% from 697; preliminary 919 for 2026–2027 vs. 883 in 2018–2019; pre-seminary and teacher figures; Harrison's Youth Gathering appeal; Baneck, Hardy and Dawn quotes; tuition guarantees",
+          "source": "LCMS Reporter",
+          "url": "https://reporter.lcms.org/2026/church-work-student-enrollment-on-the-rise/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Luke 10:2 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A2&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/lcms-church-work-enrollment-rising-lord-of-the-harvest.jpg",
+        "alt": "FNN graphic: Church work enrollment rising",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Church work enrollment at the Missouri Synod's Concordia universities is in its fourth year of growth, with a preliminary 919 students for 2026–2027.",
+        "caption": "LABORERS FOR THE HARVEST"
+      }
+    },
+    {
+      "slug": "place-of-hope-gabriel-siblings-christmas-pouring-back",
+      "date": "2026-12-19",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"Pouring Back Into the Cup That's Poured Into Me\": Siblings Raised in Foster Care Come Home for Christmas",
+      "deck": "Samson and Melita Gabriel came to Place of Hope as traumatized teens. Now parents, they return each holiday to show new foster kids Christmas can be joyful.",
+      "byline": "By FNN Desk",
+      "body": "Stuart Magazine reported on Dec. 17 that the brother and sister return during the holidays to Place of Hope, the Florida foster care program where they lived after being removed from the custody of their abusive father. They look forward to decorating trees and \"showing newly arrived foster kids that Christmas can be a joyful time filled with fun, food, and lots of love.\"\n\nFor Samson, 35, and Melita, 32, it is a chance to give back.\n\n\"I look at it like I'm pouring back into the cup that's poured into me,\" Samson says, grinning.",
+      "full_body": "During the holidays, Samson and Melita Gabriel go home. Not to the house where they grew up, but to the place that gave them a home when they needed one most.\n\nStuart Magazine reported on Dec. 17 that the brother and sister return during the holidays to Place of Hope, the Florida foster care program where they lived after being removed from the custody of their abusive father. They look forward to decorating trees and \"showing newly arrived foster kids that Christmas can be a joyful time filled with fun, food, and lots of love.\"\n\n## \"The whole community comes together\"\n\nFor Samson, 35, and Melita, 32, the season is a chance to give back to the program that changed the course of their lives. They arrived as \"a pair of traumatized teens still in high school.\"\n\n\"The holidays meant a lot being here because they made it very special for us; the whole community comes together,\" says Melita, now a single mom raising twin 7-year-old daughters.\n\n\"At Christmas, my favorite part is putting the star on the tree. We take turns every year,\" she says. \"I look forward to family time, eating and laughing. The holidays are special to me, and I try to give my girls that now.\"\n\nSamson was 17 when he arrived at Place of Hope, after his football coach noticed injuries inflicted by his father. He had been brought to Florida as a child from Haiti, and celebrating Christmas had not been part of his youth.\n\n\"It did give me a different perspective on what it means to come together—to feel as a family, to feel wanted, appreciated, and the gathering itself made me look at things differently,\" he says.\n\n## A family-style home\n\nStuart Magazine describes Place of Hope as the region's largest children's organization serving the Treasure Coast and Palm Beach County, providing family-style foster care, especially for large sibling groups.\n\nCharles L. Bender III, founding CEO and board member, says the organization assists about 25,000 people a year, including young people and family members who receive support services, and provides housing for around 200 people. He stresses that Place of Hope does not try to replace a child's family. Instead, it works to \"teach what it can be like when you take responsibility for yourself and your actions, that you can break cycles.\"\n\nThe holidays, Bender knows, bring joy for some and pain for others. \"It is also a very tough time, especially for our young kids who have gone through immanent danger removal from their families,\" he says.\n\nJamie Bond Ciancio, the organization's chief of staff for advancement, sees that firsthand. \"It's a challenging time for a lot of kids who are in foster care because they don't understand sometimes how to celebrate. They've never celebrated maybe even their birthday,\" she says. \"They can sometimes not know how to be grateful. They don't understand what joy and hope looks like.\"\n\nThat is exactly why Samson and Melita come back. A child who has never known a joyful Christmas can watch two grown siblings who once arrived hurting, and see that joy is possible.\n\n## \"Gifts are just an expression of love\"\n\nAt the heart of the season at Place of Hope, Bender says, is love: sharing it, showing it and receiving it. \"It's not just about gifts and getting … we do a lot of things with our kids about giving back and benevolence and service and coming to an understanding that gifts are just an expression of love,\" he says. \"So, Christmas does become a really special time around here.\"\n\nSamson, who has built a career with Publix while raising three daughters, says returning during the holidays is his way of paying it forward. \"I look at it like I'm pouring back into the cup that's poured into me,\" he says, grinning.\n\nMelita says visiting feels like seeing a beloved grandmother at Christmas. \"No matter how far you go, you still want to come home. It doesn't matter who works here, who's here, it's just home,\" she says. \"That's the reason I keep coming back.\"\n\n## God sets the solitary in families\n\nScripture describes the heart of God this way: \"A father of the fatherless, a defender of widows, Is God in His holy habitation. God sets the solitary in families\" (Psalm 68:5-6, NKJV).\n\nThat is what Samson and Melita now do for the children who come after them. They were given a family, and they keep coming home so the next frightened child can learn what it feels like to be wanted.\n\nThis Christmas, pray for children in foster care, for the families and ministries who open their doors to them, and for grown foster kids like Samson and Melita, who turned their pain into a gift for others.",
+      "pull_quote": "I look at it like I'm pouring back into the cup that's poured into me.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Samson, 35, and Melita, 32, return to Place of Hope for the holidays; arrived as teens removed from abusive father; family-style foster care; about 25,000 people assisted a year, housing for around 200; Christian-centered programs; quotes from the Gabriels, Bender and Ciancio",
+          "source": "Stuart Magazine",
+          "url": "https://www.stuartmagazine.com/stuart-life/people/local-siblings-come-together-at-place-of-hope/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Psalm 68:5-6 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+68%3A5-6&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/place-of-hope-gabriel-siblings-christmas-pouring-back.jpg",
+        "alt": "FNN graphic: Pouring back into the cup",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Samson and Melita Gabriel, raised in foster care at Place of Hope, come home each Christmas: \"I'm pouring back into the cup that's poured into me.\"",
+        "caption": "COMING HOME FOR CHRISTMAS"
+      }
+    },
+    {
+      "slug": "pakistan-ishtiaq-saleem-blasphemy-acquitted-home-for-christmas",
+      "date": "2026-12-19",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"God Has Been Very Merciful\": Pakistani Christian Acquitted After Four Years Facing Death for Blasphemy",
+      "deck": "Ishtiaq Saleem, a sanitation worker and father, was accused of sharing blasphemous images online. His lawyers exposed gaps in the evidence.",
+      "byline": "By FNN Desk",
+      "body": "For four years, a Christian father in Pakistan sat in prison facing a possible death sentence. This week, a court set him free.\n\nThe Christian Post reported that an Islamabad court acquitted Ishtiaq Saleem, 34, on Dec. 17, along with co-accused Muhammad Umair. ADF International said Saleem \"has now been released from prison and reunited with his family just one week before Christmas.\"\n\n\"My heart is overwhelmed with joy and happiness. God has been very merciful and His grace has continued to give us hope throughout my son's incarceration period,\" his father, Saleem Masih, said.",
+      "full_body": "For four years, a Christian father in Pakistan sat in prison facing a possible death sentence. This week, a court set him free, just in time for Christmas.\n\nThe Christian Post reported on Dec. 17 that an Islamabad court acquitted Ishtiaq Saleem, 34, that day, along with his Muslim co-accused, Muhammad Umair. ADF International said in a Dec. 18 release that Saleem \"has now been released from prison and reunited with his family just one week before Christmas.\"\n\n## A false accusation\n\nSaleem, a sanitation worker and father of a minor boy, and Umair were accused in November 2022 on a complaint by a Muslim, Muhammad Imran, who alleged that the two had posted and shared blasphemous images on WhatsApp and Facebook, the Christian Post reported. ADF International said Saleem was accused of downloading allegedly \"blasphemous\" material on social media, \"an accusation he denies.\"\n\nThe charges were grave. The Christian Post reported that the case was registered under provisions of Pakistan's penal code that include Section 295-C, which carries a mandatory death sentence.\n\nThe Christian Post reported that Saleem's case drew increased attention after revelations that organized networks were allegedly entrapping innocent Pakistanis, including Christians, in fabricated blasphemy cases for blackmail and extortion. The complainant was later identified as an alleged member of one of the networks that the Punjab Police's Special Branch described as \"blasphemy business groups\" in a January 2024 report. ADF International said Saleem \"was targeted by the 'Blasphemy Business Group,' an organised network that exploits blasphemy accusations for profit.\"\n\n## Gaps in the evidence\n\nIslamabad Sessions Judge (West) Hakim Khan Bhakar acquitted the two men after defense attorneys exposed material inconsistencies and significant gaps in the prosecution's evidence, according to High Court Advocate Lazar Allah Rakha, as reported by the Christian Post.\n\nRakha said the technical report did not establish that Saleem had sent the alleged material to the complainant, and that forensic analysis found no connection between the two men's phone numbers.\n\n\"The arrest of the accused was recorded between 3 and 3:15 p.m. on Nov. 29, 2022, whereas the FIR was registered at 8 p.m. on the same date,\" he said.\n\n\"I would also like to commend Judge Hakim Bhakar for administering justice on merit,\" Rakha said. \"This verdict is a courageous affirmation of the rule of law and a beacon of hope for countless others languishing in prisons on similar allegations.\"\n\n## \"My heart is overwhelmed with joy\"\n\nSaleem's father, Saleem Masih, told Christian Daily International-Morning Star News, as reported by the Christian Post, that Christmas had come early for his family, particularly for his son's wife and young son.\n\n\"My heart is overwhelmed with joy and happiness. God has been very merciful and His grace has continued to give us hope throughout my son's incarceration period,\" Masih said.\n\nBut the family's joy is mixed with worry. \"My son used to work as a sanitary worker before his arrest, but the stigma of the false accusation will continue to put his life at serious risk,\" Masih said. \"I appeal to my fellow Christians to pray for his safety and help us in rehabilitating him.\"\n\n## \"A 'not guilty' verdict is not enough\"\n\nTehmina Arora, director of advocacy for Asia at ADF International, welcomed the acquittal as an important victory for religious freedom, which she said remains under grave threat in Pakistan.\n\n\"Nevertheless, the same blasphemy law that resulted in Saleem's four-year prison time, separation from his family and possible death penalty remains in place, and continues to exacerbate the existing climate of interreligious tension and discrimination against religious minorities in the country,\" she said in a statement to Christian Daily International-Morning Star News, as reported by the Christian Post.\n\n\"A 'not guilty' verdict is not enough: blasphemy laws must be repealed if human rights and fundamental freedoms are to be respected in Pakistan, and the networks that exploit these to target innocent people must be brought to justice,\" Arora said.\n\nKelsey Zorzi, senior counsel and vice president of international advocacy at ADF, said: \"No one should be deprived of liberty for their faith or for what they are alleged to have said about it. Pakistan, and every other country that criminalizes blasphemy, should repeal these laws.\"\n\n## He brings out those who are bound\n\nA father prayed for four years. A wife and a little boy waited. And this Advent, the answer came: acquitted, released, home.\n\nThe psalmist sang, \"God sets the solitary in families; He brings out those who are bound into prosperity\" (Psalm 68:6, NKJV). This week, a man who was bound walked out to his family.\n\nAnswer Saleem Masih's appeal. Pray for Ishtiaq Saleem's safety and for his family's rebuilding. Pray for the many others still waiting in prison on similar accusations. And give thanks to the God who has been merciful.",
+      "pull_quote": "God has been very merciful and His grace has continued to give us hope throughout my son's incarceration period.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Islamabad court acquits Ishtiaq Saleem, 34, and Muhammad Umair on Dec. 17; four years in prison facing possible death penalty; Nov. 2022 complaint; blasphemy business groups; lawyer's account of evidentiary gaps; father's quotes; Arora quotes",
+          "source": "Christian Post",
+          "url": "https://www.christianpost.com/news/christian-acquitted-of-blasphemy-after-4-years-in-pakistan-prison.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Released and reunited with family one week before Christmas; targeted by \"Blasphemy Business Group\"; denies accusation; Zorzi quote; ADF supported defense",
+          "source": "ADF International",
+          "url": "https://adfinternational.org/news/win-christian-man-facing-death-penalty-for-blasphemy-acquitted-in-pakistan/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Psalm 68:5-6 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+68%3A5-6&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/pakistan-ishtiaq-saleem-blasphemy-acquitted-home-for-christmas.jpg",
+        "alt": "FNN graphic: God has been very merciful",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Pakistani Christian Ishtiaq Saleem was acquitted after four years facing a possible death sentence for blasphemy, and reunited with his family before Christmas.",
+        "caption": "HOME FOR CHRISTMAS"
       }
     },
     {
