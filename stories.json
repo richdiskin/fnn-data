@@ -1,9 +1,304 @@
 {
-  "edition": "2026-12-20-mog1",
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T20:00:06-05:00",
-  "lead": "melania-trump-massie-quote-a-single-passage-epstein-files-baseless-lies-apologize",
+  "edition": "2026-12-21-am",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T04:40:58-05:00",
+  "lead": "turning-point-usa-americafest-19-adults-removed-hotel-rooms-vance-heckled-code-of-conduct",
   "stories": [
+    {
+      "slug": "turning-point-usa-americafest-19-adults-removed-hotel-rooms-vance-heckled-code-of-conduct",
+      "section": "freedom",
+      "kicker": "AmericaFest",
+      "headline": "Zero Were Minors: Turning Point USA Says It Removed 19 Adults From AmericaFest and Its Hotel Block",
+      "deck": "After protesters disrupted the vice president's Saturday speech in Phoenix, TPUSA said those removed had broken its code of conduct or been escorted out.",
+      "body": "Turning Point USA confirmed it kicked 19 adults out of AmericaFest and the hotel rooms it helped pay for after protesters disrupted Vice President JD Vance's speech Saturday, Fox News reported. Protesters shouted \"Never Vance,\" and at least one said he got instructions from commentator Nick Fuentes, Fox News reported; it added that the affiliations of those who disrupted the speech have not been independently confirmed.\n\n\"Every individual removed from the room block was an adult. Zero were minors,\" a TPUSA spokesperson said. \"Adults are responsible for their own conduct and the consequences of their actions.\"",
+      "pull_quote": "Every individual removed from the room block was an adult. Zero were minors.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "TPUSA confirmed it removed 19 adults from the conference and revoked hotel rooms it helped pay for; spokesperson: \"All AmericaFest attendees agree to abide by our code of conduct upon registration...\" \"Every individual removed from the room block was an adult. Zero were minors.\" \"Adults are responsible for their own conduct and the consequences of their actions.\" Fox witnessed security escort at least 100 people out; protesters shouted \"Never Vance\"; Fuentes link per one protester; \"The affiliations of those who disrupted Vance's speech have not been independently confirmed.\"",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "TPUSA confirmed 19 individuals were removed from AmericaFest and from their subsidized hotel rooms Saturday night after disrupting Vance's remarks; FAQ: \"highly subsidized\" rooms for accepted student attendees ages 16 to 26",
+          "source": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/tpusa-19-hecklers-removed-from-event-space-hotel-rooms-during-americafest",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/turning-point-usa-americafest-19-adults-removed-hotel-rooms-vance-heckled-code-of-conduct.jpg",
+        "alt": "FNN graphic: Turning Point removes 19 adults",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Turning Point USA says it removed 19 adults from AmericaFest and its hotel block after JD Vance was heckled: \"Every individual removed from the room block was an adult. Zero were minors.\"",
+        "caption": "TPUSA: 19 ADULTS REMOVED, ZERO MINORS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "vance-americafest-republicans-stop-being-cheap-dates-corporate-america-bend-the-knee",
+      "section": "freedom",
+      "kicker": "AmericaFest",
+      "headline": "“Stop Being Such Cheap Dates”: Vance Tells AmericaFest Republicans Not to “Bend the Knee to Corporate America”",
+      "deck": "At Turning Point USA's Phoenix conference, the vice president said Republicans must \"kick those companies to the curb and fight for our people.\"",
+      "body": "“Republicans have got to stop being such cheap dates with corporate America,” Vice President JD Vance told Turning Point USA's AmericaFest 2026 meeting, Breitbart reported.\n\n“Our response as Republicans cannot be to bend the knee to corporate America and to beg for a campaign check,” he said. “It ought to be to kick those companies to the curb and fight for our people.”\n\nHis second principle: “If you are in this country illegally, we are not giving you amnesty. No amnesty from any Republican administration ever.”",
+      "pull_quote": "Our response as Republicans cannot be to bend the knee to corporate America and to beg for a campaign check.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Vance at AmericaFest Dec. 19: \"Republicans have got to stop being such cheap dates with corporate America\"; \"Our response as Republicans cannot be to bend the knee to corporate America and to beg for a campaign check. It ought to be to kick those companies to the curb and fight for our people\"; \"If you are in this country illegally, we are not giving you amnesty. No amnesty from any Republican administration ever.\"",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/economy/2026/12/20/jd-vance-dont-bend-knee-corporate-america/",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Fox News: Vance vowed to oppose amnesty for illegal immigrants and challenged the Republican Party's relationship with corporate America; \"if we keep the faith, and we will, we will take this country back and will never lose it again.\"",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/vance-americafest-republicans-stop-being-cheap-dates-corporate-america-bend-the-knee.jpg",
+        "alt": "FNN graphic: Vance on corporate America",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "JD Vance at AmericaFest: \"Republicans have got to stop being such cheap dates with corporate America.\" His response: not to \"bend the knee to corporate America and to beg for a campaign check.\"",
+        "caption": "VANCE: NO MORE CHEAP DATES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "homan-americafest-nothing-changes-in-january-ice-arrests-you-aint-seen-nothing-yet",
+      "section": "freedom",
+      "kicker": "Border",
+      "headline": "“Nothing Changes in January”: Border Czar Tom Homan Tells AmericaFest ICE Will Keep Making Arrests",
+      "deck": "At Turning Point USA's Phoenix conference, Homan said assaults on ICE officers are up 1,500 percent and promised a new deportation record in fiscal 2027.",
+      "body": "White House Border Czar Tom Homan said Saturday that even though Democrats will take control of Congress in January, federal officers will continue arresting illegal aliens, Breitbart reported from his AmericaFest speech in Phoenix.\n\n“They want to turn the American people against ICE,” he said of politicians attacking the agency. “Assaults are up 1,500 percent because of the hateful rhetoric against these officers.”\n\n“Well guess what? Nothing changes in January. You think we're breaking record numbers now? You ain't seen shit yet. Wait till next year,” Homan said. “Elections don't change laws.”",
+      "pull_quote": "Nothing changes in January. You think we're breaking record numbers now? You ain't seen shit yet.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Homan at AmericaFest Saturday: \"They want to turn the American people against ICE.\" \"Assaults are up 1,500 percent because of the hateful rhetoric against these officers.\" \"Well guess what? Nothing changes in January. You think we're breaking record numbers now? You ain't seen shit yet. Wait till next year.\" \"Elections don't change laws. We're going to keep enforcing laws, and we plan on breaking a new record in FY '27.\" Breitbart cites The Hill.",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/immigration/2026/12/20/watch-border-czar-tom-homan-declares-ice-arrests-will-increase-in-2027-you-aint-seen-st-yet/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/homan-americafest-nothing-changes-in-january-ice-arrests-you-aint-seen-nothing-yet.jpg",
+        "alt": "FNN graphic: Homan at AmericaFest",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Border czar Tom Homan at AmericaFest: \"Nothing changes in January. You think we're breaking record numbers now? You ain't seen shit yet. Wait till next year.\"",
+        "caption": "HOMAN: NOTHING CHANGES IN JANUARY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "burbank-colombian-immigrant-julio-jaramillo-bread-basket-pledge-of-allegiance-socialist-council",
+      "section": "freedom",
+      "kicker": "Patriots",
+      "headline": "Bread for the Breadlines: Colombian Immigrant Hands Burbank's Socialist-Majority Council a Basket and a Warning",
+      "deck": "Julio Jaramillo, naturalized at 18, called out a councilman who stayed seated for the Pledge of Allegiance: \"respect the flag, respect the country you're in.\"",
+      "body": "Burbank, Calif., \"now has a majority socialist city council,\" Fox News reported, and after one member sparked backlash for refusing to stand for the Pledge of Allegiance, Julio Jaramillo, a 52-year-old business owner from Colombia, brought the new council a gift at its Dec. 15 meeting: \"I brought you guys a gift from Porto's... So when you implement all your socialist policies, and the breadlines begin in Burbank, you'll be ready for them.\"\n\n\"Everyone's got their story, everyone's got their grievance. That's fine. But respect the flag, respect the country you're in,\" he told Fox News.",
+      "pull_quote": "Everyone's got their story, everyone's got their grievance. That's fine. But respect the flag, respect the country you're in.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Fox News Digital: Burbank \"now has a majority socialist city council\"; Councilman Nolan Southerland didn't stand for the Pledge; Jaramillo, 52, from Colombia, naturalized at 18: \"I don't know if anybody ordered Uber Eats, but I brought you guys a gift from Porto's, wrapped, untainted, but it's a bread basket. So when you implement all your socialist policies, and the breadlines begin in Burbank, you'll be ready for them.\" \"...that's just a disgrace to everything that everyone has put into that flag...\" \"But respect the flag, respect the country you're in.\" \"I now employ 100 Americans.\" Southerland said he sat \"in solidarity with the many people and groups who continue to be refused the rights of liberty and justice stated in the pledge of allegiance.\"",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/immigrant-business-owner-turns-tables-socialist-councilman-sat-pledge-allegiance-disgrace",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "New York Post: Jaramillo spoke at the Dec. 15 meeting; \"It's a bread basket, so when you implement all your socialist policies ... the bread lines begin in Burbank, you'll be ready for them\"; majority of the five-member council passed into DSA hands",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/20/us-news/burbank-man-warns-dsa-council-of-bread-lines-with-new-policies/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/burbank-colombian-immigrant-julio-jaramillo-bread-basket-pledge-of-allegiance-socialist-council.jpg",
+        "alt": "FNN graphic: bread basket warning in Burbank",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Colombian immigrant handed Burbank's new socialist-majority council a bread basket: \"when you implement all your socialist policies, and the breadlines begin in Burbank, you'll be ready for them.\"",
+        "caption": "BREAD FOR THE BREADLINES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "healey-i-dont-know-about-this-matter-judge-ira-gant-convicted-rapist-probation",
+      "section": "freedom",
+      "kicker": "Massachusetts · Courts",
+      "headline": "“I Don't Know About This Matter”: Healey, Asked About the Judge She Appointed Who Gave a Convicted Rapist Probation",
+      "deck": "Prosecutors sought 10 to 12 years. The Plymouth County DA asked, \"Probation for a convicted rapist?\" Mass Daily News reported the governor's answer Thursday.",
+      "body": "A Plymouth County jury convicted Jason M. Webb of two counts of rape, and prosecutors sought 10 to 12 years. Judge Ira Gant, nominated by Gov. Maura Healey in 2024, sentenced him to probation, Boston.com reported. DA Timothy Cruz: \"Probation for a convicted rapist?\"\n\nAsked about Gant Thursday, Healey said, \"I don't know about this matter,\" Mass Daily News reported. She added, \"I want to make sure that everything is being done to hold perpetrators accountable and to support victims.\"",
+      "pull_quote": "I don't know about this matter.",
+      "record": [
+        {
+          "date": "2026-12-19",
+          "label": "Mass Daily News: \"'I don't know about this matter,' Healey told reporters Thursday when she was asked about Superior Court Judge Ira L. Gant.\" \"What I will say is, as a former AG ... I want to make sure that everything is being done to hold perpetrators accountable and to support victims.\" Gant gave Webb four years of probation Tuesday; prosecutors wanted 10 to 12 years; Cruz: \"Probation for a convicted rapist?\" Healey nominated Gant in 2024. Healey's office did not respond to MDN.",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/19/healey-judge-ira-gant-rapist-probation-reaction-judge-picks",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Boston.com: Webb found guilty of two counts of rape and one count of indecent assault and battery; four years of straight probation on each rape charge; prosecutors asked for 10 to 12 years; Cruz statement; Gant nominated by Healey in 2024",
+          "source": "Boston.com",
+          "url": "https://www.boston.com/news/crime/2026/12/17/no-accountability-prosecutors-police-chief-sharply-criticize-judge-after-convicted-rapist-gets-probation/",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "NBC Boston: prosecutors had asked for a 10-12 year sentence; Cruz and Kingston Police Chief Brian Holmes statements; judge declined to comment",
+          "source": "NBC Boston",
+          "url": "https://www.nbcboston.com/news/local/da-police-chief-blast-judge-ira-gant-for-sparing-convicted-rapist-jason-webb-jail-time/4065543/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-i-dont-know-about-this-matter-judge-ira-gant-convicted-rapist-probation.jpg",
+        "alt": "FNN graphic: Healey on Judge Gant",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Asked about Judge Ira Gant, her 2024 nominee who sentenced a convicted rapist to probation, Gov. Maura Healey said: \"I don't know about this matter.\"",
+        "caption": "HEALEY: \"I DON'T KNOW ABOUT THIS MATTER\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "starship-flight-16-scrubbed-ground-side-propellant-leak-monday-retry-musk-prudent",
+      "section": "freedom",
+      "kicker": "SpaceX · Starship",
+      "headline": "Scrubbed, Not Stopped: A Ground-Side Propellant Leak Halts Starship Flight 16, and SpaceX Targets a Monday Retry",
+      "deck": "Sunday's flight was set to try catching both the booster and the ship. Musk: \"Several issues today... make it prudent to push the date.\"",
+      "body": "SpaceX was hoping to catch both stages of Starship during a test flight set to liftoff Sunday, Dec. 20, Spaceflight Now reported. A leak in the propellant loading system at Starbase caused a scrub about 21 minutes before liftoff, and SpaceX is now targeting a launch no earlier than Monday, Dec. 21.\n\n“Postponing Starship launch to tomorrow,” Elon Musk wrote on X. “Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.”\n\nCatching both would mark the first full recovery of an orbital-class rocket, Spaceflight Now reported.",
+      "pull_quote": "Postponing Starship launch to tomorrow.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Spaceflight Now (update 4:05 p.m. EST Dec. 20): scrubbed due to a ground side issue; leak in the propellant loading system caused a scrub around 21 minutes prior to liftoff; targeting no earlier than Monday, Dec. 21; Musk post quoted; SpaceX: \"a significant leak in our ground side propellant loading system\"; if both parts are recovered, \"the first full recovery of an orbital-class rocket\"; one more attempt Tuesday before standing down until Jan. 4, 2027",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Musk on X (4:04 PM ET Dec. 20): \"Postponing Starship launch to tomorrow. Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2134756778826990060",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/starship-flight-16-scrubbed-ground-side-propellant-leak-monday-retry-musk-prudent.jpg",
+        "alt": "FNN graphic: Starship Flight 16 postponed",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A ground-side propellant leak scrubbed Starship Flight 16, the first try at catching both stages. SpaceX targets Monday. Musk: \"make it prudent to push the date.\"",
+        "caption": "STARSHIP FLIGHT 16: MONDAY RETRY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "musk-x-remove-all-engagement-metrics-main-feed-pixel-noise-option-to-put-them-back",
+      "section": "freedom",
+      "kicker": "Elon Musk · X",
+      "headline": "Less “Pixel Noise”: Musk Says X Will Take All Engagement Metrics Out of the Main Feed, With an Option to Put Them Back",
+      "deck": "Answering Bill Ackman, who asked why views no longer show beside replies, reposts and likes, Musk said they can still be seen by tapping into a post.",
+      "body": "Investor Bill Ackman asked why views were no longer displayed next to replies, reposts and likes, TeslaNorth reported. “You can still see them when you tap in the post,” Musk replied on X Sunday.\n\n“If you didn't like this, you really won't like when take all engagement metrics out of the main feed,” he wrote. “But my prediction is that the reduction in pixel noise in the main feed is worth it.”\n\nLater Sunday he added: “There will be an option to put them back.”",
+      "pull_quote": "But my prediction is that the reduction in pixel noise in the main feed is worth it.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Musk on X (3:30 PM ET Dec. 20), replying to Ackman: \"You can still see them when you tap in the post. If you didn't like this, you really won't like when take all engagement metrics out of the main feed. But my prediction is that the reduction in pixel noise in the main feed is worth it.\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2134748394442694681",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Musk on X (7:06 PM ET Dec. 20), replying to @XFreeze: \"There will be an option to put them back\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2134802608585941027",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "TeslaNorth: Ackman asked why views were no longer displayed next to replies, reposts and likes; Musk said users will have an option to restore them; no rollout date given",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/20/elon-musk-x-hide-engagement-counts-main-feed/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-x-remove-all-engagement-metrics-main-feed-pixel-noise-option-to-put-them-back.jpg",
+        "alt": "FNN graphic: X and engagement metrics",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elon Musk says X will take \"all engagement metrics out of the main feed\" to cut \"pixel noise\": \"There will be an option to put them back.\"",
+        "caption": "X: LESS PIXEL NOISE IN THE FEED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "mike-johnson-cnn-tapper-media-double-standard-rubber-stamp-congress-article-i-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Unmasked",
+      "headline": "“Unique to the Republicans”: Speaker Johnson Tells CNN's Jake Tapper the Media Has a Double Standard",
+      "deck": "On CNN's State of the Union, the outgoing speaker said Democrats did the same with unified government, and the media didn't call it ceding authority.",
+      "body": "On CNN's \"State of the Union\" Sunday, Jake Tapper asked Speaker Mike Johnson whether Congress under him had ceded authority on declaring war and tariffs. \"Reject it entirely,\" Johnson said.\n\n\"any time Democrats have had unified government, that's exactly what they have done as well. And the media didn't say that they were ceding Article I authority,\" Johnson said. Tapper: \"By the way, I -- just for the record, yes, I did. But, OK, maybe most -- maybe most didn't, but I certainly...\"\n\nJohnson: \"the record reflects that they -- that that's a criticism that is unique to the Republicans.\"",
+      "pull_quote": "the record reflects that they -- that that's a criticism that is unique to the Republicans.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "NewsBusters transcript of CNN State of the Union, Dec. 20: Tapper question on ceding authority; Johnson: \"Reject it entirely.\" \"And the media didn't say that they were ceding Article I authority. I'm a jealous guardian of Article I powers.\" Tapper: \"By the way, I -- just for the record, yes, I did. But, OK, maybe most -- maybe most didn't, but I certainly...\" Johnson: \"But the record reflects that they -- that that's a criticism that is unique to the Republicans.\"",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/20/speaker-johnson-calls-out-media-double-standard-regarding-rubber",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Fox News interview coverage: Johnson explained why he voted to override Trump's Epstein veto; \"We're a separate, co-equal branch of government.\"",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mike-johnson-cnn-tapper-media-double-standard-rubber-stamp-congress-article-i-media-watch.jpg",
+        "alt": "FNN graphic: Johnson on CNN",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Speaker Mike Johnson to CNN's Jake Tapper: Democrats with unified government did the same, yet the charge of ceding Article I authority is \"unique to the Republicans.\"",
+        "caption": "JOHNSON CALLS OUT A MEDIA DOUBLE STANDARD"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-21"
+    },
     {
       "slug": "melania-trump-massie-quote-a-single-passage-epstein-files-baseless-lies-apologize",
       "section": "freedom",
@@ -18233,6 +18528,248 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-ohio-signs-american-heritage-act-memorial-day-dewine",
+      "date": "2026-12-21",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"Charlie Kirk Memorial Day\": Ohio's Governor Signs the Heritage Act, and Every Oct. 14 Will Honor Charlie",
+      "deck": "On Dec. 3, FNN reported the bill headed to the governor. Now it is law: Oct. 14 honors Charlie, and teachers may tell how faith shaped America.",
+      "byline": "By FNN Desk",
+      "body": "On Dec. 3, FNN told readers that Ohio lawmakers had sent the Charlie Kirk American Heritage Act to Gov. Mike DeWine's desk, and ended with a hope: \"If Gov. DeWine signs, every Oct. 14 Ohio will remember the young man who did, on the day he was born.\"\n\nHe signed.\n\nOn Tuesday, Dec. 15, DeWine signed House Bill 486 into law, 19 News (WOIO) reported, citing a news release from the governor's office. With that signature, Oct. 14, Charlie Kirk's birthday, became \"Charlie Kirk Memorial Day\" in Ohio.",
+      "full_body": "On Dec. 3, FNN told readers that Ohio lawmakers had sent the Charlie Kirk American Heritage Act to Gov. Mike DeWine's desk, and ended with a hope: \"If Gov. DeWine signs, every Oct. 14 Ohio will remember the young man who did, on the day he was born.\"\n\nHe signed.\n\nOn Tuesday, Dec. 15, DeWine signed House Bill 486 into law, 19 News (WOIO) reported, citing a news release from the governor's office. With that signature, Oct. 14, Charlie Kirk's birthday, became \"Charlie Kirk Memorial Day\" in Ohio.\n\n## What's new since Dec. 3\n\nWhen FNN covered the bill, it had passed the Ohio Senate 22-10 and won House agreement 60-30 on Dec. 2. The question then was whether it would become law. Now it has.\n\nThe Post, Ohio University's student newspaper, reported on Dec. 17 that DeWine signed 14 bills into law that Tuesday, and listed House Bill 486 among them. Ohio News also reported the signing.\n\n## A day named for a birthday\n\nThe bill's first section, as quoted in FNN's Dec. 3 story, reads: \"The fourteenth day of October is designated as 'Charlie Kirk Memorial Day' in recognition of Charles James Kirk, the political activist who was born on that day in 1993.\"\n\nCharlie was 31 when he was assassinated on Sept. 10, 2025, while speaking with students at Utah Valley University, Ohio News noted. He founded Turning Point USA and spent his life on campuses talking with young people about faith and freedom. A memorial day on his birthday says that the life he lived is worth remembering and handing on.\n\n## Faith in the American story\n\nThe law does more than name a day. 19 News reported that it \"allows teachers to teach the 'positive impacts of religion' in American history,\" and that teachers may teach these lessons but are not required to.\n\nOhio News described the law as permitting public school teachers and instructors at state institutions of higher education \"to teach about the influence of Judeo-Christian values on American history and culture.\" Its list of examples includes the history of the Pilgrims, the religious backgrounds of the signers of the Declaration of Independence, Benjamin Franklin's call for prayer during the Constitutional Convention, and religion's influence on the civil rights movement.\n\nThe law also addresses classroom displays. Public schools that receive donations will be required to display at least four of nine \"founding documents\" in each classroom where students in grades 4 through 12 receive history or social studies instruction, 19 News reported. The Ten Commandments are on the list, along with the Declaration of Independence and the Bill of Rights. Ohio News noted that schools choose which documents to display and are not required to select the Ten Commandments, and that schools that do not accept donations for the displays are exempt. Participating schools must comply by July 1, 2027.\n\n## The debate Charlie welcomed\n\nThe law still has critics, and Charlie, who loved open argument, would not have wanted them ignored. The Ohio Federation of Teachers previously told state senators it was concerned about the law's framing, 19 News reported. \"A high-quality education requires students to examine multiple perspectives with nuance and engage with information critically,\" said Melissa Cropper, the federation's president, in testimony to the Senate Education Committee.\n\nGary Daniels, chief lobbyist for the ACLU of Ohio, called the legislation \"entirely unnecessary,\" Ohio News reported, arguing that educators are already permitted to teach about religion's historical influence.\n\nState Rep. Gary Click, who sponsored the bill with Rep. Michael D. Dovilla, sees it differently. \"Ohio's educators should not be censored from teaching the most foundational principles of American history,\" Click said in a statement following the legislation's passage, according to Ohio News.\n\n## Teach them diligently\n\nLong before any legislature acted, God told His people how faith is passed from one generation to the next: \"And these words which I command you today shall be in your heart. You shall teach them diligently to your children, and shall talk of them when you sit in your house, when you walk by the way, when you lie down, and when you rise up\" (Deuteronomy 6:6-7, NKJV).\n\nCharlie spent his life doing that in public, one campus, one microphone and one honest question at a time. Now a state has written his birthday into law as a day to remember him.\n\nAs Christmas draws near, pray for Erika Kirk and her children, and give thanks that the faith Charlie loved is still being talked about, in classrooms, in homes and around family tables.",
+      "pull_quote": "He signed.",
+      "record": [
+        {
+          "date": "2026-12-15",
+          "label": "DeWine signed HB 486 Tuesday, per governor's office release; Oct. 14 Charlie Kirk Memorial Day; teachers may teach \"positive impacts of religion\"; donated displays of at least four founding documents, Ten Commandments on list; schools receiving donations have until July 1, 2027; Cropper testimony",
+          "source": "19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/12/15/gov-dewine-signs-bill-creating-charlie-kirk-memorial-day/",
+          "role": null
+        },
+        {
+          "date": "2026-12-18",
+          "label": "DeWine signed the Charlie Kirk American Heritage Act; Judeo-Christian values; nine qualifying documents, schools choose, not required to pick Ten Commandments, no-donation schools exempt; Click and Daniels quotes; Senate 22-10 and House 60-30 on Dec. 2; Kirk assassinated Sept. 10, 2025",
+          "source": "Ohio News",
+          "url": "https://www.ohio.news/stories/dewine-signs-charlie-kirk-american-heritage-act-into-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-17",
+          "label": "DeWine signed 14 bills Tuesday, including HB 486; Oct. 14 \"Charlie Kirk Memorial Day\"; says all districts must choose four documents (differs from 19 News and Ohio News)",
+          "source": "The Post (Ohio University)",
+          "url": "https://www.thepostathens.com/article/2026/12/gov-dewine-14-bills-approved-drag-performances-pro-life-charlie-kirk",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Deuteronomy 6:6-7 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A6-7&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Ohio House status history for HB 486: \"12/15/2026 Signed By The Governor\"; \"12/3/2026 Sent To The Governor\"",
+          "source": "Ohio House of Representatives (status page)",
+          "url": "https://ohiohouse.gov/legislation/136/hb486/status",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-ohio-signs-american-heritage-act-memorial-day-dewine.jpg",
+        "alt": "FNN graphic: Charlie Kirk Memorial Day",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Ohio Gov. Mike DeWine signed the Charlie Kirk American Heritage Act on Dec. 15. Oct. 14, Charlie's birthday, is now \"Charlie Kirk Memorial Day\" in Ohio.",
+        "caption": "CHARLIE KIRK MEMORIAL DAY"
+      }
+    },
+    {
+      "slug": "georgia-tech-justice-haynes-nil-walk-on-jacob-benjamin-god-work-through-me",
+      "date": "2026-12-21",
+      "section": "faith",
+      "kicker": "Faith on Campus",
+      "headline": "\"God, I Want You to Work Through Me\": Georgia Tech's Justice Haynes Prayed, Then Gave a Walk-On $7,500",
+      "deck": "Walk-on lineman Jacob Benjamin was about to take out student loans. Then a teammate who asked God to show him the way surprised him with a check.",
+      "byline": "By FNN Desk",
+      "body": "College football has never had more money flowing through it. On a December Monday at Georgia Tech, one player decided the money was not really his to keep.\n\nGeorgia Tech running back Justice Haynes used funds from his Name, Image, and Likeness deal to gift teammate Jacob Benjamin a $7,500 check to cover his college tuition and prevent him from taking out student loans, Crosswalk reported.\n\n\"When I got this deal, probably two months ago, I was just like, 'God, I want you to work through me,'\" Haynes recalled, according to Crosswalk. \"I wanted to give it away.\"",
+      "full_body": "College football has never had more money flowing through it. On a December Monday at Georgia Tech, one player decided the money was not really his to keep.\n\nGeorgia Tech running back Justice Haynes used funds from his Name, Image, and Likeness deal to gift teammate Jacob Benjamin a $7,500 check to cover his college tuition and prevent him from taking out student loans, Crosswalk reported.\n\nBenjamin is a walk-on offensive lineman who does not currently hold a scholarship, WSB-TV reported. The Flowery Branch native and economics major was planning on taking out student loans to pay for college.\n\n## A prayer before a plan\n\nHaynes did not start with a name in mind. He started with a prayer.\n\n\"When I got this deal, probably two months ago, I was just like, 'God, I want you to work through me,'\" Haynes recalled, according to Crosswalk. \"I wanted to give it away.\"\n\n\"Didn't know at the time what it was going to be,\" he said. \"I was like, 'God's going to reveal it to me. He's going to show me the way.'\"\n\nOn3 reported that when Haynes signed the deal, he decided to give the money away and leaned on his faith while deciding how to go about it. He saw how Benjamin approached practice each day and saw a connection, which is why Haynes wanted to help with his education costs.\n\n## The moment\n\nA video captured the moment between the two Georgia Tech Yellow Jackets, beginning with Benjamin entering the room as Haynes, already there, waited silently for him, Crosswalk reported. Haynes presented the check on Monday, On3 reported.\n\nThen Haynes told Benjamin why he had chosen him.\n\n\"Someone that I really admire is you, from afar,\" Haynes said, according to On3. \"Just the way you show up each and every day. … I don't know the circumstances that you have going on behind the scenes or anything, but I know when you stepped in this building, you showed up ready to work.\"\n\n\"You gave it everything you've got. Whether you were on the scout team, whether you were going with the ones or with the twos, you were out there competing. Giving it everything you've got.\"\n\nIt was a star noticing the player who does the quiet work.\n\n## \"This is all God's doing\"\n\nBenjamin, who arrived at Georgia Tech from Army in 2023, did not start for the Yellow Jackets this year, On3 reported. Still, he made seven appearances on the offensive line, helping block for Haynes as he ran for 894 yards and six touchdowns. Haynes was Georgia Tech's leading rusher this season after transferring from Michigan.\n\n\"This is all God's doing,\" Haynes told Benjamin, according to On3. \"I'm just living out His will that he has for me, just being a blessing to other people the [best] way I possibly can. And I want people to pay that forward, too.\"\n\n\"You're someone that I feel like God has really put in my heart, someone that I admired and someone that just gave it everything for the team. … Just continue to keep doing that. You've got my number. If you ever need me, I'm here for you, dawg.\"\n\nBenjamin was stunned. \"I remember I called my parents immediately. I called my fiancée,\" Benjamin said, according to WSB-TV. \"I mean, I was super excited from the get-go. This is an awesome opportunity.\"\n\nAtlanta News First reported that the check would help cover the cost of classes and books next semester, and that the gift came a week after Haynes held a shopping spree for Atlanta children.\n\n## A cheerful giver\n\nHaynes praised his teammate's character to WSB-TV: \"Jacob is a great person, great human being, and I can't say enough good things about him,\" he said. \"But just the kind of person he is is the biggest thing, and how he doesn't just talk about it, he goes about it with his actions.\"\n\nThe same could be said of Haynes.\n\nScripture describes the heart behind a gift like this: \"So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver\" (2 Corinthians 9:7, NKJV).\n\nOn a college campus, where NIL money usually buys cars, houses and headlines, one young man prayed, waited for God to show him the way, and used his blessing to lift a teammate who had been quietly giving everything. That is faith lived out in the locker room, and it is the kind of love that makes people look up and ask where it comes from.",
+      "pull_quote": "God, I want you to work through me.",
+      "record": [
+        {
+          "date": "2026-12-18",
+          "label": "Haynes gave Benjamin a $7,500 NIL check for tuition and to prevent student loans; \"God, I want you to work through me\"; \"God's going to reveal it to me\"; video of the surprise",
+          "source": "Crosswalk",
+          "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/georgia-techs-justice-haynes-reveals-the-prayer-behind-his-7500-gift-to-walk-on-teammate.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "date_label": "2026-12-14 (reports check presented \"on Monday\"; Monday was Dec. 14, per Atlanta News First date)",
+          "label": "Haynes leaned on his faith; Benjamin from Army, seven appearances, 894 yards and six touchdowns; \"This is all God's doing\"; \"God has really put in my heart\"",
+          "source": "On3",
+          "url": "https://www.on3.com/news/georgia-tech-rb-justice-haynes-gives-nil-money-walk-on-jacob-benjamin-help-pay-education/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Benjamin a walk-on without a scholarship, Flowery Branch native, economics major, planned student loans; \"I called my parents immediately\"; Haynes on Benjamin's actions",
+          "source": "WSB-TV",
+          "url": "https://www.wsbtv.com/news/local/justice-haynes-surprises-teammate-with-7500-gift-nil-money/ZODFQFNIR5D4BCA24QJTPUS6P4/",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Check to help cover classes and books next semester; shopping spree for Atlanta children a week earlier",
+          "source": "Atlanta News First",
+          "url": "https://www.atlantanewsfirst.com/2026/12/14/georgia-techs-justice-haynes-surprises-teammate-with-7500-school-expenses/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "2 Corinthians 9:7 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+9%3A7&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/georgia-tech-justice-haynes-nil-walk-on-jacob-benjamin-god-work-through-me.jpg",
+        "alt": "FNN graphic: God, Work Through Me",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Georgia Tech's Justice Haynes prayed, \"God, I want you to work through me,\" then gave walk-on lineman Jacob Benjamin a $7,500 check for tuition.",
+        "caption": "GOD, WORK THROUGH ME"
+      }
+    },
+    {
+      "slug": "little-robert-meade-leukemia-st-carlo-acutis-christmas-clean-bill",
+      "date": "2026-12-21",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"Carlo Is My Friend\": After Two Years of Leukemia, 3-Year-Old Robert Heads Into Christmas With a Clean Bill of Health",
+      "deck": "His mom fell asleep holding her rosary, and a young saint with a backpack became the toddler's companion. Now the Meade family is unwrapping a Christmas gift.",
+      "byline": "By FNN Desk",
+      "body": "As families prepare to celebrate the joy of Christmas, 3-year-old Robert (RJ) Meade and his parents are unwrapping a gift far greater than anything under a tree: a clean bill of health after a two-year battle with acute leukemia, the National Catholic Register reported on Dec. 20.\n\n\"My sister will keep telling me, 'It was the Holy Spirit that guided you to bring him,'\" Caroline recalled to the Register.\n\n\"Carlo is my friend,\" Robert says, and whenever he spots a picture of the holy teen, who was canonized in 2025, he'll pray, \"St. Carlo, pray for me.\"",
+      "full_body": "As families prepare to celebrate the joy of Christmas, 3-year-old Robert (RJ) Meade and his parents are unwrapping a gift far greater than anything under a tree: a clean bill of health after a two-year battle with acute leukemia, the National Catholic Register reported on Dec. 20.\n\nRobert, who turns 4 in January, was 15 months old when a minor Saturday-morning cough prompted his mother, Caroline, to finally use a routine 12-month blood work order she had kept in her wallet for two months. Yet the lab results revealed acute leukemia.\n\n## \"It was the Holy Spirit\"\n\nFor Caroline, the first sign of God's presence in her son's battle came before the diagnosis even had a name, the Register reported. When she asked his hematologist whether earlier testing would have caught it, the doctor told her no; the abnormal cells wouldn't have shown up then.\n\n\"My sister will keep telling me, 'It was the Holy Spirit that guided you to bring him,'\" Caroline recalled to the Register.\n\n## One rosary bead at a time\n\nFrom diagnosis day forward, faith became the ground beneath her feet during spinal taps, bone marrow biopsies, ports and hospital stays.\n\n\"I just remember I just felt like I couldn't form words; I couldn't eat,\" Caroline said.\n\nBut the one thing that was a constant was prayer, the Register reported, as she clung to her rosary every step of the way. Even on nights when exhaustion overtook her, she held on to that trust.\n\n\"I'd text my sisters and say, 'I fell asleep holding my rosary, but I don't even think I said one Hail Mary,' and my sisters were like, 'That's okay; your guardian angel's picking up for you.'\"\n\n## Matching backpacks\n\nCaroline pointed to what she calls \"Godwinks.\" After initially opting out of a study for the immunotherapy drug Blincyto because she doubted a toddler would keep a medication backpack on, the drug entered standard care the week Robert needed it.\n\nThrough it all, Robert developed a remarkably personal bond with St. Carlo Acutis, a connection sparked by Caroline's mother, a leukemia survivor of 30 years who received a relic of Carlo from a pilgrimage to Italy. Prayer cards sat by Robert's bedside. When Robert had to wear his medication backpack for 28 days straight twice, even while sleeping, the famous image of Carlo with his backpack felt like a mirror.\n\n\"Carlo is my friend,\" Robert says, and whenever he spots a picture of the holy teen, who was canonized in 2025, he'll pray, \"St. Carlo, pray for me.\"\n\nFaith became part of his routine, too. Before appointments, Caroline prayed the Litany of Saints in the car and blessed him with holy water and holy oil, so much so that, now, if he hears the chant or sees a bottle, he thinks it must be treatment time.\n\n## A hero's send-off\n\nRobert finished his final dose of chemotherapy in July and turned the page with a new chapter ahead at St. Luke Academy in Long Valley, New Jersey, where teachers and Father Michael Szwarc organized a prayerful blessing and a schoolwide \"clap-out.\" For Father Szwarc, who lost his own father to lung cancer at age 59, watching the young community rally around Robert was a living witness of the Gospel.\n\n\"I was especially happy to have the opportunity to pray for Robert and to witness the support and care shown by his friends and teachers in our St. Luke Academy. It was truly inspiring,\" Father Szwarc said.\n\nHe added: \"Having faith does not necessarily make suffering disappear, but it gives us strength to walk through it. It also reminds us that we belong to a community of believers who are called to support one another, to pray together, and to carry one another's burdens.\"\n\n## Cling to Jesus\n\nCaroline's advice to other parents is simple: \"Even when you feel like you're so completely alone, and nobody could possibly understand what you're going through, as long as you just cling to God, and cling to Jesus, and cling to the saints, you feel less alone.\"\n\nJesus Himself spoke tenderly of the youngest among us: \"Take heed that you do not despise one of these little ones, for I say to you that in heaven their angels always see the face of My Father who is in heaven\" (Matthew 18:10, NKJV).\n\nThis Christmas, pray for Robert, for Caroline and his family, and for every family spending the holidays beside a hospital bed, that they, too, would feel less alone.",
+      "pull_quote": "Carlo is my friend.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "Robert (RJ) Meade, 3, clean bill of health after two-year acute leukemia battle; diagnosed at 15 months; rosary; St. Carlo Acutis; final chemotherapy in July; St. Luke Academy in Long Valley, N.J.; Caroline and Fr. Szwarc quotes",
+          "source": "National Catholic Register",
+          "url": "https://www.ncregister.com/features/little-robert-cancer-st-carlo-acutis",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Matthew 18:10 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+18%3A10&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/little-robert-meade-leukemia-st-carlo-acutis-christmas-clean-bill.jpg",
+        "alt": "FNN graphic: Carlo Is My Friend",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "After two years of leukemia, 3-year-old Robert heads into Christmas with a clean bill of health, and a friend in St. Carlo Acutis: \"Carlo is my friend.\"",
+        "caption": "CARLO IS MY FRIEND"
+      }
+    },
+    {
+      "slug": "jharkhand-deepatoli-christian-family-christmas-gathering-attacked",
+      "date": "2026-12-21",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"We Did Not Say a Word\": The Only Christian Family in a Jharkhand Village Says a Mob Broke Up Its Christmas Gathering",
+      "deck": "Churchgoers had gathered for a small Christmas celebration on Dec. 1. After a video surfaced, police registered a case against the alleged attackers.",
+      "byline": "By FNN Desk",
+      "body": "Earlier this month, the only Adivasi Christian family in a Jharkhand village organised a pre-Christmas gathering at their home, The Indian Express reported on Monday, Dec. 21.\n\n\"We were sitting down to eat around 9 pm when they came and told us to come outside. They abused us and assaulted us. We did not say a word,\" Meena Devi told The Indian Express.\n\nThe allegations in the case have not been tested in court, and police say the investigation is continuing.",
+      "full_body": "Christmas is four days away. In a village in eastern India, one Christian family is spending Advent remembering the night its own small Christmas celebration was broken up.\n\nEarlier this month, the only Adivasi Christian family in a Jharkhand village organised a pre-Christmas gathering at their home, The Indian Express reported on Monday, Dec. 21.\n\nA group of people, who police suspect are linked to a right-wing group, allegedly barged into their home in Deepatoli village and accused them of religious conversion, the newspaper reported. They allegedly thrashed the family members and a pastor who had been invited for the celebration, besides filing an FIR, a police complaint, against the family.\n\nNow, with a video of the incident surfacing 10 days later, an FIR has been registered against the assailants.\n\n## A small celebration\n\nMeena Devi, a member of the family that was targeted, said a few churchgoers had gathered at their home for a small Christmas celebration on December 1. They had spent the day working in their fields and began the gathering around 6-6.30 pm, which ended by 8.30 pm.\n\n\"We were sitting down to eat around 9 pm when they came and told us to come outside. They abused us and assaulted us. We did not say a word,\" Meena Devi told The Indian Express.\n\nThe family had prepared boiled chicken, rice and dal for the gathering, she said. Two men, including a pastor and the driver of a vehicle brought for the celebration, were allegedly beaten up. The family also alleged that videos of the assault were forcibly deleted.\n\n\"Those leading the group were non-tribals. We only know that they were from a right-wing outfit but could not verify the organisation,\" she said.\n\n## Pressure to stay quiet\n\nDevi alleged the family had faced harassment earlier as well, including being denied access to the village's public water source before the Covid-19 lockdown. \"We have since been using a tap installed at our home. Some of the men involved in the incident had harassed us in the past as well,\" she claimed.\n\nThe family said it tried to file an FIR on December 2 but faced pressure to withdraw the complaint. The FIR was eventually registered on December 12 by Devi's husband, Vijay Lohra.\n\n## \"Only celebrating Christmas\"\n\nPastor Durga Nayak, who was present at the gathering, said the family had been following Christianity for more than a decade and denied allegations of conversion. He said they had no intention of converting anyone and were only celebrating Christmas with members of the church when the group arrived.\n\nNayak said another pastor was assaulted, along with the driver of a vehicle brought for the gathering. \"The vehicle, which bore a Tamil Nadu registration number, was a mobile stage used for the Christmas celebration,\" he said, adding that it had valid registration and other documents.\n\n## What police say\n\nA Sub-Inspector of Kolebira police station told The Indian Express that the police had not found any evidence of religious conversion so far. \"We are investigating the matter. There was also an FIR against the family on the allegation of conversion. However, we have not received any evidence of conversion so far. No one from the village has approached us alleging that they were forcibly asked to convert,\" the officer said.\n\nJharkhand State Minorities Commission Vice-Chairperson Pranesh Solomon told the newspaper that the commission would look into the case and take action against those involved in harassing the family.\n\nNo arrest has been made so far.\n\nThe allegations in the case have not been tested in court, and police say the investigation is continuing.\n\n## Near to the brokenhearted\n\nA family gathered to celebrate the birth of Jesus, and says it was met with abuse and blows. Yet the words of Scripture still stand over homes like theirs: \"The Lord is near to those who have a broken heart, And saves such as have a contrite spirit\" (Psalm 34:18, NKJV).\n\nAs Christmas approaches, pray for the Christian family in Deepatoli, for the pastors who were with them, and for believers across India who gather quietly in homes to worship Christ. Pray that the investigation is fair, that the family is protected, and that they can celebrate the birth of the Savior in peace.",
+      "pull_quote": "We did not say a word.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Only Adivasi Christian family in Deepatoli village, Jharkhand; Dec. 1 pre-Christmas gathering; alleged assault and conversion accusation; video surfaced; FIR against assailants; family FIR Dec. 12 by Vijay Lohra; police found no evidence of conversion so far; no arrest",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/pre-christmas-dinner-christian-family-jharkhand-village-attacked-11014882/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Psalm 34:18 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+34%3A18&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jharkhand-deepatoli-christian-family-christmas-gathering-attacked.jpg",
+        "alt": "FNN graphic: We Did Not Say a Word",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The only Christian family in a Jharkhand village says a mob broke up its Dec. 1 Christmas gathering. Police registered a case against the alleged attackers.",
+        "caption": "WE DID NOT SAY A WORD"
+      }
+    },
+    {
+      "slug": "dikachi-ududo-finals-mvp-jesus-christ-did-everything-psalm-40",
+      "date": "2026-12-21",
+      "section": "faith",
+      "kicker": "Young Christian Leaders",
+      "headline": "\"Jesus Christ Did Everything\": Nigeria's Dikachi Ududo Wins Finals MVP in Manila and Recites Psalm 40 to a Packed Arena",
+      "deck": "The 22-year-old UP center missed a whole season to injury. On Saturday he helped win the title, then told the crowd, \"don't look at me.\"",
+      "byline": "By FNN Desk",
+      "body": "The arena was packed, the title was won, and the best player in the championship series had a microphone in front of him. He used it to talk about Jesus.\n\nUniversity of the Philippines big man Dikachi Ududo credited his faith in Jesus Christ after being named Finals Most Valuable Player of UAAP Season 89, capping the Fighting Maroons' championship campaign, Fastbreak reported on Dec. 19.\n\n\"And, uh, I just wanna say, don't look at me. I didn't do anything to change my life. Jesus Christ did everything,\" he added.",
+      "full_body": "The arena was packed, the title was won, and the best player in the championship series had a microphone in front of him. He used it to talk about Jesus.\n\nUniversity of the Philippines big man Dikachi Ududo credited his faith in Jesus Christ after being named Finals Most Valuable Player of UAAP Season 89, capping the Fighting Maroons' championship campaign, Fastbreak reported on Dec. 19. (ABS-CBN spells his surname Ududo; Fastbreak spells it Udodo.)\n\nUdudo earned the individual distinction after helping UP defeat Far Eastern University, 77-74, in a thrilling Game 3 to secure the men's basketball championship on Saturday night.\n\n## \"All of you know my story\"\n\n\"First of all, this win means everything to me because my Lord and Savior, Jesus Christ, has given me this opportunity. Hey, hey, all of you know my story. All of you know this thing,\" Ududo said in a televised post-game interview, according to Fastbreak.\n\nABS-CBN reported that the 22-year-old Ududo had emerged as UP's most consistent performer in the series, putting up 15.0 points and 12.0 rebounds across the three games while shooting 68% from the field. In the do-or-die game, he tallied 13 points, 10 rebounds, three steals, and two blocks. The deciding Game 3 was played in front of a crowd of over 23,000 fans at the Araneta Coliseum.\n\nThe feat capped a memorable campaign for the Nigerian, who had been a back-up when UP won the UAAP crown in Season 87, then missed Season 88 due to injury. In Season 89 he showed tremendous grit and fighting spirit to emerge as the coaching staff's choice to play in crucial contests. He had already cemented his place in UP lore in the Final 4, when his putback lifted them to a 71-69 win over erstwhile defending champion De La Salle University.\n\n## \"Don't look at me\"\n\nThe UP center stressed that he did not take sole credit for the transformation in his life, instead giving all the glory to God, Fastbreak reported.\n\n\"And, uh, I just wanna say, don't look at me. I didn't do anything to change my life. Jesus Christ did everything,\" he added.\n\nABS-CBN quoted the same moment: \"I just want to say — I didn't do anything to change my life story. Jesus Christ did everything,\" he added, crediting his faith for the strength to battle through adversity.\n\n## Psalm 40\n\nThen Ududo recited Scripture.\n\n\"This is Psalm 40. I waited patiently for the Lord. He turned to me and He heard my cry. He lifted me up from the slimy pit out of the modern mire. He set my feet on the rock and gave me a fair place to stand. He put a new song in my mouth and gave more praise to my God,\" Ududo said, according to Fastbreak.\n\n\"Many will say, here, I put the trust in the Holy Spirit,\" he added.\n\nIn the New King James Version, the psalm reads: \"I waited patiently for the Lord; And He inclined to me, And heard my cry. He also brought me up out of a horrible pit, Out of the miry clay, And set my feet upon a rock, And established my steps. He has put a new song in my mouth—Praise to our God; Many will see it and fear, And will trust in the Lord\" (Psalm 40:1-3).\n\nA young man who sat on the bench, then lost a season to injury, then came back to lead his team to a title, chose to describe his journey in the words of a psalm about waiting on the Lord.\n\n## A new song\n\nFastbreak reported that UP claimed its fifth UAAP men's basketball title and third crown in the last six seasons.\n\nFor Christian families watching with their children, Ududo's interview was a reminder that faith is not something to tuck away when the cameras turn on. A 22-year-old from Nigeria, playing in the Philippines, stood at the peak of his young career and pointed past himself.\n\nScripture encourages that same steady faithfulness: \"And let us not grow weary while doing good, for in due season we shall reap if we do not lose heart\" (Galatians 6:9, NKJV).\n\nThis Christmas, give thanks for young athletes who are not ashamed of Jesus, and pray that more of them will use their biggest moments to point to Him.",
+      "pull_quote": "I didn't do anything to change my life. Jesus Christ did everything.",
+      "record": [
+        {
+          "date": "2026-12-19",
+          "label": "Ududo (Fastbreak spelling \"Udodo\") named Finals MVP after UP beat FEU 77-74 in Game 3; post-game interview quotes including Psalm 40; UP's fifth UAAP men's title",
+          "source": "Fastbreak",
+          "url": "https://fastbreak.com.ph/finals-mvp-dikachi-udodo-dedicates-uaap-title-to-jesus-christ/sports-galore/",
+          "role": null
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Ududo, 22, Nigerian; series averages; Game 3 stats; over 23,000 at Araneta Coliseum; backup in Season 87, missed Season 88 injured; Final 4 putback vs. De La Salle; \"Jesus Christ did everything\"",
+          "source": "ABS-CBN Sports",
+          "url": "https://www.abs-cbn.com/sports/basketball/2026/12/19/uaap-up-s-dikachi-ududo-comes-full-circle-with-finals-mvp-award-1943",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Psalm 40:1-3 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+40%3A1-3&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Galatians 6:9 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A9&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dikachi-ududo-finals-mvp-jesus-christ-did-everything-psalm-40.jpg",
+        "alt": "FNN graphic: Jesus Christ Did Everything",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Named UAAP Finals MVP, UP's Dikachi Ududo told the crowd: \"don't look at me. I didn't do anything to change my life. Jesus Christ did everything.\"",
+        "caption": "JESUS CHRIST DID EVERYTHING"
       }
     },
     {
