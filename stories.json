@@ -1,9 +1,303 @@
 {
-  "edition": "2026-12-21-am",
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T04:40:58-05:00",
-  "lead": "turning-point-usa-americafest-19-adults-removed-hotel-rooms-vance-heckled-code-of-conduct",
+  "edition": "2026-12-22-am",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T04:45:55-05:00",
+  "lead": "spacex-shares-land-9-million-kids-trump-accounts-musk-every-month-christmas-early",
   "stories": [
+    {
+      "slug": "spacex-shares-land-9-million-kids-trump-accounts-musk-every-month-christmas-early",
+      "section": "freedom",
+      "kicker": "Elon Musk · Trump Accounts",
+      "headline": "Christmas Came Early: SpaceX Shares From Musk and SpaceX Land in More Than 9 Million Kids' Trump Accounts",
+      "deck": "Each claimed account got two shares, one from SpaceX and one from Musk. He says newly signed-up children will get two shares every month.",
+      "body": "Two shares of SpaceX stock have been deposited into the Trump Accounts of more than 9 million children, the Treasury Department announced Monday, CBS News reported, one from Musk and one from SpaceX. The White House said more than $13 billion has been deposited into Trump Accounts since July 4.\n\n\"Every month, as more children are signed up with accounts, they will each receive two SpaceX shares,\" Musk wrote on X. Treasury Secretary Scott Bessent said Musk's gift helps fulfill \"the founding ambition of Trump Accounts: that every American can be a shareholder.\"",
+      "pull_quote": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "\"Two shares of SpaceX stock have been deposited into the Trump Accounts of more than 9 million children, the Treasury Department announced Monday... Trump Accounts that are currently active each received one share donated by Elon Musk and one from SpaceX.\" Roughly 70 million U.S. children eligible; if all are claimed, the donation would exceed $21 billion; total deposited $13 billion since July 4; Bessent: \"Elon Musk's powerful gift helps to fulfill the founding ambition of Trump Accounts: that every American can be a shareholder.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "White House release: \"Elon Musk and SpaceX have generously deposited SpaceX shares into more than 9 million claimed Trump Accounts. With this gift, more than $13 billion has been deposited into Trump Accounts since July 4, 2026.\" More than 70 million children have a Trump Account in their name.",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Musk on X (11:31 AM ET Dec. 21): \"Every month, as more children are signed up with accounts, they will each receive two SpaceX shares\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135050659636400221",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "App message: \"Rockets and spaceships built to take us to other planets. Starlink satellites in space connecting people all around the world.\" \"Super intelligence from Grok advancing scientific discoveries. All of which will deliver a more exciting future, and you now own a part of it.\" If all eligible children get shares, about $20 billion.",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/21/us-news/elon-musk-drops-20b-gift-into-trump-accounts-for-americas-kids-as-parents-urged-to-sign-up-for-free-money/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "One share from SpaceX, the second from Musk's personal holdings; Goldman Sachs waiver effective Dec. 18; stock opened at $154.92 Monday, nearly $310 per account",
+          "source": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/americas-children-get-a-christmas-present-from-elon-musk-four-days-early",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-shares-land-9-million-kids-trump-accounts-musk-every-month-christmas-early.jpg",
+        "alt": "FNN graphic: SpaceX shares land in kids' Trump Accounts",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX shares from Elon Musk and SpaceX landed in more than 9 million kids' Trump Accounts. Musk: \"Every month, as more children are signed up with accounts, they will each receive two SpaceX shares.\"",
+        "caption": "SPACEX SHARES LAND IN 9 MILLION KIDS' ACCOUNTS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "starship-flight-16-booster-23-caught-first-v3-booster-ship-43-orbit-catch-attempt-tuesday",
+      "section": "freedom",
+      "kicker": "SpaceX · Starship",
+      "headline": "Caught: SpaceX Grabs Booster 23 on Starship Flight 16, the First Third-Generation Booster Recovered",
+      "deck": "A day after a ground-side leak scrubbed the first try, the booster came back to the tower arms. Ship 43 is due back Tuesday for a catch attempt.",
+      "body": "SpaceX caught the Super Heavy booster on Starship Flight 16 Monday, about 6.5 minutes after liftoff from Pad 2 at 4:13 p.m. ET, Spaceflight Now reported. It was the first time SpaceX recovered a third-generation booster. It came a day after a ground-side propellant leak scrubbed Sunday's try.\n\n\"We caught the Booster!!\" Musk wrote on X. Later: \"What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species.\"\n\nShip 43 deployed 24 Starlink satellites and is set to try a tower catch Tuesday afternoon.",
+      "pull_quote": "We caught the Booster!!",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Update Dec. 21, 4:41 p.m. EST: SpaceX caught the Super Heavy booster; catch about 6.5 minutes after liftoff from Pad 2 at 3:13 p.m. CST (4:13 p.m. EST); first time it recovered a third-generation booster; 'significant leak' scrubbed Sunday; Musk quote on catching both; 24 Starlink V3 satellites deployed; hopes to repeat the ship catch Tuesday afternoon",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Musk on X (4:24 PM ET Dec. 21): \"We caught the Booster!! 🚀🚀❤️❤️\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135124215925707195",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Musk on X (5:58 PM ET Dec. 21): \"What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135148038163190229",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Booster separated 2min 28s into the flight; settled in the capture arms 6min 30s in; upper stage to remain in orbit about 21h before returning; SpaceX will attempt to capture Starship",
+          "source": "FlightGlobal",
+          "url": "https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/starship-flight-16-booster-23-caught-first-v3-booster-ship-43-orbit-catch-attempt-tuesday.jpg",
+        "alt": "FNN graphic: Booster 23 caught",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX caught Booster 23 on Starship Flight 16, the first third-generation booster recovered. Musk: \"We caught the Booster!!\" Ship 43 is due back Tuesday.",
+        "caption": "BOOSTER 23 CAUGHT ON FLIGHT 16"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "vance-wins-americafest-2028-straw-poll-44-percent-under-30-rubio-hecklers",
+      "section": "freedom",
+      "kicker": "AmericaFest",
+      "headline": "Still First: Vance Wins the AmericaFest 2028 Straw Poll With 44%, and Voters Under 30 Back Him 2-to-1 Over Rubio",
+      "deck": "The poll was taken the same Saturday that hecklers repeatedly interrupted his speech. His support is down from 84% last year; Rubio took 30%.",
+      "body": "Vice President JD Vance was the clear winner of the 2028 presidential straw poll at Turning Point USA's AmericaFest, taking 44 percent despite coordinated opposition from some attendees, Breitbart reported. Secretary of State Marco Rubio followed with 30 percent.\n\nLast year Vance took 84 percent. The pollster, Rich Baris of Big Data Poll, said Vance's \"strength among Millennials and Gen Z offset a new preference for Secretary Rubio among Boomers.\" Respondents under 30 backed Vance over Rubio 46 percent to 22 percent.\n\nThe poll was taken Saturday, the day hecklers repeatedly interrupted Vance's speech.",
+      "pull_quote": "Vice President Vance's strength among Millennials and Gen Z offset a new preference for Secretary Rubio among Boomers.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Vance \"the clear winner\" with 44 percent \"despite the weekend being filled with coordinated opposition from some attendees\"; Rubio 30, DeSantis 9, McEntee 7; last year 84 percent; Baris quote; under 30 backed Vance over Rubio 46 to 22; poll taken Saturday as speech interrupted",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/21/jd-vance-wins-turning-point-usa-2028-americafest-presidential-straw-poll-despite-coordinated-opposition/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Vance 44%, Rubio 30%, DeSantis 9%, McEntee 7%; last year Vance 84%, Rubio 5%; under 30 Vance over Rubio 46%-22%; Baris quote; taken Saturday, same day speech repeatedly interrupted",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Vance led with 44%, Rubio 30%; support fell by nearly half from 84% a year ago; Baris quote; under 30 46% to 22%",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/vance-wins-americafest-2028-straw-poll-44-percent-under-30-rubio-hecklers.jpg",
+        "alt": "FNN graphic: Vance wins AmericaFest straw poll",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "JD Vance won the AmericaFest 2028 straw poll with 44%, ahead of Marco Rubio at 30%. Voters under 30 backed Vance 46% to 22%, on the same day hecklers interrupted his speech.",
+        "caption": "VANCE WINS AMERICAFEST STRAW POLL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "healey-administration-pension-full-funding-target-2036-to-2039-277-million-33-billion-unfunded",
+      "section": "freedom",
+      "kicker": "Massachusetts · Pensions",
+      "headline": "The Finish Line Keeps Moving: Healey's Administration Pushed the Pension Target From 2036 to 2039, Freeing $277 Million",
+      "deck": "In 1988 the state set 2028 as its deadline to fully fund pensions. A new report says the major plans were $33.3 billion short in 2025.",
+      "body": "In 1988, Massachusetts set a deadline to fully fund its pensions by 2028. Lawmakers later pushed it to 2030, then 2040, a Fiscal Alliance Foundation report says.\n\nIn January 2026, the Healey administration moved the full-funding target for the state and teachers' retirement systems from 2036 to 2039, cutting the fiscal 2027 pension payment by about $277 million, the report says. The state's major pension plans were $33.3 billion short in 2025.\n\n\"The finish line has also kept moving,\" the report says. S&P Global says the state hasn't paid its full required contribution in any year since 2011.",
+      "pull_quote": "The finish line has also kept moving.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Report \"Bay State Delay: On Pension Payments, Politicians Kick the Can Down Beacon Street\": 1988 law to pay off unfunded liability by 2028; \"The full-funding deadline was 2028 until lawmakers pushed it to 2030 in 2009, then to 2040 in 2010.\" \"In January 2026, the Healey administration moved the full-funding target for the Massachusetts State and Teachers' Retirement Systems from 2036 to 2039, which cut the fiscal 2027 pension payment by about $277 million.\" \"The finish line has also kept moving.\" S&P Global: paid less than actuarially required contribution every year since 2011.",
+          "source": "Fiscal Alliance Foundation / Open the Books (report PDF)",
+          "url": "https://fiscalalliancefoundation.org/assets/posts/bay-state-delay-report.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Mass Daily News (page dated Monday, Dec. 21; URL dated Dec. 11): major pension plans carried $33.3 billion in unfunded liabilities in 2025; Healey budget chief Matthew Gorzkowicz called it \"a breakthrough achievement in the Commonwealth's pension funding policies,\" according to State House News Service as cited by Mass Daily News; Healey's press office did not respond to a request for comment",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/11/massachusetts-pension-shortfall-33-billion-healey-report",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-administration-pension-full-funding-target-2036-to-2039-277-million-33-billion-unfunded.jpg",
+        "alt": "FNN graphic: Massachusetts pension finish line keeps moving",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "In 1988 Massachusetts set 2028 to fully fund its pensions. In January the Healey administration moved its target from 2036 to 2039, freeing about $277 million, with $33.3 billion still unfunded.",
+        "caption": "THE PENSION FINISH LINE KEEPS MOVING"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "boston-public-schools-15-million-projected-deficit-2000-fewer-students-bloom-memo",
+      "section": "freedom",
+      "kicker": "Massachusetts · Boston Schools",
+      "headline": "2,000 Fewer Students, a $15 Million Hole: Boston Public Schools Projects a Deficit as Payroll Runs Over",
+      "deck": "Finance chief David Bloom told the School Committee the projection is $14,994,004, with $11.7 million of it in personnel.",
+      "body": "Boston Public Schools has about 2,000 fewer students than a year ago and is still on track to blow through its budget by $15 million, Mass Daily News reported.\n\nIn a Dec. 16 memo, Chief Financial Officer David Bloom wrote that as of October the report \"indicates a potential deficit of $14,994,004.\" He cited \"a sustained increase in our fill rate for positions and higher than expected costs for leaves and subs\" behind a projected personnel deficit of $11,681,215.\n\nThe district says it projects most costs at the high end early in the year.",
+      "pull_quote": "As of October 2026, the report indicates a potential deficit of $14,994,004.",
+      "record": [
+        {
+          "date": "2026-12-16",
+          "label": "Bloom memo to Boston School Committee, FY27 October Budget Update: \"As of October 2026, the report indicates a potential deficit of $14,994,004.\" \"Due to a sustained increase in our fill rate for positions and higher than expected costs for leaves and subs we are projecting an overall personnel deficit of $11,681,215.\" \"We take a conservative approach to projecting costs early in the fiscal year, projecting most costs at the high end of the likely range.\"",
+          "source": "Boston Public Schools Finance Department (memo PDF)",
+          "url": "https://resources.finalsite.net/images/v1797264334/bostonpublicschoolsorg/pzxacrr7joz3p0bfzg1h/FY27OctoberMBUMemo.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "\"Boston Public Schools has about 2,000 fewer students than it did a year ago, and it's still on track to blow through its budget by $15 million.\" Enrollment chart: 44,846 students this October, down from 46,824 a year earlier; nearly $11.7 million of the projected deficit is personnel",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/20/boston-public-schools-budget-deficit-15-million-payroll",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/boston-public-schools-15-million-projected-deficit-2000-fewer-students-bloom-memo.jpg",
+        "alt": "FNN graphic: Boston schools projected deficit",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Boston Public Schools has about 2,000 fewer students than a year ago and projects a $14,994,004 deficit, $11.7 million of it in personnel, the district's finance chief told the School Committee.",
+        "caption": "FEWER STUDENTS, $15 MILLION PROJECTED DEFICIT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "democratic-governors-northeast-opt-into-trump-education-freedom-tax-credit-sherrill-new-jersey",
+      "section": "freedom",
+      "kicker": "School Choice",
+      "headline": "Not Leaving Money on the Table: New Jersey's Democratic Governor Opts Into Trump's Scholarship Tax Credit",
+      "deck": "Mikie Sherrill follows New York, Connecticut and Pennsylvania. The Jan. 1 opt-in deadline decides whether a state's students can get the scholarships.",
+      "body": "New Jersey Gov. Mikie Sherrill opted the Garden State into a federal \"education freedom\" tax credit program championed by President Trump on Monday, the New York Post reported. \"I'm not leaving money on the table that could benefit New Jersey families,\" she said in a statement.\n\nWith New York Gov. Kathy Hochul's earlier decision to join, the Democratic governors of New York, New Jersey, Connecticut and Pennsylvania have all now signed on, Fox News reported. Nationally, New Jersey joins 34 other states and Washington, D.C., ahead of the Jan. 1 opt-in deadline.",
+      "pull_quote": "I'm not leaving money on the table that could benefit New Jersey families.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Sherrill opted New Jersey into the federal \"education freedom\" tax credit program; \"I'm not leaving money on the table that could benefit New Jersey families\"; sixth Democratic governor to opt in; credit up to $1,700 annually or $3,400 joint filers; governors have until year's end to decide for 2027",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/21/us-news/gov-sherrill-opts-nj-into-into-trump-freedom-scholarships-for-students/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "\"With New York Gov. Kathy Hochul's earlier decision to join, the Democratic governors of New York, New Jersey, Connecticut and Pennsylvania have all now signed on\"; \"Nationally, New Jersey joins 34 other states and Washington, D.C., ahead of the Jan. 1 opt-in deadline.\" Credit up to $1,700; students receive scholarships only if their state formally opts in by Jan. 1",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/democratic-governors-opting-trump-education-tax-program-after-others-reject",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/democratic-governors-northeast-opt-into-trump-education-freedom-tax-credit-sherrill-new-jersey.jpg",
+        "alt": "FNN graphic: Northeast Democratic governors opt in",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "New Jersey Gov. Mikie Sherrill opted into Trump's scholarship tax credit: \"I'm not leaving money on the table that could benefit New Jersey families.\"",
+        "caption": "NORTHEAST DEMOCRATS OPT INTO TRUMP SCHOLARSHIP CREDIT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "abc-world-news-tonight-skips-spacex-shares-trump-accounts-cbs-nbc-report-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Buried",
+      "headline": "Buried: ABC's World News Tonight Left Out the SpaceX Shares Landing in Kids' Trump Accounts, NewsBusters Found",
+      "deck": "CBS and NBC covered the deposits on Monday night. NewsBusters says ABC ran JonBenet Ramsey, Heather Locklear and box office instead.",
+      "body": "ABC's \"World News Tonight\" refused to report on the Trump accounts at all, leaving that story completely out of their D.C. coverage, NewsBusters reported. CBS and NBC covered it: CBS anchor Tony Dokoupil told viewers Elon Musk and SpaceX \"have begun gifting shares of company stock to the so-called Trump Accounts for children.\"\n\nNewsBusters said ABC filled the time with stories including the 30th anniversary of the murder of JonBenet Ramsey and weekend box office results.\n\nThe White House said SpaceX shares were deposited into more than 9 million claimed Trump Accounts.",
+      "pull_quote": "World News Tonight refused to report on the Trump accounts at all.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "NewsBusters (Jorge Bonilla): \"World News Tonight refused to report on the Trump accounts at all, leaving that story completely out of their D.C. coverage.\" CBS Evening News transcript: Dokoupil: \"Elon Musk and SpaceX have begun gifting shares of company stock to the so-called Trump Accounts for children.\" ABC stories listed include JonBenet Ramsey anniversary and \"Avengers: Doomsday\" box office.",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/22/trump-deranged-abc-world-news-tonight-refuses-report-free-money",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "White House: \"Elon Musk and SpaceX have generously deposited SpaceX shares into more than 9 million claimed Trump Accounts.\"",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/abc-world-news-tonight-skips-spacex-shares-trump-accounts-cbs-nbc-report-media-watch.jpg",
+        "alt": "FNN graphic: ABC skips Trump Accounts story",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Media Watch: NewsBusters found ABC's World News Tonight left out the SpaceX shares deposited into kids' Trump Accounts, while CBS and NBC covered them.",
+        "caption": "BURIED: ABC SKIPS THE SPACEX SHARES STORY"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-22"
+    },
     {
       "slug": "turning-point-usa-americafest-19-adults-removed-hotel-rooms-vance-heckled-code-of-conduct",
       "section": "freedom",
@@ -18528,6 +18822,255 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-joey-alva-usc-father-son-charlie-brought-me-to-god",
+      "date": "2026-12-22",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"Charlie Brought Me to God\": The USC Son Who Argued With His Liberal Dad, and the Faith He Found After Charlie",
+      "deck": "At a USC open mic, Charlie told a divided father and son never to let politics come between them. Later, Joey said that day led him to Jesus.",
+      "byline": "By FNN Desk",
+      "body": "A young man stepped up to the open mic with his father beside him. \"Hello guys, my name is Joey,\" he said. \"I brought my father with me. He's a very liberal father.\" Then he named the problem: \"Our family's divided. We're divided the same way the nation is divided.\"\n\n\"here's what I'll just say in closing guys is that never let politics get in the way of the beautiful relationship between Father and Son,\" Charlie said.\n\nJoey answered: \"I'll tell you this. I'll tell you, Charlie brought me to God. Charlie helped me find Jesus Christ.\"",
+      "full_body": "Some of Charlie Kirk's most memorable campus moments were family conversations that happened in front of a microphone.\n\nOne came at the University of Southern California, at what Charlie called, at the start of the video, the \"first time here at USC.\" Charlie Kirk's official YouTube channel posted the exchange on April 2, 2025.\n\n## A father, a son and a divided house\n\nA young man stepped up to the open mic with his father beside him. \"Hello guys, my name is Joey,\" he said. \"I brought my father with me. He's a very liberal father.\" Then he named the problem: \"Our family's divided. We're divided the same way the nation is divided.\"\n\nJoey, who said he was conservative, reached for Abraham Lincoln: \"A nation divided against itself will not stand.\" And he added his own line: \"Neither will a family divided against itself.\"\n\nThen Charlie asked the father a simple question: \"why do you think your son is conservative?\" The father answered, \"I have no clue.\"\n\nCharlie did not let that pass. \"You as a father should listen to your son,\" he said. When Joey began to describe his father's views in less than flattering terms, Charlie stopped him: \"don't antagonize you have to honor your parents don't antagonize them.\"\n\nJoey answered, \"I do respect my father and I love him.\" Charlie pressed the point both ways: \"and you should honor him and you should also love your son and see where he's coming from.\"\n\n## \"Never let politics get in the way\"\n\nCharlie suggested the two men might see government through different generations of experience. But his closing counsel was serious, and it was about the family, not the argument.\n\n\"here's what I'll just say in closing guys is that never let politics get in the way of the beautiful relationship between Father and Son,\" he said.\n\nHe asked the son to understand that his father came \"from a different generational perspective,\" asked the father to consider that his son was \"growing up in a different circumstance than I ever would,\" and ended with a hope: \"I hope you guys will stay close together.\"\n\nUnderneath the politics, Charlie believed the home mattered more than the argument. Scripture says: \"Honor your father and your mother, that your days may be long upon the land which the Lord your God is giving you\" (Exodus 20:12, NKJV).\n\n## What God did with that conversation\n\nThe story did not end at the microphone.\n\nAfter Charlie was assassinated on Sept. 10, 2025, Christians gathered to pray. At a prayer and worship vigil for Charlie, a worship leader named Joel Mott introduced a young man to the camera. The video, posted Sept. 21, 2025, on the YouTube channel Busy 4 the Lord, is titled \"Joey from USC who talked with Charlie Kirk on campus gives his life to Christ!\"\n\n\"I'm here with my new friend Joey,\" Mott said, \"And he was right here on the campus of USC back in March when Charlie was here and had one of the most powerful conversations that actually blew up and went across the world.\" Then he asked, \"But what did God do with that conversation?\"\n\nJoey answered: \"I'll tell you this. I'll tell you, Charlie brought me to God. Charlie helped me find Jesus Christ.\"\n\nHe continued: \"If it not been for if it not been for Charlie on this campus, I would have never I would never be here. I would never have found Jesus. I have devoted my life to Christ because of the love of Charlie, and I am so grateful.\" (The wording follows the video's automatic transcript.)\n\nThe Brazilian Christian outlet Guiame, reporting the testimony on Sept. 22, 2025, identified the young man as Joey Alva and described the vigil where he spoke. Its account matches the video.\n\nMott closed with a charge: \"Together, we're going to pick up the mic. We're gonna carry on the legacy of Charlie Kirk and stand for truth.\"\n\n## A seed planted in a family argument\n\nA son and his father came to a campus event divided by politics. Charlie listened to both, would not let either mock the other, and told them their relationship was worth more than any political fight. Later, after Charlie was killed, the son said that encounter had brought him to God.\n\nCharlie could not have known that day what the conversation would become. That is how God often works: a word spoken in love, a family pointed back toward each other, and a heart opened to Jesus.\n\nAs families gather for Christmas, some carrying their own divides, Charlie's counsel is worth hearing again. And pray for Erika Kirk and her children, who carry Charlie's faith into another Christmas.",
+      "pull_quote": "Charlie brought me to God. Charlie helped me find Jesus Christ.",
+      "record": [
+        {
+          "date": "2025-04-02",
+          "label": "USC open mic exchange between Charlie Kirk and Joey and his father; \"never let politics get in the way\"; \"honor your parents\"; \"first time here at USC\"",
+          "source": "Charlie Kirk (YouTube)",
+          "url": "https://www.youtube.com/watch?v=LMFPuIeqPTU",
+          "role": null
+        },
+        {
+          "date": "2025-09-21",
+          "label": "Joey at USC vigil for Charlie Kirk: \"Charlie brought me to God\"; Joel Mott closes with \"pick up the mic\"",
+          "source": "Busy 4 the Lord (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Du2IgJzHPmw",
+          "role": null
+        },
+        {
+          "date": "2025-09-22",
+          "label": "Identifies the young man as Joey Alva; USC in March; vigil testimony (Portuguese)",
+          "source": "Guiame",
+          "url": "https://guiame.com.br/gospel/noticias/aluno-que-esteve-em-debate-com-charlie-aceita-jesus-ele-me-levou-cristo.html",
+          "role": null
+        },
+        {
+          "date": "2025-09-23",
+          "label": "Joey Alva testimony after tribute event; USC in March (Portuguese)",
+          "source": "BataNews",
+          "url": "https://www.batanews.com.br/noticia/102497/aluno-que-debateu-com-charlie-kirk-aceita-jesus",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Exodus 20:12 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A12&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-joey-alva-usc-father-son-charlie-brought-me-to-god.jpg",
+        "alt": "FNN graphic: Charlie Brought Me to God",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "At a USC open mic, Charlie told a divided father and son never to let politics come between them. Later, Joey said that day led him to Jesus.",
+        "caption": "CHARLIE BROUGHT ME TO GOD"
+      }
+    },
+    {
+      "slug": "grayslake-carillon-north-hoa-bible-study-clubhouse-aclj-victory",
+      "date": "2026-12-22",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "Equal Treatment: An Illinois HOA Banned a Wednesday Bible Study, Then Agreed to Treat Every Resident Group Equally",
+      "deck": "For more than two years, neighbors met to read Scripture and pray. After the board shut religious groups out, the ACLJ stepped in and the HOA changed its rules.",
+      "byline": "By FNN Desk",
+      "body": "Every Wednesday morning, neighbors in Grayslake, Illinois, gathered in their clubhouse to open the Bible together.\n\nThey \"would read and discuss Scripture, share prayer requests, and pray together,\" the American Center for Law and Justice said. It began meeting there in 2023.\n\n\"We are pleased to report that the HOA has addressed our concerns and reversed course,\" the ACLJ wrote on Dec. 17. \"Rather than continuing to exclude religious groups from the clubhouse, the HOA has updated its rules and confirmed that all resident-led groups will be treated equally without regard to religion.\"",
+      "full_body": "Every Wednesday morning, a group of neighbors in Grayslake, Illinois, gathered in their community clubhouse to open the Bible together.\n\nThey \"would read and discuss Scripture, share prayer requests, and pray together,\" the American Center for Law and Justice said. The Bible study began meeting there in 2023 and kept meeting for more than two years.\n\nThen, in August 2026, the homeowners association changed course.\n\n## A clubhouse open to some groups, closed to others\n\nThe ACLJ announced on Dec. 17 that the dispute had been resolved. The ACLJ said Carillon promotes its clubhouse as \"a central gathering place where residents and their guests can meet and participate in various activities.\"\n\nThe Bible study was not sneaking in. In an earlier release posted Oct. 1, the ACLJ said its client \"sought permission before the Bible study began meeting there and completed the HOA's required reservation form each year to reserve the space.\" For more than two years, it met \"with the HOA's knowledge and approval.\"\n\n## Why the board changed course\n\nThe October release explained what happened after the Aug. 12 Bible study. HOA management said other residents wanted to use a clubhouse room for an annual Catholic Mass, but the HOA did not want to allow it. Management was concerned that letting the Bible study continue \"could be used to challenge a decision prohibiting the Catholic Mass.\"\n\n\"The HOA's apparent solution was not to treat religious and nonreligious activities equally,\" the ACLJ wrote. Instead, the board moved to ban religious groups.\n\nThe client was later told by the HOA's president that it was the consensus of the Board \"to not allow religious groups to meet in the clubhouse.\" The Bible study stopped meeting there and was removed from the community activities calendar. Meanwhile, the ACLJ said, \"the clubhouse remains available for various secular activities.\"\n\n## The law behind the letter\n\nOn Oct. 1, the ACLJ sent a demand letter to Carillon North, arguing that prohibiting religious groups from using the clubhouse, including the weekly Bible study, violates federal law.\n\nThe law is the Fair Housing Act, which the ACLJ said makes it unlawful to discriminate because of religion in the terms, conditions, or privileges associated with a dwelling or in the provision of services or facilities connected with it. The ACLJ also pointed to federal guidance saying a resident cannot, \"for example, be excluded from reserving a common room for a prayer meeting when that room may be reserved for comparable secular uses.\"\n\nIts December announcement put the principle plainly: \"If an HOA opens its clubhouse to resident-led groups, it cannot exclude a group simply because its members gather to study the Bible, pray, or engage in other religious activities.\"\n\n## The HOA reversed course\n\nThe ending was a good one, and the ACLJ was gracious about it.\n\n\"We are pleased to report that the HOA has addressed our concerns and reversed course,\" the ACLJ wrote on Dec. 17. \"Rather than continuing to exclude religious groups from the clubhouse, the HOA has updated its rules and confirmed that all resident-led groups will be treated equally without regard to religion.\"\n\nThe October release, which now carries an update, says that \"following the ACLJ's demand letter, Carillon North Homeowners' Association has updated its rules and confirmed that all resident-led groups will be treated equally.\" It adds: \"We thank Carillon North for doing the right thing.\"\n\n## Faith belongs in the neighborhood\n\nThis was a fight over a neighborhood clubhouse. The question was whether neighbors who gather to pray could be treated as second-class residents in their own community.\n\n\"Residents should not have to choose between participating in their faith and enjoying the same community facilities available to their neighbors,\" the ACLJ wrote. It added: \"An HOA does not have to sponsor or endorse religious activities to allow residents to use community facilities for those purposes. It simply must avoid discriminating against residents because of their religion.\"\n\nBelievers were not asking for special treatment. They were asking to gather, read the Word and pray, just as their neighbors gather for hobbies and games.\n\nJesus promised His followers something about those gatherings: \"For where two or three are gathered together in My name, I am there in the midst of them\" (Matthew 18:20, NKJV).\n\nAs Christmas approaches, give thanks for a Bible study that was welcomed back to equal treatment, and for an HOA that chose to treat every resident group equally. Pray that more communities learn the same lesson: faith is not a reason to shut the door.",
+      "pull_quote": "all resident-led groups will be treated equally without regard to religion.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "ACLJ announces victory; HOA updated rules so all resident-led groups treated equally without regard to religion; Bible study began 2023, banned August 2026",
+          "source": "American Center for Law and Justice",
+          "url": "https://aclj.org/religious-liberty/victory-hoa-reverses-religious-restrictions-and-agrees-to-treat-all-resident-groups-equally",
+          "role": null
+        },
+        {
+          "date": "2026-10-01",
+          "label": "ACLJ demand letter to Carillon North HOA, Grayslake; reservation forms; Catholic Mass concern; FHA argument; update noting resolution",
+          "source": "American Center for Law and Justice",
+          "url": "https://aclj.org/religious-liberty/hoa-opens-its-clubhouse-to-secular-groups-but-closes-door-on-bible-study-aclj-takes-action",
+          "role": null
+        },
+        {
+          "date": "2026-10-12",
+          "label": "Report on the dispute and demand letter; HOA president quote",
+          "source": "Todd Starnes",
+          "url": "https://www.toddstarnes.com/uncategorized/no-bible-studies-in-clubhouse/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Matthew 18:20 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+18%3A20&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/grayslake-carillon-north-hoa-bible-study-clubhouse-aclj-victory.jpg",
+        "alt": "FNN graphic: Equal Treatment",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An Illinois HOA banned a Wednesday Bible study from its clubhouse. After the ACLJ stepped in, the HOA agreed all resident-led groups will be treated equally.",
+        "caption": "EQUAL TREATMENT"
+      }
+    },
+    {
+      "slug": "corpus-christi-new-life-church-8000-baptized-revival-students",
+      "date": "2026-12-22",
+      "section": "faith",
+      "kicker": "Revival",
+      "headline": "\"We Weren't Giving Him the Room\": A South Texas Revival That Began With One Night of Worship Tops 8,000 Baptisms",
+      "deck": "In 2018, New Life Church in Corpus Christi made room for the Holy Spirit. Now students lead Bible clubs in schools, and young people are being baptized.",
+      "byline": "By FNN Desk",
+      "body": "\"I really sensed that the Holy Spirit wanted to do more, but we weren't giving Him the room to do that,\" said Michael Fehlauer, lead pastor of New Life Church in Corpus Christi, Texas, in an interview with CBN News.\n\nThat was 2018. Eight years later, church leaders say more than 8,000 people have been baptized.\n\nCBN News reported on Dec. 20 that what began as a night of worship \"has grown into a movement reaching college campuses, public schools and homes.\"",
+      "full_body": "It started with a pastor who sensed that God wanted to do more, and a church willing to get out of the way.\n\n\"I really sensed that the Holy Spirit wanted to do more, but we weren't giving Him the room to do that,\" said Michael Fehlauer, lead pastor of New Life Church in Corpus Christi, Texas, in an interview with CBN News.\n\nSo he invited the congregation to a night of worship. \"And we just kind of surrendered that night to Him, and then that's when everything started,\" Fehlauer recalled.\n\nThat was 2018. Eight years later, church leaders say more than 8,000 people have been baptized.\n\n## A movement that kept going\n\nCBN News reported on Dec. 20 that what began as a night of worship \"has grown into a movement reaching college campuses, public schools and homes.\" More than 8,000 people have been baptized, \"according to church leaders, and many whose lives were transformed now serve in ministry.\"\n\n\"People coming to Christ, people repenting and coming back to Christ. The second thing that we saw were healings and miracles,\" Fehlauer said.\n\nCBN said baptisms, \"many of them spontaneous,\" have become a hallmark of the revival.\n\n## Hearts changed\n\nOne of those stories belongs to Nolan Sweeney, now the church's young adult pastor.\n\n\"I didn't want to party anymore. I didn't want to sleep around anymore. I didn't want to get high anymore, and the things I used to hate, like going to church and being godly, I desired those things,\" Sweeney said.\n\n\"God took my heart of stone. He turned it into a heart of flesh.\" He was baptized soon afterward.\n\nHis words echo a promise God made through the prophet Ezekiel: \"I will give you a new heart and put a new spirit within you; I will take the heart of stone out of your flesh and give you a heart of flesh\" (Ezekiel 36:26, NKJV).\n\nSamuel Escalante, a creative assistant at New Life, told CBN about a heart condition that led doctors to implant a cardiac monitor. During a 2024 conference at the church, pastors prayed over him, and he says his heart rhythm later returned to normal. \"I know I was healed at New Life Church, and it was because of the Holy Spirit,\" he said.\n\n## The young carry it further\n\nThe revival did not stay inside the church.\n\n\"In the beginning of 2022 is when the Holy Spirit began to move in a significant way on our college kids to take what God was doing in our church to the university. And then the high school and junior high kids felt the same thing,\" Fehlauer said.\n\nAt nearby Texas A&M University-Corpus Christi, students are leading worship, sharing the Gospel and baptizing their peers, CBN reported. A recent worship gathering drew more than 1,600 people.\n\nNew Life is also helping students from several local churches lead Bible clubs in public schools. More than 1,000 students now participate each week at some 20 schools.\n\n\"We have seen a massive breakthrough and shift spiritually,\" said Mario Carrete, New Life's youth pastor.\n\nDax Rodriguez once mocked the Christians he now joins. \"I would make fun of all those kids and mock those kids like worshiping Jesus and trying to make a change,\" he said. After an encounter with God at church camp, he started a Bible club at a new school that eventually drew more than 200 students a week. Today he serves in youth ministry at New Life. \"I literally see kids weeping in the Bible club as I'm preaching,\" he said.\n\nEmmarie Chapa grew up at New Life. She says an encounter with the Holy Spirit gave her the courage to start a Bible club. \"Why can't everyone experience God the way we experience him?\" she said. Now, \"We've seen kids start Bible Clubs in other states, in other cities.\"\n\n## Passing the torch\n\n\"People just began to feel empowered on their own to begin to preach the gospel, hold gatherings in their home, baptize people, pray for the sick and see healings,\" Fehlauer said.\n\nIn a recent sermon, Fehlauer shared his hope: \"Raise up the generation after us so we can pass the torch onto them. And, so, they can run faster than we've ever run. They can do greater things than we've ever done. That is the heart of God,\" he said.\n\n## Make room\n\nFehlauer explained the staying power simply: \"And really for these past eight years, it's been that consistent hunger for the reality of God and our willingness to just yield to that,\" he said.\n\nThat is a word for every church and every home this Christmas: make room for Him.\n\nPray for the students leading Bible clubs in Corpus Christi and the young people being baptized on campus.",
+      "pull_quote": "we weren't giving Him the room to do that.",
+      "record": [
+        {
+          "date": "2026-12-20",
+          "label": "More than 8,000 baptized since 2018; campus gathering of more than 1,600; 1,000+ students weekly in Bible clubs at some 20 schools; testimonies of Sweeney, Escalante, Rodriguez, Chapa",
+          "source": "CBN News (Tara Mergener)",
+          "url": "https://cbn.com/news/8000-baptized-south-texas-church-makes-room-holy-spirit-and-revival-spreads",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Revival spread to college campuses and public schools; church website figures",
+          "source": "Crosswalk (Milton Quintanilla)",
+          "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/texas-churchs-8-year-revival-sees-more-than-8000-baptized-as-faith-spreads-to-schools-and-colleges.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Summary of CBN report; more than 8,000 baptized; younger generation reached through campus gatherings and Bible clubs",
+          "source": "Worthy News",
+          "url": "https://www.worthynews.com/119891-south-texas-revival-8000-baptized",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Ezekiel 36:26 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+36%3A26&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/corpus-christi-new-life-church-8000-baptized-revival-students.jpg",
+        "alt": "FNN graphic: Make Room",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "In 2018, New Life Church in Corpus Christi made room for the Holy Spirit. Now students lead Bible clubs in schools, and young people are being baptized.",
+        "caption": "8,000 BAPTISMS AND COUNTING"
+      }
+    },
+    {
+      "slug": "ukraine-roma-congregation-first-baptism-mykola-mother-died",
+      "date": "2026-12-22",
+      "section": "faith",
+      "kicker": "The Church Worldwide",
+      "headline": "\"Jesus Was Praying for Him\": On the Day His Mother Died, Mykola Was Baptized in a Roma Church in Ukraine",
+      "deck": "Midway through the first sermon, mourners began leaving the new church building. Mykola chose to go forward with his baptism anyway.",
+      "byline": "By FNN Desk",
+      "body": "On a snowy Sunday in Ukraine, a small congregation gathered to celebrate two firsts: the first worship service in its newly renovated church building, and the congregation's first baptism.\n\n\"Mykola committed his life to the Lord and wanted to step forward in believer's baptism,\" the report said. Then, halfway through the first sermon, something happened. During the service, attendees learned that Mykola's mother had died.\n\n\"Mykola wanted to be baptized.\"\n\nAround 20 people remained for the service, and more returned to witness the baptism. \"Vlad baptized Mykola — his first time baptizing someone,\" the IMB reported.",
+      "full_body": "On a snowy Sunday in Ukraine, a small congregation gathered to celebrate two firsts: the first worship service in its newly renovated church building, and the congregation's first baptism.\n\nThe International Mission Board told the story on Dec. 17, in an on-the-ground report from IMB missionary Michael Domke, written by Tessa Sanchez. Seventy-four men, women and children gathered that day.\n\n## A young man ready to follow Jesus\n\n\"Mykola committed his life to the Lord and wanted to step forward in believer's baptism,\" the report said. Then, halfway through the first sermon, something happened. \"Halfway through the first sermon, a woman stood and made a beeline for the exit. Person after person walked out until only a handful of people remained.\"\n\nBecause the attendees were speaking in the Roma language, it took Domke a few minutes to learn what had happened. During the service, attendees learned that Mykola's mother had died.\n\n## \"Mykola wanted to be baptized\"\n\nDomke and Ukrainian church planters Sasha and Vlad paused to pray. Sasha asked Mykola whether he wanted to leave or move forward with his baptism.\n\n\"Mykola wanted to be baptized.\"\n\nAround 20 people remained for the service, and more returned to witness the baptism. \"Vlad baptized Mykola — his first time baptizing someone,\" the IMB reported. (A photo caption with the report describes Sasha preparing to baptize Mykola; the report's text says Vlad performed the baptism.)\n\nIt was a hard day to step into the water, but Mykola's commitment, the photo caption noted, \"did not waver, even after tragedy struck.\"\n\n## Born again, on the day of a mother's death\n\nAfter the baptism, Domke adjusted his sermon and expressed his grief over the loss.\n\n\"In my final challenge, I used the story of Nicodemus and being born again and related that to his salvation,\" Domke said. \"His earthly mother had just passed away, the one who gave him his natural birth, and I then talked about the spiritual birth.\"\n\nDomke read from John 17, emphasizing when Jesus prayed for those who would become followers. \"I wanted him to understand that Jesus was praying for him, and he was a result of this prayer,\" Domke said. \"I challenged him to continue doing the same to try to advance the gospel.\"\n\nIn that prayer, Jesus said: \"I do not pray for these alone, but also for those who will believe in Me through their word\" (John 17:20, NKJV). On a snowy Sunday in Ukraine, a new believer heard that Jesus had prayed for him.\n\nAfter the service, Mykola shared why he chose baptism: he believes in Jesus, recognizes the need for and importance of baptism, and wants to give God glory.\n\n\"We celebrate new life in Mykola and remember how fragile life is,\" Domke said.\n\nThe church made the funeral arrangements and supported Mykola while he grieved, which Domke believes was a testimony to the village.\n\n## A church reborn\n\nTwo years ago, Sasha and Vlad attended a church-planting school led by Domke, and the Lord placed the Roma people on their hearts. \nWhen Sasha began visiting the area, he rented a room in an unusual building. He learned it was a former dormitory built with the wood from an old church that had been destroyed. Five Roma families, representing approximately 50 people, attend the church.\n\nThe community found a dilapidated building with dirt floors and barely any walls. Over one year, they transformed it into a church.\n\nUntil recently, the Roma in this town had no clean water source, and their homes have no running water. Domke used Lottie Moon offering money to provide a well, located on Mykola's property. \"Domke, Sasha and Vlad were able to provide drinking water and share about the Living Water,\" the IMB wrote.\n\nJesus told the Samaritan woman at the well: \"whoever drinks of the water that I shall give him will never thirst\" (John 4:14, NKJV).\n\n\"Decades after the only evangelical church from the town had been destroyed, a new congregation has emerged,\" the report said.\n\n## Prayer and new life\n\n\"I still can't get my head around all that happened,\" Domke said. \"But I can tell you that your prayers are invaluable to me and this ministry.\"\n\nThis Christmas, remember Mykola, who lost his mother and was baptized into new life in the same season, and the Roma families who rebuilt a church with their own hands. Pray that Mykola, the first believer baptized in that congregation, will keep advancing the Gospel, just as Domke challenged him to do.",
+      "pull_quote": "Mykola wanted to be baptized.",
+      "record": [
+        {
+          "date": "2026-12-17",
+          "label": "Roma congregation in Ukraine celebrates first service in renovated building and first baptism; Mykola's mother died during the service; Vlad baptized Mykola; rebuilt church, well, Living Water",
+          "source": "International Mission Board (Tessa Sanchez)",
+          "url": "https://www.imb.org/2026/12/17/congregation-celebrates-first-baptism-new-church-building-in-ukraine/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "John 17:20-23 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+17%3A20-23&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "John 4:13-14 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+4%3A13-14&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ukraine-roma-congregation-first-baptism-mykola-mother-died.jpg",
+        "alt": "FNN graphic: Mykola Wanted to Be Baptized",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Midway through the first sermon, mourners began leaving the new church building. Mykola chose to go forward with his baptism anyway.",
+        "caption": "MYKOLA WANTED TO BE BAPTIZED"
+      }
+    },
+    {
+      "slug": "myanmar-duk-imnu-methodist-church-airstrikes-christmas-preparations",
+      "date": "2026-12-22",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"Children Were Decorating for Christmas\": Airstrikes Destroy a Methodist Church in Myanmar's Chin State",
+      "deck": "About 120 members were preparing for Christmas when bombs fell on Dec. 19. The church had planned to celebrate early, fearing an attack on Christmas Day.",
+      "byline": "By FNN Desk",
+      "body": "The children were inside the church, putting up Christmas decorations.\n\nThat is how the Burma Research Institute described the scene at Duk Imnu United Methodist Church in Mindat Township, Chin State, Myanmar, on Saturday, Dec. 19. BRI reported the attack on Dec. 21.\n\nAccording to the institute, the airstrikes killed two church members, including the church's oldest and longest-serving elder, injured five people, and destroyed the church, its headquarters, and 17 homes.\n\n\"When the first bombs fell, about 120 church members were on the church campus preparing for Christmas,\" BRI said.",
+      "full_body": "The children were inside the church, putting up Christmas decorations.\n\nThat is how the Burma Research Institute described the scene at Duk Imnu United Methodist Church in Mindat Township, Chin State, Myanmar, on Saturday, Dec. 19. BRI reported the attack on Dec. 21.\n\n\"On Saturday, December 19, 2026, the Burmese military launched airstrikes on Duk Imnu United Methodist Church and the surrounding Duk Imnu village in Mindat Township, Chin State, Burma,\" BRI said. According to the institute, the airstrikes killed two church members, including the church's oldest and longest-serving elder, injured five people, and destroyed the church, its headquarters, and 17 homes.\n\n\"When the first bombs fell, about 120 church members were on the church campus preparing for Christmas,\" BRI said.\n\n## Christmas, planned early\n\nThe congregation had already sensed danger. \"Fearing military airstrikes on Christmas Day, the congregation had planned to celebrate Christmas early, on Sunday, December 20,\" BRI reported.\n\nOn the evening of Dec. 19, a former Methodist pastor, whose name is withheld for security reasons, described the airstrikes to BRI. When the bombing began, about 60 young people and children were inside the church putting up Christmas decorations, and about 60 other members were outside preparing meals for the celebration.\n\nAt about 1:00 p.m. local time, a military fighter jet dropped two 500-pound bombs, according to BRI. Both missed the church and landed near the campus, and the members fled into the nearby forest before more strikes followed. Ten military Y-12 aircraft then arrived and kept bombing the village, pursuing villagers as they fled. More than 20 further strikes followed over about 30 minutes, ending at around 2:00 p.m., the institute said.\n\n## A historic church for the Daai Chin\n\nDuk Imnu village is about 45 miles from Mindat town, BRI said. Built in the 1990s, Duk Imnu United Methodist Church has about 350 regular members and is a historic church for the Daai Chin community. The bombing forced the church to cancel its Christmas celebrations, \"leaving the village with nowhere to gather for the holiday.\" Villagers are still hiding in the forest for fear of further airstrikes.\n\nThe Democratic Voice of Burma reported separately that at least three civilians were killed and four others injured in more than 100 airstrikes carried out by 19 Myanmar Air Force fighter jets across six villages in Mindat Township on Saturday. DVB did not name Duk Imnu or its church, and its figures cover the township rather than the church alone.\n\n## \"An assault on faith itself\"\n\n\"We are heartbroken that our brothers and sisters at Duk Imnu United Methodist Church were bombed while preparing to celebrate the birth of Christ,\" said the Rev. Dr. Robin Stoops, board chairman of BRI, who visited Chin State before the 2021 military coup. \"We mourn those killed and pray for the injured and displaced.\"\n\n\"Bombing a church where children were decorating for Christmas is an assault on faith itself, and I pray for the families of those killed, the wounded, and the displaced in Mindat,\" said Zo Tum Hmung, president and CEO of BRI.\n\nBRI noted that Chin State is more than 85 percent Christian and is the only Christian-majority state in Burma. It renewed its call for the Trump administration to publicly condemn the attack.\n\nBRI also pointed to a contrast. On Sunday, Dec. 20, coup leader Min Aung Hlaing and his wife attended a Christmas thanksgiving and fellowship dinner hosted by major Christian organizations at St. Mary's Cathedral in Yangon. Meanwhile, the institute said, airstrikes under his command are escalating against Christians and civilians this Christmas season.\n\n## The church in the forest\n\nA photograph released by BRI shows two children from the church hiding in the forest after the airstrikes. Their church had been destroyed days before Christmas.\n\nAn angel told frightened shepherds: \"Do not be afraid, for behold, I bring you good tidings of great joy which will be to all people. For there is born to you this day in the city of David a Savior, who is Christ the Lord\" (Luke 2:10-11, NKJV).\n\nThat good news has not been canceled in Duk Imnu, even if the Christmas service has. The building may be destroyed, but the church is the people, and those people are still praying.\n\nThis Christmas, pray for the families mourning the two church members killed, for the injured, and for the villagers hiding in the forest. And pray that the Prince of Peace would guard His people in Chin State.",
+      "pull_quote": "about 120 church members were on the church campus preparing for Christmas",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Dec. 19 airstrikes on Duk Imnu United Methodist Church and village; two church members killed, five injured; church, headquarters and 17 homes destroyed; about 120 members preparing for Christmas; Stoops and Hmung quotes",
+          "source": "Burma Research Institute",
+          "url": "https://burmari.org/2026/12/21/during-christmas-preparations-burmese-military-airstrikes-destroy-dukimnu-united-methodist-church-in-chin-state-burma-leaving-villagerswithout-christmas/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "date_label": "December 2026 (DVB page shows December 21, 2026)",
+          "label": "At least three civilians killed and four injured in more than 100 airstrikes across six villages in Mindat Township on Saturday (does not name Duk Imnu)",
+          "source": "Democratic Voice of Burma",
+          "url": "https://english.dvb.no/over-100-airstrikes-hit-southern-chin-states-mindat-killing-three-civilians/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Luke 2:10-11 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A10-11&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/myanmar-duk-imnu-methodist-church-airstrikes-christmas-preparations.jpg",
+        "alt": "FNN graphic: Children Were Decorating for Christmas",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "About 120 members were preparing for Christmas when bombs fell on Dec. 19. The church had planned to celebrate early, fearing an attack on Christmas Day.",
+        "caption": "CHILDREN WERE DECORATING FOR CHRISTMAS"
       }
     },
     {
