@@ -1,9 +1,339 @@
 {
-  "edition": "2026-12-22-am",
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T04:45:55-05:00",
-  "lead": "spacex-shares-land-9-million-kids-trump-accounts-musk-every-month-christmas-early",
+  "edition": "2026-12-23-am",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T04:37:26-05:00",
+  "lead": "starship-flight-16-double-catch-ship-43-booster-23-first-orbital-rocket-recovered-entirety-musk",
   "stories": [
+    {
+      "slug": "starship-flight-16-double-catch-ship-43-booster-23-first-orbital-rocket-recovered-entirety-musk",
+      "section": "freedom",
+      "kicker": "Elon Musk · SpaceX",
+      "headline": "The Whole Rocket Came Home: SpaceX Catches Ship 43, Completing Starship's First Double Catch",
+      "deck": "A day after the tower arms caught Booster 23, Ship 43 flew back from orbit to the same pad. Musk: both stages \"are in good shape and will be reflown.\"",
+      "body": "What goes up must come down, and on Starship's 16th test flight, for the first time, all of the rocket came back to the very pad it launched from, Spaceflight Now reported. SpaceX caught Ship 43 Tuesday afternoon, just more than 22 hours after catching Booster 23.\n\n\"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\" Musk wrote on X. \"Both ship and booster are in good shape and will be reflown.\" NASA Administrator Jared Isaacman called it \"an extraordinary threshold crossed in space exploration.\"",
+      "pull_quote": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "\"What goes up must come down, and on Starship's 16th test flight, for the first time, all of the rocket came back to the very pad it launched skyward from just a day earlier.\" Ship 43 caught Tuesday afternoon just more than 22 hours after the booster catch; SpaceX officials said no orbital rocket had ever been recovered in full before; Musk quote; Isaacman: \"an extraordinary threshold crossed in space exploration.\"; Ship 43 released 24 Starlink V3 satellites",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Musk on X (3:02 PM ET Dec. 22): \"Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. Congratulations to the incredible SpaceX team! Best rocket engineers ever.\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135465970013499459",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Aviation Week (Irene Klotz): \"SpaceX completed its 16th Starship-Super Heavy flight test Dec. 22 with the orbital upper stage flying back to its launch tower, which 22 1/2 hr. earlier caught the ship's returning Super Heavy booster.\" Aviation Week renders Musk's quote as \"Today makes the first time...\"; FNN uses the post as it appears on X (\"marks\").",
+          "source": "Aviation Week",
+          "url": "https://aviationweek.com/space/operations-safety/spacex-nails-first-double-catch-starship-super-heavy",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/starship-flight-16-double-catch-ship-43-booster-23-first-orbital-rocket-recovered-entirety-musk.jpg",
+        "alt": "FNN graphic: Starship Flight 16 double catch",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX caught Ship 43 on Starship Flight 16, completing the first double catch. Musk: \"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\"",
+        "caption": "STARSHIP'S FIRST DOUBLE CATCH"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "musk-christmas-meals-4000-soldiers-federal-agents-dc-safe-beautiful-task-force-hegseth",
+      "section": "freedom",
+      "kicker": "Elon Musk · Holiday Meals",
+      "headline": "Christmas Dinner for the Detail: Musk Provides Holiday Meals for More Than 4,000 Troops and Federal Agents in D.C.",
+      "deck": "The Department of War says Musk \"generously provided individual Christmas meals\" to those serving on the D.C. Safe and Beautiful Task Force.",
+      "body": "Elon Musk \"generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebrate their service to the D.C. Safe and Beautiful Task Force,\" the Department of War posted Tuesday night.\n\nPentagon News reported that more than 4,000 National Guardsmen from 15 states, along with a handful of federal law enforcement officers, enjoyed holiday meals, and that \"Secretary of War Pete Hegseth and Elon Musk provided the food.\"\n\nFBI Director Kash Patel said the task force \"has delivered the largest reduction in crime in the district's history.\"",
+      "pull_quote": "Elon Musk generously provided individual Christmas meals to over 4,000 soldiers and federal agents",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Department of War on X (10:11 PM ET Dec. 22): \".@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebrate their service to the D.C. Safe and Beautiful Task Force.\"",
+          "source": "Department of War on X",
+          "url": "https://x.com/DeptofWar/status/2135573979008028743",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Pentagon News (Douglas E. Jessmer), Dec. 22: \"More than 4,000 National Guardsmen from 15 states, along with a handful of federal law enforcement officers, enjoyed holiday meals yesterday and today.\" \"Secretary of War Pete Hegseth and Elon Musk provided the food.\" Patel: the task force \"has delivered the largest reduction in crime in the district's history\". Page returned 403 to curl; read via web fetch.",
+          "source": "U.S. Department of War (Pentagon News)",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4684905/guardsmen-deployed-for-safe-beautiful-dc-enjoy-holiday-meals/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-christmas-meals-4000-soldiers-federal-agents-dc-safe-beautiful-task-force-hegseth.jpg",
+        "alt": "FNN graphic: Musk provides Christmas meals for D.C. task force",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Department of War says Elon Musk \"generously provided individual Christmas meals to over 4,000 soldiers and federal agents\" serving on the D.C. Safe and Beautiful Task Force.",
+        "caption": "MUSK PROVIDES CHRISTMAS MEALS FOR 4,000+"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "neuralink-blindsight-ready-first-human-implant-awaiting-fda-approval-musk-restore-sight",
+      "section": "freedom",
+      "kicker": "Elon Musk · Neuralink",
+      "headline": "Ready for the First Human: Musk Says Neuralink's Blindsight Awaits Only FDA Approval to Try Restoring Sight",
+      "deck": "Musk says the vision implant \"is capable of restoring sight to people who are completely blind\" and has worked for 5 years in monkeys.",
+      "body": "\"Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval,\" Elon Musk wrote on X Tuesday. \"It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.\"\n\nIn a separate post, Musk said Neuralink is \"many leagues ahead of any other brain interface technology,\" designed to be \"invisible, flush with your skull and inductively charged.\"\n\nIndia Today noted the FDA granted Blindsight Breakthrough Device Designation in September 2024. Musk says FDA approval is all that stands in the way.",
+      "pull_quote": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Musk on X (2:06 PM ET Dec. 22): \"Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135451845967634938",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Musk on X (2:02 PM ET Dec. 22): \"Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135450804199043284",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "India Today: Musk wrote Blindsight is ready for the first human implant, awaiting FDA approval; FDA granted Blindsight Breakthrough Device Designation in September 2024",
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/technology/news/story/neuralink-can-cure-blindness-elon-musk-says-blindsight-ready-for-human-trial-but-no-fda-clearance-yet-3067289-2026-12-23",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/neuralink-blindsight-ready-first-human-implant-awaiting-fda-approval-musk-restore-sight.jpg",
+        "alt": "FNN graphic: Neuralink Blindsight awaits FDA approval",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk says Neuralink's Blindsight \"is ready for the first human implant, just awaiting FDA approval\" and \"is capable of restoring sight to people who are completely blind.\"",
+        "caption": "BLINDSIGHT READY, AWAITING FDA APPROVAL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "massachusetts-teachers-unions-false-1700-scholarship-limit-education-freedom-tax-credit-healey",
+      "section": "freedom",
+      "kicker": "Massachusetts · School Choice",
+      "headline": "The $1,700 Isn't a Cap: Massachusetts Teachers Unions Pitch a Donor Tax Credit as a Scholarship Limit",
+      "deck": "The MTA and a Watertown union urged Healey to reject the federal school choice program. Treasury says \"Scholarship amounts are not capped.\"",
+      "body": "Two Massachusetts teachers' unions are urging Gov. Maura Healey to reject the program while describing a donor tax credit as a limit on student scholarships, Heartlander News reported.\n\nA Dec. 17 Watertown Educators Association letter to Healey called them \"the program's $1,700 vouchers.\" The $1,700 figure is the maximum annual federal tax credit for an individual donor, Heartlander News reported.\n\n\"Scholarship amounts are not capped and will be determined by the SGO awarding those scholarships based on the mission of that SGO,\" a Treasury Department fact sheet says.",
+      "pull_quote": "Scholarship amounts are not capped and will be determined by the SGO awarding those scholarships",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Heartlander News: \"The Massachusetts Teachers Association and Watertown Educators Association posted on social media that the Education Freedom Tax Credit would provide only $1,700 for private school scholarships. The Watertown union repeated the claim in a Dec. 17 letter to Healey.\" Letter: \"While the program's $1,700 vouchers cover only a small fraction of private school tuition, implementing this initiative would divert critical funding away from the public schools that need it most\" Treasury fact sheet: \"Scholarship amounts are not capped and will be determined by the SGO awarding those scholarships based on the mission of that SGO.\" MTA described $1,700 correctly as a donor tax credit in an October blog post. \"Healey said Monday that she had not decided whether Massachusetts would opt in before the Jan. 1 deadline.\"",
+          "source": "Heartlander News",
+          "url": "https://heartlandernews.com/massachusetts-teachers-unions-cite-false-scholarship-limit-in-push-against-federal-school-choice-program/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "NewBostonPost headline \"MTA Caught Lying About Federal School Choice Program\": \"The Massachusetts Teachers Association falsely claims a federal school choice program only offers up to $1,700 in scholarships. That's not true.\" Article body is paywalled; only headline and summary read.",
+          "source": "NewBostonPost",
+          "url": "https://www.newbostonpost.com/mta-federal-school-choice-lies/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Boston Globe editorial urging Healey to opt in: seven governors undecided as of Dec. 22; 34 states plus D.C. opted in",
+          "source": "The Boston Globe (editorial)",
+          "url": "https://www.bostonglobe.com/2026/12/23/opinion/federal-tax-credit-healey-trump/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/massachusetts-teachers-unions-false-1700-scholarship-limit-education-freedom-tax-credit-healey.jpg",
+        "alt": "FNN graphic: Massachusetts teachers unions and the $1,700 figure",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Massachusetts teachers unions urged Gov. Healey to reject the federal school choice program, calling $1,700 a scholarship limit. Treasury: \"Scholarship amounts are not capped.\"",
+        "caption": "THE $1,700 IS A DONOR CREDIT, NOT A CAP"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "healey-bad-idea-rent-control-not-the-answer-wu-supply-wbz-keller-interview",
+      "section": "freedom",
+      "kicker": "Massachusetts · Rent Control",
+      "headline": "\"Bad Idea\": Healey Rejects Mayor Wu's Rent Control Push and Says Housing Supply Is How Rents Come Down",
+      "deck": "In a WBZ interview, the governor said \"Rent control is not the answer\" and pointed to building more housing.",
+      "body": "Gov. Maura Healey is openly clashing with fellow Democrat Michelle Wu, Boston's mayor, over Wu's effort to impose government price controls on apartment rents, the Washington Free Beacon reported.\n\nAsked by WBZ-TV's Jon Keller whether she would sign a rent control bill, Healey said: \"No. No. Rent control is not the answer. … What we need to do is lower rents … by building more housing. … It's gonna happen through supply, that's how we reduce costs.\"\n\nKeller, writing in MASSterList, quoted her response to Wu's renewed call for rent control: \"Bad idea.\"",
+      "pull_quote": "No. No. Rent control is not the answer.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Free Beacon: Healey \"is openly clashing with her fellow Democrat, the mayor of Boston, Michelle Wu, over Wu's effort to impose government price controls on apartment rents.\" WBZ-TV interview with Jon Keller Dec. 20. Keller: \"So—you won't sign a rent control bill?\" Healey: \"No. No. Rent control is not the answer. … What we need to do is lower rents … by building more housing. … It's gonna happen through supply, that's how we reduce costs.\"",
+          "source": "Washington Free Beacon",
+          "url": "https://freebeacon.com/democrats/bad-idea-governor-healey-slams-mayor-wus-rent-control-plan/",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Jon Keller column: the left won't like Healey's response to Mayor Michelle Wu's renewed call for rent control: \"Bad idea. … We need to continue to find ways to build housing in this state, and it's going to happen through supply. That's how we reduce costs.\"",
+          "source": "MASSterList (Jon Keller)",
+          "url": "https://massterlist.com/p/talking-rent-control-nimbyism-and-affordability-healey-gets-a-bit-more-blunt",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "GBREB CEO Greg Vasil: \"GBREB agrees with Governor Healey that '[r]ent control is not the answer'...\" MAR CEO Theresa Hatton: Healey recognized rent control as a \"bad idea\"",
+          "source": "State House News Service (press release)",
+          "url": "https://www.statehousenews.com/pr/greater-boston-real-estate-board-and-massachusetts-association-of-realtors-applaud-governor-healey-for-speaking/article_b2531562-e6b4-5692-a000-5cb9d18ae821.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-bad-idea-rent-control-not-the-answer-wu-supply-wbz-keller-interview.jpg",
+        "alt": "FNN graphic: Healey says rent control is not the answer",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gov. Healey on Mayor Wu's rent control push: \"Bad idea.\" And: \"No. No. Rent control is not the answer. … It's gonna happen through supply, that's how we reduce costs.\"",
+        "caption": "HEALEY: RENT CONTROL IS \"NOT THE ANSWER\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "white-house-more-than-3-million-illegal-aliens-left-us-trump-deportations-self-deportations-census",
+      "section": "freedom",
+      "kicker": "Border · Deportations",
+      "headline": "More Than 3 Million Gone: White House Says Illegal Immigrants Have Left the U.S. Since Trump Returned",
+      "deck": "Nearly 1.3 million were deported and an estimated 2.2 million left voluntarily. Census data show net international migration turned negative.",
+      "body": "More than 3 million illegal immigrants have left the U.S. since President Trump returned to office, the White House says. Nearly 1.3 million were deported since January 2025, and an estimated 2.2 million voluntarily left.\n\n\"This Christmas season, Americans can rejoice that as a result of President Trump's immigration policies more than 3 million illegal aliens have left the U.S. including through forced and self-deportations,\" White House spokeswoman Lauren Bis said.\n\nThe Census Bureau reported net international migration fell from a gain of 2.7 million in 2024 to a loss of more than 28,000, the first negative figure since 1954.",
+      "pull_quote": "more than 3 million illegal aliens have left the U.S. including through forced and self-deportations",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Fox News Digital: \"The White House says more than 3 million illegal immigrants have left the U.S. since President Donald Trump returned to office\"; deported nearly 1.3 million and arrested nearly 1.4 million since January 2025; estimated 2.2 million voluntarily left. Bis quote. Census: net international migration from a gain of 2.7 million people in 2024 to a loss of more than 28,000 between July 2025 and July 2026, first negative since 1954. Notes The Free Press reported a contractor recorded 193,565 confirmed departures between May 2025 and November 2026; administration says CBP Home/Project Homecoming users are only a fraction of voluntary departures.",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-closes-out-2026-more-than-3-million-illegal-alien-departures-white-house-says",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Florida's Voice: White House said an estimated 3.5 million people in the country illegally have left since January 2025, citing nearly 1.3 million formal deportations and an estimated 2.2 million voluntary departures, according to figures first reported by Fox News; Bis quote; Census figures",
+          "source": "Florida's Voice",
+          "url": "https://flvoicenews.com/white-house-3-5-million-illegal-aliens-out-under-trump-as-border-turnaround-hits-historic-lows/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/white-house-more-than-3-million-illegal-aliens-left-us-trump-deportations-self-deportations-census.jpg",
+        "alt": "FNN graphic: more than 3 million illegal immigrants left",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The White House says more than 3 million illegal immigrants have left the U.S. since Trump returned: nearly 1.3 million deported and an estimated 2.2 million voluntary departures.",
+        "caption": "WHITE HOUSE: MORE THAN 3 MILLION LEFT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "chico-city-council-hawley-hebert-seated-pledge-of-allegiance-gallagher-dont-belong-public-office",
+      "section": "freedom",
+      "kicker": "Patriotism · Pledge",
+      "headline": "Seated for the Pledge: Two Chico Council Members Won't Stand, and a Congressman Says They Don't Belong in Office",
+      "deck": "Katie Hawley and Shelby Hebert remained seated during the pledge at a Dec. 15 meeting. Rep. James Gallagher: \"this is no small thing.\"",
+      "body": "Two Chico City Council members, Katie Hawley and Shelby Hebert, remained seated during the Pledge of Allegiance at a Dec. 15 meeting in Chico, California, Fox News Digital reported. Both were endorsed by the Butte County Democratic Party.\n\n\"Unfortunately people who hate our country were elected in November,\" Rep. James Gallagher wrote. \"You may have a right not to, but if you can't stand for our great American flag, I will utilize my right to say you don't belong in public office.\"\n\nChico Mayor Addison Winslow defended them: \"Rituals like saluting the flag are not compulsory in our country.\"",
+      "pull_quote": "if you can't stand for our great American flag, I will utilize my right to say you don't belong in public office.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Fox News Digital: council members Katie Hawley and Shelby Hebert remained seated during the pledge at a Dec. 15 council meeting; endorsed by the Butte County Democratic Party. Gallagher: \"Unfortunately people who hate our country were elected in November,\" \"You may have a right not to, but if you can't stand for our great American flag, I will utilize my right to say you don't belong in public office.\" Winslow statement: \"Rituals like saluting the flag are not compulsory in our country and I think most people prefer it that way,\" Hawley objects to \"under God\"; Hebert told Action News Now she could not in good conscience stand",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "New York Post: Hawley and Hebert, both endorsed by the Butte County Democratic Party, remained seated at a Dec. 15 meeting; Gallagher quote (Post renders a comma after 'Unfortunately'); Winslow \"Big fascist energy\"",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/22/us-news/chico-council-members-sit-for-pledge-drawing-gop-backlash/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "KRCR: spells the second council member's name \"Shelby Herbert\"; Gallagher post: \"this is no small thing\"",
+          "source": "KRCR",
+          "url": "https://krcrtv.com/news/local/chico-councilmember-cites-constitution-after-sitting-for-pledge-of-allegiance",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/chico-city-council-hawley-hebert-seated-pledge-of-allegiance-gallagher-dont-belong-public-office.jpg",
+        "alt": "FNN graphic: Chico council members seated during the pledge",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Two Chico council members remained seated during the Pledge of Allegiance. Rep. James Gallagher: \"if you can't stand for our great American flag... you don't belong in public office.\"",
+        "caption": "SEATED FOR THE PLEDGE IN CHICO"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "wilmington-library-biden-presidential-center-evening-newscasts-ignore-newsbusters-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Buried",
+      "headline": "Buried: Evening Newscasts Ignore Wilmington Library Fight Against Hosting Biden's Presidential Center, NewsBusters Says",
+      "deck": "The library board opposes the plan. NewsBusters suspects it \"would garner significant newscast time\" if partisan roles were reversed.",
+      "body": "\"An ongoing controversy over a proposed Presidential library has gone totally ignored by the Elitist Media Evening News,\" NewsBusters reported Wednesday. \"The Wilmington Public Library continues to resist efforts to have it host the Biden Presidential Center, and we suspect the story would garner significant newscast time if the shoe were on the other partisan foot.\"\n\nSpotlight Delaware reported the library's board opposed the plan a day after officials celebrated the site announcement, saying it was \"shocked and saddened.\"\n\nThe omission finding is NewsBusters' review; FNN did not independently review the broadcasts.",
+      "pull_quote": "An ongoing controversy over a proposed Presidential library has gone totally ignored by the Elitist Media Evening News.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "NewsBusters (Jorge Bonilla): \"An ongoing controversy over a proposed Presidential library has gone totally ignored by the Elitist Media Evening News. The Wilmington Public Library continues to resist efforts to have it host the Biden Presidential Center, and we suspect the story would garner significant newscast time if the shoe were on the other partisan foot.\"",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/23/omission-nets-ignore-wilmington-library-rejection-biden",
+          "role": null
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Spotlight Delaware: a day after officials celebrated the announcement, the library's board opposed the plan; board said it was \"shocked and saddened\" to see the historic library reported as the future site",
+          "source": "Spotlight Delaware",
+          "url": "https://spotlightdelaware.org/2026/12/08/wilmington-library-board-opposes-biden-presidential-library-plan/",
+          "role": null
+        },
+        {
+          "date": "2026-12-10",
+          "label": "New York Post: library said it had not \"agreed to vacate the building or surrender its rights\"; vice president Sam Nolen: \"If they could find another location, we think that would be great.\"",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/10/us-news/wilmington-library-says-its-too-vital-to-become-bidens-museum/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/wilmington-library-biden-presidential-center-evening-newscasts-ignore-newsbusters-media-watch.jpg",
+        "alt": "FNN graphic: evening newscasts ignore Wilmington library fight",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Media Watch: NewsBusters says the evening newscasts have ignored the Wilmington Public Library's resistance to hosting the Biden Presidential Center.",
+        "caption": "BURIED: WILMINGTON LIBRARY VS. BIDEN CENTER"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-23"
+    },
     {
       "slug": "spacex-shares-land-9-million-kids-trump-accounts-musk-every-month-christmas-early",
       "section": "freedom",
@@ -18822,6 +19152,101 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-one-of-the-reasons-i-started-going-to-church-read-your-bible",
+      "date": "2026-12-23",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"You're One of the Reasons I Started Going to the Church This Year\": The Student Who Thanked Charlie, and His Advice",
+      "deck": "A young man told Charlie Kirk he was one reason he started going to church. Charlie's answer was simple: read your Bible every day and put Jesus first.",
+      "byline": "By FNN Desk",
+      "body": "In a clip posted by Turning Point USA on Christmas Eve 2025, a young man steps up to speak to Charlie. He starts with thanks.\n\n\"Thank you for everything you do,\" he says. \"You're one of the reasons I started going to the church this year.\"\n\n\"Read your Bible every single day,\" Charlie said.\n\n\"Find your aim as a as a man and point everything you can towards it,\" he continued, \"and spread the good news of God and Jesus Christ in every possible way that you can and put Jesus first in everything that you do.\"",
+      "full_body": "Sometimes the most important thing said at one of Charlie Kirk's campus events came from the student at the microphone, before Charlie ever answered.\n\nIn a short clip posted by Turning Point USA on Christmas Eve 2025, titled \"Charlie Kirk on How to Live a Life of Faith,\" a young man steps up to speak to Charlie. He does not start with an argument. He starts with thanks.\n\n\"Thank you for everything you do,\" he says. \"You're one of the reasons I started going to the church this year.\"\n\nThen he asks his question: \"As someone who didn't grow up with religious uh religion, what advice would you give to someone who's trying to welcome religion into their life and find their faith?\"\n\n## A thank-you, then a question\n\nThink about what that young man was saying. He had not grown up in church. Somewhere along the way, listening to Charlie, something had changed, and he had started going. Now he wanted to know how to go deeper.\n\nCharlie did not brush past the compliment, and he did not turn the moment into a political point. \"I love that question,\" he said.\n\nThen he gave an answer that any new believer, or any family gathered around a Christmas table this week, could take home.\n\n\"Read your Bible every single day,\" Charlie said.\n\n\"Um fight your flesh. Your flesh is going to want to do easy and immediate things like drink and go out and do stuff.\"\n\n\"Find your aim as a as a man and point everything you can towards it,\" he continued, \"and spread the good news of God and Jesus Christ in every possible way that you can and put Jesus first in everything that you do.\"\n\n(The wording follows YouTube's automatic transcript.)\n\n## Five short instructions\n\nThere is nothing flashy in that answer. It is the plain counsel of a Christian who believed the Word of God does its work in ordinary, daily faithfulness.\n\nRead your Bible every single day. Scripture says: \"Your word is a lamp to my feet And a light to my path\" (Psalm 119:105, NKJV).\n\nFight your flesh. Charlie knew the pull of easy distractions, and he named them honestly.\n\nFind your aim. A life pointed at something eternal does not drift with every passing trend.\n\nSpread the good news. The Gospel was never meant to be kept to oneself.\n\nPut Jesus first in everything. That was the order Charlie kept coming back to, on campus after campus.\n\nThe same exchange appears in Turning Point USA's compilation \"Charlie Kirk's Most Powerful Faith Conversations of 2025,\" also posted Dec. 24, 2025, under the chapter title \"Advice for new believers.\" And the moment is still being shared: on Dec. 21, 2026, another YouTube channel posted a version of the exchange under the title \"Charlie Kirk Answers: How Do I Actually Find Faith?\" In that version, the young man begins by noting \"the rise in Bible sales and church attendance\" before asking what advice Charlie would give to someone trying to welcome religion into his life.\n\n## The love underneath the microphone\n\nCharlie Kirk was famous for debate. But moments like this show something else: young people came to his microphone not only to argue, but to ask how to follow Jesus. And he answered them as a brother in the faith, pointing them to Scripture, to discipline, and to Christ.\n\nA young man who had not grown up with religion told Charlie that Charlie was one reason he had started going to church. Charlie took that trust seriously and handed him a path: open the Bible, resist the easy road, aim your life, share the good news, and put Jesus first.\n\nAs Christmas approaches, that is still good advice for anyone who wants to welcome Christ more fully into life at home. And it is a reminder of the love Charlie tried to bring to a generation: not applause for himself, but a hand pointing toward the Savior.\n\nPray for Erika Kirk and her children this Christmas, and for the young people still finding their way to church because of the faith Charlie lived out loud.",
+      "pull_quote": "You're one of the reasons I started going to the church this year.",
+      "record": [
+        {
+          "date": "2025-12-24",
+          "label": "Clip \"Charlie Kirk on How to Live a Life of Faith\": young man says \"You're one of the reasons I started going to the church this year\"; Charlie's advice to read the Bible daily, fight the flesh, find your aim, spread the good news, put Jesus first",
+          "source": "Turning Point USA (YouTube)",
+          "url": "https://www.youtube.com/watch?v=upNcSMw8N8I",
+          "role": null
+        },
+        {
+          "date": "2025-12-24",
+          "label": "Compilation \"Charlie Kirk's Most Powerful Faith Conversations of 2025,\" chapter \"Advice for new believers\" (4:34), same exchange",
+          "source": "Turning Point USA (YouTube)",
+          "url": "https://www.youtube.com/watch?v=mf_HWv9COac",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Reposted version \"Charlie Kirk Answers: How Do I Actually Find Faith?\"; young man mentions \"the rise in Bible sales and church attendance\"",
+          "source": "policst (YouTube)",
+          "url": "https://www.youtube.com/watch?v=NPDyR-V57hI",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Psalm 119:105 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+119%3A105&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-one-of-the-reasons-i-started-going-to-church-read-your-bible.jpg",
+        "alt": "FNN graphic: One of the Reasons I Started Going to Church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A young man thanked Charlie Kirk for being one reason he started going to church. Charlie's advice: read your Bible every day and put Jesus first.",
+        "caption": "ONE OF THE REASONS I STARTED GOING TO CHURCH"
+      }
+    },
+    {
+      "slug": "vermont-brothers-talk-about-jesus-bring-bible-school-aclj-victory",
+      "date": "2026-12-23",
+      "section": "faith",
+      "kicker": "Faith on Campus",
+      "headline": "\"Through His Actions Rather Than His Words\": Vermont Told Two Brothers to Keep Jesus Quiet, Then Backed Down",
+      "deck": "A third grader talked with classmates about Jesus, and his principal said not to. The ACLJ stepped in, and the district put both brothers' rights in writing.",
+      "byline": "By FNN Desk",
+      "body": "A third-grade boy in Vermont talked with his classmates about Jesus.\n\nThen the principal weighed in, in writing: \"During the normal school day, it would be best if he shared his Christianity through his actions rather than his words.\"\n\nOn Dec. 22, the ACLJ announced the result. \"After the ACLJ intervened, the Windham Northeast Supervisory Union apologized and put in writing that our clients may discuss their faith during noninstructional time, read their Bibles on the same terms as other books, and exercise those rights without fear of retaliation.\"",
+      "full_body": "A third-grade boy in Vermont talked with his classmates about Jesus.\n\nAccording to the American Center for Law and Justice, that conversation included his belief that Jesus died for their sins. What happened next taught him a very different lesson.\n\n## \"We can't talk about anyone's beliefs\"\n\nThe ACLJ first reported the case on Dec. 11, 2026. \"The controversy began when a third grader spoke with classmates about his Christian beliefs, including his belief that Jesus died for their sins,\" the ACLJ said. \"His teacher intervened, telling him that 'the rule is that we can't talk about anyone's beliefs.' She then separated him from the classmates with whom he had been speaking.\"\n\nThe teacher then contacted the boy's mother, explaining that his comments about God and religion were making others uncomfortable and insisting that \"at school, we shouldn't be pushing our religious views on others.\" The mother, the ACLJ said, responded that there is a difference between forcing one's beliefs on others and simply expressing those beliefs.\n\nThen the principal weighed in, in writing: \"During the normal school day, it would be best if he shared his Christianity through his actions rather than his words.\"\n\nWhen the mother asked whether that applied only during class time, the principal went further: \"I think [he] might have a challenge separating when it would be appropriate to speak about his faith and when it would not be, so for now I would say it would be best if he did not talk about it during school—except during his Good News Club on Thursday after school.\"\n\nThe effect on the child was real. \"Having been separated from his classmates, corrected by his teacher, and then instructed by his principal to keep his faith to himself, the child now fears discussing God at school, even during recess,\" the ACLJ reported.\n\n## His older brother, too\n\nThe younger boy's older brother, a middle school student in the same district, faced similar restrictions. He \"was reportedly told by a school employee that discussing God was disrespectful because other people held different beliefs and that 'in school' he 'just can't talk about it,'\" the ACLJ said.\n\nIn another incident, the older brother \"was allegedly prohibited from reading his Bible during a period when students were permitted to engage in personal activities.\" Other students could read other books, use computers or talk, but a teacher told him he could not have or read his Bible at school because it was a distraction.\n\nWND, in a report republished by The Liberty Daily on Dec. 15, said the ACLJ was keeping the identities of the school and its officials private for now. The district is the Windham Northeast Supervisory Union, the ACLJ said in its victory announcement.\n\n## The victory, in writing\n\nOn Dec. 22, the ACLJ announced the result. \"The ACLJ has secured a major victory for two Vermont brothers whose school told them to keep their Christian faith to themselves,\" it said. \"After the ACLJ intervened, the Windham Northeast Supervisory Union apologized and put in writing that our clients may discuss their faith during noninstructional time, read their Bibles on the same terms as other books, and exercise those rights without fear of retaliation.\"\n\nThe district wrote: \"The Supervisory Union regrets any distress this situation has caused [the brothers] and their family.\"\n\nThe ACLJ said the district confirmed that the boys may discuss their beliefs when students are permitted to converse, bring and read their Bibles on the same terms as other books, and share their faith in words. It also committed to instructing and training relevant staff on students' rights.\n\n\"Now, the school has put in writing what should never have been in doubt,\" the ACLJ said. \"These children do not have to hide their faith to attend public school.\"\n\n## Faith is not something to hide\n\nA little boy wanted his friends to know that Jesus died for their sins. That is the Gospel, shared the way children share the things they love. A school that tells a child to keep Jesus to himself teaches him that the best news in the world is something to hide.\n\nNow two brothers have it in writing that they may talk about their faith and open their Bibles when other students are free to read and talk.\n\nPray for these boys, that the fear they were taught would give way to boldness. And pray for Christian students everywhere who wonder whether they are allowed to say the name of Jesus at school. They are.",
+      "pull_quote": "These children do not have to hide their faith to attend public school.",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "ACLJ demand letter; teacher and principal statements; older brother's restrictions; third grader fears discussing God at recess",
+          "source": "American Center for Law and Justice",
+          "url": "https://aclj.org/religious-liberty/aclj-takes-action-public-school-principal-tells-third-grader-to-not-talk-about-jesus",
+          "role": null
+        },
+        {
+          "date": "2026-12-15",
+          "label": "WND report: Vermont district, ACLJ keeping school identities private, demand letter deadline Dec. 17",
+          "source": "The Liberty Daily (WND)",
+          "url": "https://thelibertydaily.com/child-now-fears-discussing-god-school-orders-brothers/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Victory: Windham Northeast Supervisory Union apologized and gave written assurances; staff training; Tinker quote",
+          "source": "American Center for Law and Justice",
+          "url": "https://aclj.org/religious-liberty/victory-vermont-school-district-agrees-to-protect-brothers-right-to-talk-about-jesus-bring-bible-to-school",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/vermont-brothers-talk-about-jesus-bring-bible-school-aclj-victory.jpg",
+        "alt": "FNN graphic: Vermont Brothers Win",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Vermont principal told a third grader to share his Christianity through actions rather than words. The ACLJ stepped in, and the district put both brothers' rights in writing.",
+        "caption": "VERMONT BACKS DOWN"
       }
     },
     {
