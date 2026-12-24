@@ -1,9 +1,342 @@
 {
-  "edition": "2026-12-23-mog1",
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T19:59:39-05:00",
-  "lead": "starship-flight-16-double-catch-ship-43-booster-23-first-orbital-rocket-recovered-entirety-musk",
+  "edition": "2026-12-24-am",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T04:45:35-05:00",
+  "lead": "tesla-first-cybercab-private-buyer-delivered-itself-austin-matt-holm-musk-before-2027",
   "stories": [
+    {
+      "slug": "tesla-first-cybercab-private-buyer-delivered-itself-austin-matt-holm-musk-before-2027",
+      "section": "freedom",
+      "kicker": "Elon Musk · Tesla Cybercab",
+      "headline": "It Delivered Itself: Tesla Hands Its First Cybercab to a Private Buyer, and the Car Drove to His Door",
+      "deck": "The two-seater with no steering wheel or pedals drove itself from the Gigafactory to an Austin owner. Musk: \"First Cybercab delivery to an external customer\"",
+      "body": "The car came to him. On Wednesday, Dec. 23, a Tesla Cybercab drove itself from the Gigafactory to the Austin home of its new owner, Matt Holm, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer, The Verge reported.\n\n\"First Cybercab delivery to an external customer,\" Musk wrote on X. Musk followed up with a reply of his own: \"It delivered itself, naturally.\" Tesla's Robotaxi account later posted: \"Cybercab out to a regular person before 2027.\"",
+      "pull_quote": "It delivered itself, naturally",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "The Verge: \"A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home...\" Headline: \"Tesla delivers first steering-wheel-less Cybercab to private buyer.\" The Verge gives the price as $29,995; TeslaNorth says orders opened at $29,990 before taxes and fees, so no price is stated.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Musk on X (12:07 PM ET Dec. 23), quote-posting Holm's \"Arrived!\": \"First Cybercab delivery to an external customer\". Musk reply (12:11 PM ET): \"It delivered itself, naturally\". Verified via X API.",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135784277367533998",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Musk reply on X: \"It delivered itself, naturally\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2135785442687795521",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "TeslaNorth: Tesla shared five official photos of its first privately owned Cybercab; \"'Cybercab out to a regular person before 2027,' Tesla's Robotaxi account wrote on X on December 23\"; \"Musk confirmed earlier that it was the first delivery to an external customer, adding, 'It delivered itself, naturally.'\" Holm \"opened the Tesla app on his phone and summoned the car straight from the factory.\"",
+          "source": "TeslaNorth (Not a Tesla App)",
+          "url": "https://teslanorth.com/2026/12/23/tesla-first-private-cybercab-delivery-official-photos/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-first-cybercab-private-buyer-delivered-itself-austin-matt-holm-musk-before-2027.jpg",
+        "alt": "FNN graphic: first Cybercab delivered to a private buyer",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tesla delivered its first Cybercab to a private buyer, and the car drove itself to his Austin home. Musk: \"First Cybercab delivery to an external customer\" Then: \"It delivered itself, naturally\"",
+        "caption": "IT DELIVERED ITSELF"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "democrats-praise-musk-spacex-shares-childrens-trump-accounts-aguilar-thanedar-record-1-million-claimed",
+      "section": "freedom",
+      "kicker": "Elon Musk · Trump Accounts",
+      "headline": "Even Democrats Said \"That's Great\": Musk's SpaceX Gift to Kids' Trump Accounts Draws Rare Praise Across the Aisle",
+      "deck": "Rep. Pete Aguilar: \"Anything that increases young people paying attention to the market and building wealth is a good thing.\" Record claims in one day.",
+      "body": "Some Democratic lawmakers are offering unexpected praise after two shares of Elon Musk's SpaceX stock began landing in Trump accounts Monday, just days before Christmas, Fox News Digital reported.\n\n\"That's great,\" Rep. Pete Aguilar, D-Calif., told Fox News Digital. \"Anything that increases young people paying attention to the market and building wealth is a good thing.\" \"They're learning life lessons, and it doesn't matter who's the sponsor of it.\"\n\nOfficials said a record 1 million Trump accounts were claimed in a single day.",
+      "pull_quote": "Anything that increases young people paying attention to the market and building wealth is a good thing.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Fox News Digital (2:39 PM EST Dec. 23): \"Some Democratic lawmakers are offering unexpected praise after two shares of Elon Musk's SpaceX stock began landing in Trump accounts Monday, just days before Christmas.\" \"a record number of 1 million Trump accounts claimed in a single day, according to officials.\" Aguilar: \"That's great\" ... \"Anything that increases young people paying attention to the market and building wealth is a good thing. They're learning life lessons, and it doesn't matter who's the sponsor of it.\" Thanedar: \"anything that helps the children is the right thing to do\". Not all Democrats praised it: Rep. Mark Pocan and Rep. Glenn Ivey were cooler.",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Breitbart, YouGov survey of 3,441 adults (Dec. 23): 44% of Americans approve of the donation and 34% disapprove; Republicans 74% to 10%; Democrats 57% against, 19% in favor. Treasury: two shares went into more than 9 million claimed accounts.",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/23/poll-48-percent-of-democrats-strongly-disapprove-of-free-spacex-stock-for-children/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/democrats-praise-musk-spacex-shares-childrens-trump-accounts-aguilar-thanedar-record-1-million-claimed.jpg",
+        "alt": "FNN graphic: Democrats praise Musk's SpaceX gift to kids",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Democrats offered rare praise for Musk's SpaceX shares in kids' Trump accounts. Rep. Pete Aguilar: \"That's great.\" Officials reported a record 1 million accounts claimed in a single day.",
+        "caption": "EVEN DEMOCRATS SAID \"THAT'S GREAT\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "healey-opts-massachusetts-into-federal-scholarship-tax-credit-2028-delay-minogue-kids-cannot-wait",
+      "section": "freedom",
+      "kicker": "Massachusetts · School Choice",
+      "headline": "Yes, But Not Yet: Healey Opts Massachusetts Into Trump's Scholarship Tax Credit, Starting in 2028",
+      "deck": "The program launches in 2027. Republican Mike Minogue says Healey \"has failed to show leadership.\" \"Kids cannot wait three years to learn to read and write.\"",
+      "body": "Gov. Maura Healey will opt Massachusetts into the federal scholarship tax credit program beginning in 2028, writing Wednesday that she wants to make sure the state can \"get it right\" before joining, NBC Boston reported.\n\nThe program is set to launch in 2027. In response, Minogue said she \"has failed to show leadership\" by delaying the state's participation. \"Kids cannot wait three years to learn to read and write,\" he added.\n\nHealey: \"This is not a rejection of the Federal Scholarship Tax Credit.\"",
+      "pull_quote": "Kids cannot wait three years to learn to read and write.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "NBC Boston / State House News Service (Ella Adams): \"Gov. Maura Healey will opt Massachusetts into the controversial federal scholarship tax credit program beginning in 2028, writing Wednesday that she wants to make sure the state can 'get it right' before joining.\" \"The program is set to launch in 2027\" ... \"Minogue said she 'has failed to show leadership' by delaying the state's participation.\" \"Kids cannot wait three years to learn to read and write,\" Minogue added. MTA President Matt Bach and Vice President Deb Gesualdo: Healey \"should have outright rejected this terrible diversion of public funds to private education.\"",
+          "source": "NBC Boston",
+          "url": "https://www.nbcboston.com/news/politics/healey-says-yes-to-federal-scholarship-tax-credit-but-not-until-2028/4068109/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Gov. Healey on Substack (published Dec. 23, 3:40 PM ET): \"I've decided that Massachusetts will participate in the Federal Scholarship Tax Credit program beginning in 2028.\" \"Starting in 2028 gives us the time to make that possible.\" \"This is not a rejection of the Federal Scholarship Tax Credit.\" \"if the draft regulations become final, FSTC dollars can be used to fund early literacy and math tutoring, after school and summer programs, Early College, sports and music fees, and books and supplies. These are all things that public school students will benefit from.\"",
+          "source": "Governor Maura Healey on Substack",
+          "url": "https://massgovernor.substack.com/p/why-massachusetts-is-joining-the",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "NBC News (Adam Edelman): Healey \"would opt her state in to the program starting in 2028 — even though it goes into effect on Jan. 1, 2027\"; Maryland's Wes Moore opted out; Illinois' Pritzker opted out; Arizona, Minnesota and Virginia opted out.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-opts-massachusetts-into-federal-scholarship-tax-credit-2028-delay-minogue-kids-cannot-wait.jpg",
+        "alt": "FNN graphic: Healey opts Massachusetts into the scholarship tax credit in 2028",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Healey will opt Massachusetts into Trump's scholarship tax credit, but not until 2028. Republican Mike Minogue: \"Kids cannot wait three years to learn to read and write.\"",
+        "caption": "YES, BUT NOT UNTIL 2028"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "healey-federal-tax-credit-not-an-education-plan-then-joining-2028-now",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · MAURA HEALEY",
+      "headline": "Oct. 8 Debate, Healey on the Scholarship Tax Credit: \"A Federal Tax Credit Is Not an Education Plan, Mike\"",
+      "headline_now": "Dec. 23: Massachusetts Will Join, Starting in 2028",
+      "deck": "Republican Mike Minogue pressed her to opt in. She never gave a yes or no that night. Now she is opting in, a year after the program starts elsewhere.",
+      "body": "Oct. 8, first debate with Republican Mike Minogue, who pressed her to opt into the federal scholarship tax credit: \"A federal tax credit is not an education plan, Mike,\" Gov. Maura Healey said.\n\nDec. 23, on Substack: \"I've decided that Massachusetts will participate in the Federal Scholarship Tax Credit program beginning in 2028.\" If draft rules become final, she wrote, the money can fund tutoring, after-school programs and more: \"These are all things that public school students will benefit from.\"\n\nNoted.",
+      "pull_quote": "A federal tax credit is not an education plan, Mike.",
+      "then": {
+        "text": "\"A federal tax credit is not an education plan, Mike,\" Healey said. \"It is,\" Minogue replied.",
+        "date": "2026-10-08",
+        "date_label": "Oct. 8, 2026, first Healey-Minogue debate (WBZ)",
+        "source": "https://www.wbur.org/news/2026/10/08/massachusetts-governor-gubernatorial-debate-keller-wbz",
+        "source_name": "WBUR News",
+        "who": "Gov. Maura Healey, D-Mass."
+      },
+      "now": {
+        "text": "I've decided that Massachusetts will participate in the Federal Scholarship Tax Credit program beginning in 2028.",
+        "date": "2026-12-23",
+        "date_label": "Dec. 23, 2026, Healey post on Substack",
+        "source": "https://massgovernor.substack.com/p/why-massachusetts-is-joining-the",
+        "source_name": "Governor Maura Healey on Substack",
+        "who": "Gov. Maura Healey, D-Mass."
+      },
+      "record": [
+        {
+          "date": "2026-10-08",
+          "label": "WBUR: Minogue pressed Healey to opt into the program; \"A federal tax credit is not an education plan, Mike,\" Healey said. \"It is,\" Minogue replied. \"What I said is I've got to look at it, and I'm not just going to take Trump's word for it,\" Healey said.",
+          "source": "WBUR News",
+          "url": "https://www.wbur.org/news/2026/10/08/massachusetts-governor-gubernatorial-debate-keller-wbz",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Healey: \"I've decided that Massachusetts will participate in the Federal Scholarship Tax Credit program beginning in 2028.\" \"I am opting in because, based on what we know today, if the draft regulations become final, FSTC dollars can be used to fund early literacy and math tutoring, after school and summer programs, Early College, sports and music fees, and books and supplies. These are all things that public school students will benefit from.\"",
+          "source": "Governor Maura Healey on Substack",
+          "url": "https://massgovernor.substack.com/p/why-massachusetts-is-joining-the",
+          "role": "now"
+        },
+        {
+          "date": "2026-10-09",
+          "label": "Boston Globe (The Scrum): \"A federal tax credit is not an education plan, Mike,\" she said. \"It is,\" Minogue quickly responded. \"Healey then reiterated what her administration has said since the program's guidelines were released earlier this month: She's reviewing them.\"",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/10/09/newsletters/healey-minogue-scholarship-federal-tax-credit-the-scrum/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Mass Daily News: Healey told Minogue in October the credit \"is not an education plan.\" \"Healey never gave viewers a yes or no that night, saying only that she'd told people she would look at it.\"",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/23/healey-trump-school-scholarship-tax-credit-massachusetts-minogue",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-federal-tax-credit-not-an-education-plan-then-joining-2028-now.jpg",
+        "alt": "FNN graphic: Healey then and now on the scholarship tax credit",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Oct. 8 debate, Healey on the scholarship tax credit: \"A federal tax credit is not an education plan, Mike.\" Dec. 23: Massachusetts will join in 2028.",
+        "caption": "FROM \"NOT AN EDUCATION PLAN\" TO OPTING IN"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "worcester-council-9-2-signs-city-property-civil-immigration-enforcement-solicitor-federal-agents-continue",
+      "section": "freedom",
+      "kicker": "Massachusetts · Worcester",
+      "headline": "Signs Against ICE: Worcester Council Votes 9-2, and Its Own Solicitor Says Federal Agents Would Carry On",
+      "deck": "The signs restate city policy on city property and civil immigration enforcement. City Solicitor: \"The federal agents would continue doing what they're doing.\"",
+      "body": "The Worcester city council voted 9-2 Tuesday in favor of an order to install signage on city properties reiterating Worcester's policy prohibiting the use of municipal property for civil immigration enforcement activities, The Worcester Guardian reported.\n\nCity Solicitor Alexandra Kalkounis said the city's ability to intervene in federal immigration enforcement is limited: \"The federal agents would continue doing what they're doing. They have authority to enforce their laws and regulations.\"\n\nCouncilor Gary Rosen said the planned signs \"will be symbolic.\"",
+      "pull_quote": "The federal agents would continue doing what they're doing.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "The Worcester Guardian: \"The Worcester city council voted 9-2 Tuesday in favor of an order to install signage on city properties reiterating Worcester's policy prohibiting the use of municipal property for civil immigration enforcement activities.\" Kalkounis: \"The police can say we have an executive order that does not allow federal agents to carry out civil enforcement. How would that play out? The federal agents would continue doing what they're doing. They have authority to enforce their laws and regulations.\" Rosen: \"Our signs, if and when we do this, will be symbolic.\" Council Vice Chairman Khrystian King reintroduced the proposal.",
+          "source": "The Worcester Guardian",
+          "url": "https://theworcesterguardian.org/f/more-than-just-a-sign-council-backs-ice-restrictions-signage/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/worcester-council-9-2-signs-city-property-civil-immigration-enforcement-solicitor-federal-agents-continue.jpg",
+        "alt": "FNN graphic: Worcester council votes on ICE signs",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Worcester's council voted 9-2 for signs on city property about civil immigration enforcement. The city solicitor: \"The federal agents would continue doing what they're doing.\"",
+        "caption": "WORCESTER'S ICE SIGNS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "evening-newscasts-ignore-sheng-thao-oakland-conviction-slotkin-supreme-court-bill-newsbusters-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Buried",
+      "headline": "Buried: Evening Newscasts Skip Ex-Oakland Mayor Sheng Thao's Conviction and Slotkin's Court Bill, NewsBusters Says",
+      "deck": "A federal jury convicted Thao on all six counts. NewsBusters: the evening news \"simply found no time\" for it, and Slotkin's bill was \"another item left off.\"",
+      "body": "A federal jury found former Oakland Mayor Sheng Thao and three co-defendants guilty Tuesday on nearly all charges in a corruption trial; Thao was convicted on all six counts she faced, NBC Bay Area reported.\n\nNewsBusters said Wednesday's network evening newscasts skipped it: \"The network evening news simply found no time to cover the conviction of a former San Francisco mayor on federal corruption charges.\" (Thao is the former mayor of Oakland.)\n\nIt also said Sen. Elissa Slotkin's Supreme Court tenure bill was \"another item left off the evening news.\"",
+      "pull_quote": "The network evening news simply found no time to cover the conviction",
+      "record": [
+        {
+          "date": "2026-12-24",
+          "label": "NewsBusters (Jorge Bonilla, 1:15 AM Dec. 24), 'OMISSION: Nets Ignore Former SF Mayor Conviction, Dem Court Packing Scheme': \"the network evening news found no time to report the conviction of the former mayor of San Francisco on federal corruption charges.\" Quoting Fox's Bret Baier: \"as former Oakland mayor Sheng Thao is found guilty on all six counts in a sweeping corruption case\". \"We got none of this on the evening news.\" \"This was another item left off the evening news.\" NewsBusters calls Thao the former mayor of San Francisco; NBC Bay Area and KQED identify her as former Oakland mayor.",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/24/omission-nets-ignore-former-sf-mayor-conviction-dem-court-packing",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "NBC Bay Area: \"A federal jury found former Oakland Mayor Sheng Thao and three co-defendants guilty Tuesday on nearly all charges in a closely watched corruption trial\" \"Thao was convicted on all six counts she faced, including conspiracy, bribery, mail fraud and wire fraud.\"",
+          "source": "NBC Bay Area",
+          "url": "https://www.nbcbayarea.com/news/local/former-oakland-mayor-sheng-thao-guilty-federal-corruption-trial/4194908/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "KQED: \"A jury has found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud\"",
+          "source": "KQED",
+          "url": "https://www.kqed.org/news/12113430/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/evening-newscasts-ignore-sheng-thao-oakland-conviction-slotkin-supreme-court-bill-newsbusters-media-watch.jpg",
+        "alt": "FNN graphic: Media Watch, evening newscasts and the Sheng Thao conviction",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "NewsBusters says the network evening newscasts skipped former Oakland Mayor Sheng Thao's conviction on all six counts and Sen. Slotkin's Supreme Court tenure bill.",
+        "caption": "BURIED: THE THAO CONVICTION"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "memphis-safe-task-force-15338-arrests-murders-down-26-percent-white-house-trump-crackdown",
+      "section": "freedom",
+      "kicker": "Law and Order · Memphis",
+      "headline": "Memphis Gets Safer: Trump's Task Force Has Made 15,338 Arrests, and Murders Are Down 26%, the White House Says",
+      "deck": "The Daily Wire reports murders down 26%, robberies 35% and motor vehicle thefts 46%, citing city statistics. More than 2,500 illegal firearms seized.",
+      "body": "President Donald Trump's Memphis task force has arrested 15,338 people since it began, dramatically driving down violent crime in a city once seen as one of America's most dangerous, The Daily Wire reported.\n\nMurders have declined 26%, according to comparative crime statistics reported by the city of Memphis, while sexual assaults fell 23%, robberies fell 35% and motor vehicle thefts fell 46%.\n\n\"President Trump restored law and order and made Memphis safe again,\" White House spokeswoman Lauren Bis told The Daily Wire.",
+      "pull_quote": "President Trump restored law and order and made Memphis safe again.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "The Daily Wire (exclusive): \"President Donald Trump's Memphis task force has arrested 15,338 people since it began, dramatically driving down violent crime in a city formerly regarded as one of the most dangerous places in America.\" \"Murders have declined 26%, according to comparative crime statistics reported by the city of Memphis, while sexual assaults have declined 23%, robberies by 35%, aggravated assaults by 22%, and motor vehicle thefts by 46%.\" Bis quote; 2,526 illegally possessed firearms seized; immigration arrests about 5% of task force arrests.",
+          "source": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/exclusive-the-numbers-behind-trumps-memphis-crime-crackdown-are-in",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Tennessee Star: Memphis Police Department announced overall crime declined 29 percent in 2026; year-to-date declines include a 27 percent decrease in murders, robberies 35 percent, motor vehicle thefts 46 percent, as of December 19. (Murder figure differs from the 26% in The Daily Wire; FNN attributes 26% to The Daily Wire.)",
+          "source": "Tennessee Star",
+          "url": "https://tennesseestar.com/news/memphis-police-tout-significant-crime-decrease-in-2026/khousler/2026/12/21/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/memphis-safe-task-force-15338-arrests-murders-down-26-percent-white-house-trump-crackdown.jpg",
+        "alt": "FNN graphic: Memphis Safe Task Force numbers",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump's Memphis task force has made 15,338 arrests, and murders are down 26%, The Daily Wire reports. White House: \"President Trump restored law and order and made Memphis safe again.\"",
+        "caption": "MEMPHIS GETS SAFER"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "trump-admin-sidelines-36000-truckers-failed-english-proficiency-duffy-safety-crackdown",
+      "section": "freedom",
+      "kicker": "Road Safety · Transportation",
+      "headline": "Off the Road: Trump Administration Sidelines 36,000 Truckers Who Failed English Proficiency Requirements",
+      "deck": "Duffy: \"tens of thousands of dangerous truckers are off our roads and American families are safer.\" The crackdown includes revoking 110 CDL schools.",
+      "body": "The Trump administration has sidelined 36,000 commercial truck drivers who failed English proficiency requirements in its push to remove unqualified foreign truckers from U.S. roads amid a series of deadly crashes, Fox News Digital reported.\n\nTransportation Secretary Sean Duffy said: \"2026 was a bad year to be an illegal truck driver.\"\n\n\"Under President Trump, we've undertaken a successful and historic whole-of-government effort to crack down on foreign drivers who don't speak English wreaking havoc on our roads,\" Duffy said. \"Thanks to these efforts, tens of thousands of dangerous truckers are off our roads and American families are safer.\"",
+      "pull_quote": "2026 was a bad year to be an illegal truck driver.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Fox News Digital (FIRST ON FOX): \"The Trump administration has sidelined 36,000 commercial truck drivers who failed English proficiency requirements in its push to remove unqualified foreign truckers from U.S. roads amid a series of deadly crashes.\" Subhead: \"Crackdown includes revoking 110 commercial driver's license schools and more than 5,000 CDL-related arrests nationwide\". Duffy statement quoted.",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-admin-sidelines-36000-truckers-failed-english-proficiency-requirements-safety-crackdown",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-admin-sidelines-36000-truckers-failed-english-proficiency-duffy-safety-crackdown.jpg",
+        "alt": "FNN graphic: 36,000 truckers sidelined",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Trump administration has sidelined 36,000 truck drivers who failed English proficiency requirements. Duffy: \"2026 was a bad year to be an illegal truck driver.\"",
+        "caption": "36,000 TRUCKERS SIDELINED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-24"
+    },
     {
       "slug": "starship-flight-16-double-catch-ship-43-booster-23-first-orbital-rocket-recovered-entirety-musk",
       "section": "freedom",
@@ -19215,6 +19548,206 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-come-over-come-spend-christmas-with-me-rio",
+      "date": "2026-12-24",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"Come Over. Come Spend Christmas With Me.\": The Friend From Asia Charlie Kirk Welcomed to His Family's Table",
+      "deck": "Charlie's staff remembered a friend who flew from Asia to AmericaFest and had no Christmas plans. Charlie invited him home, and Rio became part of the family.",
+      "byline": "By FNN Desk",
+      "body": "On Christmas Eve, many families set one more place at the table for someone who would otherwise be alone. Charlie Kirk's staff remembered a Christmas like that, and the guest was a young man from the other side of the world.\n\n\"someone that Charlie met that flew all the way from Asia to come to America Fest and Charlie met him in America Fest.\"\n\nRio answered: \"And Rio's like, 'Oh, I don't know. I don't really have any plans. I'm in America.'\"\n\nCharlie did not let that stand. \"And Charlie's like, 'Come over. Come spend Christmas with me.'\"",
+      "full_body": "On Christmas Eve, many families set one more place at the table for someone who would otherwise be alone. Charlie Kirk's staff remembered a Christmas like that, and the guest was a young man from the other side of the world.\n\n## A Christmas segment of memories\n\nOn Dec. 24, 2025, the first Christmas Eve after Charlie was killed, Real America's Voice posted a segment of The Charlie Kirk Show titled \"Charlie Kirk's Staff Shares Christmas Memories: 'Rio,' Dad Mode, Cubs Games.\"\n\nThe host opened the segment this way: \"We are marking Christmas by sharing from all of the staff members on and off camera our favorite memories of Charlie.\"\n\nOne staff member, who said she had worked with Charlie \"Since um December of 2021,\" called it a story \"shared by everyone as a hallmark Charlie memory.\"\n\n## \"Come spend Christmas with me\"\n\nThe friend in the story is called Rio. The staff member explained who he was: \"someone that Charlie met that flew all the way from Asia to come to America Fest and Charlie met him in America Fest.\"\n\nThey hit it off. \"They got along super well that he loved him and he was like, 'What are you doing for Christmas?'\" she recalled.\n\nRio answered: \"And Rio's like, 'Oh, I don't know. I don't really have any plans. I'm in America.'\"\n\nCharlie did not let that stand. \"And Charlie's like, 'Come over. Come spend Christmas with me.'\"\n\nAnd that is what happened. Rio \"just had Christmas with their family and then was just at our office every day. Just hung out,\" she said. \"That was awesome. And then he showed us around Japan. He was such a great guy.\"\n\n\"It ended up being such a full circle moment for everyone,\" she added.\n\n(The wording follows YouTube's automatic transcript.)\n\n## \"Making them part of the team and part of the family\"\n\nThe staff told it as a picture of who Charlie was every day.\n\n\"And that relationship was just so like so hallmark Charlie of just like really taking somebody in and like making them part of the team and part of the family just because like Charlie was really good at seeing like good people and picking them out and Rio is a prime example of that,\" she said.\n\nThat is hospitality in its oldest sense. Jesus said, \"I was a stranger and you took Me in\" (Matthew 25:35, NKJV). Hebrews adds, \"Do not forget to entertain strangers, for by so doing some have unwittingly entertained angels\" (Hebrews 13:2, NKJV).\n\nChristmas is the story of a family that found no room in the inn, and of a God who made room for us all.\n\n## The man who remembered names\n\nThe same staff member tied the Rio story to another habit of Charlie's: remembering people.\n\n\"Like I mean the amount of conferences we just finished Amfest and there are people whose names I know just because Charlie would remember emailing with them or meeting them in a meet and greet that are just he will never forget your name,\" she said.\n\nShe remembered going through footage of Charlie's campus tables. \"Sometimes he would get like repeat people coming to the mic and he would remember exactly what they said, exactly what school they were at and he would say, 'Oh, this is what you asked me last time.'\" Remembering someone's name, and what they asked last time, tells a person they were seen. So does asking a visitor what he is doing for Christmas.\n\n## A dad at home, and a friend at the table\n\nThe segment also remembered Charlie as a father, including one team member's memory of him \"in full dad mode watching college football with his parents.\" The family man and the host who opened his home were the same man.\n\n## Christmas Eve, a year later\n\nTonight is Christmas Eve again. The angel's message was for everyone: \"I bring you good tidings of great joy which will be to all people\" (Luke 2:10, NKJV).\n\nCharlie Kirk spent his public life talking to young people, many of them strangers who walked up to a microphone. His staff remembered that the same welcome carried into his home, all the way to Christmas dinner.\n\nIf someone this Christmas has no plans or no place to go, Charlie's words to Rio are a good place to start: \"Come over. Come spend Christmas with me.\"\n\nPray for Erika Kirk and her children this Christmas. And pray that the love Charlie tried to bring to the world, the love that made room for a friend from far away, keeps showing up at tables everywhere tonight.",
+      "pull_quote": "And Charlie's like, 'Come over. Come spend Christmas with me.'",
+      "record": [
+        {
+          "date": "2025-12-24",
+          "label": "Segment \"Charlie Kirk's Staff Shares Christmas Memories: 'Rio,' Dad Mode, Cubs Games\": staff recall Rio, who flew from Asia to AmericaFest, invited by Charlie to spend Christmas with his family; Charlie remembered names",
+          "source": "Real America's Voice (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Y4euHtK5BFU",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Matthew 25:35 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A35&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Hebrews 13:2 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2&version=NKJV",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Luke 2:10-11 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A10-11&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-come-over-come-spend-christmas-with-me-rio.jpg",
+        "alt": "FNN graphic: Come Over. Come Spend Christmas With Me.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Charlie Kirk's staff remembered Rio, a friend who flew from Asia to AmericaFest with no Christmas plans. Charlie invited him home.",
+        "caption": "COME SPEND CHRISTMAS WITH ME"
+      }
+    },
+    {
+      "slug": "cuba-anna-bensi-young-christian-creator-churches-unity-phone-not-a-weapon",
+      "date": "2026-12-24",
+      "section": "faith",
+      "kicker": "Young Christian Leaders",
+      "headline": "\"It's a Phone\": A 21-Year-Old Christian in Cuba Was Convicted Over a Video, and the Churches Rallied Around Her",
+      "deck": "Anna Sofía Benítez, known as Anna Bensi, and her mother got two years of restricted freedom. Four Protestant conventions stood with them.",
+      "byline": "By FNN Desk",
+      "body": "She is 21 years old, a Christian, and a content creator in Cuba. She and her mother ended up in court over a video.\n\nThe Christian Post reported on Dec. 21, 2026, that the conviction of a young Christian content creator \"has rallied Evangelical churches across the island nation.\" Four Protestant conventions issued letters of solidarity, and believers held prayer vigils outside a Havana courthouse.\n\n\"None of us are criminals,\" she said. \"We're just expressing what we think through a screen, which isn't a weapon; it's a phone.\"",
+      "full_body": "She is 21 years old, a Christian, and a content creator in Cuba. She and her mother ended up in court over a video.\n\nThe Christian Post reported on Dec. 21, 2026, that the conviction of a young Christian content creator \"has rallied Evangelical churches across the island nation.\" Four Protestant conventions issued letters of solidarity, and believers held prayer vigils outside a Havana courthouse. Her name is Anna Sofía Benítez Silvente, known on social media as Anna Bensi.\n\n## A summons at the door\n\nOn Oct. 1, a municipal court in Havana East sentenced Benítez and her mother, Caridad Silvente Laffita, to two years of \"limitation of liberty,\" a restricted-freedom sentence served outside prison, The Christian Post reported.\n\nThe case began after Benítez recorded an Interior Ministry agent who came to their home to summon her for questioning over her videos criticizing Cuba's government. The Christian Post's earlier report, published Oct. 4, 2026, said the agent came to the family's home in Alamar, a Havana neighborhood, on March 10, in civilian clothes to deliver a summons. The women recorded him, and the video was posted online.\n\nAuthorities charged the two women with acts against personal privacy and honor, the Dec. 21 report said.\n\n## \"None of us are criminals\"\n\nBenítez defended her right to speak out.\n\n\"None of us are criminals,\" she said. \"We're just expressing what we think through a screen, which isn't a weapon; it's a phone.\"\n\nThe Baptist Convention of Western Cuba said both women are full members and that their conviction \"will be the drop that causes the cup to overflow,\" The Christian Post reported on Oct. 4.\n\n\"They are not delinquents, attackers, drug dealers, terrorists or mercenaries. … Due to a basic sense of justice we cannot, do not want to and will not leave them on their own,\" the convention said in a statement shared by CSW, the Christian persecution watchdog.\n\n## Prayer outside the courthouse\n\nOn the day of the trial, the church showed up.\n\n\"From 10 a.m. until the women emerged at 2 p.m., a crowd sang and prayed outside the courthouse in Cojímar,\" The Christian Post reported on Oct. 4. About 30 representatives of religious communities attended.\n\nNot everyone who wanted to be there made it. A plainclothes agent and two police officers pushed a pastor and handcuffed him as he and his wife tried to accompany the women. David Espinosa, a youth pastor with the Baptist Convention of Western Cuba, and his wife were also detained that morning. Police released all four after the trial ended.\n\n## Four conventions, one voice\n\nThe Dec. 21 report described what followed the ruling: \"an unusual wave of spiritual and public mobilization across Cuban Protestant denominations, according to Diario Cristiano Internacional.\"\n\nThe Western Cuba Baptist Convention confirmed that Benítez and her mother are faithful members in full communion. It praised their Christian witness and said they \"are good, honest women who live with integrity, with the same hardships that weigh on most of the Cuban people.\"\n\nThe Eastern Cuba Baptist Convention invoked the biblical principles of human dignity and freedom of conscience.\n\nThe Evangelical Convention of Cuba \"Los Pinos Nuevos\" called the ruling disproportionate and unjust and asked for the case to be reviewed. The Free Baptist Convention of Cuba called on all its congregations to keep praying for persecuted Christians.\n\nIn Havana, believers posted signs at well-known landmarks and held prayer gatherings outside the Cojímar Municipal Court.\n\n## \"A powerful unity among God's people\"\n\nBenítez said the church's support has been a vital source of strength.\n\n\"Out of this injustice, we've seen a powerful unity among God's people, and honestly, that makes me very happy and fulfilled,\" she said.\n\nThe Christian Post noted that the case reflects a broader reality in Cuba, where more than 1,300 people are held as political prisoners. \"Social media has become a digital pulpit for a generation of young Christian creators,\" the report said. Even so, it said, young Christians continue to speak out with a Gospel-centered message.\n\nAnd Benítez pointed past politics to the reason she believes the message is unwelcome.\n\n\"The truth of Christ, His Word, already exposes the darkness and the evil on its own, and that's why it doesn't suit the dictatorship,\" she said.\n\n## A young woman, a praying church\n\nA 21-year-old believer said a phone is not a weapon. Her churches answered by doing what the church has always done for its own: they wrote, they gathered, they sang, and they prayed.\n\nThis Christmas Eve, pray for Anna Sofía and her mother, Caridad, and for the believers in Cuba who stood outside a courthouse for hours, singing. Thank God for young Christians who keep saying what they believe, even when it costs them.",
+      "pull_quote": "We're just expressing what we think through a screen, which isn't a weapon; it's a phone.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "Conviction of 21-year-old Christian content creator Anna Sofía Benítez and her mother; four Protestant conventions' letters; prayer gatherings; her quotes \"it's a phone\" and \"powerful unity among God's people\"",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/conviction-of-young-christian-creator-sparks-evangelical-unity.html",
+          "role": null
+        },
+        {
+          "date": "2026-10-04",
+          "label": "Trial-day report: March 10 summons in Alamar, sentence details, crowd prayed outside Cojímar courthouse, pastor and youth pastor detained, Western Cuba Baptist Convention statement",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/christian-content-creator-convicted-for-calling-cuba-dictatorship.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cuba-anna-bensi-young-christian-creator-churches-unity-phone-not-a-weapon.jpg",
+        "alt": "FNN graphic: It's a Phone",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A 21-year-old Christian creator in Cuba was convicted over a video. Four Protestant conventions stood with her and her mother.",
+        "caption": "IT'S A PHONE"
+      }
+    },
+    {
+      "slug": "scotland-draft-guidance-christmas-carols-school-religious-observance",
+      "date": "2026-12-24",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "\"Simply Because They Proclaim Jesus Christ as Lord\": Scotland's Draft Guidance Could Sideline School Christmas Carols",
+      "deck": "Draft Scottish guidance says worship is \"not appropriate\" in religious observance at non-denominational schools. Christian Concern warns carols could go.",
+      "byline": "By FNN Desk",
+      "body": "But a draft government guidance has raised a question: will schoolchildren still sing those carols together when their school holds religious observance?\n\nThe Christian Post reported on Dec. 23, 2026, that Scottish schools \"could ban Christmas carols from assemblies under new government proposals,\" as the rights group Christian Concern warned on Tuesday.\n\nThe draft guidance states: \"It is not appropriate for religious observance in non-denominational schools to include worship, whereas in denominational schools worship is an integral part of religious observance.\"\n\nA public consultation on the plan closes on Jan. 19, 2027.",
+      "full_body": "Tonight, congregations across Scotland will sing the carols of Christmas. But a draft government guidance has raised a question: will schoolchildren still sing those carols together when their school holds religious observance?\n\nThe Christian Post reported on Dec. 23, 2026, that Scottish schools \"could ban Christmas carols from assemblies under new government proposals,\" as the rights group Christian Concern warned on Tuesday.\n\n## What the draft says\n\nDraft statutory guidance would bar non-denominational schools from including worship in religious observance and restrict communal singing that asks children to affirm specific religious beliefs, according to a Christian Concern press statement, The Christian Post reported.\n\nA non-denominational school is a state school that is not specifically affiliated with a religious denomination such as the Presbyterian Church of Scotland or the Roman Catholic Church, Decision Magazine explained.\n\nThe draft guidance states: \"It is not appropriate for religious observance in non-denominational schools to include worship, whereas in denominational schools worship is an integral part of religious observance.\"\n\nIt further instructs schools to ensure pupils are not asked \"to express or affirm a particular religious belief through these readings or songs.\"\n\nA public consultation on the plan closes on Jan. 19, 2027.\n\n## Which carols?\n\nThe changes could deem traditional carols proclaiming the Christian message of Christmas, including \"O Come All Ye Faithful,\" \"Hark! The Herald Angels Sing\" and \"Silent Night,\" as inappropriate for children to sing during religious observance, The Christian Post reported.\n\n## What happens now\n\nCurrently, under Scottish law, state schools are required to hold religious observance periods, Decision Magazine reported. Students can assemble during this time to sing hymns or hear the Scriptures read to them. Parents have the right to opt their child out of these periods.\n\nUnder the proposal, it is inappropriate to include worship as an activity, but activities may instead include \"acts of silent reflection or mindfulness,\" Decision Magazine reported.\n\n## Not a ban on all carol singing\n\nThe proposals do not ban all Christmas carol singing or performances, but they could remove traditional carols from the communal religious observance of thousands of Scottish schoolchildren, Steve Beegoo, head of education at Christian Concern, said, according to The Christian Post.\n\nHeadteachers in non-denominational schools could still arrange optional acts of worship upon request, though separately from the school's formal religious observance program.\n\n## \"A profound shift\"\n\nBeegoo said the proposals represent a \"profound shift\" away from Scotland's Christian educational foundations and threaten Christian prayer, worship, hymns, Bible readings and church involvement in school life.\n\n\"At Christmas, children across Scotland should be free to sing carols celebrating the birth of Jesus Christ without the government treating the Christian message as something inappropriate for school assemblies,\" Beegoo said. \"Yet these proposals threaten to make the very carols which generations of Scottish children have sung unacceptable within religious observance, simply because they proclaim Jesus Christ as Lord.\"\n\nChristian Concern said it is particularly concerned that the guidance treats secular approaches as neutral while presenting explicitly Christian worship as inappropriate for ordinary state schools.\n\nDecision Magazine quoted Beegoo warning that there is a \"fundamental difference between respecting children of different faiths and none, and removing authentic Christian expression from schools altogether.\"\n\nAnd he warned of the result: \"The result could be that children are permitted to learn about Christmas as a cultural festival but discouraged from singing the very words which explain why Christians celebrate it.\"\n\n## Religious freedom concerns\n\nChristian Concern said it has submitted a detailed response to the consultation, warning that the proposed guidance could undermine religious freedom protections. It argues that schools should accommodate those who do not wish to participate while protecting the rights of Christian pupils who positively wish to pray, sing hymns, hear Scripture and take part in Christian worship. The organization has called for the proposed guidance to be fundamentally rewritten.\n\n## Wider curriculum changes\n\nChristian Concern said the plans come amid broader changes to Scotland's religious education curriculum, which is being redesigned with greater emphasis on other religions and non-religious worldviews.\n\n## Why the words matter\n\nChristmas carols are not just songs. They are sermons set to music, and for generations children have learned the story of Bethlehem not only from a page, but from singing it together.\n\nThis Christmas Eve, pray for Scotland's children, parents, teachers and churches as the consultation continues toward its Jan. 19 close. And pray that the carols which proclaim Jesus Christ as Lord will keep being sung, in homes, in churches, and in schools, by the children who have sung them for generations.",
+      "pull_quote": "It is not appropriate for religious observance in non-denominational schools to include worship",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Scotland draft guidance could end Christmas carols in school religious observance; draft wording; Beegoo quotes; consultation closes Jan. 19",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-shows.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Press release: carols \"could effectively be banned from religious observance in Scottish state schools\"; draft quotes; curriculum changes; religious freedom arguments",
+          "source": "Christian Concern",
+          "url": "https://christianconcern.com/ccpressreleases/christmas-carols-could-be-banned-from-scottish-school-assemblies-under-controversial-government-proposals/",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Current law on religious observance; parental opt-out; mindfulness alternative; Beegoo quotes",
+          "source": "Decision Magazine",
+          "url": "https://billygraham.org/decision-magazine/articles/scottish-government-proposes-guidance-that-could-ban-christmas-carols-during-religious-observances-at-schools",
+          "role": null,
+          "date_label": "Publication date not shown on page"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/scotland-draft-guidance-christmas-carols-school-religious-observance.jpg",
+        "alt": "FNN graphic: Scotland's Draft Guidance and Christmas Carols",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Draft Scottish guidance says worship is not appropriate in religious observance at non-denominational schools. Christian Concern warns carols could go.",
+        "caption": "SCOTLAND'S CAROL QUESTION"
+      }
+    },
+    {
+      "slug": "hamilton-central-asia-christmas-party-family-jesus-film-faith",
+      "date": "2026-12-24",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"An Opportunity That Changed His Life\": A New Believer in Central Asia Invited His Muslim Family to Christmas",
+      "deck": "Hamilton had followed Christ for less than a year. Last Christmas he invited his relatives over to hear the Gospel, and more than a dozen came. Some were angry.",
+      "byline": "By FNN Desk",
+      "body": "Last Christmas, in Central Asia, a quiet new believer named Hamilton wanted that for his own family. So he threw a party.\n\n\"But on Christmas Day, more than a dozen relatives showed up.\"\n\n\"Those who knew Hamilton could hardly believe it. The quiet, reserved man who rarely spoke up in groups, and who had followed Christ for less than a year, stood before his relatives and shared how Jesus had changed his life.\"\n\n\"The reactions were mixed. Some relatives were angry and rebuked him. Others seemed indifferent.\"",
+      "full_body": "For many families, Christmas means everyone coming home, the house filling up, and someone reading the story of the manger. Last Christmas, in Central Asia, a quiet new believer named Hamilton wanted that for his own family. So he threw a party.\n\nThe Biblical Recorder published his story on Dec. 23, 2026, written by Emily Hall of the International Mission Board.\n\n\"Last Christmas, Hamilton decided to give his Muslim family the same opportunity that International Mission Board missionary Tucker Wilson had given him: an opportunity that changed his life.\"\n\n## A people group that has rarely heard\n\nWilson shared that Hamilton and his family are from a Central Asian people group. Hamilton's real name cannot be shared publicly. \"Most people in his region have never heard the gospel, and some are hostile to it when they become aware.\"\n\n\"As a follower of Jesus, Hamilton knew he was his family's closest connection to the gospel,\" the story said. \"One year, he invited his entire extended family to a Christmas party.\"\n\n## Searching, then finding\n\nHamilton's own road to Christ was long.\n\n\"In the past, Hamilton tried to do the Muslim ritual prayers and fast during Ramadan, but he never felt complete.\" Then a cousin showed him the \"JESUS\" film. Hamilton wanted to know more, but his cousin died, and he didn't know any other Christians.\n\nYears later, a friend who had come to faith through Wilson's ministry introduced Hamilton to him.\n\n\"When we explained the gospel to him, he instantly knew it was true,\" Wilson said. \"He loved the light of Christ compared to the darkness and fear he had known before. Now he has purpose, direction and hope for the future.\"\n\nJesus said of Himself, \"I am the light of the world. He who follows Me shall not walk in darkness, but have the light of life\" (John 8:12, NKJV).\n\n## A party with a purpose\n\n\"Christmas is not part of his culture, but Hamilton was determined to celebrate the birth of Christ and share its meaning with family who came to the party.\"\n\nHe prepared his home and invited his relatives, \"making his purpose clear to them: He wanted to share the Christmas story, the gospel and how Jesus had changed his life.\"\n\nNot everyone welcomed the invitation. Some family members refused to come.\n\n\"But on Christmas Day, more than a dozen relatives showed up.\"\n\n## The quiet man stood up\n\nThen came the moment that surprised even the people who knew him.\n\n\"Those who knew Hamilton could hardly believe it. The quiet, reserved man who rarely spoke up in groups, and who had followed Christ for less than a year, stood before his relatives and shared how Jesus had changed his life.\"\n\nHe also showed the \"JESUS\" film in a language his family understood, \"so they could hear the story of Christ for themselves, just like he had.\"\n\n## Mixed reactions, and pressure\n\n\"The reactions were mixed. Some relatives were angry and rebuked him. Others seemed indifferent.\"\n\nThe story explains why that matters so much in his part of the world. \"For many believers in this Central Asian people group, a moment like that is where the story of their bold witness ends.\"\n\n\"Family pressure can be intense when someone chooses to follow Christ. Many believers fall silent after facing opposition and never speak openly about their faith again. Some even return to Islam.\"\n\nHamilton faced that pressure. \"Some family members pressured him to abandon his faith. Others tried to force him on a pilgrimage to Mecca, believing it would bring him back to the faith of his family.\"\n\n\"Despite the pressure, Hamilton continues to openly identify as a follower of Jesus.\"\n\n## This Christmas\n\n\"This year, Hamilton has decorated his home for the season again. While he is not planning another large family celebration, he remains committed to living out and sharing his faith.\"\n\nThe Biblical Recorder asked readers to pray that Hamilton will continue to shine the light of the gospel among his family and people.\n\n## Faith at the family table\n\nHamilton understood that the people closest to him were the ones who most needed to hear the good news. He had followed Christ for less than a year. He simply opened his home, told the truth about what Jesus had done for him, and let the story of Christ speak in his family's own language.\n\nSome relatives were angry. But more than a dozen came, and they heard.\n\nThis Christmas Eve, as families gather to read Luke's account of the Savior's birth, pray for Hamilton and for new believers like him who share Christ with their own families at real cost. And if there is someone in your own family who has never heard why Christians celebrate this night, maybe this is the year to tell them.",
+      "pull_quote": "But on Christmas Day, more than a dozen relatives showed up.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "\"Quiet Central Asian believer speaks up at Christmas\": Hamilton, a convert of less than a year, invited extended family to a Christmas party, showed the \"JESUS\" film; mixed reactions and family pressure; still openly a follower of Jesus",
+          "source": "Biblical Recorder (Emily Hall, IMB)",
+          "url": "https://www.brnow.org/news/quiet-central-asian-believer-speaks-up-at-christmas/",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "John 8:12 (NKJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=John+8%3A12&version=NKJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/hamilton-central-asia-christmas-party-family-jesus-film-faith.jpg",
+        "alt": "FNN graphic: A New Believer Invited His Family to Christmas",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Hamilton had followed Christ for less than a year. Last Christmas he invited his relatives to hear the Gospel, and more than a dozen came.",
+        "caption": "MORE THAN A DOZEN CAME"
+      }
+    },
+    {
+      "slug": "china-yazhong-church-wenzhou-three-christians-five-charges-families-pray",
+      "date": "2026-12-24",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"Heal and Rebuild This Wounded Church\": Three Christians Face Five Charges After China Demolished Their Church",
+      "deck": "Twenty Christians from Yazhong Church in Wenzhou remain detained a year after a raid. Their families are asking believers to pray.",
+      "byline": "By FNN Desk",
+      "body": "Somewhere in eastern China this Christmas, families are praying for loved ones who are behind bars. Their church building is gone.\n\nChinaAid reported on Dec. 22, 2026, that three of the 20 Christians still detained following a police raid on an independent Protestant church in eastern China more than a year ago face five criminal charges, according to their families.\n\nThe families urged Christians to pray for the detained believers and their loved ones, for courage and protection for defense attorneys, and for God to \"heal and rebuild this wounded church.\"",
+      "full_body": "Somewhere in eastern China this Christmas, families are praying for loved ones who are behind bars. Their church building is gone. The land where it stood has become a public park.\n\nChinaAid reported on Dec. 22, 2026, that three of the 20 Christians still detained following a police raid on an independent Protestant church in eastern China more than a year ago face five criminal charges, according to their families.\n\nIn a Dec. 19 prayer letter, families of the detained Christians also reported that defense attorneys representing the believers have faced \"harassment and threats.\"\n\n## A church outside the state system\n\nThe congregation is Yayang Church, also known as Yazhong Church, located in Yayang town in Taishun County, under the jurisdiction of Wenzhou, Zhejiang province. \"The congregation has historically operated outside China's state-controlled religious system,\" ChinaAid reported.\n\nAccording to the families, prosecutors have accused Lin Enzhao, Lin Enci, and Lin Cundian of gathering a crowd to disrupt social order, picking quarrels and provoking trouble, obstructing official duties, forced transactions, and concealing or intentionally destroying accounting documents and books.\n\nChinaAid noted that \"picking quarrels and provoking trouble\" is a broadly defined public order offense frequently used by Chinese authorities against dissidents and independent religious communities.\n\n## More than a decade of pressure\n\nThe families said the congregation has faced sustained government pressure since 2014, when it resisted a provincial campaign to forcibly remove crosses from churches.\n\nIn June 2025, local authorities forcibly erected a flagpole and raised China's national flag at the church's meeting site, the families said.\n\nThen came the raid. On Dec. 14, 2025, more than 3,000 armed police officers carrying live ammunition and accompanied by police dogs stormed the church, taking more than 170 Christians to a police station, according to the families.\n\n## A demolished sanctuary, a park in its place\n\nAs ChinaAid previously reported, authorities demolished the church on May 19, 2026, amid extensive security measures and high-tech surveillance. The families said the building had received \"legal approval.\"\n\nThe town government subsequently took over the land and converted it into a public park. A care facility for older adults on the property was also demolished, according to the families.\n\nChinaAid published a photo collage showing the church that once stood in Yayang Town and, beside it, the site afterward: \"a paved public park, with a Chinese national flag flying prominently over the former church property.\"\n\n## Seventeen more still held\n\nIn addition to the three Christians facing charges, the families identified 17 others who remain in custody, updating the spellings of several previously reported names.\n\nThey are Lin Enfeng, Lin Enmin, Lin Enyu, Wang Xiaocong, Ji Qingcou and his wife, Wang Jingjing, Wang Qijun, Ou Xiashi, Lai Zhifeng, Ji Aijuan, He Meilan, He Xiangnian, You Guang'en, Mao Xianzhu, Zhou Shanling, Wang Yuanyuan, and Cai Wangling, an elderly believer from Xiuxi Church.\n\nTwenty believers in all, held a year after the raid, while their families wait.\n\n## A prayer request for Christmas\n\nThe families urged Christians to pray for the detained believers and their loved ones, for courage and protection for defense attorneys, and for God to \"heal and rebuild this wounded church.\"\n\nLocal government and judicial authorities have not publicly responded to the families' latest account, ChinaAid reported.\n\n## The church is more than a building\n\nA building can be torn down. A park can be paved over a sanctuary. But the church is not the bricks. It is the people who gather in the name of Jesus, and the families who keep praying for them.\n\nThe believers of Yazhong Church resisted a campaign to tear crosses down from churches more than a decade ago. They kept meeting. When police came, more than 170 were taken away. When the building came down, the families did not stop asking the world to pray.\n\nThis Christmas Eve, Christians around the world will gather in churches lit with candles and sing of the Child born in Bethlehem. Many will do it freely, without fear of a knock at the door.\n\nPray for the 20 Christians still detained from Yazhong Church, including the three facing five charges. Pray for their families, who wrote a prayer letter on Dec. 19 asking others to stand with them. Pray for courage and protection for their defense attorneys. And pray, as the families asked, that God will \"heal and rebuild this wounded church.\"",
+      "pull_quote": "heal and rebuild this wounded church.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Three of 20 detained Yazhong (Yayang) Church Christians in Wenzhou face five charges; Dec. 19 family prayer letter; Dec. 14, 2025 raid by more than 3,000 police; church demolished May 19, 2026 and site turned into a park; names of 17 others held; prayer request",
+          "source": "ChinaAid",
+          "url": "https://chinaaid.org/news/three-chinese-christians-face-five-criminal-charges-a-year-after-police-raid-independent-church/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/china-yazhong-church-wenzhou-three-christians-five-charges-families-pray.jpg",
+        "alt": "FNN graphic: Heal and Rebuild This Wounded Church",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Three Christians from Yazhong Church in Wenzhou face five charges a year after a raid. Their families are asking believers to pray.",
+        "caption": "HEAL AND REBUILD THIS WOUNDED CHURCH"
       }
     },
     {
