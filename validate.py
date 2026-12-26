@@ -167,6 +167,16 @@ else:
 for fp in ('404.html',):
     if os.path.exists(fp) and GROK.search(open(fp,encoding='utf-8').read()): errs.append(f'{fp}: grok.me')
 
+# KJV-only scripture (Rich, Dec 26, 2026): Faith, Family and Freedom scripture must be King James Version only.
+# Any story that cites the New King James Version fails validation. No exemptions: after the Dec 26, 2026 conversion
+# no story in stories.json cites the NKJV.
+NKJV=re.compile(r'NKJV|New King James|version=NKJV',re.I)
+for s in feed['stories']:
+    if NKJV.search(json.dumps(s,ensure_ascii=False)):
+        errs.append(f"{s['slug']}: cites NKJV / New King James Version (scripture must be KJV only)")
+for fp in ('hubs.json',):
+    if os.path.exists(fp) and NKJV.search(open(fp,encoding='utf-8').read()): errs.append(f'{fp}: cites NKJV / New King James Version (scripture must be KJV only)')
+
 for e in errs: print('ERROR',e)
 print(f"{len(feed['stories'])} stories, {sum('then' in s for s in feed['stories'])} THEN|NOW, {len(errs)} errors")
 sys.exit(1 if errs else 0)
