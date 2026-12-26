@@ -32,3 +32,9 @@ A story may also carry `full_body`, the full-length text, which the stories.* ar
 - No page redirects and nothing under `s/` (or `404.html`) may contain grok.me: `validate.py` fails on it.
 - Keep `tools/held_as_published.txt` equal to fnn-stories `builder/config.json` `held_as_published`.
 - Tests: `python3 -m unittest -v tests/test_share_pages.py`.
+
+## Today’s Paper page `today/index.html` (Dec 26, 2026)
+
+- The home page “Today’s Paper” heading links to https://richdiskin.github.io/fnn-data/today/.
+- `today/index.html` is a fixed forwarding page to https://stories.fnnfakenewsnetwork.com/todays-paper/, which the stories site rebuilds from `stories.json` on every publish. It carries no date and no story text, so it cannot go stale.
+- Do not write a dated snapshot of the day’s stories into `today/index.html`. `python3 tools/build_today.py --check` confirms the forwarding page is in place; `python3 tools/build_today.py` restores it if it changed.
