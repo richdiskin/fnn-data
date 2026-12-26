@@ -1,9 +1,397 @@
 {
-  "edition": "2026-12-25-am",
-  "date": "2026-12-25",
-  "updated_at": "2026-12-26T04:12:08-05:00",
-  "lead": "musk-panetta-traitor-starlink-civilian-terms-deliberately-violated-starshield-pentagon",
+  "edition": "2026-12-26-am",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T04:40:19-05:00",
+  "lead": "musk-spacex-20-days-train-3-6t-looped-model-220k-gb300s-first-principles-c-stack-grok",
   "stories": [
+    {
+      "slug": "musk-spacex-20-days-train-3-6t-looped-model-220k-gb300s-first-principles-c-stack-grok",
+      "section": "freedom",
+      "kicker": "Elon Musk · SpaceX AI",
+      "headline": "About 20 Days: Musk Says SpaceX Can Now Train a 3.6-Trillion-Parameter Looped Model",
+      "deck": "Musk credits SpaceX's \"first principles C/C++ stack\" and says the old JAX stack could not scale beyond about 45,000 GPUs.",
+      "body": "On Christmas Day, Elon Musk put a number on SpaceX's AI training speed.\n\n\"To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s,\" he wrote on X at 12:03 PM ET. \"The efficiency of our first principles C/C++ stack is paying off.\"\n\nHe contrasted it with \"the clunky old JAX stack, which could not scale beyond ~45k GPUs.\" The post clarified his Christmas Eve message that \"the 3.6T looped model has started training.\"",
+      "pull_quote": "The efficiency of our first principles C/C++ stack is paying off.",
+      "record": [
+        {
+          "date": "2026-12-25",
+          "label": "Musk on X (12:03 PM ET Dec. 25), replying to his own Dec. 24 post: \"To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had\" (the text returned by the X API ends there). Verified via X API.",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2136508265571721228",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Musk on X (5:08 PM ET Dec. 24): \"We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas. The 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.\" Verified via X API.",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2136222634945790377",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "MLQ.ai: \"Musk says SpaceX can now train a 3.6T looped (k=2) model with a ~130T token horizon in about 20 days on 220,000 GB300s.\" \"No technical report, benchmark or independent check of the figures has been published.\"",
+          "source": "MLQ.ai",
+          "url": "https://mlq.ai/news/musk-says-spacex-can-now-train-a-36t-looped-model-in-about-20-days/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-spacex-20-days-train-3-6t-looped-model-220k-gb300s-first-principles-c-stack-grok.jpg",
+        "alt": "FNN graphic: Musk says SpaceX can train a 3.6T looped model in about 20 days",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk: \"it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s.\" \"The efficiency of our first principles C/C++ stack is paying off.\"",
+        "caption": "ABOUT 20 DAYS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "tesla-fsd-v15-2-rollout-grok-voice-start-self-driving-tap-to-go-musk-professional-chauffeur",
+      "section": "freedom",
+      "kicker": "Elon Musk · Tesla FSD",
+      "headline": "\"Talk to Your Tesla as if You Had a Professional Chauffeur\": FSD v15.2 Starts Rolling Out",
+      "deck": "The update lets drivers ask Grok to start Full Self-Driving or change the route, and adds Tap to Go parking.",
+      "body": "Early Saturday, Elon Musk posted: \"You can now talk to your Tesla as if you had a professional chauffeur.\"\n\nTesla's FSD (Supervised) v15.2 began rolling out Christmas Day. The release notes say drivers can ask Grok to \"Start Self-Driving\" or adjust the speed profile, and that Grok can change the route, add a stop or update the destination.\n\nTap to Go lets drivers tap a spot in Reality View and have FSD park there. It works below 15 mph. FSD (Supervised) still needs an attentive driver ready to take over.",
+      "pull_quote": "You can now talk to your Tesla as if you had a professional chauffeur",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Musk on X (4:21 AM ET Dec. 26): \"You can now talk to your Tesla as if you had a professional chauffeur\". Verified via X API.",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2136754199035625669",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "Self-Driving Updates: \"FSD (Supervised) 15.2 first reached customer cars on Dec 25, 2026 (PT) in Tesla software 2026.44.25.15\". Release notes: \"Start Self-Driving with Grok: Ask Grok to 'Start Self-Driving' or adjust your speed profile. Grok can also change your navigation route... add a stop, or update your destination.\" \"Tap to Go: Tap anywhere in Reality View and FSD (Supervised) will follow: park in a specific parking spot, pull over at your preferred curbside, or navigate your way out of a garage.\" \"Available below 15 mph\". \"it needs an attentive driver who is ready to take over at any time.\"",
+          "source": "Self-Driving Updates",
+          "url": "https://selfdrivingupdates.com/systems/tesla-fsd-supervised/versions/15-2/",
+          "role": null
+        },
+        {
+          "date": "2026-12-26",
+          "label": "TeslaNorth: \"Tesla FSD v15.2 is starting to roll out. You can ask Grok to start driving or change your route, and tap-to-park comes with a 15 mph limit.\" \"Starting FSD by voice doesn't change your job behind the wheel. You still have to watch the road and be ready to take over.\"",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/25/tesla-fsd-v15-2-rollout-grok-voice-tap-to-go/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-fsd-v15-2-rollout-grok-voice-start-self-driving-tap-to-go-musk-professional-chauffeur.jpg",
+        "alt": "FNN graphic: Tesla FSD v15.2 rollout",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk: \"You can now talk to your Tesla as if you had a professional chauffeur.\" FSD v15.2 is rolling out with Grok voice controls and Tap to Go.",
+        "caption": "\"A PROFESSIONAL CHAUFFEUR\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "massachusetts-snap-payment-error-rate-12-49-percent-highest-new-england-trump-order-states-recover",
+      "section": "freedom",
+      "kicker": "Massachusetts · SNAP",
+      "headline": "About $1 in Every $8: Massachusetts Has New England's Worst Food Stamp Error Rate as Trump Tells States to Pay Up",
+      "deck": "USDA puts the state's fiscal 2025 SNAP payment error rate at 12.49%, above the national 10.62%. Trump's order targets state negligence and fraud.",
+      "body": "President Trump signed an executive order Wednesday directing Agriculture Secretary Brooke Rollins to recover from states \"the full value of benefits improperly issued because of State negligence and fraud\" in the food stamp program.\n\nUSDA's fiscal 2025 figures put the state's payment error rate at 12.49%, ahead of Rhode Island at 12.42% and above the national rate of 10.62%. Overpayments made up 11.83 points of the Massachusetts rate.\n\nThe order also calls for annual written exams for state workers who decide eligibility and says states must verify identity and immigration status.",
+      "pull_quote": "the full value of benefits improperly issued because of State negligence and fraud",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "White House executive order, \"Protecting the Integrity of the Supplemental Nutrition Assistance Program\": \"The Secretary of Agriculture (Secretary) immediately shall begin using the full extent of the authorities available under 7 U.S.C. 2020(h) to recover from States the full value of benefits improperly issued because of State negligence and fraud.\"",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "White House fact sheet: \"The Order directs the Director of the Office of Personnel Management, in coordination with the Secretary of Agriculture, to require States to administer annual written examinations to all State employees who determine SNAP eligibility.\" \"The Order directs the Secretary of Agriculture to prohibit self-attestation by SNAP applicants and hold States accountable for verifying program eligibility requirements prescribed by law, including immigration status and identity verification.\"",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "date_label": "Fiscal year 2025 data",
+          "label": "USDA Food and Nutrition Service, SNAP payment error rates, fiscal year 2025 (PDF): Massachusetts overpayments 11.83, underpayments 0.66, payment error rate 12.49; Rhode Island 12.42; Maine 10.81; Connecticut 9.08; New Hampshire 8.85; Vermont 5.38; United States 10.62.",
+          "source": "USDA FNS",
+          "url": "https://www.fns.usda.gov/sites/default/files/resource-files/snap-qcfy25-per.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Mass Daily News: \"Massachusetts has the worst food stamp error rate in New England\" \"Massachusetts got 12.49% of its food stamp dollars wrong in fiscal year 2025, according to federal figures. That's about $1 of every $8, and well above the national rate of 10.62%.\" \"The errors aren't all fraud.\" \"Gov. Maura Healey's office and the state's Department of Transitional Assistance, which runs the program here, did not respond to requests for comment from Mass Daily News.\"",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/23/massachusetts-snap-error-rate-trump-order-states-repay",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/massachusetts-snap-payment-error-rate-12-49-percent-highest-new-england-trump-order-states-recover.jpg",
+        "alt": "FNN graphic: Massachusetts SNAP payment error rate",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Massachusetts had New England's worst SNAP payment error rate in fiscal 2025: 12.49%, about $1 in every $8. Trump's new order tells states to repay benefits lost to negligence and fraud.",
+        "caption": "NEW ENGLAND'S WORST ERROR RATE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "boston-firefighter-james-riley-sidewalk-email-suspension-first-amendment-burroughs-city-of-boston",
+      "section": "freedom",
+      "kicker": "Boston · First Amendment",
+      "headline": "Suspended for a Sidewalk Email: Judge Says Boston Violated a Firefighter's First Amendment Rights",
+      "deck": "James Riley asked the city to fix the broken sidewalk outside his firehouse in Jamaica Plain. The department called it \"a hostile email request.\"",
+      "body": "Boston firefighter James Riley emailed the city's chief of streets in September 2023 about the broken sidewalk and handicapped ramps outside his firehouse in Jamaica Plain. \"Is the city going to wait till someone is injured before resolving this public safety issue?\" he wrote.\n\nThe Fire Department suspended him, accusing him of sending \"a hostile email request\" and going around the chain of command.\n\nOn Dec. 23, U.S. District Judge Allison Burroughs ruled for Riley and his union, finding the city violated the First Amendment. His email, she wrote, \"contains no trace of insulting or offensive speech.\"",
+      "pull_quote": "Is the city going to wait till someone is injured before resolving this public safety issue?",
+      "record": [
+        {
+          "date": "2026-12-24",
+          "label": "Fire Law Blog: \"A federal district court has ruled that the City of Boston violated the First Amendment when it suspended a firefighter for going outside the chain of command to complain to a city official about hazardous sidewalk conditions in front of his firehouse.\" Riley's email: \"I strongly believe the [sic] is a safety issue for the citizens and guests who walk by here regularly. Is the city going to wait till someone is injured before resolving this public safety issue?\" Suspension \"for 'conduct prejudicial to good order' and 'untruthfulness or willful misrepresentation'\"; accused of having \"sent a hostile email request to a City of Boston Department Head\". Burroughs: the email \"contains no trace of insulting or offensive speech\". \"In a decision issued December 23, 2026\".",
+          "source": "Fire Law Blog",
+          "url": "https://firelawblog.com/2026/12/24/boston-firefighters-suspension-over-safety-email-violated-first-amendment-court-rules/",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Mass Daily News: \"A Boston firefighter asked Mayor Michelle Wu's City Hall to fix the busted sidewalk outside his firehouse before somebody got hurt. The Fire Department called his email 'hostile' and suspended him. Now a federal judge says the city violated his First Amendment rights.\" \"U.S. District Judge Allison Burroughs ruled Wednesday for James Riley, a firefighter on Tower Ladder 10 in Jamaica Plain, and his union, Boston Firefighters Local 718.\" \"Wu wasn't sued in the case\". \"The Fire Department and Wu's office did not immediately respond to requests for comment from Mass Daily News.\"",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/24/james-riley-boston-firefighter-suspended-sidewalk-email-ruling",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/boston-firefighter-james-riley-sidewalk-email-suspension-first-amendment-burroughs-city-of-boston.jpg",
+        "alt": "FNN graphic: Boston firefighter sidewalk email ruling",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A Boston firefighter asked the city to fix the broken sidewalk outside his firehouse and got suspended. A federal judge says the city violated his First Amendment rights.",
+        "caption": "SUSPENDED FOR A SIDEWALK EMAIL"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "jamie-eldridge-healey-trump-scholarship-tax-credit-veiled-attempt-school-vouchers-massachusetts",
+      "section": "freedom",
+      "kicker": "Massachusetts · Jamie Eldridge",
+      "headline": "\"A Veiled Attempt at School Vouchers\": Sen. Jamie Eldridge Hits Healey for Joining Trump's Scholarship Tax Credit",
+      "deck": "Healey opted Massachusetts in starting in 2028. Eldridge: \"I'm very disappointed\" and \"Most of $ will go to private schools.\"",
+      "body": "Gov. Maura Healey said Wednesday that Massachusetts will join Trump's federal scholarship tax credit, starting in 2028. Then state Sen. Jamie Eldridge, a Democrat, went after her.\n\n\"I'm very disappointed that @MassGovernor has decided to opt #Massachusetts, birthplace of public schools as she often touts, into #DonaldTrump's federal tax credit program that is a veiled attempt at school vouchers,\" Eldridge wrote. \"Most of $ will go to private schools.\"\n\nHealey said she wants to \"maximize the benefits of this program for all students, not just those attending private schools.\" The state teachers union said she \"should have outright rejected\" it.",
+      "pull_quote": "I'm very disappointed that @MassGovernor has decided to opt #Massachusetts",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Sen. Jamie Eldridge on X (5:33 PM ET Dec. 23): \"I'm very disappointed that @MassGovernor has decided to opt #Massachusetts, birthplace of public schools as she often touts, into #DonaldTrump's federal tax credit program that is a veiled attempt at school vouchers. Most of $ will go to private schools.\" Verified via X API.",
+          "source": "Sen. Jamie Eldridge on X",
+          "url": "https://x.com/JamieEldridgeMA/status/2135866508140318955",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "Mass Daily News: \"It took only hours for Gov. Maura Healey to catch heat from her own party for saying yes to President Trump's school scholarship tax credit.\" Healey: \"I want to maximize the benefits of this program for all students, not just those attending private schools\" The union said Healey \"should have outright rejected this terrible diversion of public funds to private education.\"",
+          "source": "Mass Daily News",
+          "url": "https://www.massdailynews.com/2026/12/24/jamie-eldridge-healey-trump-school-tax-credit-vouchers",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "FNN, Dec. 24: Healey opts Massachusetts into the federal scholarship tax credit, starting in 2028.",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/healey-opts-massachusetts-into-federal-scholarship-tax-credit-2028-delay-minogue-kids-cannot-wait/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jamie-eldridge-healey-trump-scholarship-tax-credit-veiled-attempt-school-vouchers-massachusetts.jpg",
+        "alt": "FNN graphic: Eldridge criticizes Healey on the scholarship tax credit",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Massachusetts Sen. Jamie Eldridge on Healey joining Trump's scholarship tax credit: it is \"a veiled attempt at school vouchers.\" \"Most of $ will go to private schools.\"",
+        "caption": "\"A VEILED ATTEMPT AT SCHOOL VOUCHERS\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "rollins-christmas-day-email-king-herod-ninth-circuit-doesnt-want-heard-for-unto-you-is-born",
+      "section": "freedom",
+      "kicker": "Religious Liberty · Brooke Rollins",
+      "headline": "\"What's Right Is to Say What They Don't Want Said\": Rollins Sends USDA Staff a Christmas Email Quoting Scripture",
+      "deck": "Breitbart reports the agriculture secretary sent one two days after the appeals court kept the ban.",
+      "body": "Agriculture Secretary Brooke Rollins sent USDA staff a Christmas email Friday, Breitbart News reported, two days after the 9th Circuit kept the ban on her Christian holiday messages.\n\nThe email said, according to Breitbart: \"It's a message that King Herod didn't want heard two millennia ago—and it's a message the U.S. Court of Appeals for the Ninth Circuit doesn't want heard today.\"\n\n\"What's right is to say what they don't want said,\" she wrote, then quoted Scripture: \"For unto you is born this day in the city of David a Savior, who is Christ the Lord.\" \"That's it. That's Christmas.\"",
+      "pull_quote": "What's right is to say what they don't want said",
+      "record": [
+        {
+          "date": "2026-12-25",
+          "label": "Breitbart News exclusive: \"In a Friday morning email exclusively obtained by Breitbart News, Rollins first told her team that it is her 'honor' to wish them a merry Christmas\" \"Of course, there's a specific message that comes with Christmas Day. It's a message that King Herod didn't want heard two millennia ago—and it's a message the U.S. Court of Appeals for the Ninth Circuit doesn't want heard today.\" \"'What's right is to say what they don't want said,' Rollins stated, before quoting the Holy Bible. 'For unto you is born this day in the city of David a Savior, who is Christ the Lord.'\" \"'That's it. That's Christmas,' Rollins added.\"",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/faith/2026/12/25/exclusive-usda-sec-rollins-defies-court-still-sends-department-christmas-message/",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "FNN, Dec. 25: the 9th Circuit voted 2-1 to leave in place the injunction against Rollins sending holiday emails with Christian themes; Judge VanDyke dissented.",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/ninth-circuit-rollins-christmas-email-stay-denied-vandyke-dissent-judge-stole-true-meaning-of-christmas/",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "AlterNet, citing Religion News Service, on Rollins' Dec. 23 X post quoting Luke 2:10 and Judge VanDyke's dissent: \"It was not immediately clear whether Rollins emailed the opinion directly to USDA employees in addition to posting it publicly, and the agency did not respond to a request for comment from Religion News Service.\"",
+          "source": "AlterNet",
+          "url": "https://www.alternet.org/usda-rollins-christian/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/rollins-christmas-day-email-king-herod-ninth-circuit-doesnt-want-heard-for-unto-you-is-born.jpg",
+        "alt": "FNN graphic: Rollins Christmas Day email",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Breitbart: Rollins sent USDA staff a Christmas email: \"What's right is to say what they don't want said.\" \"For unto you is born this day in the city of David a Savior, who is Christ the Lord.\"",
+        "caption": "\"THAT'S IT. THAT'S CHRISTMAS.\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "trump-christmas-message-best-crime-stats-murder-lowest-since-1900-america-is-great-again",
+      "section": "freedom",
+      "kicker": "President Trump · Christmas",
+      "headline": "\"America Is Great Again\": Trump's Christmas Message Cheers the Best Crime Stats in History",
+      "deck": "Trump said murder is \"at its Lowest Level since 1900 or, 126 years,\" and closed: \"it will soon be GREATER THAN EVER BEFORE.\"",
+      "body": "President Trump's Christmas message on Truth Social opened: \"MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people...\"\n\nHe said the country has \"the best Crime Stats in its History,\" with murder \"at its Lowest Level since 1900 or, 126 years.\"\n\nIn places like \"the subways of New York City\" and \"the crime infested streets of Chicago,\" crime is \"getting worse, not better,\" he wrote. He added: \"America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS!\"",
+      "pull_quote": "America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE.",
+      "record": [
+        {
+          "date": "2026-12-25",
+          "label": "Breitbart: \"MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,\" Trump wrote. \"Our Country has the best Crime Stats in its History, especially with regard to Murder, where it's at its Lowest Level since 1900 or, 126 years.\" Blue areas \"like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A.,\" crime is \"getting worse, not better.\"",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "Just the News: Trump \"posted a Christmas message on his social media platform Truth Social that addressed crime, illegal immigration, and the 2026 midterm elections\" He concluded: \"America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP.\"",
+          "source": "Just the News",
+          "url": "https://justthenews.com/politics-policy/all-things-trump/trump-leads-christmas-message-hits-crime-midterms-and-immigration",
+          "role": null
+        },
+        {
+          "date": "2026-12-24",
+          "label": "White House, Presidential Message on Christmas: \"Christmas is, above all else, a time to worship and celebrate Christ Jesus.\"",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-christmas-message-best-crime-stats-murder-lowest-since-1900-america-is-great-again.jpg",
+        "alt": "FNN graphic: Trump's Christmas message",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump's Christmas message: \"Our Country has the best Crime Stats in its History\" and \"America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE.\"",
+        "caption": "\"AMERICA IS GREAT AGAIN\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "doj-woodward-garcia-epstein-reading-room-twice-eleven-months-performative-political-theatre",
+      "section": "freedom",
+      "kicker": "Justice Department · Epstein Files",
+      "headline": "\"Twice, and Your Latest Visit Was Ten Months Ago\": DOJ Answers Rep. Garcia's Epstein Files Demand",
+      "deck": "Garcia said Oversight Democrats \"used every tool at our disposal.\" The DOJ says his criticism looks \"much more like performative political theatre.\"",
+      "body": "Rep. Robert Garcia wrote on Dec. 17 that Oversight Democrats had \"used every tool at our disposal to uncover the truth about Jeffrey Epstein's crimes.\"\n\nAssociate Attorney General Stanley Woodward Jr. answered Dec. 24: \"This is an astonishing claim given how little time you have spent with the underlying evidence.\" \"You came to view the documents twice, and your latest visit was ten months ago,\" he wrote.\n\nGarcia's \"interest and criticism,\" he wrote, \"looks much more like performative political theatre than serious truth seeking.\" The claim that DOJ is withholding millions of pages, he wrote, is \"categorically and unequivocally false.\"",
+      "pull_quote": "You came to view the documents twice, and your latest visit was ten months ago",
+      "record": [
+        {
+          "date": "2026-12-24",
+          "label": "Letter from Associate Attorney General Stanley E. Woodward Jr. to Rep. Robert Garcia (PDF posted by House Oversight Democrats): \"Your letter begins by stating that you have 'used every tool at [y]our disposal to uncover the truth about Jeffrey Epstein's crimes.' This is an astonishing claim given how little time you have spent with the underlying evidence. The Department of Justice has made the Epstein files available to you and every other member of Congress for the last eleven months. You came to view the documents twice, and your latest visit was ten months ago.\" \"Thus, your interest and criticism looks much more like performative political theatre than serious truth seeking.\" The claim that 'DOJ is still withholding . . . million[s] pages of documents' \"is categorically and unequivocally false\".",
+          "source": "U.S. Department of Justice",
+          "url": "https://oversightdemocrats.house.gov/imo/media/doc/20261224asgwoodwardresponse.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "Fox News: \"The Department of Justice rebuked Rep. Robert Garcia, D-Calif., on Christmas Eve over his demand for additional Jeffrey Epstein records\" Garcia: \"Now, Trump's DOJ is choosing to withhold key evidence and files. In just a week, the new Democratic majority is going to make it crystal clear that America stands with survivors. We are going to end this cover-up.\"",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "New York Post: \"The Department of Justice slammed Rep. Robert Garcia's (D-Calif.) 'performative' demand for more documents related to deceased sex criminal Jeffrey Epstein in a cutting Christmas Eve response\" Garcia \"accused the White House and DOJ of engaging in a 'cover-up.'\"",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/doj-woodward-garcia-epstein-reading-room-twice-eleven-months-performative-political-theatre.jpg",
+        "alt": "FNN graphic: DOJ letter to Rep. Robert Garcia",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "DOJ to Rep. Garcia: \"You came to view the documents twice, and your latest visit was ten months ago.\" His criticism looks \"much more like performative political theatre.\"",
+        "caption": "\"PERFORMATIVE POLITICAL THEATRE\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "mike-johnson-pbs-desjardins-media-bias-objectively-provable-positive-coverage-media-watch",
+      "section": "fake",
+      "kicker": "Media Watch · Unmasked",
+      "headline": "\"This Is Objectively Provable\": Speaker Johnson Tells PBS the Media Buried the Administration's Good News",
+      "deck": "Lisa Desjardins asked, \"Who's saying that, though?\" Johnson: positive news \"got almost no coverage on the networks and the mainstream media.\"",
+      "body": "On PBS News Hour, Lisa Desjardins pressed outgoing Speaker Mike Johnson. When he said voters kept hearing \"that they're impoverished,\" she asked: \"Who's saying that, though?\"\n\n\"Everybody in the ecosphere. The media repeated the narrative over and over and over,\" Johnson answered. \"I don't have to, like, prove this case to you. You can look at -- this is objectively provable.\"\n\nJohnson said studies show \"anything that the president or his administration did positive got almost no coverage on the networks and the mainstream media,\" while \"every controversy was amplified.\"",
+      "pull_quote": "I don't have to, like, prove this case to you. You can look at -- this is objectively provable.",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "PBS News transcript, \"Mike Johnson reflects on legacy as House Speaker and GOP's midterm losses\": Johnson: \"If you tell someone over and over and over and over that they're impoverished and that there's no way they can climb to the next rung on the ladder and that, oh...\" Desjardins: \"Who's saying that, though?\" Johnson: \"Everybody in the ecosphere. The media repeated the narrative over and over and over. I don't have to, like, prove this case to you. You can look at -- this is objectively provable.\" Desjardins: \"I don't know. I didn't see that when I was out on the campaign trail.\" Johnson: \"I could bring you the studies that show that anything... that the president or his administration did positive got almost no coverage on the networks and the mainstream media.\" \"But every controversy was amplified, OK?\"",
+          "source": "PBS News",
+          "url": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "NewsBusters (Tim Graham): \"On the 'PBS News Hour,' outgoing Speaker Mike Johnson told Lisa Desjardins that anti-GOP media bias is intense.\" Graham notes Desjardins \"remained skeptical.\"",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/tim-graham/2026/12/25/mike-johnson-pushed-back-pbs-media-bias-objectively-provable",
+          "role": null
+        },
+        {
+          "date": "2026-12-21",
+          "label": "FNN, Dec. 21: Johnson told CNN's Jake Tapper the media double standard on Congress ceding authority is \"unique to the Republicans.\"",
+          "source": "FNN",
+          "url": "https://richdiskin.github.io/fnn-data/s/mike-johnson-cnn-tapper-media-double-standard-rubber-stamp-congress-article-i-media-watch/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/mike-johnson-pbs-desjardins-media-bias-objectively-provable-positive-coverage-media-watch.jpg",
+        "alt": "FNN graphic: Johnson tells PBS media bias is objectively provable",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Speaker Mike Johnson to PBS's Lisa Desjardins on media bias: \"this is objectively provable.\" Positive news about the administration, he said, \"got almost no coverage.\"",
+        "caption": "\"THIS IS OBJECTIVELY PROVABLE\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-26"
+    },
     {
       "slug": "musk-panetta-traitor-starlink-civilian-terms-deliberately-violated-starshield-pentagon",
       "section": "freedom",
