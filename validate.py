@@ -168,14 +168,29 @@ for fp in ('404.html',):
     if os.path.exists(fp) and GROK.search(open(fp,encoding='utf-8').read()): errs.append(f'{fp}: grok.me')
 
 # KJV-only scripture (Rich, Dec 26, 2026): Faith, Family and Freedom scripture must be King James Version only.
-# Any story that cites the New King James Version fails validation. No exemptions: after the Dec 26, 2026 conversion
-# no story in stories.json cites the NKJV.
-NKJV=re.compile(r'NKJV|New King James|version=NKJV',re.I)
+# Fails any story that cites the New King James Version (NKJV / New King James), and any Bible Gateway passage link
+# whose version= is anything other than KJV (ESV, NIV, NKJV, NLT, CSB, NASB, ...). Bible Gateway passage links with no
+# version= at all also fail. Bible Gateway news/article pages (/learn/...) are not passage links and are not checked.
+# Attributed news reports of another translation's wording (e.g. a label noting YouVersion published its NIV text)
+# are not blocked, as long as FNN's own Bible Gateway citation links the KJV.
+NKJV=re.compile(r'NKJV|New King James',re.I)
+BG_PASSAGE=re.compile(r'biblegateway[.]com/passage/[^\s"\'<>]*',re.I)
+BG_VERSION=re.compile(r'[?&](?:amp;)?version=([^&\s"\'<>]*)',re.I)
+def kjv_problems(blob):
+    probs=[]
+    if NKJV.search(blob): probs.append('cites NKJV / New King James Version')
+    for u in BG_PASSAGE.findall(blob):
+        vs=BG_VERSION.findall(u)
+        if not vs: probs.append(f'Bible Gateway passage link without version=KJV: {u}')
+        for v in vs:
+            if v.upper()!='KJV': probs.append(f'Bible Gateway link to non-KJV version {v or "(empty)"}: {u}')
+    return probs
 for s in feed['stories']:
-    if NKJV.search(json.dumps(s,ensure_ascii=False)):
-        errs.append(f"{s['slug']}: cites NKJV / New King James Version (scripture must be KJV only)")
-for fp in ('hubs.json',):
-    if os.path.exists(fp) and NKJV.search(open(fp,encoding='utf-8').read()): errs.append(f'{fp}: cites NKJV / New King James Version (scripture must be KJV only)')
+    for pr in kjv_problems(json.dumps(s,ensure_ascii=False)):
+        errs.append(f"{s['slug']}: {pr} (scripture must be KJV only)")
+if os.path.exists('hubs.json'):
+    for pr in kjv_problems(open('hubs.json',encoding='utf-8').read()):
+        errs.append(f'hubs.json: {pr} (scripture must be KJV only)')
 
 for e in errs: print('ERROR',e)
 print(f"{len(feed['stories'])} stories, {sum('then' in s for s in feed['stories'])} THEN|NOW, {len(errs)} errors")
