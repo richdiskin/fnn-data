@@ -1,9 +1,426 @@
 {
-  "edition": "2026-12-26-am",
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26T04:40:19-05:00",
-  "lead": "musk-spacex-20-days-train-3-6t-looped-model-220k-gb300s-first-principles-c-stack-grok",
+  "edition": "2026-12-27-am",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T04:39:18-05:00",
+  "lead": "musk-spacex-second-wave-two-shares-children-trump-accounts-as-soon-as-possible",
   "stories": [
+    {
+      "slug": "musk-spacex-second-wave-two-shares-children-trump-accounts-as-soon-as-possible",
+      "section": "freedom",
+      "kicker": "Elon Musk · Trump Accounts",
+      "headline": "More Kids, More SpaceX Shares: Musk Promises a Second Wave \"As Soon as Possible\"",
+      "deck": "SpaceX will send two shares to every American child whose account was claimed after last week's first transfer, Musk says.",
+      "body": "Elon Musk says more American kids are about to own a piece of SpaceX. On Saturday night he wrote that SpaceX will transfer two shares \"as soon as possible\" to every child in America whose account was claimed after last week's initial transfer.\n\nAsked later how many more shares there would be, Musk replied: \"I'm told it was millions of kids.\"\n\nThe first distribution began Dec. 21. Musk gave no date for the next round.\n\nTeslarati reported that the first round funded 9.2 million Trump Accounts, with SpaceX and Musk each providing one share.",
+      "full_body": "Elon Musk is not done handing American children a stake in SpaceX.\n\nOn Saturday, Dec. 26, at 9:15 p.m. ET, Musk posted on X: \"As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week.\"\n\nEarly Sunday, a user asked him, \"How many more shares ?\" Teslarati reported. Musk answered: \"I'm told it was millions of kids.\"\n\nREPORTED: That figure is what Musk said he had been told. It is not an official count of the accounts still waiting.\n\n## How the first round worked\n\nThe first distribution began Dec. 21, according to Teslarati. SpaceX said that day it had placed one share of its Class A common stock into every Trump Account claimed as of Dec. 17, funding 9.2 million accounts. Musk matched that gift with one more share in each account.\n\nThen families rushed to claim theirs. The official Trump Accounts account said on Dec. 22 that more than 10 million accounts had been claimed, including a record one million in a single day after the deposit. By Dec. 23, the total had passed 12 million, Teslarati reported.\n\nMusk had already said on Dec. 21 that every month, as more children are signed up, they will each receive two SpaceX shares.\n\n## A stake in the future\n\nThe White House cheered the program on Saturday. \"A HISTORIC INVESTMENT IN AMERICA'S CHILDREN!\" it posted. \"Trump Accounts are here, and families across America are thanking President Trump for helping jumpstart their children's American Dream!\"\n\nTeslarati reported that Musk gave no date for the second wave, and that neither SpaceX nor the Trump Accounts program had posted a timeline as of early Sunday.\n\nThink about the first principles here. A child with shares owns a small piece of a company that builds rockets. President Trump's accounts gave families the vehicle. Musk is putting something in it. That is ownership, and it starts young.",
+      "pull_quote": "SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Musk on X (9:15 p.m. ET): SpaceX will transfer 2 shares as soon as possible to every child whose account was claimed after the initial transfer",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2137009519335182585",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Musk on X (1:59 a.m. ET): \"I'm told it was millions of kids\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2137080980913426658",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "First distribution began Dec. 21 with 9.2 million accounts; claims passed 10 million on Dec. 22 and 12 million by Dec. 23; no timeline for next round",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+          "role": null
+        },
+        {
+          "date": "2026-12-26",
+          "label": "White House on X (12:42 p.m. ET): Trump Accounts are \"A HISTORIC INVESTMENT IN AMERICA'S CHILDREN!\"",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2136880225195565325",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-spacex-second-wave-two-shares-children-trump-accounts-as-soon-as-possible.jpg",
+        "alt": "FNN graphic: Musk promises a second wave of SpaceX shares for kids.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Musk says SpaceX will send two shares as soon as possible to every American child whose account was claimed after last week's first transfer.",
+        "caption": "MORE SPACEX SHARES FOR KIDS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "spacex-falcon-9-resumes-starlink-launches-27-satellites-tenth-flight-booster",
+      "section": "freedom",
+      "kicker": "Elon Musk · SpaceX",
+      "headline": "Liftoff Again: SpaceX Sends 27 Starlink Satellites Up on a Rocket's 10th Flight",
+      "deck": "Falcon 9 flew its first dedicated Starlink mission since Oct. 30, and the booster landed on a droneship in the Pacific.",
+      "body": "SpaceX launched 27 Starlink satellites from Vandenberg Space Force Base in California on Saturday, its first dedicated Falcon 9 Starlink mission since Oct. 30.\n\nThe first-stage booster was on its 10th flight. It returned to the Of Course I Still Love You droneship in the Pacific Ocean, TeslaNorth reported.\n\n\"Deployment of 27 @Starlink satellites confirmed,\" SpaceX posted. Elon Musk added later: \"27 more Starlink satellites added to the constellation.\"\n\nThe launch came three days after an aircraft in the launch area forced SpaceX to stop its Dec. 23 countdown.",
+      "full_body": "Same rocket, tenth trip. That is just another Saturday at SpaceX.\n\nA Falcon 9 lifted off from Vandenberg Space Force Base in California on Saturday, Dec. 26, at 5:28 p.m. ET, carrying 27 satellites on the Starlink Group 15-21 mission, TeslaNorth reported. It was Falcon 9's first dedicated Starlink flight since Oct. 30, a gap of 57 days.\n\nSpaceX confirmed the satellites were deployed a little over an hour after liftoff. \"Deployment of 27 @Starlink satellites confirmed,\" the company posted. Musk followed up at 11:21 p.m. ET: \"27 more Starlink satellites added to the constellation.\"\n\n## Ten flights and counting\n\nAhead of the mission, SpaceX said the first-stage booster was making its 10th flight. It had previously supported GPS III-8, USSF-432, OneWeb Launch 21 and six Starlink flights. This time it returned to the Of Course I Still Love You droneship in the Pacific Ocean.\n\nThe launch came three days after an aircraft in the launch area forced SpaceX to stop its Dec. 23 countdown.\n\n## Why the break\n\nA December briefing from SpaceX said the company had accelerated deployments for a separate U.S. government satellite network, which had \"displaced SpaceX's own Starlink launches,\" TeslaNorth reported. Falcon 9 also carried satellites for other broadband providers earlier in December: 32 for OneWeb and 24 for Amazon Leo.\n\nMeanwhile, Starship kept building out Starlink. On Dec. 21, SpaceX sent 24 next-generation V3 satellites into orbit on Flight 16 and recovered both parts of the rocket for the first time.\n\nSaturday's satellites still need to be commissioned before they begin serving customers.\n\nServing the government, flying for competitors, and growing its own network, all with rockets that come back. Elon Musk's team keeps showing what American engineering can do.",
+      "pull_quote": "27 more Starlink satellites added to the constellation",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "SpaceX on X (6:30 p.m. ET): \"Deployment of 27 @Starlink satellites confirmed\"",
+          "source": "SpaceX on X",
+          "url": "https://x.com/SpaceX/status/2136968018433642959",
+          "role": null
+        },
+        {
+          "date": "2026-12-26",
+          "label": "Musk on X (11:21 p.m. ET): \"27 more Starlink satellites added to the constellation\"",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2137041213614137374",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Launch at 5:28 p.m. ET Dec. 26; booster's 10th flight and droneship landing; first dedicated Falcon 9 Starlink flight since Oct. 30",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/26/spacex-falcon-9-starlink-launch-resumes-december-26/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/spacex-falcon-9-resumes-starlink-launches-27-satellites-tenth-flight-booster.jpg",
+        "alt": "FNN graphic: SpaceX resumes Falcon 9 Starlink launches.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "SpaceX launched 27 Starlink satellites on a Falcon 9 booster's 10th flight, its first dedicated Falcon 9 Starlink mission since Oct. 30.",
+        "caption": "27 MORE STARLINK SATELLITES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "vance-merry-fraudmas-oleka-huge-success-trump-administration-fraud-crackdown",
+      "section": "freedom",
+      "kicker": "Vice President Vance · Fraud",
+      "headline": "\"Merry Fraudmas\": Watchdog Calls Trump Administration Fraud Crackdown a \"Huge Success\"",
+      "deck": "JD Vance spotlighted convicted fraudsters over the holidays, and a state financial officers group says the days of a blind eye are over.",
+      "body": "Vice President JD Vance spent the holidays sending scammers a message he called \"Merry Fraudmas,\" Fox News reported Saturday.\n\nState Financial Officers Foundation CEO OJ Oleka praised the effort on \"Fox & Friends Weekend.\" \"It is absolutely a huge success for the Trump administration,\" he said.\n\nVance's posts highlighted Aimee Bock, sentenced to nearly 42 years in prison for a $250 million fraud scheme involving a federally funded child nutrition program.\n\nIn April, President Trump named Vance the country's first \"fraud czar,\" Fox News reported.",
+      "full_body": "Some people got coal. Fraudsters got a warning from the vice president.\n\nVice President JD Vance is ringing in the holidays by dubbing his latest enforcement push \"Merry Fraudmas,\" Fox News reported on Dec. 26. In a series of posts on X, Vance showcased some of the Trump administration's biggest busts of the past year.\n\n## The cases\n\nOne post highlighted Aimee Bock, founder of the Feeding Our Future child nutrition program. Bock was sentenced to nearly 42 years in prison for a $250 million fraud scheme that the Justice Department said \"exploited a federally funded child nutrition program during the COVID-19 pandemic.\"\n\nAnother post called out Joel Rufus French, a former NFL player sentenced to more than 16 years in prison in a $197 million Medicare fraud case, Fox News reported.\n\nIn April, President Trump named Vance the country's first \"fraud czar.\"\n\n## Every stolen dollar\n\nOJ Oleka, CEO of the State Financial Officers Foundation, joined \"Fox & Friends Weekend\" to discuss the push.\n\n\"It is absolutely a huge success for the Trump administration,\" Oleka said. \"I'm glad that the vice president is highlighting it right now during the Christmas season.\"\n\nHe pointed to families who rely on SNAP for groceries and patients who rely on Medicare. \"There are Americans who legitimately need these programs and these services to have a better life. And every single dollar that a fraudster steals is literally taking food from a child's mouth and literally taking the money that would pay for grandma's hospital bed,\" Oleka said.\n\n\"There is a culture of fraud within government. People effectively just turned a blind eye because they didn't think it was their job. But now you actually have leadership in the White House,\" he added.\n\nThat is the whole case in plain English. Protecting taxpayers and protecting people who truly need help are the same job. Vance is doing both.",
+      "pull_quote": "It is absolutely a huge success for the Trump administration.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Vance's \"Merry Fraudmas\" posts; Bock and French sentences; Oleka on Fox & Friends Weekend",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/jd-vance-merry-fraudmas-puts-fraudsters-notice-watchdog-calls-government-blind-eye",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Vance on X (7:13 p.m. ET): \"Our administration will stop at nothing to root out fraud to protect taxpayers.\"",
+          "source": "JD Vance on X",
+          "url": "https://x.com/JDVance/status/2135891524395184590",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/vance-merry-fraudmas-oleka-huge-success-trump-administration-fraud-crackdown.jpg",
+        "alt": "FNN graphic: Watchdog praises Vance's fraud crackdown.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "JD Vance's \"Merry Fraudmas\" posts spotlighted convicted fraudsters. A watchdog calls the crackdown \"a huge success for the Trump administration.\"",
+        "caption": "MERRY FRAUDMAS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "blanche-reups-federal-offer-mamdani-nyc-subway-safety-not-partisan-just-ask",
+      "section": "freedom",
+      "kicker": "Justice Department · Public Safety",
+      "headline": "\"Just Ask\": Attorney General Blanche Renews Offer to Help Secure New York's Subways",
+      "deck": "After the city's 11th subway homicide this year, Todd Blanche told Mayor Zohran Mamdani the federal offer still stands.",
+      "body": "Attorney General Todd Blanche renewed the Trump administration's offer to help New York City secure its subways on Saturday, after the city's 11th subway homicide this year.\n\n\"The offer still stands because public safety is not a partisan issue. Just ask,\" Blanche wrote on X, addressing Mayor Zohran Mamdani.\n\nThe Washington Examiner reported that Mamdani has said adding 100 more police officers to the subways and expanding the state's National Guard is sufficient.\n\nBlanche's earlier letter also offered FBI, DEA and ATF agents and Deputy U.S. Marshals to work alongside the NYPD.",
+      "full_body": "The Trump administration is offering New York City help. The mayor only has to ask.\n\nAttorney General Todd Blanche wrote on X Saturday night, Dec. 26: \"City leaders should not compromise the safety of those in their city, so I'm reupping this letter for @NYCMayor Mamdani:\" He added: \"The offer still stands because public safety is not a partisan issue. Just ask.\"\n\nThe post came after the city's 11th homicide this year in the subway system, the Washington Examiner reported.\n\n## What Washington offered\n\nBlanche's letter urged Mamdani to join his request that Gov. Kathy Hochul deploy National Guard members to protect every one of the city's 472 subway stations. It also offered FBI, DEA and ATF special agents and Deputy U.S. Marshals to work alongside NYPD transit officers.\n\n\"All you have to do is ask,\" the letter says.\n\n## Why it matters now\n\nCrime in the subway became a national issue after Jacky Liang, a chef in Brooklyn, was killed by three teenagers while riding home from work on Thanksgiving Eve. His death sparked protests across the city.\n\nThe New York City chapter of the Democratic Socialists of America denounced a partnership between city police and the FBI that allows violent repeat criminals to be charged in federal court. The group called the Trump administration \"fascist\" and accused it of exploiting New Yorkers' grief.\n\nThe Washington Examiner reported that Mamdani has not explicitly replied to Blanche's letter. Mamdani has said that deploying 100 more police officers in the subway, along with expanding the state's National Guard, is sufficient.\n\n## The basic job\n\nThe first job of any government is keeping people safe on the way home from work. Blanche put politics aside and left the door open. New York's riders deserve a mayor who walks through it.",
+      "pull_quote": "The offer still stands because public safety is not a partisan issue. Just ask.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Blanche on X (8:47 p.m. ET): \"The offer still stands because public safety is not a partisan issue. Just ask.\"",
+          "source": "Attorney General Todd Blanche on X",
+          "url": "https://x.com/AGToddBlanche/status/2137002339957379323",
+          "role": null
+        },
+        {
+          "date": "2026-12-26",
+          "label": "11th subway homicide; contents of Blanche's letter; NYC DSA statement; Mamdani's position",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/blanche-reups-federal-offer-mamdani-nyc-subway-safety-not-partisan-just-ask.jpg",
+        "alt": "FNN graphic: Blanche renews federal offer to secure NYC subways.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Attorney General Todd Blanche to Mayor Mamdani: \"The offer still stands because public safety is not a partisan issue. Just ask.\"",
+        "caption": "JUST ASK"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "waltz-cuba-regime-shaky-losing-footing-video-message-brothers-to-the-rescue",
+      "section": "freedom",
+      "kicker": "President Trump · Cuba",
+      "headline": "\"The Regime Is Losing Its Footing\": Mike Waltz Says Cuba's Communist Rulers Are \"Shaky\"",
+      "deck": "The U.S. ambassador to the United Nations says the propaganda that sustained Cuba's regime for nearly seven decades is crumbling.",
+      "body": "U.S. Ambassador to the United Nations Mike Waltz said in a video message Saturday that Cuba's communist regime is in trouble.\n\n\"Folks, the regime is losing its footing. It's shaky,\" Waltz said, according to Fox News. He said the regime's propaganda \"is crumbling and falling apart before the eyes of the world.\"\n\nWaltz also noted that Raul Castro stands indicted by the United States over the killing of four members of Brothers to the Rescue.\n\nWaltz said 63 countries voted against Havana's annual anti-embargo resolution this October.",
+      "full_body": "For nearly seven decades, Cuba's communist rulers have blamed America for their own failures. The Trump administration's ambassador to the United Nations says the world is no longer buying it.\n\n\"Folks, the regime is losing its footing. It's shaky,\" Mike Waltz said in a video message on Saturday, Dec. 26, Fox News reported. \"It's the most diplomatically isolated than it has ever been, and ... the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world.\"\n\n## Then and now at the U.N.\n\nWaltz recalled that ten years ago, then-President Barack Obama was photographed sitting alongside former Cuban President Raul Castro at a baseball game in Havana.\n\n\"That same year, not a single country, not one, not even the United States, voted against the Cuban regime's annual embargo resolution at the United Nations,\" Waltz said. He said the regime used that resolution \"to whitewash its crimes, to blame America for its own failures, for the failures of communism.\"\n\n\"This October, for the first time in 31 years, a third of the world, 63 countries strong, have voted against Havana's annual anti-embargo resolution,\" Waltz said.\n\n## Four Americans remembered\n\nWaltz said Castro now \"stands indicted by the United States for his role in the killing of four members of Brothers to the Rescue.\"\n\nAccording to Attorney General Todd Blanche, as reported by Fox News, the indictment stems from February 1996, when Cuban military aircraft shot down civilian planes over international waters, killing four Americans: Carlos Costa, Armando Alejandre Jr., Mario de la Peña and Pablo Morales.\n\n\"They were unarmed civilians and were flying humanitarian missions for the rescue and protection of people fleeing oppression across the Florida Straits,\" Blanche said.\n\nCastro was charged with conspiracy to kill U.S. nationals, destruction of aircraft and four counts of murder. Those charges are allegations unless proven in court.\n\nFrom a baseball photo op to an indictment: that is what standing up to communism looks like.",
+      "pull_quote": "Folks, the regime is losing its footing. It's shaky.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Waltz video message on Cuba; U.N. embargo votes; Castro indictment and Blanche's description of the 1996 shootdown",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/waltz-cuba-regime-shaky-losing-footing-video-message-brothers-to-the-rescue.jpg",
+        "alt": "FNN graphic: Waltz says Cuba's regime is losing its footing.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Mike Waltz on Cuba's communist regime: \"The regime is losing its footing. It's shaky.\"",
+        "caption": "CUBA'S REGIME IS \"SHAKY\""
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "healey-accepts-7-43-percent-raise-january-1-261585-massachusetts-constitutional-officers",
+      "section": "money",
+      "kicker": "Massachusetts · Maura Healey",
+      "headline": "Happy New Year, Beacon Hill: Healey Accepts a 7.43% Raise Starting Jan. 1",
+      "deck": "The governor's salary will rise to $261,585. The raises are optional, and a spokesperson said Healey and Lt. Gov. Driscoll will take them.",
+      "body": "Gov. Maura Healey and five other Massachusetts statewide officers are in line for 7.43% raises on Jan. 1, according to an analysis by Treasurer Deborah Goldberg's office.\n\nHealey's annual salary will rise from $243,493 to $261,585. The officers must choose to accept the raises. A spokesperson said Healey and Lt. Gov. Kim Driscoll will accept.\n\nLegislative leaders and committee chairs are also due higher stipends, and all lawmakers will get more travel pay.\n\nThe statewide increases are part of a biennial process established by a 2017 law, which ties the salaries to changes in state wage levels.",
+      "full_body": "Massachusetts families will start 2027 still watching their budgets. The state's top elected officials can start it with a raise.\n\nOn Jan. 1, Gov. Maura Healey and five other statewide constitutional officers will receive 7.43% raises, if they choose to accept them, State House News Service reported on Dec. 23, citing an analysis by Treasurer Deborah Goldberg's office.\n\nHealey's annual salary will rise from $243,493 to $261,585. That is an increase of $18,092. Goldberg's salary will increase to $281,138, the highest base salary among the constitutional officers.\n\n## They could say no\n\nOfficers must choose to accept the raises. Healey and Lt. Gov. Kim Driscoll will accept, a spokesperson said Wednesday. Driscoll's salary will rise from $217,169 to $233,305.\n\nAttorney General Andrea Campbell's salary will go from $222,639 to $262,118. Secretary of State William Galvin's will go from $202,427 to $217,467, and Auditor Diana DiZoglio's from $255,503 to $270,052. Spokespeople for those four and Goldberg did not immediately reply about whether they would accept.\n\n## The Legislature gets more, too\n\nThe Senate president and House speaker will each be eligible for $128,520.45 a year in leadership stipends, up from about $119,632. Ways and Means Committee chairs will receive $104,422.86, up from $97,201.\n\nTravel allowances will also rise: to $24,097.58 for lawmakers whose districts are 50 miles or less from Boston, and to $32,130.11 for those farther away. In 2026, 147 of the Legislature's 200 members received additional pay for leadership or committee assignments, according to a News Service analysis.\n\n## How the raises work\n\nThe statewide increases come from a biennial process created by a 2017 law, which ties these salaries to changes in state wage levels. The legislative stipend increases are separate from adjustments to lawmakers' base salaries.\n\nIn a separate interview reported Dec. 23, Healey said: \"I'm going to focus, continue to focus, on lowering costs, and that starts with continuing to build housing.\" She begins her second term with Democratic supermajorities on Beacon Hill.\n\nLowering costs is the promise. A bigger paycheck for the governor is already on the calendar.",
+      "pull_quote": "Healey's annual salary will rise from $243,493 to $261,585.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "State House News Service: 7.43% raises beginning Jan. 1; salary breakdown from Treasurer Goldberg's office; Healey and Driscoll will accept; legislative stipends and travel pay",
+          "source": "Fall River Reporter (State House News Service)",
+          "url": "https://fallriverreporter.com/gov-maura-healey-and-five-other-massachusetts-constitutional-officers-to-receive-7-43-raises-here-is-the-breakdown/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Healey: \"I'm going to focus, continue to focus, on lowering costs\"; Democratic supermajorities",
+          "source": "State House News Service",
+          "url": "https://www.statehousenews.com/news/executive/healey-wants-results-in-term-two-with-key-bills-still-stuck/article_801be55c-4273-4812-80ff-b70d5b0bf3d0.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/healey-accepts-7-43-percent-raise-january-1-261585-massachusetts-constitutional-officers.jpg",
+        "alt": "FNN graphic: Healey accepts a 7.43% raise starting Jan. 1.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Gov. Maura Healey will accept a 7.43% raise on Jan. 1, lifting her salary to $261,585. The raise is optional.",
+        "caption": "HEALEY TAKES 7.43% RAISE"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "maldives-christmas-ban-circular-then-resorts-celebrate-after-us-rogers-unauthorized-grinch",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · RELIGIOUS LIBERTY",
+      "headline": "Dec. 21: Maldivian Ministry Circular Bans Christmas Displays",
+      "deck": "After the Trump administration objected, the Maldives said resorts would host Christmas as usual. A U.S. official joked about an \"unauthorized Grinch.\"",
+      "body": "On Dec. 21, the Maldives' Ministry of Islamic Affairs issued a circular prohibiting public displays and celebrations of religions other than Islam, including Christmas trees and Santa Claus costumes.\n\nU.S. Under Secretary of State Sarah Rogers criticized the restrictions on Christmas Day. On Dec. 26, the Maldives said tourist resorts would continue hosting Christmas celebrations as usual.\n\nRogers welcomed the assurance: \"Perhaps the prior order came from an unauthorized Grinch!\"\n\nThe Maldivian ministry said its circular had been issued during a ministerial transition without the necessary approvals.",
+      "full_body": "The Trump administration stood up for Americans who wanted to celebrate Christmas abroad, and the Maldives changed course.\n\n## THEN: A ban on Christmas trees and Santa\n\nOn Dec. 21, the Maldives' Ministry of Islamic Affairs and Endowments issued a circular citing the Maldivian Constitution and the Religious Unity Act to prohibit public displays and celebrations associated with religions other than Islam, Moneycontrol reported. The directive listed Christmas trees, Santa Claus costumes, non-Islamic religious symbols and festive parties.\n\nOn Dec. 25, Sarah Rogers, U.S. Under Secretary of State for Public Diplomacy, criticized the restrictions. She questioned extending them to foreign tourists after the country had promoted itself as a Christmas holiday destination. She also shared a screenshot of the state-owned Visit Maldives Corporation's website advertising Christmas celebrations, and she offered consular assistance to U.S. citizens who needed help.\n\n## NOW: Resorts can celebrate as usual\n\nOn Dec. 26, two Maldivian ministries issued clarifications. The Ministry of Tourism and Civil Aviation told resorts: \"Tourist resorts continue to host Christmas and New Year celebrations as usual. Resorts are not required to alter their existing festive programmes or arrangements.\"\n\nThe Ministry of Islamic Affairs and Endowments acknowledged that the Dec. 21 circular had been issued during a ministerial transition without the necessary approvals and consultations with other ministries. The government announced an internal review.\n\nRogers responded on X: \"We welcome the Maldivian government's assurance that Americans — and others — at international resorts may celebrate Christmas. Perhaps the prior order came from an unauthorized Grinch! Merry Christmas to all, wherever you may celebrate.\"\n\nThe assurance covers international resorts. For the Americans vacationing there, Christmas is back on. Good for the State Department for speaking up.",
+      "pull_quote": "Perhaps the prior order came from an unauthorized Grinch!",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Dec. 21 Ministry of Islamic Affairs circular banning public Christmas displays; Maldives distanced itself on Dec. 26",
+          "source": "Outlook India",
+          "url": "https://www.outlookindia.com/international/maldives-rolls-back-christmas-ban-directive-after-sharp-us-pushback",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-26",
+          "label": "Rogers on X (2:11 p.m. ET) welcomes Maldives' assurance that Americans at international resorts may celebrate Christmas",
+          "source": "Sarah Rogers on X",
+          "url": "https://x.com/UnderSecPD/status/2136902660251156939",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Tourism ministry circular text; Islamic Affairs ministry acknowledgment; Rogers' Dec. 25 criticism and offer of consular help",
+          "source": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/world/unauthorized-grinch-us-welcomes-maldives-assurance-on-christmas-celebrations-at-resorts-article-14111822.html",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/maldives-christmas-ban-circular-then-resorts-celebrate-after-us-rogers-unauthorized-grinch.jpg",
+        "alt": "FNN graphic: Maldives backs away from Christmas ban after U.S. pushback.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "After the Trump administration objected, the Maldives assured tourists that resorts would celebrate Christmas as usual.",
+        "caption": "CHRISTMAS BACK ON IN MALDIVES"
+      },
+      "headline_now": "Dec. 26: Resorts Can Celebrate Christmas as Usual",
+      "then": {
+        "text": "The December 21 circular cited the Maldivian Constitution and the Religious Unity Act to prohibit public displays and celebrations associated with religions other than Islam.",
+        "date": "2026-12-21",
+        "date_label": "Dec. 21, 2026 circular, as reported by Moneycontrol",
+        "source": "https://www.moneycontrol.com/world/unauthorized-grinch-us-welcomes-maldives-assurance-on-christmas-celebrations-at-resorts-article-14111822.html",
+        "source_name": "Moneycontrol",
+        "who": "Maldives Ministry of Islamic Affairs and Endowments"
+      },
+      "now": {
+        "text": "Tourist resorts continue to host Christmas and New Year celebrations as usual. Resorts are not required to alter their existing festive programmes or arrangements.",
+        "date": "2026-12-26",
+        "source": "https://www.moneycontrol.com/world/unauthorized-grinch-us-welcomes-maldives-assurance-on-christmas-celebrations-at-resorts-article-14111822.html",
+        "source_name": "Moneycontrol",
+        "who": "Maldives Ministry of Tourism and Civil Aviation"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "tesla-sweden-250-supercharger-stalls-five-months-after-if-metall-strike-ended",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · TESLA",
+      "headline": "April: Tesla Said 244 Supercharger Stalls in Sweden Were Ready for Power",
+      "deck": "After Sweden's IF Metall union ended its action against Tesla in August, the company opened 250 Supercharger stalls in five months.",
+      "body": "Tesla has opened 250 Supercharger stalls across Sweden in the past five months, Tesla Charging said on Christmas Day.\n\nSweden's IF Metall union went on strike in October 2023 over a collective agreement, and sympathy actions kept electricians from connecting some completed stations, TeslaNorth reported. In April, Tesla said 244 stalls were ready to be energized.\n\nThe union called off its action in August 2026. Tesla's expansion followed.\n\nA 20-stall station in Ljungby opened in September after nearly 30 months of waiting.",
+      "full_body": "Build the chargers, plug them in, let people drive. In Sweden, that simple idea took years. Now Tesla is making up for lost time.\n\n## THEN: Chargers built, waiting for power\n\nSweden's IF Metall union went on strike in October 2023 over a collective agreement. Sympathy actions prevented electricians from connecting some completed charging stations to the grid, TeslaNorth reported on Dec. 26.\n\nIn April, Tesla said 244 Supercharger stalls were ready to be energized.\n\n## NOW: 250 stalls in five months\n\nIF Metall called off its industrial action against Tesla in August 2026, allowing work to resume. A 20-stall station in Ljungby opened in September after nearly 30 months of waiting, followed by another 20-stall site in Östersund earlier in December.\n\nOn Christmas Day, Tesla Charging posted: \"Arlandastad, Sweden now expanded to 20 stalls 250 Supercharger stalls opened in Sweden in the last 5 months Ha en riktigt god jul!\"\n\nThe Arlandastad station, near Stockholm Arlanda Airport, originally opened with eight stalls on Dec. 22, 2025. It is open 24 hours a day and also serves other electric vehicles with compatible CCS charging ports, TeslaNorth reported.\n\nSweden is part of a bigger push. Tesla Charging said on Dec. 23 that it had opened 2,663 stalls worldwide so far in the fourth quarter.\n\nThe chargers were ready. The demand was there. Once the roadblock was gone, Tesla did what it always does: it built.",
+      "pull_quote": "250 Supercharger stalls opened in Sweden in the last 5 months",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "IF Metall strike from October 2023; Tesla said in April 244 stalls were ready to be energized; union ended action in August 2026",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/26/tesla-sweden-250-supercharger-stalls-five-months/",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-25",
+          "label": "Tesla Charging on X (10:10 a.m. ET): \"250 Supercharger stalls opened in Sweden in the last 5 months\"",
+          "source": "Tesla Charging on X",
+          "url": "https://x.com/TeslaCharging/status/2136479712755208609",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Tesla Charging on X: 2,663 Supercharger stalls opened in Q4 so far",
+          "source": "Tesla Charging on X",
+          "url": "https://x.com/TeslaCharging/status/2135873210067702172",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-sweden-250-supercharger-stalls-five-months-after-if-metall-strike-ended.jpg",
+        "alt": "FNN graphic: Tesla opens 250 Supercharger stalls in Sweden.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "After a long union dispute ended, Tesla opened 250 Supercharger stalls in Sweden in five months.",
+        "caption": "TESLA POWERS UP SWEDEN"
+      },
+      "headline_now": "December: 250 New Supercharger Stalls in Five Months",
+      "then": {
+        "text": "In April, Tesla said 244 Supercharger stalls were ready to be energized.",
+        "date": "2026-12-26",
+        "date_label": "April 2026, as reported by TeslaNorth on Dec. 26, 2026",
+        "source": "https://teslanorth.com/2026/12/26/tesla-sweden-250-supercharger-stalls-five-months/",
+        "source_name": "TeslaNorth",
+        "who": "Tesla, as reported by TeslaNorth"
+      },
+      "now": {
+        "text": "250 Supercharger stalls opened in Sweden in the last 5 months",
+        "date": "2026-12-25",
+        "source": "https://x.com/TeslaCharging/status/2136479712755208609",
+        "source_name": "Tesla Charging on X",
+        "who": "Tesla Charging",
+        "big": "250"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "the-view-98-liberal-guests-5-conservatives-2026-mrc-media-watch-unmasked",
+      "section": "fake",
+      "kicker": "Media Watch · Unmasked",
+      "headline": "98 to 5: The View Booked a Landslide of Liberal Guests in a Midterm Year",
+      "deck": "The Media Research Center counted 98 liberal guests and five conservatives discussing politics on ABC's daytime show in 2026.",
+      "body": "ABC's \"The View\" discussed politics with 98 liberal guests and only five conservatives in 2026, according to a Media Research Center count published by NewsBusters on Saturday.\n\nThe liberal guests included 16 Democratic politicians, NewsBusters reported. The five conservatives were Spencer Pratt, Alina Habba, Sen. Ted Cruz, Gov. Sarah Huckabee Sanders and Vice President JD Vance.\n\nIn 2025, the show had 128 liberal guests and two conservatives, by the same group's count.\n\nNewsBusters said a guest was counted only if the guest expressed liberal or conservative views during the appearance.",
+      "full_body": "The show is called \"The View.\" In 2026, viewers mostly got one.\n\nOver the course of the year, the cast spoke politics with 98 liberal guests and only five conservatives, NewsBusters reported on Dec. 26. The Media Research Center, which publishes NewsBusters, did a similar review in 2025. The View's final show of 2026 aired Dec. 18.\n\n## Who got a seat\n\nOf the 98 left-leaning guests, 16 were Democratic politicians, including Rep. Jim Clyburn, New York Mayor Zohran Mamdani, Gov. Josh Shapiro, Sen. Cory Booker and former Secretary of State Hillary Clinton, NewsBusters reported. The liberal count also included appearances by former Rep. Marjorie Taylor Greene and outgoing Sen. Thom Tillis, who were on the show to denounce President Trump or the Republican Party.\n\nThe five conservatives were Los Angeles mayoral candidate Spencer Pratt, former Trump attorney Alina Habba, Sen. Ted Cruz, Arkansas Gov. Sarah Huckabee Sanders and Vice President JD Vance.\n\nNewsBusters reported that Cruz was the only conservative to appear between the start of Season 30 and Election Day. It also wrote that \"co-host Ana Navarro whined about having Vance on the show before his appearance, and co-host Sunny Hostin apologized to the audience for having him on.\"\n\n## How the count worked\n\nA guest was counted only if they expressed liberal or conservative views during their appearance. Celebrities who did not discuss politics were left out, as were fill-in co-hosts.\n\nThe conservative count rose from two in 2025 to five in 2026. The liberal count fell from 128 to 98. Total guests dropped from 348 to 292.\n\n## The watchdog's verdict\n\n\"Ninety-eight liberals to five conservatives in a midterm election year. Even North Korean state television books a better debate,\" said Media Research Center President David Bozell, as quoted by NewsBusters.\n\nREPORTED: These figures come from the Media Research Center's own count. NewsBusters' report did not include a response from ABC or \"The View.\"\n\nA midterm year is when voters most need to hear both sides. The View gave conservatives five chairs out of 103.",
+      "pull_quote": "Ninety-eight liberals to five conservatives in a midterm election year.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "MRC count of The View's 2026 political guests: 98 liberal, 5 conservative; methodology; 2025 comparison; Bozell statement",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/nicholas-fondacaro/2026/12/26/2026-view-invited-98-libs-push-politics-midterms-5",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/the-view-98-liberal-guests-5-conservatives-2026-mrc-media-watch-unmasked.jpg",
+        "alt": "FNN graphic: The View: 98 liberal guests, five conservatives.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The View discussed politics with 98 liberal guests and five conservatives in 2026, the Media Research Center counted.",
+        "caption": "THE VIEW: 98 TO 5"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "japan-driverless-vehicle-rules-december-27-steering-wheel-exemption-tesla-cybercab",
+      "section": "freedom",
+      "kicker": "Elon Musk · Tesla Cybercab",
+      "headline": "Japan Makes Room for Cars Like Tesla's Cybercab Starting Today",
+      "deck": "New Japanese rules exempt some fully driverless vehicles from steering wheel and pedal requirements. Tesla still needs approval there.",
+      "body": "Japan's new vehicle safety rules take effect Sunday, Dec. 27, exempting certain fully driverless cars from requirements for steering wheels, pedals and conventional rear-view mirrors.\n\nThe change opens a potential new market for Tesla's two-seat Cybercab, TeslaNorth reported. But Cybercab has not been approved for Japanese roads.\n\nTesla Japan told a Japanese government working group this month that the timing of Cybercab's introduction there was undecided.\n\nThe first privately owned Cybercabs are now on the road in the United States, TeslaNorth reported.",
+      "full_body": "Tesla built a car without a steering wheel. Now other countries are rewriting rules that assumed every car has one.\n\nJapan's transport ministry announced on Dec. 25 that, starting Dec. 27, automated vehicles designed without a driver's seat will be exempt from certain rules written with human drivers in mind, TeslaNorth reported. The exemption applies as long as the vehicles can only be driven manually at speeds of 6 km/h (about 3.7 mph) or less.\n\nThe exemptions cover steering wheels, accelerators, brakes, conventional rear-view mirrors and certain warnings intended for drivers. The 6 km/h limit applies to manual driving, not to how fast an automated vehicle can travel.\n\n## Still waiting on approval\n\nTesla has not confirmed that Cybercab qualifies under Japan's new rules. In written answers to a Japanese government working group that met on Dec. 3, Tesla Japan said the timing of Cybercab's introduction was undecided. Tesla said it first needs approval for Full Self-Driving (Supervised) and would then need additional permits for driverless operation.\n\nJapan is also adopting separate international safety standards for Level 3 and Level 4 automated driving systems, applying to new vehicle types starting Jan. 30, 2027.\n\n## Already on the road in America\n\nThe first privately owned Cybercabs are now on the road in the United States, where Tesla is expanding its Robotaxi service, TeslaNorth reported.\n\nJapan's change removes one potential obstacle. Tesla still has work to do before Cybercab carries passengers there. Still, when a major industrial country adjusts its rules to fit a design Elon Musk's company put on the road, it says a lot about who is leading.",
+      "pull_quote": "Japan is changing its vehicle safety rules to accommodate fully driverless cars without a steering wheel or pedals.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Japan's Dec. 25 announcement of rules effective Dec. 27; exemptions; Tesla Japan's Dec. 3 written answers",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/26/japan-driverless-car-steering-wheel-rules-tesla-cybercab/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/japan-driverless-vehicle-rules-december-27-steering-wheel-exemption-tesla-cybercab.jpg",
+        "alt": "FNN graphic: Japan changes rules for driverless cars like Cybercab.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Japan's new rules for driverless cars take effect Dec. 27, opening a potential market for Tesla's Cybercab. Tesla still needs approval.",
+        "caption": "JAPAN OPENS DOOR TO CYBERCAB"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-27"
+    },
     {
       "slug": "musk-spacex-20-days-train-3-6t-looped-model-220k-gb300s-first-principles-c-stack-grok",
       "section": "freedom",
@@ -20476,6 +20893,252 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-jesse-watters-i-just-wanted-to-find-god-bible-every-day",
+      "date": "2026-12-27",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"I Just Wanted to Find God\": How Losing Charlie Kirk Sent Jesse Watters to the Bible Every Day",
+      "deck": "The Fox News host told the AmericaFest crowd he had been a Christmas-and-Easter Christian. Now he reads Scripture daily with two Fox colleagues.",
+      "byline": "By FNN Desk",
+      "body": "At AmericaFest 2026, Fox News host Jesse Watters told Turning Point USA spokesman Andrew Kolvet how Charlie Kirk's death changed his faith.\n\n\"When Charlie passed away, all of a sudden, I just wanted to find God,\" Watters said, according to a transcript of The Charlie Kirk Show.\n\nHe said he now reads the Bible every day with Harold Ford Jr. and Greg Gutfeld. \"And I have found God. I've found Jesus in my life.\"\n\nWatters said he had only gone to church at Christmas and Easter before then. He described the three friends as an unlikely group.",
+      "full_body": "Charlie Kirk spent his life inviting people to open the Bible. One of the people who took that invitation after he was gone was a man millions of Americans watch every night.\n\nAt AmericaFest 2026, Fox News host Jesse Watters sat down with Turning Point USA spokesman Andrew Kolvet. The conversation aired as an episode of The Charlie Kirk Show, dated Dec. 23 by Audioscrape, under the title \"How Jesse Watters Found God After Charlie's Assassination.\"\n\n## \"Losing Charlie changed you\"\n\nKolvet opened the faith part of the talk gently. \"I know that Charlie meant a lot to you. Losing Charlie changed you,\" he said, according to a transcript of the episode. \"Why don't you tell us how that changed?\"\n\nWatters admitted it was not easy for him. \"Well, it makes me feel very vulnerable to talk about. But for you, I'll talk about it.\"\n\nThen he told the crowd what happened.\n\n\"When Charlie passed away, all of a sudden, I just wanted to find God. And I was a C&E Christian. Only went to church Christmas and Easter. So I had no idea what the Bible was.\"\n\n## Three friends and a daily reading plan\n\nWhat came next was simple. A friend spoke up.\n\n\"Harold Ford Jr. said, Jesse, we've got to start reading the Bible,\" Watters said. \"Greg Gutfeld and I start reading the Bible with Harold Ford Jr.\"\n\nHe described the three of them as an unlikely group. Gutfeld \"says he was raised Catholic,\" Watters joked, and Ford is a \"black Southern Baptist.\" But the habit stuck.\n\n\"So now, every day we're reading Bible passages, and then we're texting each other about them,\" he said. \"But we are really in it to win it. And I have found God. I've found Jesus in my life.\"\n\nThen a little New England honesty: \"And I'm from New England, so we don't like to talk about it like that. But it's good to feel that way.\"\n\nTurning Point USA posted a clip of the moment on the evening of Dec. 19 with the caption, \"Jesse Watters on how Charlie Kirk's passing led him to find God.\" An X post the next morning quoted the same two lines: \"When Charlie passed away, all of a sudden I just wanted to find God\" and \"And I have found God, I've found Jesus in my life.\"\n\n## \"Something bigger than myself\"\n\nKolvet asked whether the change had touched his life and work. Watters said it had.\n\n\"So reading the Bible every day definitely makes you feel more connected to something bigger than myself,\" he said. He pointed to what Franklin Graham had told the AmericaFest audience: \"You know, you could have all the money in the world, the cars, the homes, the vacations, but it means nothing if you don't have God in your life.\"\n\n## The habit Charlie preached\n\nNone of this would have surprised Charlie. The same episode opened with a recording of his own voice.\n\n\"If the most important thing for you is just feeling good, you're going to end up miserable. But if the most important thing is doing good, you will end up purposeful,\" Charlie said. And then: \"I gave my life to the Lord in fifth grade. Most important decision I ever made in my life, and I encourage you to do the same.\"\n\nCharlie asked young people to take faith seriously as a daily practice, not a holiday ritual. A grown man on national television, who by his own account knew almost nothing of the Bible, is now reading it every day with friends and texting about what he finds.\n\nThat is how legacies work. Charlie can no longer step to the microphone. But the hunger he stirred keeps sending people back to the Book he loved.\n\n## Seek and you will find\n\nWatters said he \"just wanted to find God.\" The prophet Jeremiah recorded the Lord's promise to people like that: \"And ye shall seek me, and find me, when ye shall search for me with all your heart\" (Jeremiah 29:13, KJV).\n\nThere is also a lesson here for every reader who has thought about opening a Bible and never started. Watters did not begin alone. A friend said, \"we've got to start,\" and two others joined in. A few verses a day and a group text became a walk with Jesus.\n\nMaybe this week, someone could be your Harold Ford Jr.\n\nPray for Jesse Watters, Harold Ford Jr. and Greg Gutfeld as they keep reading. And pray for the many people who, like Watters, were moved to seek God after Charlie's death, that they keep seeking until they find Him.",
+      "pull_quote": "When Charlie passed away, all of a sudden, I just wanted to find God.",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Episode \"How Jesse Watters Found God After Charlie's Assassination\" (Watters and Kolvet at AmFest 2026; full transcript, auto-generated)",
+          "source": "The Charlie Kirk Show via Audioscrape",
+          "url": "https://www.audioscrape.com/podcast/the-charlie-kirk-show/episode/how-jesse-watters-found-god-after-charlies-assassination-50612",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Watters reflects on Kirk's death and his search for faith at AmericaFest, conversation with Andrew Kolvet",
+          "source": "American Wire News",
+          "url": "https://americanwirenews.com/jesse-watters-reflects-on-charlie-kirks-death-and-his-search-for-faith-at-amfest/",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Clip post, \"Jesse Watters on how Charlie Kirk's passing led him to find God\"",
+          "source": "Turning Point USA on X",
+          "url": "https://x.com/TPUSA/status/2134453547429200060",
+          "role": null
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Post quoting Watters' two key lines",
+          "source": "@ThePatriotOasis on X",
+          "url": "https://x.com/ThePatriotOasis/status/2134621148117664233",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Jeremiah 29:13 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+29%3A13&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 27"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-jesse-watters-i-just-wanted-to-find-god-bible-every-day.jpg",
+        "alt": "FNN graphic: Jesse Watters on finding God after Charlie Kirk's death.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jesse Watters says Charlie Kirk's death led him to read the Bible every day: \"I have found God. I've found Jesus in my life.\"",
+        "caption": "\"I JUST WANTED TO FIND GOD\""
+      }
+    },
+    {
+      "slug": "iran-christmas-converts-behind-bars-hamid-first-church-christmas-eve",
+      "date": "2026-12-27",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"I Was No Longer Alone\": An Iranian Convert's First Christmas Eve in a Church, While Others Spend Christmas in Prison",
+      "deck": "Christian converts in Iran meet in hiding and risk arrest. An Armenian man jailed over seven Bibles is spending his fourth Christmas behind bars.",
+      "byline": "By FNN Desk",
+      "body": "For many Christian converts in Iran, Christmas brings the risk of arrest, Article18 reported on Dec. 22. An Iranian convert named Hamid told the group about walking into a church in Turkey on Christmas Eve: \"I was no longer alone.\"\n\nArticle18 also reported that Hakop Gochumyan, an Armenian citizen, is serving a 10-year sentence on charges related to possessing seven Persian-language Bibles. It said 2026 would be his fourth Christmas behind bars.\n\nIran Human Rights Monitor reported separately on Dec. 25 that converts face severe restrictions on access to churches and religious services.",
+      "full_body": "On the streets of Tehran, the Christmas pictures look cheerful: Santa Claus figures and decorated shop windows. But for many Christians in Iran, especially those who left Islam to follow Jesus, the season brings fear.\n\nThat is the picture painted in a Dec. 22 analysis by Article18, a group that documents the persecution of Christians in Iran. It was written by Fred Petrossian, an Iranian-Armenian journalist based in Brussels.\n\n\"For many Christian converts in Iran, celebrating Christmas comes not only with restrictions but also with the risk of arrest and imprisonment,\" Petrossian wrote. \"Yet despite all the pressure and persecution, they remain steadfast in their faith, celebrating Christmas even behind prison bars.\"\n\n## \"Like hiding a forbidden treasure in the darkness\"\n\nAt the heart of the report is the voice of Hamid, an Iranian convert who told Article18 what it was like to believe in Christ in a small town in northern Iran.\n\n\"In the small town in northern Iran where I came from, having faith was like hiding a forbidden treasure in the darkness,\" Hamid said. \"During the early years of my faith, my entire Christian world was confined to a house-church with irregular meetings, a handful of members and the small screen of a mobile phone — fragile connections, always accompanied by anxiety.\"\n\nThere was no church building and no pastor to talk to face to face. Over time, even the few believers around him emigrated.\n\n## A long history of Christmas raids\n\nArticle18 noted that raids on Christian gatherings at Christmas are nothing new. In 2018, it reported, \"just weeks before Christmas around 140 Christian men and women were arrested by security forces in at least 10 Iranian cities.\"\n\nThis year, Article18 reported signs of more of the same, including \"a leaked document attributed to the Ministry of Intelligence appearing to reveal plans by the Iranian authorities to suppress the celebration of Christmas and New Year.\" It also reported that Christmas festivities appear set not to take place again at the Armenian church in Jolfa, Isfahan.\n\n## \"This was the Father's house\"\n\nHamid eventually crossed into Turkey as a refugee. There, for the first time, he walked into a church on Christmas Eve.\n\n\"The first time I stepped into a church building on Christmas Eve, my breath caught in my throat,\" he said. \"This was no longer a secret room with drawn curtains and hushed voices. This was the Father's house, with open doors and lights that no-one was afraid to leave on.\"\n\nThe room was full of other Iranian believers. \"For the first time, I realised that my way of seeing things was not strange. I was no longer alone,\" he said.\n\n\"When the sound of worship songs in my own language filled the church, and the pastor preached in a language I understood with my entire being, I could no longer hold back my tears.\"\n\nHe called it \"the miracle of Christmas in my life.\"\n\n## Christmas behind bars\n\nNot every Iranian Christian gets to walk through open doors. Article18 told the story of Yasser Akbari, a convert who spent more than five years in prison. He recalled that around a year before his release, some 40 to 50 prisoners gathered to mark both Yalda, the winter solstice, and Christmas, and he shared a short Christmas message with them.\n\nThe pressure is not limited to converts. Article18 reported that Armenian and Assyrian Christians, though recognized as minorities in Iran's constitution, can face arrest when they cross the government's \"red lines.\" It noted that Armenian Christians Joseph and Lida Shahbazian were sentenced last year to a combined nearly 30 years in prison.\n\nAnd it named a man whose family is missing him tonight. \"Hakop Gochumyan, an Armenian citizen, is currently serving a 10-year sentence on charges related to his possession of seven Persian-language Bibles,\" Article18 reported. \"2026 will be his fourth Christmas behind bars, away from his wife and two young children.\"\n\nArticle18 also cited reports of the confiscation of Tehran's Evangelical Church, the eviction of its Armenian and Assyrian residents, and the complete demolition of Mashhad's Evangelical Church.\n\nA separate Dec. 25 report from Iran Human Rights Monitor said that despite the constitution's recognition of Christians as a minority, converts \"face severe restrictions on access to churches and the holding of religious services,\" and that many gather in homes for prayer and Bible study, gatherings that \"can lead to arrest and imprisonment.\"\n\n## Remember them\n\nTen years in prison over seven Bibles. Think of that the next time a Bible sits unopened on a shelf.\n\nScripture tells believers what to do: \"Remember them that are in bonds, as bound with them; and them which suffer adversity, as being yourselves also in the body\" (Hebrews 13:3, KJV).\n\nPray for Hakop Gochumyan, his wife and their two children. Pray for Iran's house churches meeting behind drawn curtains this week. And give thanks for Hamid, who found what so many are still waiting for: an open door, a song in his own language, and a church where he was not alone.",
+      "pull_quote": "For the first time, I realised that my way of seeing things was not strange. I was no longer alone.",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "\"Santa Claus on the streets, Christians behind bars\" (Hamid's testimony; 2018 arrests; leaked document; Jolfa; Yasser Akbari; Shahbazians; Hakop Gochumyan; Tehran and Mashhad Evangelical churches)",
+          "source": "Article18",
+          "url": "https://articleeighteen.com/analysis/24930/",
+          "role": null
+        },
+        {
+          "date": "2026-12-25",
+          "label": "\"Iran: Persecution of Christians, Criminalizing Worship, and Curbs on Freedom of Religion or Belief\"",
+          "source": "Iran Human Rights Monitor",
+          "url": "https://iran-hrm.com/2026/12/25/iran-christians-freedom-religion-persecution/",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Hebrews 13:3 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A3&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 27"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/iran-christmas-converts-behind-bars-hamid-first-church-christmas-eve.jpg",
+        "alt": "FNN graphic: Iranian Christians celebrate Christmas under persecution.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "An Iranian convert describes his first Christmas Eve in a church, while other Christians in Iran spend Christmas in prison.",
+        "caption": "\"I WAS NO LONGER ALONE\""
+      }
+    },
+    {
+      "slug": "bay-county-christmas-morning-adoptions-stern-family-tobias",
+      "date": "2026-12-27",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"Is It Worth It? A Million Times Over, Yes\": Five Florida Children Got Forever Families on Christmas Morning",
+      "deck": "A Bay County judge finalized five adoptions on Christmas Day, including baby Tobias, the seventh child for Casey and Leah Stern.",
+      "byline": "By FNN Desk",
+      "body": "Five families finalized adoptions on Christmas Day at the Northwest Florida Health Network's 10th annual Christmas adoption ceremony in Bay County, WJHG reported.\n\nCasey and Leah Stern adopted their seventh child, baby Tobias. They had already adopted two of his siblings.\n\n\"Is it difficult? Absolutely. Is it worth it? A million times over, yes,\" Casey Stern said. Since 2017, 68 children have been adopted during the network's Christmastime ceremonies.\n\nThe children ranged in age from nine months to four years old, and each found a permanent home less than two years after entering foster care.",
+      "full_body": "Most families spent Christmas morning opening presents. In Bay County, Florida, five families spent part of it in front of a judge, and walked out with the best gift of all.\n\nWJHG reported that five families finalized their adoptions on Dec. 25 at the Northwest Florida Health Network's 10th annual Christmas adoption ceremony.\n\nThe children ranged in age from nine months to four years old, WJHG reported. Each found a permanent home less than two years after entering foster care.\n\n## Baby Tobias comes home\n\nAmong the families were Casey and Leah Stern. They adopted their seventh child, baby Tobias. The Sterns had already adopted two of his siblings, and they describe their family as one big ohana.\n\nTobias spent about a year and a half in foster care before his adoption, Casey said.\n\n\"It's so much fun because, again, Christmas is just so much about family and to get the gift of finally being able to adopt him after about a year and a half in foster care is...we're just so lucky and so blessed,\" he told WJHG.\n\nThink about what that means for Tobias. He will grow up in the same home as his brothers and sisters. Two of his siblings were already there waiting for him.\n\n## \"The only circuit\"\n\nFourteenth Judicial Circuit Judge Dustin Stephenson presided over the adoptions. He said these cases usually take about a year, sometimes closer to two. He said the children had been through hard circumstances, and their new families are giving them a home and hope for the future, WJHG reported.\n\nStephenson believes his corner of Florida is doing something nobody else does.\n\n\"As far as I know, we are the only circuit in the United States of America that performs Christmas morning adoptions,\" he said. \"It is a special day, and it's a special gift for these families.\"\n\nFNN has not been able to confirm whether any other court does the same. But the numbers from this one are worth celebrating. This year marked the network's 10th annual Christmas adoption ceremony, and since 2017, 68 children have been adopted during its Christmastime ceremonies, WJHG reported.\n\nSixty-eight children. Sixty-eight lives changed at Christmastime.\n\n## \"The greatest gift\"\n\nCasey Stern did not pretend it was easy.\n\n\"Is it difficult? Absolutely. Is it worth it? A million times over, yes,\" he said. \"It's the greatest gift that you can ever receive, and we are so blessed to have all this love.\"\n\nThat is an honest word for any family thinking about foster care or adoption. It is hard. It costs sleep, money and patience. And the families who do it keep saying the same thing: it is worth it.\n\n## A Christmas picture of the gospel\n\nChristmas is the story of a child who came into a family. Joseph took Mary's son as his own and raised Him. Adoption is woven through the whole Christmas story, and through the whole Bible.\n\nThe Psalms describe the heart of God this way: \"A father of the fatherless, and a judge of the widows, is God in his holy habitation. God setteth the solitary in families\" (Psalm 68:5-6, KJV).\n\nThat is exactly what happened in a Bay County courtroom on Christmas morning. Five children who had been through hard things were set in families.\n\n## What you can do\n\nNot everyone is called to adopt. But everyone can help. Families who foster and adopt need meals, babysitters, hand-me-downs and friends who show up. Churches can pray for the children in foster care in their own county by name, and for the judges, caseworkers and families who serve them.\n\nPray for Tobias and the Stern family, for the four other children who went home on Christmas Day, and for Judge Stephenson and the Northwest Florida Health Network as they keep this tradition going.\n\nAnd if your family has ever wondered whether it should open its home, hear Casey Stern one more time: \"Is it worth it? A million times over, yes.\"",
+      "pull_quote": "Is it difficult? Absolutely. Is it worth it? A million times over, yes.",
+      "record": [
+        {
+          "date": "2026-12-25",
+          "label": "Five adoptions finalized at the Northwest Florida Health Network's 10th annual Christmas adoption ceremony; Stern family and baby Tobias; ages nine months to four years; Judge Stephenson; 68 children since 2017",
+          "source": "WJHG",
+          "url": "https://www.wjhg.com/2026/12/26/five-children-adopted-during-annual-christmas-day-ceremony/",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Psalm 68:5-6 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+68%3A5-6&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 27"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/bay-county-christmas-morning-adoptions-stern-family-tobias.jpg",
+        "alt": "FNN graphic: Five Florida children adopted on Christmas morning.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Five Florida children were adopted on Christmas morning in Bay County. \"Is it worth it? A million times over, yes,\" one father said.",
+        "caption": "A MILLION TIMES OVER, YES"
+      }
+    },
+    {
+      "slug": "rwanda-5000-christmas-baptisms-vancouver-heights-manger",
+      "date": "2026-12-27",
+      "section": "faith",
+      "kicker": "Revival",
+      "headline": "Nearly 5,000 Baptized in Rwanda on Christmas, and Three Hands Raised at a Manger in Vancouver",
+      "deck": "Rwanda's Catholic bishops report about 20 baptisms in each of 236 parishes. In Vancouver, a pastor's open invitation brought three adults forward.",
+      "byline": "By FNN Desk",
+      "body": "Nearly 5,000 people were baptized into the Catholic Church across Rwanda on Christmas Day, The New Times reported, citing the country's Council of Catholic Bishops.\n\nIn Vancouver, three adults came forward for an unplanned baptism at Vancouver Heights United Methodist Church on Dec. 20, after the Rev. Dr. Byron Harris made an open invitation during a service with the children's nativity play.\n\n\"I am over the moon,\" said Lane Overstreet, one of the three.\n\nFather Vedaste Kayisabe, secretary general of the council, said the average was 20 baptisms per parish across 236 parishes.",
+      "full_body": "Christmas is the celebration of new birth. This year, on two continents, it was also a day of new life in the waters of baptism.\n\n## Rwanda: about 20 per parish, nearly 5,000 in all\n\nNearly 5,000 people were baptized into the Catholic Church across Rwanda during Christmas celebrations on Friday, Dec. 25, The New Times of Kigali reported, citing the country's Council of Catholic Bishops.\n\nFather Vedaste Kayisabe, the council's secretary general, said an average of 20 people were baptized in each of the country's 236 Catholic parishes, the paper reported.\n\nPicture that: not one giant stadium event, but a steady wave across a whole country. Twenty here, twenty there, parish after parish, family after family, all on the day Christians celebrate the birth of Jesus.\n\nThe New Times noted that Rwanda's 2022 census recorded 5.2 million Catholics, 39.91 percent of the population, making Catholicism the largest religious denomination in the country.\n\nIn his Christmas message, Cardinal Antoine Kambanda emphasized that peace and love begin within families and extend to communities and the wider world, the paper reported.\n\nThat is a word worth hearing anywhere. Peace begins at home, and it begins with Christ.\n\n## Vancouver: \"He did not expect three hands to raise\"\n\nA much smaller scene unfolded on the fourth Sunday of Advent, Dec. 20, at Vancouver Heights United Methodist Church, part of the United Methodist Church's Greater Northwest Area.\n\nA family had been scheduled to be baptized that morning. But illness kept them home, and the Rev. Dr. Byron Harris got the text Saturday night, the Greater Northwest Area's news service reported.\n\nSo he pivoted.\n\n\"I thought, 'what if there's someone at church that we're preparing for (baptism) that we don't realize?\" Harris said.\n\nDuring the time set aside for the baptism, he explained what communion and baptism look like in the church and gave an open invitation to anyone at the end of worship. Then the children's nativity play came forward: Mary, Joseph and baby Jesus took their place at the manger, followed by shepherds, four speedy angels and three magi.\n\nPouring water from pitcher to basin, Harris asked if anyone was seeking baptism. The report put it simply: \"He did not expect three hands to raise.\"\n\nLane Overstreet, David McCune and Bobbi Culhane came forward, and three church members stood beside them as impromptu sponsors while they recited the baptismal covenant.\n\n\"I am over the moon,\" said Overstreet, who has been coming to the church for several years and whose grandchildren were in the nativity play.\n\nMcCune said he had wanted to be baptized since returning to church. \"So, when Pastor B announced on Sunday that he would baptize anyone that wanted to be I was overwhelmed with the opportunity to do so publicly and affirm my faith in the Lord Jesus Christ,\" he said.\n\nCulhane, who sings in the choir, said the spontaneity of the moment drew her to the font.\n\nFor Harris, it was a lesson in listening. \"It all kind of affirmed for me listening to the spirit,\" he said. \"I wasn't sure if anyone would come forward, I was listening to the Holy Spirit and being faithful\"\n\n\"I don't take any opportunity to offer baptism and communion to humanity for granted,\" he added.\n\nThen, as \"Joy to the World\" played, the nativity cast filed out.\n\n## Newness of life\n\nFive thousand in Rwanda. Three in Vancouver. Every one of them a person, a name, a story.\n\nThe apostle Paul described what baptism points to: \"Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life\" (Romans 6:4, KJV).\n\nThere is a lesson for every pastor in Harris' Sunday. Sometimes the people ready to step forward are already sitting in the pews, waiting for someone to ask.\n\nPray for the thousands of newly baptized believers in Rwanda and for the parishes that will disciple them. Pray for Lane, David and Bobbi as they begin to walk in newness of life. And pray for churches everywhere to keep the door, and the font, open.",
+      "pull_quote": "He did not expect three hands to raise.",
+      "record": [
+        {
+          "date": "2026-12-26",
+          "label": "Nearly 5,000 baptized into the Catholic Church across Rwanda at Christmas; average of 20 in each of 236 parishes (Fr. Vedaste Kayisabe); 2022 census 5.2 million Catholics, 39.91%; Cardinal Kambanda's Christmas message",
+          "source": "The New Times (Rwanda), full summary posted on its X account",
+          "url": "https://x.com/NewTimesRwanda/status/2136930942321057985",
+          "role": null
+        },
+        {
+          "date": "2026-12-26",
+          "label": "\"Christmas: 5,000 Catholic Church believers baptised,\" by Michel Nkurunziza; article confirms the baptism figures, 2022 census data and Cardinal Kambanda's Christmas message",
+          "source": "The New Times",
+          "url": "https://www.newtimes.co.rw/article/41510/news/religion/christmas-5000-catholic-church-believers-baptised",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Three adults baptized at the manger on the fourth Sunday of Advent at Vancouver Heights UMC",
+          "source": "Greater Northwest Area UMC News",
+          "url": "https://greaternw.org/news/vancouver-heights-umc-witnesses-baptisms-at-the-manger/",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Romans 6:4 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+6%3A4&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 27"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/rwanda-5000-christmas-baptisms-vancouver-heights-manger.jpg",
+        "alt": "FNN graphic: Christmas baptisms in Rwanda and Vancouver.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Nearly 5,000 people were baptized in Rwanda on Christmas Day, and three adults stepped forward at a manger in Vancouver.",
+        "caption": "NEW LIFE IN BAPTISM"
+      }
+    },
+    {
+      "slug": "norwalk-st-george-greek-orthodox-doj-rluipa-tax-bill",
+      "date": "2026-12-27",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "\"Not a Second-Class Institution\": Justice Department Backs Connecticut Church Hit With $64,992 Tax Bill",
+      "deck": "St. George's says Norwalk restricted its community center and pulled its tax exemption, while golf clubs in the same zone face no such limits.",
+      "byline": "By FNN Desk",
+      "body": "The Justice Department filed a statement of interest on Dec. 11 supporting St. George Greek Orthodox Church of Norwalk, Connecticut, which alleges the city discriminatorily enforced zoning rules against it.\n\nThe Christian Post reported that local officials removed the church's tax-exempt status in July and sent it a tax bill of $64,992.06. The church says two golf clubs in the same zone host events with live music without similar restrictions.\n\n\"A Christian church is a sacred place of worship, fellowship, and community,\" said Acting Assistant Attorney General Craig Trainor.",
+      "full_body": "A church hall is where a congregation becomes a family. It is where the baptism lunch happens, the wedding reception, the youth dance, the coffee hour after the funeral. In Norwalk, Connecticut, a Greek Orthodox church says the city has been treating that hall as a problem, and the U.S. Justice Department is now taking the church's side.\n\n## The Justice Department steps in\n\nOn Dec. 11, the Justice Department filed a statement of interest supporting a lawsuit by St. George Greek Orthodox Church of Norwalk against the City of Norwalk, the department announced.\n\nThe church alleges the city \"selectively and discriminatorily enforced its zoning ordinances against the Church\" in violation of the Religious Land Use and Institutionalized Persons Act, or RLUIPA, a federal law that protects religious congregations from discriminatory land-use rules.\n\n\"A Christian church is a sacred place of worship, fellowship, and community — not a second-class institution subject to the whims of local bureaucrats,\" said Acting Assistant Attorney General Craig Trainor of the department's Civil Rights Division.\n\n\"The Religious Land Use and Institutionalized Persons Act protects the right of religious congregations to gather, celebrate, and live out their faith on equal terms with other religious institutions,\" Trainor said. \"The Justice Department will defend every church's right to worship God, gather freely, and serve its community — without discrimination and without exception.\"\n\n## What the church says happened\n\nThe Christian Post laid out the history from court documents. Norwalk granted St. George a special permit in 2006 to operate a community center of about 21,000 square feet.\n\nIn 2024, the city adopted new zoning rules restricting activities such as live music in the zone where the community center sits. City officials then issued multiple notices accusing the church of violating the new rules by using the center as an event space.\n\nIn June, the Norwalk Planning and Zoning Commission denied the church's challenge to those notices and its request for an exemption. In July, local officials removed the church's tax-exempt status and sent St. George a tax bill of $64,992.06, the Christian Post reported.\n\nAccording to the department's announcement, the church's lawsuit alleges the city barred it from using its community center for events and from \"engaging in religious musical activity outside prayer services,\" prejudged its zoning application and departed from normal procedures when it denied the church's request to modify its permit.\n\n## The golf clubs down the road\n\nThe heart of the case is equal treatment. The lawsuit alleges that the city let other religious institutions do the same things it forbade St. George to do.\n\nThe DOJ filing, as quoted by the Christian Post, goes further: \"The Church also identifies two golf clubs in the CD-1L zone that rent their property for events and use live music. The Church claims that Defendants have not issued any notices of violation to these secular venues or otherwise restricted their ability to host events with live music since the implementation of the 2024 Zoning Regulations.\"\n\nThe church also says it never received notices before the tax bill arrived, and that when it asked for them, they were undated, the filing states.\n\nThese are the church's allegations. According to OrthoChristian, the city and its Planning and Zoning Commission moved to dismiss the claim. The Justice Department's filing argues only that the church has properly alleged a discrimination claim and that the court should let it proceed.\n\nWhen the church filed suit in June, attorney Peter Lathouris said that \"Saint George is determined to correct the unlawful, egregious and unfair actions of the Planning and Zoning Commission,\" the Christian Post reported.\n\n## Why a parish hall matters\n\nIt would be easy to call this a fight about parking and music permits. It is more than that. Orthodox Christians, like believers everywhere, live their faith in community, and that community does not end when the Divine Liturgy does.\n\nScripture calls believers to this kind of life together: \"And let us consider one another to provoke unto love and to good works: Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching\" (Hebrews 10:24-25, KJV).\n\nA city may regulate noise and traffic. What it may not do, under federal law, is hold a church to a stricter rule than the golf club down the road.\n\nPray for the parish of St. George in Norwalk, for its clergy and families during this Christmas season, and for a fair hearing in federal court.",
+      "pull_quote": "A Christian church is a sacred place of worship, fellowship, and community — not a second-class institution",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "Justice Department statement of interest supporting St. George Greek Orthodox Church of Norwalk under RLUIPA; Trainor quotes; summary of the church's allegations",
+          "source": "U.S. Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "2006 special permit, 21,000-square-foot community center, 2024 zoning rules, June denial, July removal of tax exemption and $64,992.06 tax bill, golf clubs, undated notices, Lathouris quote",
+          "source": "The Christian Post",
+          "url": "https://www.christianpost.com/news/conn-church-gets-doj-support-in-religious-discrimination-lawsuit.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Justice Department backs Greek church's discrimination claim in Connecticut",
+          "source": "OrthoChristian.com",
+          "url": "https://orthochristian.com/182171.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Hebrews 10:24-25 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A24-25&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 27"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/norwalk-st-george-greek-orthodox-doj-rluipa-tax-bill.jpg",
+        "alt": "FNN graphic: Justice Department backs Norwalk Greek Orthodox church.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Justice Department is backing a Connecticut Greek Orthodox church that alleges Norwalk discriminated against it under zoning rules.",
+        "caption": "DOJ BACKS CONNECTICUT CHURCH"
       }
     },
     {
