@@ -35713,62 +35713,68 @@
     },
     {
       "slug": "springfield-courthouse-cojo",
-      "date": "2026-11-09",
+      "date": "2026-12-29",
       "section": "hoax",
       "kicker": "HOAX FILES · THE RECORD",
       "headline": "A $2 Billion, 40-Year Courthouse Lease, and a Partner That Was Legally Dissolved When It Won",
-      "deck": "CoJo, co-owned by Rep. Pressley’s husband, was dissolved from late 2025 until days after the Globe asked. A judge let the deal go on. The suit hasn’t ended.",
-      "byline": "By FNN Desk",
-      "body": "July 2: the state picks Liberty Junction to build Springfield’s courthouse and rent it to taxpayers for 40 years. The Globe puts it at $2 billion.\n\nPartner CoJo Real Estate is co-owned by John Barros, convention center chief, and Conan Harris, Rep. Ayanna Pressley’s husband. State records cited by the Globe show CoJo was involuntarily dissolved at the end of 2025, still dissolved on selection day. Revived three days after the Globe asked.\n\nAug. 24: a judge refuses to block the deal. Losing bidders appeal; the suit goes on.\n\nNo lease signed as of Oct. 1. Today’s status: unverified.",
-      "pull_quote": "A $2 billion deal. A partner that, on paper, didn’t exist the day it won.",
+      "deck": "CoJo was dissolved on selection day. In December, a judge cut most counts but kept the core bid-process lawsuit against the state alive for discovery.",
+      "byline": "By FNN Staff",
+      "body": "July 2, 2026: Massachusetts picks Liberty Junction to build Springfield’s courthouse and lease it for 40 years — an estimated $1.94B–$2B deal on a $462M–$600M building taxpayers never own.\n\nPartner CoJo Real Estate (co-owned by Rep. Ayanna Pressley’s husband Conan Harris and John Barros) was involuntarily dissolved at the end of 2025, remained dissolved on selection day, and was revived three days after the Globe asked.\n\nDec. 21: Judge David Hodge dismissed direct claims against Liberty Junction but kept Count 5 alive against DCAMM’s bid process for discovery as lease talks continue.",
+      "full_body": "Massachusetts picked Liberty Junction on July 2, 2026, to build a new regional courthouse in Springfield and lease it back to taxpayers for 40 years — a deal estimated at roughly $1.94 billion to $2 billion on a $462 million to $600 million building the state will never own.\n\n## Legally dissolved on selection day\n\nOne of Liberty Junction’s minority partners, CoJo Real Estate — co-owned by John Barros and Conan Harris, the husband of U.S. Rep. Ayanna Pressley — did not legally exist as an active entity the day the team won. State corporate records cited by the Boston Globe show CoJo was involuntarily dissolved by the Commonwealth at the end of 2025, remained legally dissolved on selection day (July 2, 2026), and was only revived three days after the Globe asked about its status.\n\n## Where the deal stands in December 2026\n\nThe project is still moving forward in lease negotiations, with no signed lease reported yet. On Dec. 22, 2026, FD Stonewater principal Claiborne Williams said the development team meets with the Division of Capital Asset Management and Maintenance (DCAMM) several days a week, expects to wrap up the lease “shortly,” and plans to begin construction in fall 2027.\n\nOpposition has not quieted. In late November, retired judges stood on the Springfield courthouse steps demanding that the state scrap the award and rebid the nearly $2 billion lease.\n\n## Dec. 21 court ruling: core lawsuit against the state survives\n\nFollowing a nearly two-hour hearing on Dec. 1, Hampden Superior Court Judge David Hodge issued a 33-page ruling on Dec. 21, 2026. Judge Hodge threw out all direct claims against Liberty Junction (keeping the developer in the case as a “defendant party-in-interest”) and dismissed most counts against DCAMM — but kept the core lawsuit against the state alive.\n\nCount 5, which challenges DCAMM’s bid-evaluation process and seeks to block or void the lease, survived dismissal. Losing bidders Jeb Balise and Dinesh Patel say the ruling clears the case to move into full discovery, opening the door to state documents, emails, correspondence, and sworn testimony.",
+      "pull_quote": "A $2 billion deal, a partner legally dissolved on selection day, and a Dec. 21 ruling keeping the suit alive.",
       "record": [
         {
+          "date": "2026-12-21",
+          "label": "Receipts deep dive — Core procurement & value claim: ~40-year, ~$1.94B–$2B lease on a ~$462M–$600M building taxpayers never own, awarded with CoJo legally dissolved on selection day; Judge David Hodge’s 33-page Dec. 21 ruling dismisses direct claims against Liberty Junction (kept as party-in-interest) but keeps Count 5 against DCAMM’s bid-evaluation process alive for discovery",
+          "source": "BusinessWest",
+          "url": "https://businesswest.com/blog/both-sides-claim-victory-in-judges-latest-ruling-in-courthouse-fight/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Judge David Hodge’s 33-page ruling after Dec. 1 hearing dismisses most counts but leaves Count 5 against DCAMM’s bid-evaluation process standing; Balise & Patel prepare for discovery",
+          "source": "WAMC Northeast Public Radio",
+          "url": "https://www.wamc.org/news/2026-12-23/judge-dismisses-most-counts-in-springfield-courthouse-lawsuit-but-case-remains",
+          "role": null
+        },
+        {
+          "date": "2026-11-26",
+          "label": "Retired judges stand on Springfield courthouse steps demanding Massachusetts rebid the ~$2 billion lease involving Conan Harris and John Barros",
+          "source": "MassDailyNews",
+          "url": "https://www.massdailynews.com/2026/11/25/springfield-courthouse-judges-rebid-pressley-conan-harris",
+          "role": null
+        },
+        {
           "date": "2026-07-29",
-          "label": "CoJo “involuntarily dissolved at the end of 2025”; revived three days after the Globe asked; Barros says he will divest",
+          "label": "State corporate records: CoJo Real Estate “involuntarily dissolved at the end of 2025,” still dissolved on July 2 selection day, revived three days after the Globe asked",
           "source": "The Boston Globe",
           "url": "https://www.bostonglobe.com/2026/07/29/metro/john-barros-mcca-springfield-courthouse-bid/",
           "role": null
         },
         {
-          "date": "2026-11-09",
-          "date_label": "checked Nov. 9",
-          "label": "Project page: Liberty Junction provisionally designated; 40-year lease “anticipated to take several months”",
-          "source": "Mass.gov (DCAMM)",
-          "url": "https://www.mass.gov/info-details/springfield-regional-justice-center-project",
-          "role": null
-        },
-        {
           "date": "2026-08-24",
-          "label": "Judge Hodge denies the injunction; lease negotiations may continue; bidders say claims “remain very much alive”",
+          "label": "Judge Hodge denies preliminary injunction; lease talks continue while underlying lawsuit proceeds",
           "source": "The Boston Globe",
           "url": "https://www.bostonglobe.com/2026/08/24/metro/court-ruling-springfield-courthouse-2-billion-project-lawsuit/",
           "role": null
         },
         {
           "date": "2026-09-02",
-          "label": "Balise and Patel appeal the Aug. 24 order; underlying suit continues",
+          "label": "Balise and Patel appeal the Aug. 24 order; underlying bid-process challenge continues",
           "source": "BusinessWest",
           "url": "https://businesswest.com/blog/jeb-balise-dinesh-patel-appeal-ruling-in-springfield-courthouse-challenge/",
           "role": null
         },
         {
           "date": "2026-10-01",
-          "label": "State officials: no lease agreement signed yet; $1.6 billion in rent over 40 years (Globe analysis); zoning height issue",
+          "label": "40-year lease cost analysis and lease negotiation status",
           "source": "The Boston Globe",
           "url": "https://www.bostonglobe.com/2026/10/01/metro/springfield-courthouse-project-liberty-junction/",
           "role": null
         },
         {
-          "date": "2026-11-07",
-          "date_label": "updated Nov. 7",
-          "label": "Discovery continues; hearing or ruling on the state’s motion to dismiss set for Dec. 1 (REPORTED)",
-          "source": "Western Mass Politics & Insight",
-          "url": "https://wmasspi.com/2026/11/analysis-the-courthouse-battle-in-the-court-of-public-opinion.html",
-          "role": null
-        },
-        {
           "date": "2026-10-30",
-          "label": "FNN’s earlier post on the lease",
+          "label": "FNN’s earlier post on the Springfield courthouse lease",
           "source": "FNN on X",
           "url": "https://x.com/FNNFakenews911/status/2116000330030993492",
           "role": null
@@ -35778,7 +35784,7 @@
         "alt": "The Roderick L. Ireland Courthouse in Springfield"
       },
       "share": {
-        "line": "A $2 billion, 40-year Springfield courthouse lease. One partner, co-owned by Rep. Pressley’s husband, was legally dissolved the day the team won.",
+        "line": "CoJo was legally dissolved on selection day for a ~$2B Springfield courthouse lease. On Dec. 21, Judge Hodge kept the core bid-process lawsuit against the state alive for discovery.",
         "caption": "DISSOLVED ON SELECTION DAY"
       }
     },
