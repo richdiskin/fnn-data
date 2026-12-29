@@ -1,9 +1,557 @@
 {
-  "edition": "2026-12-28-am",
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T04:35:32-05:00",
-  "lead": "trump-cuba-precision-strike-havana-attack-drones-f35-hegseth",
+  "edition": "2026-12-29-am",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T04:39:53-05:00",
+  "lead": "trump-signs-major-richard-star-act-ends-wounded-warrior-tax-veterans",
   "stories": [
+    {
+      "slug": "trump-signs-major-richard-star-act-ends-wounded-warrior-tax-veterans",
+      "section": "freedom",
+      "kicker": "President Trump · Veterans",
+      "headline": "\"Mission Accomplished\": Trump Signs Law Ending the \"Wounded Warrior Tax\" on Combat-Injured Veterans",
+      "deck": "The Major Richard Star Take Care of America's Veterans Act lets about 59,000 combat-injured retirees keep full retirement and disability pay.",
+      "body": "President Trump signed the Major Richard Star Take Care of America's Veterans Act on Monday at Mar-a-Lago. Stars and Stripes reported that the law lets roughly 59,000 combat-related disability retirees collect both full military retirement and VA disability pay without penalty.\n\nSurviving spouses can now remarry at any age without losing monthly survivor checks. The law also raises compensation for the most severely disabled veterans and authorizes a new VA hospital in Manchester, New Hampshire. It cleared Congress with wide bipartisan support.",
+      "full_body": "For years, a service member who was wounded in combat and medically retired before 20 years of service paid a price for it. His military retirement was docked dollar for dollar by his VA disability payments. Veterans called it the wounded warrior tax.\n\nOn Monday, Dec. 28, President Trump signed the law that ends it.\n\n\"We're here to close out 2026 with another incredible triumph — a historic win for our amazing veterans,\" Trump said at Mar-a-Lago, according to Stars and Stripes. \"Our heroes put everything on the line for the country, and they deserve a president who puts everything on the line for them.\"\n\n## The man behind the name\n\nThe Major Richard Star Take Care of America's Veterans Act is named for Army Maj. Richard Star, a combat veteran of Afghanistan and Iraq who died of lung cancer in 2021 after exposure to burn pits.\n\nHis brother, retired Army 1st Sgt. David Star, carried on the fight. \"Knowing he was dying, Richard dedicated the last year of his life to right this wrong, not for himself, but for thousands of former service members like him,\" he said.\n\nThen he spoke to his brother: \"To my brother, Richard, well done, good and faithful servant. Mission accomplished.\"\n\n## What the law does\n\nStars and Stripes reported that roughly 59,000 combat-related disability retirees can now collect both their full military retirement and their VA disability pay. Surviving spouses may remarry at any age without losing their monthly survivor checks. Roughly 8,000 veterans with the most severe service-connected injuries will receive an extra $833 a month starting Jan. 1, 2027.\n\nThe White House says the law delivers more than 60 priorities. It authorizes new VA hospitals in Manchester, New Hampshire, Indianapolis and San Antonio, lets veterans use G.I. Bill benefits for apprenticeships without penalty, and creates a pilot program to place service dogs with veterans.\n\nThe change to retirement pay is not retroactive, Stars and Stripes reported. The Pentagon and the VA are expected to release guidance on when the adjusted payments will arrive.\n\n## A bipartisan win\n\nThe bill cleared Congress with wide bipartisan support. Lawmakers recognized for championing it included Republican Sen. Jerry Moran, Democratic Sen. Richard Blumenthal, Republican Rep. Mike Bost and Democratic Rep. Mark Takano.\n\nBefore the signing, VA Secretary Doug Collins recalled asking Trump what he wanted him to do. Trump's answer, Collins said, was \"Take care of my veterans.\" Collins replied, \"Sir, that's easy. We'll do it.\"\n\nA country that sends its citizens into combat owes them what it promised. On Monday, that promise got a signature.",
+      "pull_quote": "Our heroes put everything on the line for the country, and they deserve a president who puts everything on the line for them.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "Trump signs the veterans law at Mar-a-Lago; David Star and Doug Collins speak",
+          "source": "Stars and Stripes",
+          "url": "https://www.stripes.com/veterans/2026-12-28/trump-signs-sweeping-veterans-bill-23886372.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "White House fact sheet on the Major Richard Star Take Care of America's Veterans Act",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "H.R. 9237 signed into law",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "White House announces the signing",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2137588494436344247",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-major-richard-star-act-ends-wounded-warrior-tax-veterans.jpg",
+        "alt": "FNN graphic: Trump signs law ending the wounded warrior tax on combat-injured veterans.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed the Major Richard Star Act, ending the wounded warrior tax on combat-injured veterans.",
+        "caption": "WOUNDED WARRIOR TAX ENDED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "trump-signs-kayleighs-law-lifetime-no-contact-orders-abuse-survivors",
+      "section": "freedom",
+      "kicker": "President Trump · Kayleigh's Law",
+      "headline": "No More Begging for Protection: Trump Signs Kayleigh's Law for Survivors of Abuse",
+      "deck": "The new federal law provides lifetime no-contact orders in certain violent and sexual abuse cases, with no fee charged to victims.",
+      "body": "President Trump signed Kayleigh's Law Act of 2026 on Monday. In certain federal cases involving violence or sexual abuse, the law provides permanent no-contact orders that last even after an offender's prison term or probation ends. Victims cannot be charged a fee.\n\nThe law is named for Arizona survivor Kayleigh Kozak, who was abused as a child by her physical education teacher. Republican Rep. Abe Hamadeh introduced the federal bill, and the House and Senate both passed it this year.",
+      "full_body": "A survivor should not have to keep going back to court to stay safe from the person convicted of abusing her. That is the idea behind Kayleigh's Law, which President Trump signed Monday at Mar-a-Lago.\n\n\"With my signature today, Kayleigh's law will require courts to issue permanent, lifetime, no contact orders for the victims of violent crimes and sexual assault,\" Trump said, according to Just the News.\n\nThe law bars a convicted offender from contacting the victim directly or indirectly, including in person or electronically, even after imprisonment, probation or supervised release ends. No fee may be collected from the victim.\n\n## One survivor's long fight\n\nThe law is named for Kayleigh Kozak, who was sexually abused as a child by her physical education teacher and soccer coach. As an adult, she learned in 2020 that he was trying to end his lifetime probation, Arizona's Family reported.\n\n\"I just had asked them, if this goes away, what protection do I have in place? What is preventing him from contacting me?\" Kozak said.\n\nArizona became the first state to pass Kayleigh's Law, which took effect there in September 2022. Kozak then pushed for a federal version after hearing from victims whose cases fell under federal jurisdiction, including abuse on tribal land.\n\n\"No victim should ever have to continuously return to court to beg for protection from the individual who is convicted of violating them,\" she said.\n\n## How it got done\n\nRepublican Rep. Abe Hamadeh of Arizona introduced the federal bill in April 2026. The House passed it in August and the Senate in December. Kozak also thanked Republican Sen. Mike Lee of Utah for getting the measure through the Senate.\n\n\"Kayleigh's strength and determination made this possible,\" Hamadeh said on X.\n\n## What it covers\n\nArizona's Family reported that the law applies to qualifying federal cases and does not replace state laws. An order is issued if a survivor or the federal government requests one, and it can be suspended or terminated in certain circumstances.\n\nThe principle is plain. When a court has convicted someone of abusing another person, the burden of staying away belongs to the offender, not the survivor.",
+      "pull_quote": "No victim should ever have to continuously return to court to beg for protection from the individual who is convicted of violating them.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "White House fact sheet on Kayleigh's Law",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "H.R. 8481 signed into law",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Kozak's story, Hamadeh's bill and the law's scope",
+          "source": "Arizona's Family",
+          "url": "https://www.azfamily.com/2026/12/28/arizona-survivor-inspires-new-federal-permanent-no-contact-law/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Trump's remarks at the signing; Kozak thanks Sen. Mike Lee",
+          "source": "Just the News",
+          "url": "https://justthenews.com/politics-policy/all-things-trump/trump-signs-kayleighs-law-establishing-lifetime-protections-sexual",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-kayleighs-law-lifetime-no-contact-orders-abuse-survivors.jpg",
+        "alt": "FNN graphic: Trump signs Kayleigh's Law for survivors of abuse.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed Kayleigh's Law, providing lifetime no-contact orders for survivors in certain federal abuse cases.",
+        "caption": "KAYLEIGH'S LAW IS SIGNED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "little-havana-cuban-americans-celebrate-trump-cuba-strike-machado-backs",
+      "section": "freedom",
+      "kicker": "Cuba · Freedom",
+      "headline": "\"Free Us From Communists\": Little Havana Celebrates as Machado Backs Trump's Strike on Cuba",
+      "deck": "Cuban Americans filled the streets of Miami on Monday, and Nobel laureate María Corina Machado said she supports the U.S. action.",
+      "body": "Cuban Americans gathered in Miami's Little Havana on Monday to celebrate President Trump's strike on what the administration called Cuba's attack drone program. Hundreds came before dawn, and thousands returned that night chanting for freedom from communism.\n\nVenezuelan opposition leader and Nobel Peace Prize winner María Corina Machado said she supports the action. Democratic leaders, including Massachusetts Sens. Elizabeth Warren and Ed Markey, condemned the strike. Cuba denies developing offensive weapons to attack the United States. Miami-Dade County Commissioner Natalie Orbis praised Trump and Secretary of State Marco Rubio.",
+      "full_body": "Before the sun came up in Miami on Monday, the flags were already out.\n\nHundreds of people flooded the streets of Little Havana to celebrate President Trump's strike on Cuba, Fox News reported. Outside Versailles restaurant, they waved American and Cuban flags and chanted \"Cuba libre.\"\n\nBy Monday night, thousands had gathered. \"Free us from communists! We want to be free from communists! Free us from communists!\" the crowd chanted.\n\n## The people who fled\n\n\"We are so happy that President Trump and Secretary of State Marco Rubio are taking action against the communist regime,\" Miami-Dade County Commissioner Natalie Orbis, a Cuban American, told Fox News Digital.\n\nShe had a message for Democrats criticizing the operation: \"We had to flee our country—we had to flee communism and a regime that was oppressing everything we had ever worked for.\"\n\nOne reveler, identified as David, welcomed the action but hoped it would not grow into a larger war. \"I hope a larger war doesn't become of this, but something has to be done for the Cuban people,\" he said.\n\n## A Nobel laureate weighs in\n\nVenezuelan opposition leader María Corina Machado, winner of the 2025 Nobel Peace Prize, wrote in Spanish that Venezuelans support Trump's actions and Rubio's efforts to restore freedom to the Cuban people after 68 years of suffering. She called Cuba's freedom a moral imperative and closed with a declaration that Cuba and Venezuela will be free.\n\n## Democrats object\n\nIncoming House Speaker Hakeem Jeffries said, \"America doesn't need to start another war. We must end the existing one in the Middle East.\"\n\nMassachusetts Sen. Elizabeth Warren wrote on X: \"Donald Trump's attack on a country that presented no imminent threat is both illegal and stupid.\" Sen. Ed Markey called the strikes \"illegal and unconstitutional.\"\n\nDISPUTED: The White House says Cuba's drone and missile capabilities threatened U.S. territory, military installations and infrastructure. Trump acknowledged the U.S. had no intelligence of an imminent Cuban attack, Nextgov/FCW reported, but said \"something would have happened at some point.\" Cuban President Miguel Díaz-Canel denied that Cuba had acquired or developed offensive weapons to attack U.S. territory and said one person was injured.\n\nIn Little Havana, many of the people who know the regime best answered with celebration.",
+      "pull_quote": "We are so happy that President Trump and Secretary of State Marco Rubio are taking action against the communist regime",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "Hundreds celebrate in Little Havana before dawn",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Thousands rally Monday night; Commissioner Natalie Orbis speaks",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Machado, in Spanish, backs Trump's action on Cuba",
+          "source": "María Corina Machado on X",
+          "url": "https://x.com/MariaCorinaYA/status/2137580339396522145",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Machado supports the strike; Jeffries objects",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Warren calls the attack illegal and stupid",
+          "source": "Elizabeth Warren on X",
+          "url": "https://x.com/SenWarren/status/2137606963517354062",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Markey calls the strikes illegal and unconstitutional",
+          "source": "Ed Markey on X",
+          "url": "https://x.com/SenMarkey/status/2137566729865764929",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "White House fact sheet on the Cuba strike",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Trump says no intelligence of imminent attack; Díaz-Canel's denial",
+          "source": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/defense/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/417999/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/little-havana-cuban-americans-celebrate-trump-cuba-strike-machado-backs.jpg",
+        "alt": "FNN graphic: Cuban Americans in Little Havana celebrate Trump's strike on Cuba.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Cuban Americans celebrated in Little Havana, and María Corina Machado backed Trump's strike on Cuba.",
+        "caption": "LITTLE HAVANA CELEBRATES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "bessent-musk-four-million-more-trump-accounts-spacex-shares-wednesday",
+      "section": "freedom",
+      "kicker": "Elon Musk · Trump Accounts",
+      "headline": "Four Million More Kids: SpaceX Shares Head to Newly Claimed Trump Accounts on Wednesday",
+      "deck": "Treasury Secretary Scott Bessent says Elon Musk and SpaceX will deposit two shares into each newly claimed account on Dec. 30.",
+      "body": "Treasury Secretary Scott Bessent announced Monday that Elon Musk and SpaceX will deposit two shares of SpaceX stock into four million newly claimed Trump Accounts on Wednesday, Dec. 30.\n\nMusk urged parents to claim their child's account by Wednesday and to tell friends and family. The first round went into more than nine million accounts. TeslaNorth estimated the new batch at roughly $1.24 billion based on Monday's closing price. The gifted shares generally cannot be sold for five years or until the child turns 18, whichever comes first.",
+      "full_body": "Four million more American children are about to become owners of SpaceX.\n\nTreasury Secretary Scott Bessent announced the date Monday on X. \"American families have responded with great enthusiasm and now an additional four million Trump Accounts have been claimed,\" he wrote. \"And so this Wednesday, Elon Musk and SpaceX will deposit two shares of SpaceX stock into those newly claimed accounts.\"\n\nThe first round was deposited into more than nine million claimed accounts, Bessent said. \"We are grateful for his commitment to our next generation.\"\n\nElon Musk shared the announcement with a nudge to parents: \"Important to claim your child's account by Wednesday and let your friends & family know too.\"\n\n## What it's worth\n\nREPORTED: TeslaNorth calculated that two shares were worth about $309 at Monday's closing price of $154.47, putting the eight million shares at roughly $1.24 billion. The value will move with the stock.\n\nThis round is for newly claimed accounts. Children who already received their two shares will not get a second gift, TeslaNorth reported. Neither Musk nor Bessent gave an exact cutoff time for Wednesday's batch.\n\n## Don't wait if your child was born in 2009\n\nShares must be deposited before the year a child turns 18, which makes Dec. 31 the cutoff for teens born in 2009, according to TeslaNorth. Most other families have until December 2028 to claim. Parents do so through the official Trump Accounts app.\n\nThe gifted shares generally cannot be sold for five years or until the child turns 18, whichever comes first.\n\nIt is a simple idea with a long horizon: give a child a stake in an American company and let time do the rest.",
+      "pull_quote": "We are grateful for his commitment to our next generation.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "Bessent announces Wednesday deposit for four million newly claimed accounts",
+          "source": "Scott Bessent on X",
+          "url": "https://x.com/SecScottBessent/status/2137685709834027024",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Musk urges parents to claim by Wednesday",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2137694661947044157",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Value estimate and eligibility details",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/bessent-musk-four-million-more-trump-accounts-spacex-shares-wednesday.jpg",
+        "alt": "FNN graphic: Four million more Trump Accounts will receive SpaceX shares Wednesday.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Four million more Trump Accounts are set to receive two SpaceX shares each on Wednesday.",
+        "caption": "4 MILLION MORE SPACEX GIFTS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "neuralink-jake-schneider-sony-headphones-mind-controlled-als",
+      "section": "freedom",
+      "kicker": "Elon Musk · Neuralink",
+      "headline": "\"Fixed Your Accessibility Issue in a Day\": Neuralink User Makes His Headphones Mind-Controlled",
+      "deck": "Jake Schneider, who has ALS, couldn't press the buttons on his Sony headphones. So he built a way to control them with his Neuralink implant.",
+      "body": "Neuralink user Jake Schneider, who has ALS, says he made his Sony headphones mind-controlled after finding he couldn't press their buttons. He announced the project on X Sunday and told Sony he had fixed its accessibility issue in a day.\n\nSchneider said he wanted to turn on noise canceling without asking someone to push a button. TeslaNorth noted that the project is his own and is not a Sony or Neuralink product. He joined Neuralink's PRIME study in June 2025.",
+      "full_body": "It started with a tiny button.\n\n\"Hey @Sony, fixed your accessibility issue in a day,\" Jake Schneider wrote on X Sunday. \"Can't press the buttons on my Sony WH-1000XM5 headphones. So I made them mind-controlled with @neuralink.\"\n\nSchneider has ALS. He joined Neuralink's PRIME study in June 2025 after the disease took away his ability to drive his wheelchair with a joystick or foot pedal, TeslaNorth reported. The experimental implant picks up brain signals tied to intended movement and turns them into computer commands.\n\n## A little stubbornness\n\n\"Wild what you'll build out of pure stubbornness,\" Schneider wrote. \"Honestly I just wanted to turn noise canceling on without asking someone to push a tiny button on my head. A day later I've got full EQ, volume, and ambient controls running straight from my brain. Worth it.\"\n\nTeslaNorth noted that Sony's own phone app can already change those settings. Schneider's version puts the controls where his implant can reach them. It is his own project, not a Sony or Neuralink product.\n\n## Independence, one device at a time\n\nEarlier this month, Schneider showed himself moving his adjustable bed with his mind, along with a smart home setup he says covers his TVs, thermostat, door lock and lights.\n\n\"Things that used to mean waiting are now just things I do,\" he wrote on Dec. 13, when he marked 18 months with his implant, according to TeslaNorth.\n\nThat is the measure of this technology. Not a headline about the future, but a man turning on his own music without having to ask.",
+      "pull_quote": "Things that used to mean waiting are now just things I do",
+      "record": [
+        {
+          "date": "2026-12-27",
+          "label": "Schneider announces mind-controlled Sony headphones",
+          "source": "Jake Schneider on X",
+          "url": "https://x.com/PairedWith_P7/status/2137205613813801242",
+          "role": null
+        },
+        {
+          "date": "2026-12-27",
+          "label": "Schneider explains why he built it",
+          "source": "Jake Schneider on X",
+          "url": "https://x.com/PairedWith_P7/status/2137269703831630140",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Background on Schneider and his Neuralink implant",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/28/neuralink-jake-schneider-sony-headphones-grok-bot/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/neuralink-jake-schneider-sony-headphones-mind-controlled-als.jpg",
+        "alt": "FNN graphic: Neuralink user Jake Schneider controls his headphones with his mind.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Neuralink user Jake Schneider couldn't press his headphone buttons, so he made them mind-controlled.",
+        "caption": "MIND-CONTROLLED HEADPHONES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "massachusetts-question-1-voters-then-beacon-hill-h5758-records-audit-rewrite",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · MASSACHUSETTS",
+      "headline": "November: Nearly 86% of Voters Opened Beacon Hill's Records",
+      "deck": "A compromise filed days before Question 1 takes effect would narrow access to legislative records and limit the state auditor's power.",
+      "body": "Nearly 86% of Massachusetts voters approved Question 1 in November, putting the Legislature and the governor's office under the state's public records law. On Monday, legislative negotiators filed a compromise that would replace that framework for lawmakers with a list of 20 categories of records.\n\nThe bill would also limit Auditor Diana DiZoglio's audit of the Legislature and bar judges from issuing injunctions. Supporters say it respects the separation of powers. Gov. Maura Healey's office said she would review it.",
+      "full_body": "Massachusetts voters were about as clear as voters get. Nearly 86% backed Question 1 in November, and it passed in all 351 cities and towns, the Boston Globe reported. The measure brings state lawmakers and the governor under the same public records law that applies to cities, towns and state agencies.\n\nDays before that law takes effect on Jan. 1, Beacon Hill has its own version.\n\n## What lawmakers filed\n\nHouse and Senate negotiators filed the compromise, H. 5758, on Monday. It keeps the governor's office under the public records law. For the Legislature, it creates a separate list of 20 categories of records, including voting records, committee testimony, salaries and contracts. State House News Service reported that most of those materials are already publicly available.\n\nThe bill also limits Auditor Diana DiZoglio to examining four categories of legislative financial records. Voters authorized her office to audit the Legislature in 2024.\n\n## Win in court, walk away empty\n\nIf a judge finds that records were improperly withheld, the bill says the court \"shall not have jurisdiction to issue injunctive or other equitable relief.\" A requester would be sent back to the Legislature's own records officer. The auditor's remedy would be to include the ruling in a statement of dispute.\n\n\"That's not an audit — and no audit by my office will be able to be conducted of the Legislature should these provisions pass,\" DiZoglio said in a statement.\n\n## Lawmakers defend the deal\n\nSen. Cindy Creem, a lead negotiator, said residents \"want and deserve a government that's transparent, accessible, and worthy of their trust, and that's what this conference report does.\" Rep. Andy Vargas called it \"stronger than Question 1\" and said lawmakers used the four categories the auditor had requested in court.\n\nThe two Republicans on the negotiating panel, Rep. David Muradian and Sen. Kelly Dooner, did not support it. Muradian called the effort a \"dereliction of duty by the Legislature and a slap in the face to those who supported the two ballot questions.\"\n\n## Healey's decision\n\nBefore the election, Gov. Maura Healey said she would veto legislation that sought to mitigate Question 1. Earlier this month she said she intends \"to follow the will of the voters.\" Her office said Monday she would review the bill.\n\nThe House is expected to take up the bill Tuesday. When voters speak this loudly, the people they elected are supposed to listen.",
+      "pull_quote": "Our Legislature must be reminded that public office is a position of service to the People, not a throne to lord over them.",
+      "record": [
+        {
+          "date": "2026-11-03",
+          "label": "Voters approve Question 1",
+          "source": "WBUR",
+          "url": "https://www.wbur.org/news/2026/11/03/massachusetts-question-1-results",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-28",
+          "label": "H. 5758 text limiting court remedies",
+          "source": "Massachusetts Legislature",
+          "url": "https://malegislature.gov/Bills/194/H5758.pdf",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Compromise details; Muradian and Healey responses",
+          "source": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/28/metro/lawmakers-public-records-bill-massachusetts/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Creem and Vargas defend the compromise",
+          "source": "State House News Service via NBC Boston",
+          "url": "https://www.nbcboston.com/news/local/massachusetts-legislature-audit-public-records/4069259/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "DiZoglio statement opposing H. 5758",
+          "source": "Auditor Diana DiZoglio via State House News Service",
+          "url": "https://www.statehousenews.com/pr/auditor-dizoglio-statement-on-h-5758/article_806e6310-6d2c-576f-ad06-5f4daa701073.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Legislature's fact sheet on H. 5758",
+          "source": "Massachusetts Legislature",
+          "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1517",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/massachusetts-question-1-voters-then-beacon-hill-h5758-records-audit-rewrite.jpg",
+        "alt": "FNN graphic: Massachusetts lawmakers move to rewrite the voter-approved public records law.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Nearly 86% of Massachusetts voters opened Beacon Hill's records. Lawmakers now have a bill judges couldn't enforce.",
+        "caption": "BEACON HILL REWRITES THE VOTE"
+      },
+      "headline_now": "December: Lawmakers Unveil a Bill Judges Couldn't Enforce",
+      "then": {
+        "text": "Ballot Question 1 brings state lawmakers and the governor under the same law that applies to city and town governments, and state agencies.",
+        "date": "2026-11-03",
+        "source": "https://www.wbur.org/news/2026/11/03/massachusetts-question-1-results",
+        "source_name": "WBUR",
+        "who": "Massachusetts voters approve Question 1"
+      },
+      "now": {
+        "text": "the court shall not have jurisdiction to issue injunctive or other equitable relief",
+        "date": "2026-12-28",
+        "source": "https://malegislature.gov/Bills/194/H5758.pdf",
+        "source_name": "H. 5758 bill text",
+        "who": "Massachusetts Legislature conference committee"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "ny-times-harry-potter-toxic-then-hbo-record-46-8-million-viewers",
+      "section": "thenvsnow",
+      "kicker": "THEN vs. NOW · HARRY POTTER",
+      "headline": "Christmas Day: A New York Times Essay Called Harry Potter \"Toxic\"",
+      "deck": "HBO's new Harry Potter series set a premiere record for the network and its streaming service in its first three days.",
+      "body": "On Christmas Day, the New York Times published a guest essay saying Harry Potter used to be magic and \"Now It's Toxic,\" which questioned whether parents should let their children watch HBO's new series because of J.K. Rowling's views.\n\nOn Monday, HBO announced that the premiere reached 46.8 million global viewers in its first three days, a record for HBO and HBO Max. Rowling is an executive producer on the series. The second episode drew 43.1 million global viewers, and HBO Max said the series helped set a record for signups within 24 hours.",
+      "full_body": "The New York Times opinion pages had a warning for families on Christmas Day. Millions of families apparently had other plans.\n\nA guest essay by Whitney Friedlander, whose headline declared of Harry Potter \"Now It's Toxic,\" questioned whether parents should let their children watch HBO's new series because of J.K. Rowling's views on transgender issues, Fox News reported. Friedlander invoked Harvey Weinstein, R. Kelly and Bill Cosby while discussing separating art from the artist. She also acknowledged that shaming families who wanted to watch together would accomplish little.\n\n## The audience answers\n\nOn Monday, HBO announced that the premiere of the new Harry Potter series reached 46.8 million global viewers in its first three days, a record for HBO and HBO Max, Variety reported.\n\nThe second episode drew 43.1 million global viewers. HBO Max said the series helped set a record for subscriber signups within 24 hours, and viewing of the original films rose 110% week to week.\n\nThe total combines Nielsen's measurement of HBO's cable channel with the company's own tally of streams.\n\n## Credit to Rowling\n\n\"The embrace of this story across the world exceeded even our highest expectations,\" said Casey Bloys, co-chair and chief content officer of Skydance Direct-to-Consumer. He praised the team for diving \"deep into the remarkable work of J.K. Rowling.\"\n\nSkydance Chairman and CEO David Ellison called the result a testament to Rowling's \"extraordinary imagination and the enduring magic of the world she created.\"\n\nRowling serves as an executive producer on the eight-episode series.\n\nOne essayist can call a story toxic. Forty-six million viewers get a vote too.",
+      "pull_quote": "The embrace of this story across the world exceeded even our highest expectations.",
+      "record": [
+        {
+          "date": "2026-12-27",
+          "label": "Fox News reports on the Christmas Day New York Times guest essay",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/ny-times-writer-lumps-jk-rowling-harvey-weinstein-bill-cosby-transgender-views",
+          "role": "then"
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Harry Potter premiere reaches 46.8 million global viewers",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+          "role": "now"
+        },
+        {
+          "date": "2026-12-28",
+          "label": "David Ellison praises the premiere",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ny-times-harry-potter-toxic-then-hbo-record-46-8-million-viewers.jpg",
+        "alt": "FNN graphic: HBO's Harry Potter sets a record with 46.8 million viewers.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A New York Times essay called Harry Potter toxic. HBO says 46.8 million viewers watched the premiere.",
+        "caption": "46.8 MILLION WATCHED ANYWAY"
+      },
+      "headline_now": "Monday: HBO Says 46.8 Million Viewers Watched",
+      "then": {
+        "text": "Now It's Toxic",
+        "date": "2026-12-25",
+        "source": "https://www.foxnews.com/media/ny-times-writer-lumps-jk-rowling-harvey-weinstein-bill-cosby-transgender-views",
+        "source_name": "New York Times guest essay title, via Fox News",
+        "who": "Whitney Friedlander, New York Times guest essay"
+      },
+      "now": {
+        "text": "The embrace of this story across the world exceeded even our highest expectations.",
+        "date": "2026-12-28",
+        "source": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+        "source_name": "Variety",
+        "who": "Casey Bloys, Skydance Direct-to-Consumer",
+        "big": "46.8M"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "la-times-immigrant-smugglers-struggling-trump-border-media-watch-spin",
+      "section": "fake",
+      "kicker": "Media Watch · Spin",
+      "headline": "The Border Is Secure, and the Los Angeles Times Found the Victims: The Smugglers",
+      "deck": "The paper reported that some smugglers are struggling to make ends meet. DHS Secretary Markwayne Mullin asked if it was serious.",
+      "body": "The Los Angeles Times reported Monday that the Trump administration's border crackdown has been so effective that some migrant smugglers say they are struggling to make ends meet. The paper interviewed two smugglers who now work in factories.\n\nHomeland Security Secretary Markwayne Mullin criticized the article on X. The Times itself reported that apprehensions of illegal crossers fell from more than 100,000 in September 2023 to just under 12,000 in September. One smuggler told the paper he was heartened by Democrats winning majorities in Congress.",
+      "full_body": "When a policy works this well, even the people it was aimed at admit it. The Los Angeles Times went and found them.\n\n\"The Trump administration's unprecedented crackdown on illegal immigration into the U.S. has been so effective that some migrant smugglers say they are struggling to make ends meet,\" the paper wrote Monday in an article titled \"With border mostly closed, immigrant smugglers are finding other work.\"\n\nThe Times said some smugglers who once made $2,000 to $5,000 per migrant \"are struggling to pay their bills.\" It interviewed two of them, identified only as Mario and Juan, who have taken factory jobs.\n\n## The numbers inside the story\n\nThe article reported that apprehensions of illegal crossers dropped from more than 100,000 in September 2023 to just under 12,000 in September. The smugglers said most of the 2,000-mile border is sealed.\n\nThe paper also reported that some smugglers have turned to kidnapping deported migrants for ransom, according to migration experts, and that Mario and Juan hope to get into the forged document business.\n\n## Waiting on Democrats\n\nMario said he was heartened by Democrats winning majorities in Congress and believes immigration reform could bring business back. If that happens, he said he would \"immediately\" leave his factory job. The Times noted that Democrats have not, in general, suggested easing the efforts that have virtually stopped border crossings.\n\n## The reaction\n\n\"Let me get this straight, @latimes,\" Homeland Security Secretary Markwayne Mullin wrote on X. \"19 straight months of the MOST secure border in U.S. history is making life harder for… Human traffickers? Are you serious?\"\n\nSen. Bernie Moreno of Ohio wrote that a human trafficker put out of work by Trump was \"openly cheering on Democrats.\"\n\nMedia Research Center President David Bozell told Fox News Digital: \"Secure borders work. The Times just can't bring itself to say so.\"\n\nFox News said the Los Angeles Times did not immediately respond to its request for comment.\n\nThe facts in the article are good news for the country. The framing asks readers to worry about the smugglers' bills.",
+      "pull_quote": "Secure borders work. The Times just can't bring itself to say so.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "With border mostly closed, immigrant smugglers are finding other work",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-28/with-border-mostly-closed-immigrant-smugglers-are-finding-other-work",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Mullin responds to the Los Angeles Times",
+          "source": "Markwayne Mullin on X",
+          "url": "https://x.com/SecMullinDHS/status/2137642235697279232",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Reaction from Moreno and Bozell; LA Times did not immediately respond",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/media/los-angeles-times-reports-immigrant-smugglers-struggling-after-trump-closed-border",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/la-times-immigrant-smugglers-struggling-trump-border-media-watch-spin.jpg",
+        "alt": "FNN graphic: The Los Angeles Times reports that smugglers are struggling under Trump.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Los Angeles Times reported that smugglers are struggling under Trump's border crackdown. The DHS secretary answered.",
+        "caption": "LA TIMES FINDS STRUGGLING SMUGGLERS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "palmer-luckey-new-york-times-cuba-drones-million-dollar-bet-media-watch-unmasked",
+      "section": "fake",
+      "kicker": "Media Watch · Unmasked",
+      "headline": "Palmer Luckey Bets $1 Million That the New York Times Got Cuba's Drones Wrong",
+      "deck": "The Anduril co-founder challenged the experts cited by the Times after the paper said Cuba's drones posed no immediate threat to the U.S. mainland.",
+      "body": "Anduril co-founder Palmer Luckey challenged a New York Times report Monday that said the drones the U.S. struck in Cuba would not pose an immediate threat to the U.S. mainland. Luckey said all the drones shown by President Trump could easily reach the United States.\n\nHe offered a $1 million bet to the research institutes of two experts cited by the Times. The New York Post reported that weapons experts are divided on the drones' capabilities. Cuba denies developing offensive weapons to attack U.S. territory.",
+      "full_body": "The New York Times had experts. Palmer Luckey had a bet.\n\nOn Monday afternoon, the Times posted that independent analysts and former Pentagon officials who reviewed Trump administration imagery said the drones the U.S. struck in Cuba \"would not pose an immediate threat to the U.S. mainland.\"\n\nLuckey, co-founder of defense company Anduril Industries, answered that evening. Writing on X \"as an actual weapons expert,\" he said the Times and the experts it cited \"have no idea what they are talking about.\" \"All the drones shown by Trump could easily reach the United States.\"\n\n## Put up or shut up\n\nLuckey said the Cuban-designed armed variants appeared to be fitted with ARS-57 warheads, originally designed by the Soviets for air-to-ground missiles. He argued that the orange Skywalker X8, which others mocked as a hobby drone, is rated to fly for 120 minutes at a mile per minute.\n\nHe then challenged the research institutes of experts Wim Zwijnenburg and Fabian Hoffmann, who had told the Times the drones had a limited range: \"I will bet you $1M USD that drones with an identical appearance and very dangerous military-grade payloads can easily span the Cuba-US flight distance.\"\n\n## Experts disagree\n\nDISPUTED: The New York Post reported that weapons experts are divided. Aerospace engineer Arthur Erickson told the Post that commercial drones could be adapted to carry deadly warheads. Spencer Faragasso of the Institute for Science and International Security said the drones would threaten American assets near Cuba, such as Guantanamo Bay, but that the furthest they could reach would be the Florida Keys and such an attack would be easy to detect and intercept.\n\nPresident Trump said the U.S. had no intelligence of an imminent Cuban attack, Nextgov/FCW reported. Cuba denies developing offensive weapons to attack U.S. territory.\n\nLuckey's offer is a straightforward test. If the experts are right, they can prove it.",
+      "pull_quote": "All the drones shown by Trump could easily reach the United States.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "New York Times posts its analysis of Cuba's drones",
+          "source": "New York Times on X",
+          "url": "https://x.com/nytimes/status/2137666155540267155",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Luckey disputes the Times report",
+          "source": "Palmer Luckey on X",
+          "url": "https://x.com/PalmerLuckey/status/2137694340617257270",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Luckey offers a $1 million bet",
+          "source": "Palmer Luckey on X",
+          "url": "https://x.com/PalmerLuckey/status/2137696353853862194",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Luckey challenges the Times; other experts weigh in",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/29/us-news/ai-weapons-expert-palmer-luckey-says-cubas-deadly-drones-could-easily-reach-us-in-withering-putdown-of-nyt-article/",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Trump on intelligence of an imminent attack; Cuba's denial",
+          "source": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/defense/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/417999/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/palmer-luckey-new-york-times-cuba-drones-million-dollar-bet-media-watch-unmasked.jpg",
+        "alt": "FNN graphic: Palmer Luckey challenges the New York Times on Cuba's drones.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Palmer Luckey offered a $1 million bet challenging the New York Times' analysis of Cuba's drones.",
+        "caption": "LUCKEY'S $1 MILLION DRONE BET"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "centcom-destroys-iranian-sea-drone-strait-of-hormuz-mines",
+      "section": "freedom",
+      "kicker": "U.S. Military · Strait of Hormuz",
+      "headline": "U.S. Forces Destroy an Iranian Sea Drone Suspected of Laying Mines in the Strait of Hormuz",
+      "deck": "U.S. Central Command says an American aircraft struck the unmanned vessel, which was suspected of attempting to lay mines.",
+      "body": "U.S. forces destroyed an Iranian sea drone Monday that was suspected of attempting to lay mines in the Strait of Hormuz, U.S. Central Command said. An American military aircraft struck the unmanned vessel with precision munitions after Iran's Islamic Revolutionary Guard Corps launched it.\n\nFox News reported that U.S. forces destroyed a similar Iranian sea drone on Nov. 29. CENTCOM did not immediately say whether Monday's drone had deployed any mines. By late November, more than 4,000 commercial vessels had passed through the strait under U.S. military protection.",
+      "full_body": "The Strait of Hormuz is one of the world's most important oil routes. On Monday, U.S. forces went after another Iranian drone there.\n\n\"CENTCOM forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz, Dec. 28,\" U.S. Central Command said on X. \"A U.S. military aircraft struck the unmanned vessel using precision munitions after the Islamic Revolutionary Guard Corps launched the sea drone from Iran's central coastal area.\"\n\nThe military released video of the strike. CENTCOM did not immediately disclose whether the drone had deployed any mines beforehand, Fox News reported.\n\n## A pattern in the strait\n\nOn Nov. 29, American forces destroyed a similar Iranian sea drone before it could deploy any mines, according to CENTCOM. In August, U.S. forces struck Iranian mine-carrying rocket launchers.\n\nBy late November, more than 4,000 commercial vessels had passed through the waterway under U.S. military protection, including tankers carrying 2 billion barrels of crude oil, CENTCOM said.\n\n## Why it matters\n\nRoughly 20% of the world's petroleum liquids consumption passed through the strait during the first half of 2025, Fox News reported.\n\nKeeping that waterway open is the job. On Monday, American forces did it again.",
+      "pull_quote": "CENTCOM forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz, Dec. 28.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "CENTCOM announces destruction of Iranian sea drone",
+          "source": "U.S. Central Command on X",
+          "url": "https://x.com/CENTCOM/status/2137692876062515306",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Background on earlier strikes and shipping through the strait",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/centcom-destroys-iranian-sea-drone-strait-of-hormuz-mines.jpg",
+        "alt": "FNN graphic: U.S. forces destroy an Iranian sea drone in the Strait of Hormuz.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "U.S. forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
+        "caption": "IRANIAN SEA DRONE DESTROYED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2026-12-29"
+    },
     {
       "slug": "cnn-alaska-sullivan-independent-sham-candidate",
       "date": "2026-12-28",
@@ -22086,6 +22634,262 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "kirk-riley-gaines-make-sure-youre-okay-were-here-for-you",
+      "date": "2026-12-29",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"We're Here for You\": How Charlie Kirk Reached Out to Riley Gaines When the World Turned Loud",
+      "deck": "When Riley Gaines spoke out in 2022, she says Charlie Kirk reached out to make sure she was okay. She still remembers the priorities he taught.",
+      "byline": "By FNN Desk",
+      "body": "When Riley Gaines spoke out in 2022, she says Charlie Kirk and Turning Point USA reached out to make sure she was okay. She shared that memory in an AmericaFest interview published by The Charlie Kirk Show in January 2026.\n\nGaines, then a new mother, said her life really began when she had a child. She also recalled Kirk's priorities: God, family and country, in that order. Kirk founded Turning Point USA in 2012 and was killed at Utah Valley University on Sept. 10, 2025.",
+      "full_body": "When Riley Gaines stepped into a national fight, plenty of people came calling. Charlie Kirk, she remembers, came to ask how she was doing.\n\nGaines, the former All-American swimmer who became an advocate for keeping men's sports and women's sports separate, told that story in an interview at AmericaFest. The Charlie Kirk Show published it on Jan. 2, 2026.\n\nShe had spoken out in March 2022. At the time, she said, she knew very little about politics or government. Some people reached out in ways that looked to her like an effort to capitalize on her experience. Then Charlie and Turning Point USA reached out.\n\n\"But when Charlie and Turning Point reached out, it was different,\" she said, according to the show's transcript. They made \"an effort to make sure that I was okay as a human being,\" she recalled. The message she remembered was simple: \"We just want to make sure you're okay. We're here for you.\"\n\nThat friendship grew over the next several years. Charlie did not see a useful megaphone. He saw a young woman carrying a burden, and he helped her carry it.\n\n## Love that shows up\n\nThe apostle Paul wrote, \"Bear ye one another's burdens, and so fulfil the law of Christ.\" (Galatians 6:2). That is what Gaines remembers. Before there was a debate to win or a stage to share, there was a message from someone who cared whether she was all right.\n\nCharlie founded Turning Point USA in 2012. The organization says he built it to instill \"a love for conservatism, faith, family, and America in the hearts of the youth.\" Underneath every one of his campus debates was that word: love.\n\nThe show that carried Gaines's interview opens with Charlie's own recorded voice. \"I gave my life to the Lord in fifth grade, most important decision I ever made in my life, and I encourage you to do the same,\" he says in the recording. Everything else in his life flowed from that decision.\n\n## A family, and the courage to go back\n\nGaines came to that AmericaFest interview as a new mother. She and her husband had welcomed their daughter, Margo, about ten weeks earlier. She said she had already taken the baby along as she visited campuses.\n\n\"And your life doesn't end when you have children,\" she said. \"What I have found to be the case, and certainly what Charlie spoke to, is your life really begins when you have kids.\"\n\nHer host recalled a frightening experience Gaines had at San Francisco State University, where she spoke at a Turning Point chapter, and noted that she went back. That is the spirit Charlie carried to campuses across the country. Pull up, open the microphone, and talk to the people who disagree with you.\n\n## God, family, country\n\nAsked how a young Christian woman can keep her footing amid a busy life, Gaines answered that \"faith is central to my life.\" She spoke of the joy of growing in faith alongside her husband. Then she recalled one of Charlie's sayings: \"God family country in that order.\"\n\n\"And I think that's a fantastic mantra to live by,\" she said.\n\nCharlie was killed on Sept. 10, 2025, at Utah Valley University. He had gone there, as he so often did, to speak with students. The organization he founded says it now has a presence on over 6,200 campuses.\n\nAs a new year approaches, here is a small way to carry his love forward. Think of someone who is under pressure, or alone, or simply having a hard week. Call them. Tell them you are there. And put your own life in the order Charlie chose: God first, then family, then country.",
+      "pull_quote": "We just want to make sure you're okay. We're here for you.",
+      "record": [
+        {
+          "date": "2026-01-02",
+          "label": "Motherhood, Meaning, and the Road Ahead ft. Riley Gaines (episode and transcript)",
+          "source": "The Charlie Kirk Show on Omny",
+          "url": "https://omny.fm/shows/the-charlie-kirk-show/motherhood-meaning-and-the-road-ahead-ft-riley-gaines",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "About Turning Point USA",
+          "source": "Turning Point USA",
+          "url": "https://tpusa.com/about/",
+          "role": null
+        },
+        {
+          "date": "2025-09-12",
+          "label": "Charlie Kirk's last 24 hours before his Utah assassination",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/us/charlie-kirks-last-24-hours-before-his-utah-assassination-messages-faith-justice",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Galatians 6:2 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A2&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-riley-gaines-make-sure-youre-okay-were-here-for-you.jpg",
+        "alt": "FNN graphic: Riley Gaines remembers Charlie Kirk's kindness.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Riley Gaines remembers Charlie Kirk reaching out to make sure she was okay.",
+        "caption": "WE'RE HERE FOR YOU"
+      }
+    },
+    {
+      "slug": "maryland-glenarden-lexington-park-baptist-churches-religious-hiring-lawsuit",
+      "date": "2026-12-29",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "\"No Church Should Be Forced\": Two Maryland Baptist Churches Fight to Hire People Who Share Their Faith",
+      "deck": "Two Maryland Baptist churches are suing the state over laws they say threaten their freedom to choose employees who live out their beliefs.",
+      "byline": "By FNN Desk",
+      "body": "Two Maryland Baptist churches have filed a federal lawsuit challenging state laws they say threaten their freedom to hire employees who share their faith. First Baptist Church of Glenarden International and Lexington Park Baptist Church are represented by Alliance Defending Freedom.\n\nThe churches want a court to bar Maryland from enforcing the laws against them. Spokespeople for Attorney General Anthony Brown declined to comment to the Maryland Daily Record, and the head of the state's civil rights commission did not immediately respond.",
+      "full_body": "In a Baptist church, ministry doesn't stop at the pulpit. The person who helps a Sunday school teacher, unlocks the doors and keeps the building clean is part of the church's witness too.\n\nTwo Maryland congregations are now asking a federal court to recognize that. First Baptist Church of Glenarden International and Lexington Park Baptist Church filed a lawsuit on Monday, Dec. 21, with attorneys from Alliance Defending Freedom. The case, The First Baptist Church of Glenarden International v. Horton, is in the U.S. District Court for the District of Maryland.\n\nThe churches are challenging two state laws, the Maryland Fair Employment Practices Act and the Maryland Worker Freedom Act, which they say violate their First Amendment rights, the Maryland Daily Record reported Dec. 22.\n\n## Every job is a ministry\n\nBoth churches require every employee, whatever the position, to share and live by their religious beliefs, according to Alliance Defending Freedom. But the state, the churches say, sees some of those jobs differently.\n\nADF said in its Dec. 22 announcement that Maryland's highest court reinterpreted the employment law so that it protects a religious organization's hiring decisions only for employees who \"perform duties that directly further the core mission (or missions) of the religious entity.\" The Maryland Daily Record dated that decision to 2023.\n\nThe churches say the result is that they could face penalties for applying their own standards to positions such as teachers' aides and maintenance technicians.\n\n## A matter of conscience\n\nThe complaint describes a concrete case. Lexington Park Baptist did not renew the contract of a teacher's aide after she told church leaders \"that she did not agree with the Church's beliefs about the resurrection of Jesus, Biblical marriage and sexuality, or the sanctity of life,\" the Daily Record reported, quoting the filing. The church fears that decision could expose it to liability.\n\nThose are not small details to a Christian congregation. The resurrection of Jesus Christ is the center of the faith. A church that entrusts children to its workers should be free to decide who helps teach and care for them.\n\n\"No church should be forced to hire someone who rejects or undermines its faith,\" said Ryan Tucker, ADF senior counsel and director of its Center for Christian Ministries. \"The government has no business deciding who is religiously qualified to serve.\"\n\nTucker added: \"The Baptist churches we represent shouldn't be forced to hire an atheist to carry out their mission any more than a synagogue should be forced to hire a Buddhist.\"\n\n## What happens next\n\nThe churches are asking the court to bar Maryland from enforcing the laws against them for employing people of their own faith, the Daily Record reported. Maryland Attorney General Anthony Brown and the Maryland Commission on Civil Rights are named as defendants. Spokespeople for Brown declined to comment to the Daily Record, and Cleveland L. Horton II, executive director of the commission, did not immediately respond to its request for comment.\n\nThe apostle Peter told the authorities of his day, \"We ought to obey God rather than men.\" (Acts 5:29). These two churches say they want to keep choosing employees who share their faith.\n\nReligious liberty was never meant only for the hour spent in a sanctuary. It belongs to the whole life of a church. Pray for these congregations as they stand for that freedom, and pray that every church, synagogue and house of worship remains free to choose who carries its message.",
+      "pull_quote": "No church should be forced to hire someone who rejects or undermines its faith",
+      "record": [
+        {
+          "date": "2026-12-22",
+          "label": "Baptist churches sue Maryland for interfering with their ministries",
+          "source": "Alliance Defending Freedom",
+          "url": "https://adflegal.org/press-release/baptist-churches-sue-maryland-for-interfering-with-their-ministries/",
+          "role": null
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Churches sue over MD hiring discrimination law",
+          "source": "Maryland Daily Record",
+          "url": "https://thedailyrecord.com/2026/12/22/churches-sue-hiring-discrimination-maryland/",
+          "role": null
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Prince George's Co. Church Sues State Over Religious Hiring Practices",
+          "source": "Patch",
+          "url": "https://patch.com/maryland/bowie/prince-georges-co-church-sues-state-over-religious-hiring-practices",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Acts 5:29 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+5%3A29&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/maryland-glenarden-lexington-park-baptist-churches-religious-hiring-lawsuit.jpg",
+        "alt": "FNN graphic: Two Maryland Baptist churches sue over religious hiring.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Two Maryland Baptist churches are suing to keep hiring employees who share their faith.",
+        "caption": "CHURCHES FIGHT FOR THEIR FAITH"
+      }
+    },
+    {
+      "slug": "cade-klubnik-jets-rookie-god-is-on-the-throne",
+      "date": "2026-12-29",
+      "section": "faith",
+      "kicker": "Young Christian Leaders",
+      "headline": "\"God Is on the Throne\": Jets Rookie Cade Klubnik Gives Jesus the Glory After a Big Sunday",
+      "deck": "Cade Klubnik came off the bench as the Jets shut out the Patriots. Afterward, he pointed to the Jesus whose birth he had celebrated two days before.",
+      "byline": "By FNN Desk",
+      "body": "New York Jets rookie quarterback Cade Klubnik came off the bench Sunday and helped lead a 34-0 win over the New England Patriots. Afterward, he told a CBS audience that God is on the throne and spoke about celebrating the birth of Jesus.\n\nKlubnik has spoken openly about his Christian faith since high school. At Clemson in 2025, he said he and his teammates were there to glorify God even when things were not going their way. The Jets selected him in the fourth round of the 2026 NFL Draft.",
+      "full_body": "Two days after Christians around the world celebrated the birth of Jesus, a rookie quarterback got the biggest opportunity of his young NFL career. When someone handed him a microphone afterward, he talked about Jesus.\n\nCade Klubnik came off the bench for the New York Jets on Sunday after starting quarterback Geno Smith was injured with the Jets leading 7-0. Klubnik completed 18 of 27 passes for 260 yards and two touchdowns, and the Jets beat the New England Patriots 34-0, Crosswalk reported Dec. 28.\n\n\"It's just a blessing. God is on the throne,\" Klubnik told a CBS television audience after the game. \"This week has been a blessing, just getting to celebrate His birth this week and on Christmas.\"\n\nHe didn't stop with himself. He praised his team, credited Smith with setting the tone, and said he was \"just praying that he's okay.\"\n\n## The same faith before the bright lights\n\nThis wasn't a new song for Klubnik. Crosswalk reported that he has spoken openly about his Christian faith since his high school days. The Jets picked him in the fourth round of the 2026 NFL Draft.\n\nIn a 2023 interview with ACC Network, when he was quarterbacking Clemson, he put it plainly: \"My faith is everything.\" He continued, \"My relationship with Jesus Christ is the most important thing to me. It's how I start off every single day.\"\n\nWhat a foundation for any young person. Not the scoreboard, not the draft position, not what strangers say online. Jesus first, every single morning.\n\n## Glorifying God in the valleys\n\nKlubnik said much the same thing when the season was harder. In November 2025, Clemson beat Florida State after losing its previous two home games. Before the game, the players linked arms at midfield and prayed together, Clemson's student newspaper, The Tiger, reported Nov. 10, 2025.\n\n\"We just kind of took a moment to just realize this is more than football and just really pray for each other,\" Klubnik said after that game. \"I think that a lot of people glorify God when things go well, and we're here to glorify God when things aren't necessarily going our way.\"\n\nThe Tiger reported that Klubnik said he had been leaning on James 1:12. In the King James Version, the verse reads: \"Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.\"\n\nHis head coach, Dabo Swinney, said that season had made the players stronger in their faith. \"A lot of these guys have really leaned on their faith,\" Swinney said, adding that players strong in faith had the chance \"to pour into some of these other guys.\"\n\nThat is leadership. A quarterback can lead with his arm, but Klubnik has also shown what it looks like to kneel, pray and encourage the men beside him.\n\n## Not unto us\n\nThe Jets had already been eliminated from playoff contention, Crosswalk noted, but Sunday's win was their fourth in five games. Whatever comes next for the rookie, his words echoed the psalmist: \"Not unto us, O Lord, not unto us, but unto thy name give glory, for thy mercy, and for thy truth's sake.\" (Psalm 115:1).\n\nJesus told His followers, \"Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.\" (Matthew 5:16).\n\nMost of us will never throw a touchdown pass on national television. We will, however, have our own good days and hard ones. Parents, show your children that a young man can stand in front of a crowd and thank God without apology. And when the good news comes your way this week, give the glory where it belongs.",
+      "pull_quote": "It's just a blessing. God is on the throne",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "Jets Rookie Cade Klubnik Points to Jesus after Rout of Patriots: 'God Is on the Throne'",
+          "source": "Crosswalk",
+          "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jets-rookie-cade-klubnik-points-to-jesus-after-rout-of-patriots-god-is-on-the-throne.html",
+          "role": null
+        },
+        {
+          "date": "2025-11-10",
+          "label": "'Plug in to the good Lord': Clemson football leans on faith through the valleys",
+          "source": "The Tiger",
+          "url": "https://thetigercu.com/27713/sports/clemson-football-faith-wins-losses-dabo-swinney-klubnik/",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Psalm 115:1 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+115%3A1&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Matthew 5:16 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A16&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        },
+        {
+          "date": "2026-12-29",
+          "date_label": "accessed Dec. 29",
+          "label": "James 1:12 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=James+1%3A12&version=KJV",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cade-klubnik-jets-rookie-god-is-on-the-throne.jpg",
+        "alt": "FNN graphic: Cade Klubnik gives God the glory after a big Jets win.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jets rookie Cade Klubnik gave God the glory after a 34-0 win over the Patriots.",
+        "caption": "GOD IS ON THE THRONE"
+      }
+    },
+    {
+      "slug": "greenwood-legacy-city-church-foster-shed-we-want-to-bless-you",
+      "date": "2026-12-29",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"We Want to Bless You\": The South Carolina Church Shed Filling Foster Families' Shelves",
+      "deck": "Legacy City Church in Greenwood supplies cribs, clothes and backpacks to foster and kinship families, and connects the people caring for these children.",
+      "byline": "By FNN Desk",
+      "body": "Legacy City Church in Greenwood, South Carolina, runs the Foster Shed, a ministry that supplies foster and kinship families with items such as shoes, crib mattresses, diapers and pajamas. When one mother needed a double stroller on short notice, the organizers bought one for her family.\n\nThe ministry also helped a mother find bunk beds as she prepared to bring her children home. The shed accepts new and gently used donations, and the church brings caregivers together. Items the ministry cannot use go to Greenwood Pathway House.",
+      "full_body": "The phone call came on a Monday morning. Becky Stoltzfus and her family were taking in a little girl, a toddler, and she needed a double stroller right away.\n\nStoltzfus, 41, of Honea Path, South Carolina, started calling around. Someone gave her the number for the Foster Shed, a ministry of Legacy City Church in Greenwood. The shed didn't have a double stroller that day. Its organizers answered anyway: \"We want to bless you with one.\"\n\nThey let her choose one, and they bought it for her family. \"I use it almost every day, still,\" Stoltzfus told the Greenwood Index-Journal, which published her story Dec. 27. She described the gift as \"a huge blessing\" and said it lets her take her two toddlers out for walks.\n\n## A shed that started in a hard season\n\nThe Foster Shed is part of Foster the City, an outreach of Legacy City Church. Jennifer Earle, director of the church's host team and wife of Pastor Robbie Earle, co-directs the ministry with Kaley Lindquist. Church volunteers organize the shed almost every month.\n\nLindquist said the project began after the pandemic. \"The Greenwood County Foster Parent Association meetings went virtual and the group never really came back strong after that,\" she said. \"But, one of the things we did was start a shed.\" It originally stood at NewSpring Church in Greenwood and later moved to Legacy City Church.\n\nToday foster parents, relatives caring for children, and children in crisis can find shoes, crib mattresses, diapers, socks, underwear and pajamas there. Lindquist said there are about 24 children in foster care in Greenwood County at any given time, and that more children are being placed with relatives.\n\n\"A lot of times, kids come into foster or kinship care with nothing,\" she said. \"We have been able to provide backpacks or totes with some essentials.\"\n\n## Helping a mother bring her children home\n\nThe ministry's reach goes beyond foster care. Lindquist told of a mother with medical needs who was leaving a rehabilitation program and moving into an apartment. The Department of Social Services told the ministry about her. The Foster Shed found her bunk beds, helping her as she prepared to bring her children home.\n\n\"She just needed beds. She wanted to bring her children home,\" Lindquist said.\n\nItems the ministry cannot use go to Greenwood Pathway House, a Christian residential program for people overcoming homelessness. And the church brings the caregivers together, too. Foster parents in the area have reconnected through a dinner at Legacy City. \"It is so meaningful, just to meet other moms in the trenches,\" Lindquist said.\n\n## Love you can carry in your arms\n\nLegacy City Church says it wants to be \"a place of love and hope for all.\" The shed puts that promise into practice, one crib and one backpack at a time.\n\nJames wrote, \"Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep himself unspotted from the world.\" (James 1:27).\n\nPaul added, \"And let us not be weary in well doing: for in due season we shall reap, if we faint not.\" (Galatians 6:9).\n\nAs families clear out closets and nurseries for the new year, the Foster Shed accepts new and gently used donations. If you have a crib, a coat or a pair of shoes you no longer need, ask your own church where it can bless a child. Somewhere, a family may get that Monday morning call. Let's help make sure they are ready.",
+      "pull_quote": "We want to bless you with one.",
+      "record": [
+        {
+          "date": "2026-12-27",
+          "label": "Donations to Legacy City Church's outreach make room, help foster families, kinship care",
+          "source": "Index-Journal",
+          "url": "https://www.indexjournal.com/news/donations-to-legacy-city-churchs-outreach-make-room-help-foster-families-kinship-care/article_dbddf3c8-5c22-49f5-a703-2c83806f485c.html",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Welcome to Legacy City",
+          "source": "Legacy City Church",
+          "url": "https://legacycity.church/",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "James 1:27 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=James+1%3A27&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Galatians 6:9-10 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A9-10&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/greenwood-legacy-city-church-foster-shed-we-want-to-bless-you.jpg",
+        "alt": "FNN graphic: Legacy City Church's Foster Shed blesses foster families.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A South Carolina church's Foster Shed helps foster and kinship families get what they need.",
+        "caption": "WE WANT TO BLESS YOU"
+      }
+    },
+    {
+      "slug": "jesus-tent-revival-braden-andersen-5000-baptisms-hungry-to-experience-jesus",
+      "date": "2026-12-29",
+      "section": "faith",
+      "kicker": "Revival",
+      "headline": "\"I Have Never Seen America This Hungry\": The Medical Provider Who Left His Practice for a Revival Tent",
+      "deck": "Jesus Tent Revival says more than 5,000 people were baptized in 2026, with attendees traveling across state lines. Five full-time teams are planned for 2027.",
+      "byline": "By FNN Desk",
+      "body": "Jesus Tent Revival says more than 5,000 people were baptized through its events in 2026. The traveling ministry is led by Braden Andersen, a primary care provider who left medicine to lead the revivals full time.\n\nThe ministry says its revivals reached 24 states and two Canadian provinces this year. Admission is free, and local churches host the events. Andersen says he has never seen America this hungry to experience Jesus. The first revival of 2027 is scheduled for Jan. 22 in Belleview, Florida.",
+      "full_body": "A trailer rolled through Kentucky on its way from Texas to Indiana. On its side were the words \"The Jesus Tent Revival.\" A woman read them, followed the trailer all the way to Indiana, checked into a hotel, stayed for the revival and was baptized.\n\nThat is one of the stories from a record year for Jesus Tent Revival, the traveling tent ministry led by Braden Andersen. The ministry announced Dec. 28 that more than 5,000 people were baptized through its events in 2026, according to its news release on Christian Newswire.\n\nThe ministry says baptisms have grown from more than 1,400 in 2024 to more than 3,000 in 2025. Since 2020, more than 10,000 people have been baptized. This year's revivals reached 24 states and two Canadian provinces.\n\n## From treating patients to raising tents\n\nAndersen, a primary care provider, spent years treating patients in clinics and emergency rooms. The movement began with Pastor Bobby Carter in Kokomo, Indiana. Andersen attended the first tent meeting, and the community's response moved him to keep going. He left medicine to lead the revivals full time and now spends much of his week towing and setting up tents.\n\n\"There are few professions more noble than medicine, but people need more than physical healing,\" Andersen said. \"Across ages and demographics, I have never seen America this hungry to experience Jesus.\"\n\nHe has watched both physicians and patients go into the baptism waters. \"It is a full circle experience, and a privilege I didn't see in medicine,\" he said.\n\n## People coming from near and far\n\nThe woman who followed the trailer was not alone, the ministry said. A family saw the revival on Newsmax and drove from Vermont to Tennessee, where they were baptized. One man arrived to find every hotel sold out and slept in his car. He was baptized too.\n\nOthers never planned to attend. The ministry says police officers hired to direct traffic have walked into the tent and been baptized, and so have circus workers when the tent went up beside a circus.\n\nPastor Wesley Robinett put it this way: \"People that are so closed off coming to the church, for some reason, they'll just come to a tent, come to the front, lift their hands, and God does miracle after miracle after miracle.\"\n\nAt Andersen's final tent event of 2026, in Fort Smith, Arkansas, 378 people were baptized. In Virginia, the ministry said, more than 1,000 people filled the tent while several hundred others sat outside in the rain.\n\n## Free to all, rooted in local churches\n\nMost of the revivals last three nights. Admission is always free, no offering is taken, and people of any background are welcome. Local churches host the events and follow up with those who come. The ministry says many guests find a church and return in later years to help, by singing, raising the tent, or even preaching.\n\nThat is a beautiful picture of the Great Commission. Jesus commanded, \"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.\" (Matthew 28:19). The next verse calls His followers to keep teaching, and it ends with His promise: \"lo, I am with you always, even unto the end of the world.\"\n\nIn April, Andersen had said, \"At this pace, we'll soon see 10,000 baptized.\" The ministry passed that milestone before the year ended.\n\nThe movement now has five full-time teams, four in the United States and one in Canada. Its first revival of 2027 is scheduled to open Jan. 22 in Belleview, Florida.\n\n\"What we're seeing now is only the beginning,\" Andersen said.\n\nIf a tent goes up near you, go. Bring a neighbor who hasn't been to church in years. And thank God that so many people are still hungry for Jesus.",
+      "pull_quote": "Across ages and demographics, I have never seen America this hungry to experience Jesus.",
+      "record": [
+        {
+          "date": "2026-12-28",
+          "label": "He Left His Medical Practice to Preach in a Tent. In 2026, More Than 5,000 People Were Baptized",
+          "source": "Christian Newswire (Jesus Tent Revival)",
+          "url": "https://www.christiannewswire.com/he-left-his-medical-practice-to-preach-in-a-tent-in-2026-more-than-5000-people-were-baptized/",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Matthew 28:19-20 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A19-20&version=KJV",
+          "role": null,
+          "date_label": "accessed Dec. 29"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/jesus-tent-revival-braden-andersen-5000-baptisms-hungry-to-experience-jesus.jpg",
+        "alt": "FNN graphic: Jesus Tent Revival reports more than 5,000 baptisms in 2026.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Jesus Tent Revival says more than 5,000 people were baptized in 2026.",
+        "caption": "5,000 BAPTISMS UNDER THE TENT"
       }
     },
     {
