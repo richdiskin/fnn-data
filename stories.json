@@ -1,9 +1,97 @@
 {
   "edition": "2026-12-30-am",
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T04:40:07-05:00",
+  "updated_at": "2026-12-30T09:58:23-05:00",
   "lead": "trump-announces-final-1400-prisoner-exchange-ukraine-russia-new-year",
   "stories": [
+    {
+      "slug": "dc-homicides-92-first-time-below-100-since-2012-trump-crime-crackdown",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Washington, D.C. · Crime",
+      "headline": "Under 100: D.C. Homicides Fall to 92 as Trump's Capital Crime Crackdown Coincides With Historic Drop",
+      "deck": "Police data show homicides down 27% from last year, putting D.C. on track for its lowest total since 2012.",
+      "byline": "By FNN Staff",
+      "body": "Washington, D.C., has recorded 92 homicides in 2026, down from 126 at the same point last year, according to Metropolitan Police Department data updated Wednesday. That puts the city on track to finish below 100 killings for the first time since 2012. The White House highlighted the drop as a result accompanying President Trump's crime crackdown. Motor vehicle theft and carjackings also fell sharply, although assaults with a dangerous weapon rose. In 2023, the District recorded 274 homicides, according to the department's historical data.",
+      "full_body": "Washington, D.C., is two days away from finishing the year with fewer than 100 homicides, something the city has not done since 2012.\n\nThe Metropolitan Police Department's data, updated Wednesday, Dec. 30, 2026, count 92 homicides this year. By the same point in 2025, police had counted 126. That is a drop of 27%.\n\nThe White House's rapid response account posted the figures Wednesday morning, tying the trend to President Donald Trump's crime crackdown in the capital.\n\n## Receipts deep dive: Is the capital really seeing a historic drop?\n\nThe claim rests on the District's own police records, which publish a 20-year homicide history alongside the current count.\n\n- 2023: 274 homicides\n- 2024: 187 homicides\n- 2025: 127 homicides\n- 2026 so far: 92 homicides\n- 2012: 88 homicides, the last year the District finished under 100\n\nFrom the 274 killings in 2023 to 92 so far this year, the count has fallen by 182, or about 66%. Every year from 2013 through 2025 ended with at least 104 homicides, police records show. The year still has a little time left, and the final total must remain below 100 to complete the milestone.\n\nInterim D.C. Police Chief Jeffery Carroll told WTOP in a Dec. 17 interview, when the count stood at 91: \"Today we sit at 91. It's our second lowest homicide number since 1963.\" A Dec. 26 shooting in Southeast D.C. added one more homicide.\n\nThe decline began before Trump returned to office in January 2025, and it has continued through his second term. In August 2025, Trump declared a crime emergency in the District. A year later, on Aug. 10, 2026, the White House reported that the Make D.C. Safe and Beautiful Task Force, a partnership of more than 20 federal and local agencies backed by the National Guard, had made over 16,000 arrests, locked up 35 homicide suspects and seized nearly 2,000 illegal firearms. Those figures document the federal enforcement effort; the police data do not assign a share of the decline to any single program.\n\n## Fewer carjackings and stolen cars\n\nHomicide is not the only measure moving down.\n\nWTOP reported Tuesday that the police department's carjacking dashboard showed 136 carjackings so far this year, 45% fewer than in the same period of 2025. In 2023, the District recorded a record 957 carjackings. Carroll said the city went five weeks this year without a single carjacking. He credited education campaigns and free AirTag distribution for the reduction.\n\nWednesday's police report also shows motor vehicle theft down 39%, from 3,921 to 2,399. Total reported crime fell 8%, from 24,878 to 22,930.\n\n## Where the numbers are still going the wrong way\n\nThe same report shows unfinished business. Assaults with a dangerous weapon rose 37%, from 929 to 1,275, and overall violent crime rose 12%. Carroll told WTOP that shootings, which are included in the assault figures, have fallen 16%, and he said police have been focusing on domestic violence.\n\n\"We launched our 'kNOw DV' campaign to know the signs of domestic violence, and to know the resources that are available to survivors of domestic violence,\" Carroll said.\n\nPolice label the current data preliminary and say the figures can change. The final 2026 count will settle the record after New Year's Eve. For now, the nation's capital is on the verge of a mark it last reached 14 years ago.",
+      "pull_quote": "\"Today we sit at 91. It's our second lowest homicide number since 1963.\" — Interim D.C. Police Chief Jeffery Carroll to WTOP, Dec. 17",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "Receipts deep dive — District crime data as of Dec. 30: 92 homicides in 2026 versus 126 in 2025, with the 20-year homicide trend",
+          "source": "Metropolitan Police Department",
+          "url": "https://mpdc.dc.gov/dailycrime",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Interim police chief on the homicide decline, carjackings and the rise in assaults with a dangerous weapon",
+          "source": "WTOP",
+          "url": "https://wtop.com/dc/2026/12/dc-lowest-number-of-homicides-crime-data/",
+          "role": null
+        },
+        {
+          "date": "2026-08-10",
+          "label": "One year after Trump declared a crime emergency: arrests and illegal firearms seized by the Make D.C. Safe and Beautiful Task Force",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/08/one-year-later-president-trump-has-delivered-on-making-d-c-safe-again/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/dc-homicides-92-first-time-below-100-since-2012-trump-crime-crackdown.jpg",
+        "alt": "FNN graphic: D.C. homicides fall to 92, putting the capital on track for fewer than 100 for the first time since 2012.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "D.C. police count 92 homicides in 2026, down 27%. The capital is on track to finish below 100 for the first time since 2012.",
+        "caption": "D.C. HOMICIDES FALL TO 92"
+      }
+    },
+    {
+      "slug": "trump-signs-health-care-extenders-price-transparency-law-hospitals-pbm-medicaid",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Health Care · Trump Administration",
+      "headline": "Show Patients the Price: Trump Signs Law Putting His Hospital Price Transparency Rules Into Federal Statute",
+      "deck": "A bipartisan new law writes hospital and insurer price disclosure into statute and ends spread pricing by pharmacy middlemen in Medicaid.",
+      "byline": "By FNN Staff",
+      "body": "President Donald Trump signed the Health Care Extenders and Improvement Act into law on Tuesday, writing his health care price transparency rules into federal statute. The bipartisan law requires hospitals to publish their standard prices and bans spread pricing by pharmacy benefit managers in Medicaid. It also extends community health center programs through 2027 and expands Medicare coverage for some pharmacist services. The White House promoted the signing Wednesday morning. The new statutory hospital price disclosure requirements begin on January 1, 2028, according to the enrolled bill.",
+      "full_body": "Americans should be able to find out what a medical procedure costs before they get the bill. President Donald Trump signed a law Tuesday, Dec. 29, 2026, that puts the price transparency rules of his administrations into federal statute.\n\nHouse Energy and Commerce Chairman Brett Guthrie, R-Ky., announced the signing of H.R. 2290, the Health Care Extenders and Improvement Act. The White House's rapid response account highlighted the new law Wednesday morning.\n\n\"Negotiated on a bipartisan, bicameral basis, this law will provide real results for the patients and families who are most in need,\" Guthrie said. He credited the law with \"codifying President Trump's price transparency rules, cutting red tape to ensure patients have access to lower-cost biosimilars, and ending PBMs' use of spread pricing in Medicaid.\"\n\n## Receipts deep dive: What does putting price transparency into law actually change?\n\nTrump first required hospitals and insurers to make prices public during his first administration. Those requirements came through federal regulations. The new law writes disclosure duties into statute, where a future administration cannot remove them simply by changing a rule.\n\nSection 701 of the enrolled bill says that beginning Jan. 1, 2028, covered hospitals receiving Medicare payments must make public, free of charge and without a subscription:\n\n- All of the hospital's standard charges for each item and service it provides.\n- Prices for at least 300 shoppable services, or for every such service if the hospital offers fewer than 300.\n- Information about the entities that own or control the hospital, including changes in ownership and mergers.\n- An annual attestation, signed by a senior official, that the published information is complete and accurate.\n\nOther sections of the same title address health insurance price transparency and give group health plans access to health data.\n\nThat distinction matters because of what happened between Trump's two terms. On Feb. 25, 2025, Trump signed an executive order directing the Treasury, Labor and Health and Human Services departments to enforce price transparency regulations that the White House said had been slow-walked by the Biden administration. The order called for hospitals and insurers to disclose actual prices rather than estimates.\n\n\"When healthcare prices are hidden, large corporate entities like hospitals and insurance companies benefit at the expense of American patients,\" the White House wrote at the time. It cited one patient in Wisconsin who saved $1,095 by comparing two hospitals within 30 minutes of each other for two tests.\n\nThe new statutory requirements do not start until 2028, so the law alone does not promise an immediate drop in premiums.\n\n## Cutting out the middleman's markup\n\nThe law also bans spread pricing by pharmacy benefit managers in Medicaid. Guthrie's committee describes spread pricing as occurring when these middlemen keep a portion of the money paid to them for prescription drugs.\n\nThe rest of the package reaches beyond prices. According to the committee:\n\n- Medicare Part B will reimburse certain pharmacist services for testing and treating some respiratory illnesses.\n- The Community Health Center Fund, the National Health Service Corps and the Special Diabetes Programs are reauthorized through Dec. 31, 2027.\n- Pill presses must carry serial numbers, and removing or altering them is prohibited, a measure aimed at illicit manufacture of controlled substances.\n- The Drug Enforcement Administration must create a comprehensive plan to address counterfeit pills containing illicit synthetic substances.\n\n\"I'm grateful to all the Members who worked tirelessly to put this legislation together, and to President Trump for signing these commonsense measures into law,\" Guthrie said.",
+      "pull_quote": "\"The law cracks down on the deadly pills and illicit xylazine that have hurt our communities.\" — Rep. Brett Guthrie",
+      "record": [
+        {
+          "date": "2026-12-29",
+          "label": "Chairman Guthrie applauds Trump signing H.R. 2290 and lists the law's main provisions",
+          "source": "U.S. House Committee on Energy and Commerce",
+          "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327",
+          "role": null
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Receipts deep dive — Enrolled text of H.R. 2290: Section 701 hospital price transparency requirements beginning Jan. 1, 2028",
+          "source": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2290enr/html/BILLS-119hr2290enr.htm",
+          "role": null
+        },
+        {
+          "date": "2025-02-25",
+          "label": "Fact sheet on Trump's executive order enforcing health care price transparency after the Biden administration",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-announces-actions-to-make-healthcare-prices-transparent/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-health-care-extenders-price-transparency-law-hospitals-pbm-medicaid.jpg",
+        "alt": "FNN graphic: Trump signs a law putting his health care price transparency rules into federal statute.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed a bipartisan law putting his health care price transparency rules into federal statute and ending Medicaid spread pricing.",
+        "caption": "TRUMP SIGNS PRICE TRANSPARENCY LAW"
+      }
+    },
     {
       "slug": "trump-announces-final-1400-prisoner-exchange-ukraine-russia-new-year",
       "section": "freedom",
