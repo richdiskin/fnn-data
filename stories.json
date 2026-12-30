@@ -1,9 +1,147 @@
 {
   "edition": "2026-12-30-am",
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T13:56:53-05:00",
-  "lead": "ice-boston-53-arrests-western-massachusetts-healey-protect-act-detainers",
+  "updated_at": "2026-12-30T17:51:50-05:00",
+  "lead": "trump-signs-pre-payment-fraud-prevention-treasury-data-access-act-do-not-pay",
   "stories": [
+    {
+      "slug": "trump-signs-pre-payment-fraud-prevention-treasury-data-access-act-do-not-pay",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Economy · Taxpayer Fraud",
+      "headline": "Check First, Pay Later: Trump Signs Law Requiring Federal Agencies to Verify Payments Before Money Goes Out",
+      "deck": "The Comer-sponsored law puts pre-payment checks into federal statute after Treasury stopped $175 million in payments headed to deceased people.",
+      "byline": "By FNN Staff",
+      "body": "President Donald Trump signed the Pre-Payment Fraud Prevention and Treasury Data Access Act on Wednesday, putting new federal rules in place to catch improper payments before taxpayer money leaves the government. The bipartisan bill, sponsored by Republican Rep. James Comer of Kentucky, requires agencies to verify recipients and bank accounts before certifying payments. It also expands the Treasury Department's Do Not Pay system. Treasury reported in October that it had stopped approximately $175 million in payments to deceased individuals during fiscal 2026.",
+      "full_body": "President Donald Trump on Wednesday signed a law requiring federal agencies to verify information about payments and the people receiving them before taxpayer money goes out the door.\n\nThe White House listed H.R. 8463, the \"Pre-Payment Fraud Prevention and Treasury Data Access Act,\" among the measures Trump signed, in an announcement dated Dec. 30, 2026. The White House said the law \"establishes pre-certification requirements for Federal payments, expands the Do Not Pay system, and facilitates participation in Government-wide anti-fraud data sharing.\" It was one of 103 bills Trump signed, according to the same announcement, which also reported three vetoes.\n\nThe bill was sponsored by Rep. James Comer, a Kentucky Republican and chairman of the House Oversight and Government Reform Committee. It drew support from both parties. Rep. Robert Garcia, a California Democrat and the committee's ranking member, worked with Comer on the legislation. In the Senate, Republican John Kennedy of Louisiana led the companion bill, with help from Democratic Sen. Gary Peters of Michigan.\n\n## What agencies must check\n\nUnder the enrolled text, Treasury has 180 days after enactment to issue regulations or guidance setting out the checks. Those checks cover several basic questions:\n\n- Are funds available for the payment, and is the appropriation allowed to be used for that purpose?\n- Are the payment amount and the recipient's name correct?\n- Has the recipient's identification number been verified, where applicable?\n- Is the recipient deceased, if paying a deceased person would be improper?\n- Does the bank account exist, and does it belong to the recipient or a valid representative?\n\nTreasury can return a payment that fails these checks to the agency that certified it. It must send quarterly reports to Congress and the Government Accountability Office listing how many payments were returned, their dollar value and the reasons. The head of the responsible agency keeps final authority to certify a payment, including the ability to override a return. Agencies may also request documented exemptions.\n\nThe law requires executive agencies to screen people and entities seeking or receiving federal awards or payments against the appropriate Do Not Pay data before an award is made or a payment request is submitted.\n\n## Receipts deep dive: Does checking before payment save taxpayer money?\n\nComer made the case for the law on the House floor on Dec. 9. \"The American taxpayer is covering the bill for fraud while criminals get rich,\" he said in remarks prepared for delivery. He cited an estimate from the Government Accountability Office that the federal government loses between $233 billion and $521 billion a year to fraud across federal programs.\n\nThe strongest evidence for Comer's proposed fix is the Treasury Department's own record from the past year. In an Oct. 6 report, Treasury said new payment verification safeguards screened more than 1.1 billion federal payments totaling approximately $3.7 trillion during fiscal 2026. Through those screenings, Treasury identified and returned approximately 13,500 payments totaling $175 million that would have gone to deceased individuals.\n\nThose dollars were stopped before they were disbursed. That supports Comer's argument that the government should verify payments first, rather than try to recover money after it is gone. The new law writes the same checks into permanent statute, specifically including a check for deceased recipients and verification of bank accounts.\n\nThe Treasury report also shows how quickly the screening system grew under President Trump's administration. Approximately 99 percent of federal programs could access all the Do Not Pay data they were legally authorized to use by October, compared with approximately 4 percent at the end of fiscal 2025. Treasury screened more than 2.3 billion records in fiscal 2026, nearly four times the 641 million screened in fiscal 2025, and added nine data sources.\n\nEven with wider access, Comer said, Do Not Pay remained \"underutilized across the government.\" The new law addresses that gap by requiring agencies to use the system before awards and payments, rather than leaving broader use dependent on agency participation alone.\n\nThe results have limits that should be kept clear. The $175 million counts payments identified and returned by Treasury's verification process; not every improper payment is fraud, and the legislation does not predict how much additional money it will save. The law also preserves statutory obligations to pay recipients when federal law requires it.\n\n## Privacy protections\n\nComer said the bill was drafted with privacy stakeholders, including the Data Foundation. When Treasury designates new categories of data for Do Not Pay, it must provide public notice and at least 30 days for comment before adding a specific data asset within those categories. The law also requires Treasury to publish which data the system uses and what access controls apply.\n\nTreasury Secretary Scott Bessent described the administration's approach in October: \"We are moving beyond 'pay and chase' and making prevention the federal government's first line of defense.\"",
+      "pull_quote": "\"The American taxpayer is covering the bill for fraud while criminals get rich.\" — Rep. James Comer",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "President Trump signs the Pre-Payment Fraud Prevention and Treasury Data Access Act, H.R. 8463",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+          "role": null
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Enrolled text of H.R. 8463 sets pre-payment checks, returned-payment reports and Do Not Pay screening",
+          "source": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8463enr/html/BILLS-119hr8463enr.htm",
+          "role": null
+        },
+        {
+          "date": "2026-10-06",
+          "label": "Receipts deep dive — Treasury reports returning $175 million in payments to deceased individuals in fiscal 2026",
+          "source": "U.S. Department of the Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0651",
+          "role": null
+        },
+        {
+          "date": "2026-12-09",
+          "label": "Chairman Comer's prepared House floor remarks on his bill to stop fraud in federal programs",
+          "source": "House Committee on Oversight and Government Reform",
+          "url": "https://oversight.house.gov/release/chairman-comer-delivers-remarks-in-support-of-his-bill-to-stop-fraud-in-federal-programs/",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Treasury gets more fraud-fighting powers under new law",
+          "source": "FedScoop",
+          "url": "https://fedscoop.com/pre-payment-fraud-prevention-and-treasury-data-access-act/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-pre-payment-fraud-prevention-treasury-data-access-act-do-not-pay.jpg",
+        "alt": "FNN graphic: Trump signs law requiring federal agencies to verify payments before money goes out.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Trump signed a law requiring federal agencies to verify recipients before sending taxpayer money.",
+        "caption": "TRUMP SIGNS NEW LAW TO STOP FRAUD BEFORE PAYMENT"
+      }
+    },
+    {
+      "slug": "trump-interior-reinstates-twin-metals-minnesota-critical-mineral-leases",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Minnesota · Critical Minerals",
+      "headline": "Minerals Made in America: Trump Interior Department Restores Twin Metals Leases in Minnesota",
+      "deck": "Two leases covering about 4,865 acres are reinstated after the Biden administration canceled them in 2022. Any mine would still need further review.",
+      "byline": "By FNN Staff",
+      "body": "The Trump administration restored two federal mineral leases for Twin Metals Minnesota on Wednesday, reopening a path to develop copper, nickel and cobalt in the state's Iron Range region. The leases, covering about 4,865 acres in Superior National Forest, were canceled by the Biden administration in 2022. Democratic Rep. Betty McCollum condemned the decision and predicted permanent pollution. The Interior Department said the reinstatement does not authorize mining and that any proposed mine would undergo a separate environmental review with public comment.",
+      "full_body": "The Department of the Interior reinstated two critical mineral leases in northeastern Minnesota on Wednesday, Dec. 30, 2026, restoring Twin Metals Minnesota's leases after the Biden administration canceled them in 2022.\n\nThe leases cover approximately 4,865 acres of federal minerals in Superior National Forest, in Lake and St. Louis counties. Interior said they overlie portions of the Duluth Complex, \"one of the largest undeveloped copper-nickel and platinum-group metal deposits in the world.\" Copper, nickel and cobalt are used in national security and defense, infrastructure and industries that Americans rely on every day, the department said.\n\n\"Reinstating these leases will unlock the potential development of resources needed to support manufacturing, strengthen national security, and create economic opportunities for American workers and communities,\" said Deputy Interior Secretary Kate MacGregor.\n\nInterior said the reinstatement is consistent with Twin Metals' \"non-discretionary right to a third renewal under the original 1966 lease terms.\" The department amended the lease conditions to clarify renewal rights, protect the environment and surface resources, and encourage diligent development.\n\n## Congress reversed Biden's 20-year withdrawal\n\nWednesday's action follows congressional action overturning a Biden-era order. Public Land Order 7917 had withdrawn 225,504 acres of National Forest System land in Superior National Forest from mineral and geothermal leasing for 20 years, subject to valid existing rights. The House and Senate passed a joint resolution disapproving that order, and it became Public Law 119-85 on April 27, 2026, declaring that the rule \"shall have no force or effect.\"\n\nThe Deputy Secretary of the Interior recently rescinded the 2022 lease cancellation and sent the matter back to the Bureau of Land Management, which has now reinstated the leases.\n\n## Receipts deep dive: Does restoring the leases mean pollution is inevitable?\n\nRep. Betty McCollum, a Minnesota Democrat, condemned the decision Wednesday. She said if a sulfide-ore copper mine is built in the headwaters of the Boundary Waters Canoe Area Wilderness, \"permanent toxic pollution\" would take away the opportunity for millions of Americans to enjoy the area. She also claimed, \"One hundred percent of copper mines have failed, leading to polluted waters,\" and said the decision \"benefits no one but President Trump, his cronies, and a foreign mining conglomerate.\"\n\nMcCollum's statement names no source for the claim that every copper mine has failed, and it treats pollution from a mine that has not been approved as certain.\n\nFirst, the restored leases do not approve a mine. Interior said reinstating them \"does not authorize ground disturbing activities.\" If Twin Metals files a proposed mine plan, the Bureau of Land Management would conduct an environmental review, take public comments and consult with Tribal Nations. Interior said the bureau already reviewed environmental analysis of the lease renewal itself and consulted with Tribal Nations and the Forest Service.\n\nSecond, the leases are outside the wilderness area. McCollum compared the decision to mining in Yellowstone and other national parks. Twin Metals says no mining would take place within the Boundary Waters Canoe Area Wilderness, where mining remains illegal, and that its leases are miles from the wilderness and outside its buffer zone. McCollum's objection centers on the wider watershed that drains toward the wilderness, which extends beyond the protected area's boundary.\n\nThird, Minnesota's own environmental regulators have already examined whether existing rules protect those waters. In a final decision issued April 10, 2026, Minnesota's Department of Natural Resources concluded that opponents had failed to show that the state's mine siting rule, together with the Boundary Waters' water quality standards, is inadequate to protect those waters from nonferrous mining. The same decision found that noise and light from mining would likely harm the wilderness and directed further rulemaking on those issues. Both an environmental group and Twin Metals have asked a court to review the decision.\n\nThose findings undercut the claim that restoring the leases guarantees pollution. They do not guarantee that a specific mine will meet water standards. The state decision said any proposed mine would likely face challenging requirements to meet strict protections against degrading water quality, and McCollum and environmental groups remain opposed.\n\nFinally, the leases serve a national supply need documented by the U.S. Geological Survey. Its 2026 Mineral Commodity Summaries estimates that the United States relied on net imports for 79 percent of its cobalt consumption in 2025. The agency also reported that in 2025 the country was completely dependent on net imports for 13 of the mineral commodities on its critical minerals list. Interior and Twin Metals say domestic development would support manufacturing and national security. The promises of jobs and reduced dependence remain prospective until a mine is approved and built.\n\n## What happens next\n\nKathy Graul, Twin Metals' director of public affairs and communications, called the reinstatement \"a meaningful step forward for the Iron Range and for America's critical mineral future.\" She said the company would still need to complete \"a rigorous, multi-agency, multiyear environmental review process\" and comply with Minnesota's environmental standards.\n\nSave the Boundary Waters, an environmental group, opposed the decision and called for Minnesota to pass permanent protections. McCollum urged Congress to pass her bill, H.R. 588, which would establish permanent federal protections.",
+      "pull_quote": "\"Reinstating these leases will unlock the potential development of resources...\" — Deputy Interior Secretary Kate MacGregor",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "Interior reinstates two critical mineral leases in Superior National Forest",
+          "source": "U.S. Department of the Interior",
+          "url": "https://www.doi.gov/pressreleases/interior-reinstates-critical-mineral-leases-minnesota-taking-bold-step-support",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Rep. Betty McCollum condemns the mineral lease reinstatement",
+          "source": "Office of Rep. Betty McCollum",
+          "url": "https://mccollum.house.gov/media/press-releases/congresswoman-mccollum-condemns-trump-administration-mineral-lease",
+          "role": null
+        },
+        {
+          "date": "2026-04-10",
+          "label": "Receipts deep dive — Minnesota DNR final decision on mine siting rule and protection of the Boundary Waters",
+          "source": "Minnesota Department of Natural Resources",
+          "url": "https://files.dnr.state.mn.us/input/btt/lam/2026-04-10-final-agency-decision.pdf",
+          "role": null
+        },
+        {
+          "date": "2026-06-24",
+          "label": "Minnesota DNR overview of the siting rule review and court challenges",
+          "source": "Minnesota Department of Natural Resources",
+          "url": "https://engage.dnr.state.mn.us/siting-rule-review-nonferrous-mines",
+          "role": null
+        },
+        {
+          "date": "2026-04-27",
+          "label": "Public Law 119-85 disapproves Public Land Order 7917",
+          "source": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ85/html/PLAW-119publ85.htm",
+          "role": null
+        },
+        {
+          "date": "2026-05-01",
+          "label": "Mineral Commodity Summaries 2026 reports U.S. reliance on mineral imports",
+          "source": "U.S. Geological Survey",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+          "role": null,
+          "date_label": "May 2026"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Twin Metals says leases are restored and no mining is yet permitted",
+          "source": "Twin Metals Minnesota",
+          "url": "https://www.twin-metals.com/news/project-update-twin-metals-mineral-leases-restored/",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Reactions to the reinstated mineral leases near the Boundary Waters",
+          "source": "Paddle and Portage",
+          "url": "https://paddleandportage.com/2026/12/30/mineral-leases-reinstated-for-twin-metals-near-the-boundary-waters/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-interior-reinstates-twin-metals-minnesota-critical-mineral-leases.jpg",
+        "alt": "FNN graphic: Trump administration restores Twin Metals critical mineral leases in Minnesota.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Trump administration restored Twin Metals' critical mineral leases in Minnesota.",
+        "caption": "TRUMP RESTORES MINNESOTA MINERAL LEASES"
+      }
+    },
     {
       "slug": "ice-boston-53-arrests-western-massachusetts-healey-protect-act-detainers",
       "date": "2026-12-30",
