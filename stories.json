@@ -1,9 +1,104 @@
 {
   "edition": "2026-12-30-am",
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T09:58:23-05:00",
-  "lead": "dc-homicides-92-first-time-below-100-since-2012-trump-crime-crackdown",
+  "updated_at": "2026-12-30T13:56:53-05:00",
+  "lead": "ice-boston-53-arrests-western-massachusetts-healey-protect-act-detainers",
   "stories": [
+    {
+      "slug": "ice-boston-53-arrests-western-massachusetts-healey-protect-act-detainers",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Massachusetts · Immigration",
+      "headline": "ICE Arrests 53 in Western Massachusetts, Including Man Released Under Healey's PROTECT Act",
+      "deck": "Federal agents say local jails had released some of those arrested after refusing ICE detainers under the law Gov. Maura Healey signed in August.",
+      "byline": "By FNN Staff",
+      "body": "U.S. Immigration and Customs Enforcement said Wednesday that its Boston office arrested 53 people in the country illegally during a three-day operation in western Massachusetts this month. Twelve had final orders of removal. ICE said some had been released by jails that refused to honor its detainers under Massachusetts' PROTECT Act, which Democratic Gov. Maura Healey signed in August. ICE said one man facing charges of sexually assaulting a child had been released from custody under that law. The operation's cases included both convictions and pending charges.",
+      "full_body": "Federal immigration agents arrested 53 people who were in the country illegally during a three-day operation across western Massachusetts, U.S. Immigration and Customs Enforcement announced Wednesday, Dec. 30, 2026. Some of them had been released from jail after local authorities refused ICE's requests to hold them, the agency said.\n\nICE Boston dated the targeted operation to Dec. 9. Of the 53 people arrested, 12 had final orders of removal that could be carried out, according to the agency.\n\nThose arrested included people convicted of serious crimes and others facing charges. ICE named four of them in its announcement.\n\n## Who ICE arrested\n\n- Wesley Silva Barbosa, from Brazil, was convicted of homicide, ICE said. In Massachusetts, he was arrested for assault and battery on a police officer, a charge the Framingham District Court dismissed.\n- Patrick Akpore Nsumei, from Nigeria, was arrested on charges alleging sexual assault of a child. ICE said the Middlesex County Sheriff's Office did not honor its detainer because of Massachusetts' PROTECT Act and released him from custody.\n- Edwin Alexander Martinez Vasquez, from El Salvador, had been deported before. ICE said he has convictions for illegal entry and operating under a suspended license, along with other arrests.\n- Salvatore Aschettino, from Italy, has convictions including attempted murder and robbery, the agency said.\n\nA charge is an accusation, and ICE described Nsumei's Massachusetts cases as arrests, not convictions.\n\nActing ICE Boston Field Office Director Joseph Sher said Barbosa \"had his assault and battery case dismissed in sanctuary Massachusetts, however, was a foreign fugitive wanted for murder in Brazil.\" He added that Aschettino \"had no criminal history in the United States, however, has an extensive criminal history across Europe that includes attempted murder.\"\n\n\"The fact remains that entering the country illegally is a crime, and ERO Boston remains committed to protecting New England's law-abiding citizens,\" Sher said.\n\n## Receipts deep dive: What Healey's law does to ICE detainers\n\nHealey's administration says the PROTECT Act \"strengthens public safety\" by allowing residents to go to schools, medical appointments and courts without fear of immigration enforcement. The state describes it as containing \"some of the strongest protections against ICE in the country.\" Healey signed it on Aug. 5, 2026.\n\nThe statute itself, Chapter 163 of the Acts of 2026, shows how that policy plays out inside jails. Unless an exception applies, such as a judicial warrant or a court order, state and local law enforcement may not hold a person beyond the time that person would otherwise be released based solely on an immigration detainer.\n\nThe law also generally bars local authorities from giving federal immigration officials advance notice of a release, custody status or certain personal information. It lists exceptions, including releases after completion of a sentence for specified violent crimes and sex offenses. It also allows some information to be shared after a written request naming a specific person. Separately, the law bars new agreements known as 287(g), under which state or local officers take on federal immigration duties, with limited exceptions.\n\nICE explains why it issues detainers. A detainer asks a jail to notify the agency before releasing someone and to hold that person for up to 48 additional hours so federal officers can take custody. When a jail agrees, ICE says, the transfer happens in a secure setting. When it does not, officers may have to find and arrest the person in the community, which the agency says can be dangerous to the public, the person being arrested and its officers. Those arrests also require more government resources.\n\nNsumei's case is the direct test in this operation. According to ICE, the sheriff's office released him because of the PROTECT Act while he faced charges including rape of a child. ICE then arrested him during its own operation. The agency did not say how many of the other 52 people had also been released over ignored detainers, and its announcement does not provide statewide figures on whether the law has increased or reduced crime. It does document that, in at least this case, a man facing serious criminal charges left local custody before federal agents could take him.\n\nThat record supports the Trump administration's argument that transferring people directly from jail to federal custody is the safer course. The state's stated goal is to protect residents' access to essential services. Neither that goal nor the law's exceptions kept the person in this case in custody until ICE arrived.\n\n## The federal position\n\nICE closed its announcement by tying the arrests to President Donald Trump's administration: \"Under President Trump, Secretary Mullin and acting ICE Director David J. Venturella, criminal illegal aliens are not welcome in the United States.\"\n\nThe agency said anyone with information about criminal activity can call its tip line or use its online tip form.",
+      "pull_quote": "\"The fact remains that entering the country illegally is a crime.\" — acting ICE Boston Field Office Director Joseph Sher",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "ICE Boston announces 53 arrests in three-day western Massachusetts operation",
+          "source": "U.S. Immigration and Customs Enforcement",
+          "url": "https://www.ice.gov/news/releases/53-alleged-murderers-rapists-pedophiles-and-more-arrested-during-3-day-ice-operation",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Healey administration describes the PROTECT Act and says it strengthens public safety",
+          "source": "Commonwealth of Massachusetts",
+          "url": "https://www.mass.gov/info-details/the-protect-act",
+          "role": null
+        },
+        {
+          "date": "2026-08-05",
+          "label": "Receipts deep dive — Chapter 163 of the Acts of 2026, the PROTECT Act, restricts state and local cooperation with ICE",
+          "source": "Massachusetts General Court",
+          "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2026/Chapter163",
+          "role": null
+        },
+        {
+          "date": "2026-05-08",
+          "label": "How immigration detainers work and why ICE prefers transfers from jails",
+          "source": "U.S. Immigration and Customs Enforcement",
+          "url": "https://www.ice.gov/immigration-detainers",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ice-boston-53-arrests-western-massachusetts-healey-protect-act-detainers.jpg",
+        "alt": "FNN graphic: ICE arrests 53 in western Massachusetts, including a man released under the PROTECT Act.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "ICE says 53 people were arrested in a three-day operation in western Massachusetts.",
+        "caption": "ICE ARRESTS 53 IN WESTERN MASS."
+      }
+    },
+    {
+      "slug": "musk-disputes-new-york-times-anthropic-tesla-long-term-agreement",
+      "date": "2026-12-30",
+      "section": "freedom",
+      "kicker": "Technology · Elon Musk",
+      "headline": "\"I Cut Them Off\": Musk Disputes New York Times Account and Reveals Tesla's Long-Term Anthropic Deal",
+      "deck": "Musk says he briefly halted Anthropic's use at SpaceX and Tesla over data, then restored access within days. The Times reported a dispute over training Grok.",
+      "byline": "By FNN Staff",
+      "body": "Elon Musk said Wednesday that Tesla signed a long-term agreement with Anthropic last week, disputing a New York Times report about his companies' use of the Claude chatbot maker's technology. Musk wrote on X that he personally and briefly cut off Anthropic access at SpaceX and Tesla over what he called tainted data. The Times reported that SpaceX engineers used Anthropic's models to train Grok. Musk did not deny that Anthropic coding examples were used, but said their number was irrelevant.",
+      "full_body": "Elon Musk pushed back Wednesday against a New York Times report that SpaceX secretly used Anthropic's artificial intelligence to train Grok, saying he was the one who cut off access and that Tesla has since signed a long-term deal with Anthropic.\n\nThe Times published the report Wednesday under the headline \"How Elon Musk copied Anthropic's AI and got caught.\" Hours later, Musk posted his own account on X.\n\n\"I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call 'tainted data'. To be clear, they did not cut us off, I cut them off,\" Musk wrote.\n\nHe added: \"The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.\"\n\n## Receipts deep dive: Who cut off Anthropic access?\n\nThe Times reported that engineers at SpaceX and Tesla were told last month that their use of Anthropic's models would be \"disabled effective immediately.\" It said Anthropic's senior leaders had complained to SpaceX after learning that SpaceX engineers were using Anthropic's answers to train Grok. The newspaper based that part of its account on unnamed sources.\n\nThe Times' own description of the cutoff leaves room for part of Musk's response. It reported that Anthropic complained to SpaceX and that SpaceX then shut off access for its employees. It also cited an internal memo telling SpaceX and Tesla engineers that access was disabled \"per executive leadership.\" Neither detail contradicts Musk's statement that the order at his companies came from him. The disagreement is over why the cutoff happened: the Times describes it as a response to Anthropic's complaints, while Musk describes a dispute over data.\n\nBoth accounts also say access returned within days. The Times reported that Tesla got Claude and other tools back a few days later, matching Musk's timeline. It added details Musk did not address: some SpaceX engineers regained access, but those working on training Grok were permanently cut off, and Anthropic gained the right to audit SpaceX's use of its models.\n\nOn the training itself, the Times reported that SpaceX planned to collect 1 million examples of Anthropic's AI completing coding tasks and stopped after 100,000, according to one person. Using one AI model's answers to train another is known as distillation.\n\nMusk did not deny that such examples were used. \"Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant,\" he wrote. A token is a small unit of text used in AI training. The Times reported that the planned million examples would have amounted to roughly half a trillion tokens. Neither company has published the token count for the 100,000 examples actually collected, so the public record does not show exactly what share they made up. Musk's post does not dispute that the examples existed, and the Times' account does not establish how much they affected Grok.\n\n## Musk's argument about company data\n\nMusk argued that running a company's data through an outside AI system should not transfer ownership of that data.\n\n\"It simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\" he wrote.\n\nAnthropic's published commercial terms address the two sides of that question separately. They say a customer retains all rights to its inputs and that Anthropic may not train its models on customer content from its services. The same terms say customers may not use the services to build a competing product or train competing AI models unless Anthropic expressly approves it. Those are Anthropic's standard published terms; the specific terms of Tesla's new agreement have not been made public.\n\n## Rivals and business partners\n\nThe dispute involves two companies that also do business together. The Times reported that SpaceX began leasing computing power to Anthropic in April and that Anthropic expects to pay SpaceX $3 billion a month for computing power.\n\nMusk also attacked the newspaper, writing that \"The NY Times trades in half-truths and outright lies,\" and bringing up a dispute over the paper's 2013 review of a Tesla Model S drive. In a note on its report, the Times disclosed that it has sued OpenAI and SpaceX's artificial intelligence unit for copyright infringement.\n\nThe Times said SpaceX and Tesla did not respond to its requests for comment, and that Anthropic and OpenAI declined to comment.",
+      "pull_quote": "\"To be clear, they did not cut us off, I cut them off.\" — Elon Musk on X, Dec. 30",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "Receipts deep dive — Elon Musk disputes the New York Times report and announces Tesla's long-term Anthropic agreement",
+          "source": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2138338069463912780",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "New York Times report, republished by The Boston Globe, on SpaceX's use of Anthropic models",
+          "source": "The New York Times via The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Anthropic commercial terms on customer data ownership and training competing models, as read Dec. 30",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/legal/commercial-terms",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/musk-disputes-new-york-times-anthropic-tesla-long-term-agreement.jpg",
+        "alt": "FNN graphic: Elon Musk disputes the New York Times and says Tesla signed a long-term deal with Anthropic.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elon Musk disputes a New York Times report and says Tesla signed a long-term agreement with Anthropic.",
+        "caption": "\"I CUT THEM OFF\""
+      }
+    },
     {
       "slug": "dc-homicides-92-first-time-below-100-since-2012-trump-crime-crackdown",
       "date": "2026-12-30",
