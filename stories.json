@@ -1,9 +1,103 @@
 {
   "edition": "2026-12-31-am",
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T04:39:33-05:00",
+  "updated_at": "2026-12-31T09:51:57-05:00",
   "lead": "justice-department-fraud-division-780-defendants-8-billion-first-year-trump",
   "stories": [
+    {
+      "slug": "trump-executive-order-bans-money-transfers-somalia-al-shabaab-national-security",
+      "section": "freedom",
+      "kicker": "President Trump · National Security",
+      "headline": "No More U.S. Dollars for al-Shabaab: Trump Signs Order Ending Money Transfers to Somalia",
+      "deck": "The December 30 executive order cuts off remittance pipelines to Somalia while building on emergency powers first invoked by President Obama.",
+      "body": "President Donald Trump signed an executive order on December 30 prohibiting money transfers to Somalia from or through the United States, or by any U.S. person worldwide, to stop American dollars from reaching the al-Qaeda-linked terrorist group al-Shabaab. The White House says Somalia receives more than $3 billion annually in family remittances, while al-Shabaab extorts over $100 million a year and intercepts funds moving through financial networks. Built on national emergencies first declared by President Barack Obama in 2010 and 2012, the order exempts official U.S. government business, certain humanitarian aid, and authorized commercial activity while banning evasion.",
+      "full_body": "American money should never bankroll a designated terrorist organization that threatens U.S. service members and plots attacks against the homeland. On December 30, 2026, President Donald Trump signed an executive order titled Addressing Threats to the United States Posed by the Situation in Somalia, prohibiting money transfers to Somalia from or through the United States, or from any U.S. person wherever located.\n\nThe order targets a long-running national security vulnerability that Washington recognized for more than a decade without shutting off the tap. According to the White House, Somalia receives more than $3 billion every year in individual family remittances, and the designated Foreign Terrorist Organization al-Shabaab extracts portions of nearly every dollar entering the country.\n\n## The Receipts: Deep Dive\n\nCritics rushing to portray the order as unprecedented executive overreach are ignoring the plain statutory record. Trump issued the order under the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) and the National Emergencies Act by continuing the exact Somalia national emergency first declared by President Barack Obama in Executive Order 13536 on April 12, 2010, and expanded in Executive Order 13620 on July 20, 2012. Both Obama-era orders declared the deterioration of security in Somalia and al-Shabaab revenue streams an unusual and extraordinary threat to U.S. national security and foreign policy.\n\nThe factual record cited in the December 30 order shows why partial measures failed. Al-Shabaab generates more than $100 million per year by extorting local businesses and individuals, charging fees on vehicles transporting goods, demanding monthly business payments, and forcibly collecting funds. Because Somalia's government has limited technical and investigative capacity, even money sent with legitimate intentions can end up in al-Shabaab's hands.\n\nThe order also documents direct U.S.-to-terrorist pipelines. It notes that Somalis in the United States have used proceeds from welfare fraud schemes to carry cash on commercial flights departing U.S. airports to Somalia, with much of that money reaching al-Shabaab. Separately, the Government of Kenya, working with Interpol and U.S. financial crime enforcement agencies, traced funds originating in U.S. bank accounts through multiple third countries for the ultimate benefit of al-Shabaab and Islamic State affiliates. In February 2026, Kenya froze the bank accounts of 13 entities and individuals tied to that financial network.\n\nThe threat is not theoretical. The order points out that al-Shabaab has collaborated with Ansar Allah, known as the Houthis, another designated Foreign Terrorist Organization that has fired at U.S. Navy warships dozens of times since 2023. It also cites the November 2024 conviction of an al-Shabaab operative for plotting a September 11-style attack on the United States.\n\n## Targeted Exemptions, Strict Enforcement\n\nRather than a blind freeze, the executive order builds in clear exemptions for official U.S. Government business, certain humanitarian assistance, and certain commercial activities, while giving the Secretary of the Treasury authority to issue additional licenses. At the same time, it strictly prohibits any transaction designed to evade or avoid the ban. For taxpayers tired of watching American dollars and welfare fraud proceeds disappear into overseas terror networks, the December 30 order draws a hard line.",
+      "pull_quote": "Violent extremist groups, including al-Shabaab, receive portions of nearly every dollar sent to Somalia.",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "Executive Order: Addressing Threats to the United States Posed by the Situation in Somalia",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/"
+        },
+        {
+          "date": "2010-04-15",
+          "label": "Executive Order 13536: Blocking Property of Certain Persons Contributing to the Conflict in Somalia",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2010/04/15/2010-8878/blocking-property-of-certain-persons-contributing-to-the-conflict-in-somalia"
+        },
+        {
+          "date": "2012-07-23",
+          "label": "Executive Order 13620: Taking Additional Steps to Address the National Emergency With Respect to Somalia",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2012/07/23/2012-18058/taking-additional-steps-to-address-the-national-emergency-with-respect-to-somalia"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-executive-order-bans-money-transfers-somalia-al-shabaab-national-security.jpg",
+        "alt": "FNN graphic: No More U.S. Dollars for al-Shabaab — Trump Signs Order Ending Money Transfers to Somalia",
+        "credit": "Graphic: FNN"
+      },
+      "share": {
+        "line": "President Trump signed an executive order ending money transfers to Somalia to stop U.S. dollars and fraud proceeds from funding al-Shabaab.",
+        "caption": "SOMALIA MONEY TRANSFER BAN"
+      },
+      "byline": "By FNN Staff",
+      "date": "2026-12-31"
+    },
+    {
+      "slug": "trump-signs-168-bills-into-law-repeals-california-carb-maritime-mandates",
+      "section": "freedom",
+      "kicker": "President Trump · Deregulation & Law",
+      "headline": "168 Bills in One Day: Trump Repeals California Port Mandates, Signs Security Laws and Issues Three Vetoes",
+      "deck": "The December 30 legislative sweep wipes out EPA waivers for two California Air Resources Board maritime rules while locking in border and security measures.",
+      "body": "President Donald Trump closed out December 30 by signing 168 congressional bills into law across two official White House batches while issuing three vetoes. Leading the 103-bill package are House Joint Resolutions 210 and 213, which overturn Environmental Protection Agency authorizations for California Air Resources Board maritime mandates on ocean-going vessels and commercial harbor craft. The day's laws also extend key foreign intelligence and terrorism insurance authorities, strengthen northern border threat reviews, expand child-protection penalties, reform federal tax administration, and target COVID-19-era unemployment insurance fraud.",
+      "full_body": "Before a new Congress convenes in January, President Donald Trump put pen to paper on one of the largest single-day legislative sweeps of his term. Across two official announcements on December 30, 2026, the White House confirmed that Trump signed 103 congressional bills in one batch and 65 more in a second batch — 168 bills signed into law in a single day — while vetoing three measures.\n\nAt the top of the deregulation column are two Congressional Review Act resolutions aimed straight at Sacramento's attempt to regulate national shipping through federal waivers. Trump signed H.J.Res. 210, disapproving the Environmental Protection Agency's notice of decision authorizing California Air Resources Board amendments to its Ocean-Going Vessels At-Berth regulation, and H.J.Res. 213, disapproving EPA authorization for California's Commercial Harbor Craft regulation.\n\n## The Receipts: Deep Dive\n\nWhen California regulators claim their port rules only affect local air quality, the federal regulatory record tells a different story. EPA's October 20, 2023 Federal Register notice granted California authorization to enforce stricter At-Berth standards covering ocean-going vessels calling at California ports — gateways that handle massive volumes of interstate commerce and American supply chains. By signing H.J.Res. 210 and H.J.Res. 213, Trump and congressional Republicans used statutory disapproval authority to strip those EPA waivers and block California from imposing costly maritime compliance mandates on vessels moving goods across the country.\n\nThe December 30 bills also deliver concrete national security and anti-fraud wins verified directly in the White House signing lists:\n\n- S. 1353 extends foreign intelligence gathering authorities under Title VII of the Foreign Intelligence Surveillance Act.\n- S. 4395, the Terrorism Risk Insurance Program Reauthorization Act of 2026, reauthorizes the federal Terrorism Risk Insurance Program through calendar year 2034.\n- H.R. 5517, the Northern Border Security Enhancement and Review Act, requires the Department of Homeland Security to conduct a biennial threat analysis of the northern U.S. border and update its northern border strategy.\n- S. 6019, the James T. Wood Act, directs the U.S. Sentencing Commission to update federal sentencing guidelines for child sexual abuse material offenses and creates two new federal crimes targeting sextortion and coercion of minors.\n- H.R. 2290, the Health Care Extenders and Improvement Act, extends health programs and establishes health care transparency requirements.\n- H.R. 11373 updates SECURE 2.0 retirement provisions, improves federal tax administration, and addresses fraud claims tied to COVID-19-era unemployment insurance programs.\n\n## Three Vetoes Draw the Line\n\nThe signing spree was not a blank check. Alongside the 168 laws, Trump issued three vetoes: H.R. 5682, a California land-into-trust bill for the Pechanga Band of Indians; S. 296, the Finish the Arkansas Valley Conduit Act; and S. 5848, the Bipartisan American Affordability and Jobs Act Manager's Amendment. The message heading into 2027 is unmistakable: deregulation, border security, and anti-fraud enforcement get signed, and bills that fail the White House test get stopped at the door.",
+      "pull_quote": "Disapproves the Environmental Protection Agency's notice of decision granting California's maritime regulation waivers.",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "President Trump Signed 65 Congressional Bills Into Law",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+        },
+        {
+          "date": "2023-10-20",
+          "label": "EPA Notice of Decision: California Ocean-Going Vessels At-Berth Standards",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2023/10/20/2023-23261/california-state-nonroad-engine-pollution-control-standards-ocean-going-vessels-at-berth-notice-of"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "President Trump signs 103 Congressional bills into law, vetoes three bills",
+          "source": "Just The News",
+          "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-168-bills-into-law-repeals-california-carb-maritime-mandates.jpg",
+        "alt": "FNN graphic: 168 Bills in One Day — Trump Repeals California Port Mandates, Signs Security Laws and Issues Three Vetoes",
+        "credit": "Graphic: FNN"
+      },
+      "share": {
+        "line": "President Trump signed 168 bills into law on December 30, repealing EPA waivers for California port rules and issuing three vetoes.",
+        "caption": "168 BILLS SIGNED IN ONE DAY"
+      },
+      "byline": "By FNN Staff",
+      "date": "2026-12-31"
+    },
     {
       "slug": "justice-department-fraud-division-780-defendants-8-billion-first-year-trump",
       "section": "freedom",
