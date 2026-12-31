@@ -1,9 +1,127 @@
 {
   "edition": "2026-12-31-am",
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T09:51:57-05:00",
+  "updated_at": "2026-12-31T13:55:46-05:00",
   "lead": "justice-department-fraud-division-780-defendants-8-billion-first-year-trump",
   "stories": [
+    {
+      "slug": "trump-ends-south-africa-rwanda-agoa-duty-free-trade-january-2027",
+      "section": "freedom",
+      "kicker": "President Trump · Trade",
+      "headline": "No Special Treatment: Trump Cuts South Africa and Rwanda From Duty-Free Trade",
+      "deck": "Both countries lose African Growth and Opportunity Act benefits on January 1 after the President found they failed to meet eligibility rules.",
+      "body": "President Donald Trump has signed a proclamation ending the special duty-free trade status of South Africa and Rwanda under the African Growth and Opportunity Act, effective January 1, 2027. Trump notified Congress of his intent in October, and the U.S. Trade Representative said both governments had also been notified. Trump cited trade barriers affecting American exporters and investors, alongside concerns about corruption, human rights and foreign policy. The same proclamation extends the program through December 31, 2028, for African countries that remain eligible for its benefits.",
+      "full_body": "President Donald Trump is ending special access to the American market for South Africa and Rwanda. In a proclamation signed December 30, 2026, Trump determined that the two countries do not meet the requirements of the African Growth and Opportunity Act, known as AGOA, and terminated their designations as beneficiary countries effective January 1, 2027.\n\nThe decision puts a condition Congress wrote into federal law into practice: countries that receive duty-free access to U.S. consumers are expected to open their own markets to Americans, respect basic legal standards and avoid undermining U.S. national security.\n\n## What Changes on New Year's Day\n\nAGOA was enacted in 2000. The Office of the U.S. Trade Representative says the program gives eligible sub-Saharan African countries duty-free access to the U.S. market for over 1,800 products, in addition to more than 5,000 products eligible under the Generalized System of Preferences. Rwanda and South Africa were designated as beneficiaries in October 2000 by Proclamation 7350.\n\nThe proclamation directs that both countries be deleted from the list of beneficiaries in the Harmonized Tariff Schedule. They are also deleted from additional country lists in chapter 98 of the tariff schedule. The same document implements Congress's extension of AGOA through December 31, 2028, including the regional apparel and third-country fabric programs.\n\nThat distinction matters. The proclamation does not end the African trade program or ban all trade with South Africa or Rwanda. It withdraws a special tariff preference from two governments that the President found no longer qualify.\n\n## The Receipts: Deep Dive\n\nThe central claim behind the decision is that preferential trade access is conditional and that these two countries failed those conditions. The statute and the President's written notice to Congress support both parts.\n\nUnder 19 U.S.C. 3703, a country must establish, or make continual progress toward establishing, a market-based economy that protects private property rights, the rule of law and political pluralism. It must also eliminate barriers to U.S. trade and investment, combat corruption and protect worker rights. The same law says a country may not engage in activities that undermine U.S. national security or foreign policy interests, or in gross violations of internationally recognized human rights.\n\nThe enforcement provision is not written as a suggestion. Under 19 U.S.C. 2466a(a)(3), if the President determines that a beneficiary is not making continual progress, the President \"shall terminate\" its designation, effective the following January 1.\n\nTrump laid out the evidence in an October 28, 2026 letter to House Speaker Mike Johnson, published by the Government Publishing Office as House Document 119-204.\n\n- South Africa: The President wrote that South Africa continues to maintain tariff and non-tariff barriers affecting U.S. exporters and investors, including restrictions on U.S. agricultural market access, overly burdensome regulatory requirements, problems with investment protections and intellectual property. He also cited continuing concerns about corruption.\n- South Africa's foreign relations: Trump wrote that certain actions by its government, and its relations with governments of concern to the United States, raise national security and foreign policy concerns.\n- Rwanda: The President wrote that Rwanda has not established or made continual progress toward the rule of law, political pluralism, the elimination of trade barriers or worker protections. He cited restrictions on second-hand clothing imports that previously led to the suspension of Rwanda's AGOA apparel benefits.\n- Eastern Congo: Trump also pointed to Rwanda's conduct in the conflict in the eastern Democratic Republic of the Congo, including its support for M23, as raising concerns under AGOA's human rights and foreign policy requirements.\n\nThe letter adds that the United States engaged with both governments continuously in recent years and that they failed to adequately address its concerns. U.S. Trade Representative Jamieson Greer said the finding followed an annual interagency review led by his office. Greer described the practices as including \"barriers that undermine American trade and investment and practices that pose a threat to U.S. national security and foreign policy interests in the region.\"\n\n## Ample Warning Before the Cutoff\n\nThe law requires the President to notify Congress and the affected country at least 60 days before a termination, along with the reasons for the decision. Trump's letter is dated October 28, more than 60 days before January 1, and Greer's November 2 announcement said both governments had also been notified.\n\nThe dispute with South Africa is older still. On February 7, 2025, Trump signed an executive order addressing what he called egregious actions by South Africa. That order criticized South Africa's Expropriation Act 13 of 2024 and cited the country's position against Israel at the International Court of Justice and its renewed relations with Iran. Thursday's change is a separate trade action, based on the AGOA eligibility review, but it continues a policy of attaching conditions to American benefits.\n\n## Other Trade Provisions in the Same Proclamation\n\nThe December 30 proclamation also extends certain duty-free treatment for Haiti through December 31, 2028. It continues duty-free access through December 31, 2027, for specified quantities of certain Israeli agricultural products, and it corrects several technical errors in the tariff schedule.\n\nTrump's letter said he will continue to monitor steps by Rwanda and South Africa toward meeting the AGOA eligibility requirements. For now, beginning with the first day of 2027, the two countries will no longer receive AGOA benefits.",
+      "pull_quote": "I have decided to terminate the designations of Rwanda and South Africa",
+      "record": [
+        {
+          "date": "2026-12-30",
+          "label": "Proclamation: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+        },
+        {
+          "date": "2026-11-02",
+          "label": "House Document 119-204: Notification of Intent to Terminate Rwanda and South Africa Under AGOA",
+          "source": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc204/pdf/CDOC-119hdoc204.pdf"
+        },
+        {
+          "date": "2026-11-02",
+          "label": "Ambassador Greer Issues Statement on President Trump's Intent to Terminate Rwanda and South Africa from AGOA",
+          "source": "Office of the U.S. Trade Representative",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-issues-statement-president-trumps-intent-terminate-rwanda-and-south-africa-agoa"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "19 U.S. Code § 3703: AGOA Eligibility Requirements",
+          "source": "Cornell Law School Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/19/3703"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "19 U.S. Code § 2466a: Designation of Sub-Saharan African Countries",
+          "source": "Cornell Law School Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/19/2466a"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "African Growth and Opportunity Act",
+          "source": "Office of the U.S. Trade Representative",
+          "url": "https://ustr.gov/issue-areas/trade-development/preference-programs/african-growth-and-opportunity-act-agoa"
+        },
+        {
+          "date": "2025-02-07",
+          "label": "Executive Order: Addressing Egregious Actions of the Republic of South Africa",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/addressing-egregious-actions-of-the-republic-of-south-africa/"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-ends-south-africa-rwanda-agoa-duty-free-trade-january-2027.jpg",
+        "alt": "FNN graphic: No Special Treatment: Trump Cuts South Africa and Rwanda From Duty-Free Trade",
+        "credit": "Graphic: FNN"
+      },
+      "share": {
+        "line": "President Trump is ending South Africa's and Rwanda's duty-free AGOA trade benefits on January 1, 2027.",
+        "caption": "TRUMP ENDS DUTY-FREE TRADE PERKS"
+      },
+      "byline": "By FNN Staff",
+      "date": "2026-12-31"
+    },
+    {
+      "slug": "trump-signs-nasa-authorization-act-2026-moon-base-2030-china",
+      "section": "freedom",
+      "kicker": "President Trump · Space",
+      "headline": "Back to the Moon Before China: Trump Signs NASA Law Authorizing a Lunar Base",
+      "deck": "The bipartisan law authorizes $26.07 billion for fiscal 2027, prioritizes initial Moon Base elements by 2030 and expands commercial space.",
+      "body": "President Donald Trump signed the NASA Authorization Act of 2026 into law on December 30, the White House announced Thursday. The bipartisan measure authorizes $26,072,336,000 for NASA in fiscal 2027 and directs the agency to establish a U.S. lunar outpost, with priority on initial elements by the end of 2030. It also extends operations of the International Space Station to 2032, according to the Senate Commerce Committee, supports commercial launch and lunar delivery services, and restricts NASA cooperation with China as competition in space grows.",
+      "full_body": "President Donald Trump has signed a new law setting NASA's course for the race back to the Moon and, eventually, to Mars. The White House announced on December 31, 2026, that Trump signed H.R. 7273, the NASA Authorization Act of 2026, on December 30 along with six other congressional bills.\n\nThe law reauthorizes NASA for fiscal 2027 and authorizes $26,072,336,000 in appropriations. An authorization sets the policy direction and the amounts Congress permits; actual spending still depends on appropriations.\n\n## Where the Authorized Money Would Go\n\nThe largest share, $8,925,600,000, is authorized for exploration. Science is authorized at $7,430,000,000 and space operations at $4,403,236,000. The remaining amounts cover safety, security and mission services; space technology; aeronautics; construction and environmental compliance; education; and NASA's Inspector General.\n\nHouse Science, Space, and Technology Committee Chairman Brian Babin called the signing \"a historic victory for America's space enterprise.\" He said the legislation gives NASA what it needs \"to return American astronauts to the Moon ahead of China, establish a sustained lunar presence, and pave the way for future missions to Mars.\"\n\nSenate Commerce Committee Chairman Ted Cruz, whom the Senate committee describes as the author and negotiator of the legislation, said the law gives NASA the tools to ensure American leadership in space. He highlighted Houston's Johnson Space Center, which the law designates as the lead center for low-Earth-orbit development, according to the committee.\n\n## The Receipts: Deep Dive\n\nThe White House's announcement and the Republican chairmen's statements rest on a specific claim: the new law positions America to lead in space, ahead of competitors such as China. The enrolled text of H.R. 7273 backs that claim with concrete instructions rather than general promises.\n\nSection 201 records Congress's findings. It notes the successful completion of the uncrewed Artemis I mission and the crewed Artemis II mission, and it points to expanding exploration by other countries, including countries collaborating with competitors such as the People's Republic of China. Congress finds that a strong exploration program, conducted with international and commercial partners, is important to maintaining U.S. leadership and competitiveness.\n\nSection 208 then turns that finding into a job for NASA. The NASA Administrator \"shall\" carry out activities to establish a U.S. lunar outpost on the surface of the Moon and shall prioritize establishing its initial elements no later than December 31, 2030. Congress identifies the lunar south pole as a strategically important region, in part because of possible resources there.\n\nSection 716 addresses China directly. It prohibits the use of funds under the act for NASA or the White House Office of Science and Technology Policy to participate, collaborate or coordinate bilaterally with China or with entities owned by China or incorporated under Chinese law, unless a later law specifically authorizes it. It also bars NASA from hosting official visitors from China, subject to an exception process in the statute.\n\nThe law also builds on both government and private American capabilities. The House committee says it reaffirms support for the Artemis missions and the Moon to Mars programs, including continued development and operation of the Space Launch System and the Orion crew capsule. At the same time, section 207 authorizes NASA to maintain its Commercial Lunar Payload Services program, buying deliveries to the lunar surface from two or more U.S. commercial providers. Section 322 finds that a robust commercial launch industry gives NASA reliable access to space and that competition promotes innovation and affordability.\n\nThose provisions support the administration's argument that this is a coordinated plan for maintaining American leadership. They set dates, define missions and draw a security line with China.\n\n## Aviation, Nuclear Power and the Road Past the Space Station\n\nBeyond the Moon, the law extends NASA's operation of the International Space Station. Cruz's committee says the station is extended to 2032, and the bill text amends earlier statutory language by changing September 30, 2030, to September 30, 2032. The House committee says the legislation also facilitates the transition to future commercial space stations and reinforces the need for a U.S. deorbit capability.\n\nOther provisions advance space nuclear power and propulsion, promote research in hypersonics, advanced air mobility and advanced materials, and support training for the aerospace workforce. The Senate committee says the law also directs NASA to develop a framework and a legislative proposal for a Space Academy.\n\n## Support From Both Parties\n\nThe House passed the measure on December 17. Democratic Ranking Member Zoe Lofgren joined Babin in supporting it, saying the bill would help provide safety, accountability and resources for NASA. \"Our commitment to exploration and discovery is unmatched,\" Lofgren said. \"But our preeminence in space is not guaranteed.\"\n\nThe concern about accountability is addressed within the law. It directs the Comptroller General to review how NASA develops and uses early cost estimates, and it authorizes $46,500,000 for the agency's Inspector General. Those oversight provisions sit alongside the exploration provisions, addressing the accountability Lofgren raised while keeping American leadership in space at the center of the law.\n\nWith Trump's signature, NASA's next major benchmark is written into law: prioritize the initial elements of an American lunar outpost by the end of 2030.",
+      "pull_quote": "But our preeminence in space is not guaranteed.",
+      "record": [
+        {
+          "date": "2026-12-31",
+          "label": "President Trump Signed 7 Congressional Bills Into Law",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+        },
+        {
+          "date": "2026-12-24",
+          "label": "H.R. 7273 Enrolled Bill: NASA Authorization Act of 2026",
+          "source": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273enr/html/BILLS-119hr7273enr.htm"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "Chairman Babin Applauds President Trump's Signing of NASA Authorization Act of 2026 Into Law",
+          "source": "U.S. House Committee on Science, Space, and Technology",
+          "url": "https://science.house.gov/2026/12/chairman-babin-applauds-president-trump-s-signing-of-nasa-authorization-act-of-2026-into-law"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Chairman Babin, Ranking Member Lofgren Commend House Passage of Bipartisan NASA Authorization Act of 2026",
+          "source": "U.S. House Committee on Science, Space, and Technology",
+          "url": "https://science.house.gov/press-releases?id=48AA6A6C-1C89-4EC8-A7D6-A82F6057508C"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "President Trump Signs Chairman Cruz's NASA Authorization Act Into Law",
+          "source": "U.S. Senate Committee on Commerce, Science, and Transportation",
+          "url": "https://www.commerce.senate.gov/press/rep/release/president-trump-signs-chairman-cruzs-nasa-authorization-act-into-law/"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-signs-nasa-authorization-act-2026-moon-base-2030-china.jpg",
+        "alt": "FNN graphic: Back to the Moon Before China: Trump Signs NASA Law Authorizing a Lunar Base",
+        "credit": "Graphic: FNN"
+      },
+      "share": {
+        "line": "President Trump signed the NASA Authorization Act of 2026, directing NASA to establish a U.S. lunar outpost.",
+        "caption": "TRUMP SIGNS NASA MOON BASE LAW"
+      },
+      "byline": "By FNN Staff",
+      "date": "2026-12-31"
+    },
     {
       "slug": "trump-executive-order-bans-money-transfers-somalia-al-shabaab-national-security",
       "section": "freedom",
