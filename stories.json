@@ -1,9 +1,472 @@
 {
-  "edition": "2027-01-01-am",
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T22:20:00-05:00",
-  "lead": "hsi-59000-criminal-arrests-fy2026-child-exploitation-dhs",
+  "edition": "2027-01-02-am",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T04:41:55-05:00",
+  "lead": "trump-renews-iran-strikes-epic-fury-absolute-duty-to-act-january-2027",
   "stories": [
+    {
+      "slug": "trump-renews-iran-strikes-epic-fury-absolute-duty-to-act-january-2027",
+      "section": "freedom",
+      "kicker": "President Trump · National Security",
+      "headline": "'An Absolute Duty to Act': Trump Orders New Strikes on Iran and Tells Congress to Read the Intel",
+      "deck": "U.S. and Israeli forces resumed operations against Iran on New Year's Day, after Trump cited threats to American officials.",
+      "body": "President Trump announced on the evening of Jan. 1 that the United States had struck Iran in a missile, aerial and drone attack, carried out alongside Israel. Trump said Iran had conducted an assassination campaign targeting U.S. officials and their families and was rapidly developing chemical weapons.\n\nTrump urged Congress and the world to review intelligence he had declassified. U.S. Central Command said it had begun major combat operations against Iran's Islamic Revolutionary Guard Corps and warned Iranian civilians to stay indoors and away from that group.",
+      "full_body": "President Trump started 2027 by putting America's enemies on notice, and he told Congress to read the intelligence for itself.\n\nOn the evening of Jan. 1, Trump announced that the United States had struck the Islamic Republic of Iran in an attack \"the likes of which has rarely been seen in the Modern Day Military Era.\" The White House posted his statement on X. The U.S. and Israel carried out the strikes together, the Washington Examiner reported.\n\n## The reasons Trump gave\n\nTrump listed what he called Iran's increasingly brazen conduct, including a \"vast lethal plotting and assassination campaign\" against the president, his Cabinet, lawmakers, their families and military personnel. He also cited the rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers, attacks on global shipping, and a renewed drive for a nuclear weapon. Those are the president's statements about Iran's plans.\n\n\"I urge Congress and the World to review specific Intelligence, which I have recently declassified,\" Trump wrote. \"In doing so, it will be clear to all that I had an absolute duty to act.\"\n\n## What the military said\n\nU.S. Central Command said the operations targeted Iran's Islamic Revolutionary Guard Corps (IRGC). \"Iranian civilians should take appropriate precautions by remaining indoors and staying away from the IRGC,\" the command wrote.\n\nLater, Central Command said that during the first hour U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the IRGC to threaten regional neighbors and commercial shipping in the Strait of Hormuz.\n\nSecretary of War Pete Hegseth wrote, \"For 47 years, Iran has killed and maimed Americans.\" Vice President JD Vance posted, \"God bless our troops. They're the best in the world at what they do and their service is an inspiration to us all.\"\n\n## Opposition in Congress\n\nSome Democrats objected. Incoming House Speaker Hakeem Jeffries wrote that Democrats would use every tool to stop the war, according to the Washington Examiner. The White House said Trump would hold a news conference at Mar-a-Lago on Saturday morning with senior military and intelligence officials.\n\nCongress can read the intelligence. Americans can pray for the troops carrying out the mission.",
+      "pull_quote": "In doing so, it will be clear to all that I had an absolute duty to act.",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "President Trump announces renewed strikes on Iran",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2139140876320321848",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "CENTCOM announces major combat operations against the IRGC",
+          "source": "CENTCOM on X",
+          "url": "https://x.com/CENTCOM/status/2139161443886829708",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "CENTCOM reports GBU-43 strike on an Iranian island",
+          "source": "CENTCOM on X",
+          "url": "https://x.com/CENTCOM/status/2139186972681785378",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Hegseth statement on strikes against the IRGC",
+          "source": "Secretary of War on X",
+          "url": "https://x.com/SecWar/status/2139158809821991319",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Vance praises U.S. troops",
+          "source": "JD Vance on X",
+          "url": "https://x.com/JDVance/status/2139185084586680467",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Trump renews strikes on Iran",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "White House announces Saturday news conference",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2139187390711578984",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/trump-renews-iran-strikes-epic-fury-absolute-duty-to-act-january-2027.jpg",
+        "alt": "FNN graphic: Trump renews strikes on Iran and points Congress to declassified intelligence.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "President Trump ordered new strikes on Iran and urged Congress to review declassified intelligence on Tehran's threats.",
+        "caption": "A DUTY TO ACT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "declassified-intelligence-iran-assassination-plots-waltz-clayton-ratcliffe",
+      "section": "freedom",
+      "kicker": "National Security · Intelligence",
+      "headline": "IEDs, Drones and Chemical Weapons: White House Details Iran's Alleged Plots Against Trump",
+      "deck": "Press Secretary Mike Waltz and the nation's top intelligence officials described expanding Iranian plots before Friday's strikes.",
+      "body": "White House Press Secretary Mike Waltz said on Jan. 2 that U.S. intelligence showed Iranian assassination plots were accelerating before Friday's U.S. and Israeli strikes, the New York Post reported. Waltz said the ongoing plots against President Trump involve IEDs, weaponized drones and lethal chemical weapons.\n\nDirector of National Intelligence Jay Clayton and CIA Director John Ratcliffe said Iran had devoted substantial resources to lethally targeting U.S. officials, their families and military personnel. The officials' statements describe intelligence findings about plots that they say were underway.",
+      "full_body": "Anyone wondering why President Trump acted on New Year's Day now has more of the answer from his national security team.\n\nWhite House Press Secretary Mike Waltz wrote on X early on Jan. 2 that intelligence found Iranian assassination plots had stepped up \"in scope and scale,\" the New York Post reported. \"Specifically, ongoing assassination plots against President Trump involve IEDs, weaponized drones, and lethal chemical weapons,\" Waltz said.\n\nAccording to the Post, the intelligence report named other officials, including Secretary of State Marco Rubio, Treasury Secretary Scott Bessent, Secretary of War Pete Hegseth, the chairman of the Joint Chiefs of Staff, members of Congress, U.S. ambassadors, and military officials and their families.\n\n## Two intelligence chiefs speak together\n\nDirector of National Intelligence Jay Clayton and CIA Director John Ratcliffe issued a joint statement. \"Beginning no later than 2024, and generally increasing over the past two years, the Iranians have devoted substantial resources to lethally targeting US officials, their families, and US military personnel inside the US and abroad,\" they said.\n\nThe two also said that, as of November 2026, Iran had been accelerating development of chemical weapons-filled warheads.\n\n## A wider record\n\nA separate declassified assessment from the National Counterterrorism Center, dated Dec. 1, found that Iran had widened its terrorist plotting over the past two years, Breitbart reported on Jan. 1. Breitbart said the center noted that its analysis was \"derived primarily from open-source reporting on select disruptions that are publicly attributed to Iran.\"\n\nWaltz put the administration's position plainly: \"The United States is the most powerful country in the world. With President Trump as the Commander-in-Chief, we will NEVER allow a radical, jihadist terrorist regime to murder his family, Cabinet and fellow Americans.\"\n\nProtecting the president, his family and the American public is the job. The intelligence officials have now described the threat they say the president faced.",
+      "pull_quote": "The United States is the most powerful country in the world.",
+      "record": [
+        {
+          "date": "2027-01-02",
+          "label": "Waltz, Clayton and Ratcliffe describe Iranian plots",
+          "source": "New York Post",
+          "url": "https://nypost.com/2027/01/02/us-news/iran-was-accelerating-plots-to-kill-trump-first-family-and-senior-us-officials-before-airstrikes-mike-waltz-says/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Declassified intelligence on Iran's terror plotting",
+          "source": "Breitbart News",
+          "url": "https://www.breitbart.com/national-security/2027/01/01/declassified-intel-says-iran-widens-terror-plotting-against-u-s-officials/",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "White House says IRGC assassination plots are accelerating",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2139260799395021310",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/declassified-intelligence-iran-assassination-plots-waltz-clayton-ratcliffe.jpg",
+        "alt": "FNN graphic: U.S. officials describe intelligence on Iranian plots against Trump and other officials.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The White House and top U.S. intelligence officials detailed intelligence describing Iranian assassination plots against President Trump and others.",
+        "caption": "THE THREAT THEY DESCRIBED"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "fetterman-hannity-iran-strikes-not-an-illegal-war",
+      "section": "freedom",
+      "kicker": "National Security · Latest",
+      "headline": "'This Is Not an Illegal War': Democrat John Fetterman Backs Trump's New Iran Strikes on Hannity",
+      "deck": "The Pennsylvania senator defended the administration on Fox News while other Democrats promised legislation to end the fighting.",
+      "body": "Sen. John Fetterman, a Pennsylvania Democrat, defended President Trump's renewed strikes on Iran during an appearance on Fox News' Hannity on Friday, Breitbart reported. Fetterman said the Iranian regime should be held accountable and that he supported the latest attacks.\n\n\"This is not an illegal war,\" Fetterman said. He also said he had been the only Democrat voting against war powers resolutions. Other Democratic lawmakers, including incoming House Speaker Hakeem Jeffries and Rep. Ro Khanna, opposed the strikes and promised legislative action.",
+      "full_body": "Not every Democrat is following the party's line on Iran.\n\nSen. John Fetterman of Pennsylvania appeared on Fox News' Hannity on Friday, Jan. 1, and defended the Trump administration's latest attacks on the Iranian regime, Breitbart reported.\n\n## What Fetterman said\n\n\"The Iranians have been trying to destroy Israel and America for almost 50 years,\" Fetterman said. He told viewers he had been the only Democrat voting against war powers votes and estimated there had been 14 or 15 of those over the past year.\n\n\"America and Israel, we are the good side,\" Fetterman said. He added that holding the Iranian regime accountable was entirely appropriate.\n\n\"This is not an illegal war,\" he continued. \"This is not breaking international law. That's the Iranians and their proxies doing those kinds of things.\"\n\n## Other Democrats push back\n\nIncoming House Speaker Hakeem Jeffries said Democrats would advance legislation to end the war as early as next week, the Washington Examiner reported. Rep. Ro Khanna of California said he was working with incoming Rep. Angela Gonzales-Torres to introduce articles of impeachment against President Trump on Jan. 3.\n\nKhanna and Gonzales-Torres have their plans. Fetterman had a different message for a national television audience: in his view, the regime that has threatened America and Israel is the one breaking international law.",
+      "pull_quote": "America and Israel, we are the good side",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "Fetterman defends Iran strikes on Hannity",
+          "source": "Breitbart News",
+          "url": "https://www.breitbart.com/clips/2027/01/01/fetterman-on-iran-strikes-this-is-not-an-illegal-war/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Democratic lawmakers respond to Iran strikes",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Khanna says he will seek Trump's impeachment",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/fetterman-hannity-iran-strikes-not-an-illegal-war.jpg",
+        "alt": "FNN graphic: Democratic Sen. John Fetterman defends Trump's renewed strikes on Iran.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Democratic Sen. John Fetterman defended President Trump's renewed Iran strikes, saying on Hannity that this is not an illegal war.",
+        "caption": "FETTERMAN BACKS THE STRIKES"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "ice-hsi-iowa-arrests-two-previously-ordered-removed-murder-case",
+      "section": "freedom",
+      "kicker": "Law Enforcement · Immigration",
+      "headline": "Ordered Removed, Still in the U.S.: HSI Helps Arrest Two in Iowa Murder Case",
+      "deck": "ICE says both suspects arrested in the death of 20-year-old Carlos Tercero Giron had previously been ordered removed.",
+      "body": "Homeland Security Investigations special agents helped local authorities arrest two Honduran nationals in Iowa in connection with the death of 20-year-old Carlos Tercero Giron, ICE announced on Jan. 1. One suspect was charged with first-degree murder and the other with obstruction of prosecution.\n\nICE said both men had previously been ordered removed from the United States. The agency lodged detainers so the suspects would be turned over to ICE for deportation after the criminal case. The defendants are presumed innocent unless proven guilty.",
+      "full_body": "An order to leave the country means little if nobody enforces it. On New Year's Day, ICE announced arrests in Iowa that show why that matters.\n\nICE said on X that special agents from its Homeland Security Investigations office in Kansas City helped local authorities arrest Jose Wilfredo Lopez-Rudi and Lester Wilfredo Lopez-Rubi, both Honduran nationals, in connection with the death of 20-year-old Carlos Tercero Giron.\n\n## The charges\n\nAccording to ICE, Jose Wilfredo Lopez-Rudi was charged with first-degree murder, and Lester Wilfredo Lopez-Rubi was charged with obstruction of prosecution. ICE said the victim was found at the scene with what appeared to be a single gunshot wound and was later pronounced dead by first responders. Both men are presumed innocent unless proven guilty in court.\n\n## Previous removal orders\n\nICE said both suspects had previously been ordered removed from the United States. The agency lodged detainers \"to ensure they’re safely turned over to ICE for deportation after facing justice.\"\n\nIn a separate post early on Jan. 2, ICE said law enforcement organizations that honor immigration detainers make local communities safer \"by transferring custody of dangerous illegal aliens in a protected environment instead of releasing them.\"\n\nOur thoughts are with the family of Carlos Tercero Giron. Credit goes to the HSI agents and local investigators who worked together on these arrests.",
+      "pull_quote": "TWO ILLEGAL ALIENS WANTED IN IOWA MURDER CASE ARRESTED",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "ICE announces Iowa arrests in murder case",
+          "source": "ICE on X",
+          "url": "https://x.com/ICEgov/status/2139015096558862664",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "ICE statement on immigration detainers",
+          "source": "ICE on X",
+          "url": "https://x.com/ICEgov/status/2139256672782569802",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/ice-hsi-iowa-arrests-two-previously-ordered-removed-murder-case.jpg",
+        "alt": "FNN graphic: HSI helps arrest two suspects in an Iowa murder case after previous removal orders.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "HSI helped arrest two suspects in an Iowa murder case who ICE says had previously been ordered removed from the United States.",
+        "caption": "ENFORCE THE REMOVAL ORDERS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "neuralink-more-than-30-participants-dj-seo-new-year-2027",
+      "section": "freedom",
+      "kicker": "Elon Musk · Neuralink",
+      "headline": "From One Patient to More Than 30: Neuralink Plans a Faster 2027",
+      "deck": "Co-founder DJ Seo says Neuralink now has more than 30 participants and will accelerate in 2027.",
+      "body": "Neuralink co-founder DJ Seo said in a New Year letter on Jan. 1 that the company has gone from one implant participant to more than 30 in the three years since its first surgery, Teslanorth reported. Seo said participants control computers and robotic arms by thinking.\n\nSeo also said some people with ALS can speak again with the implant, and that the first participant in Neuralink's pivotal trial received an implant last month. He said new in-house laboratories and other projects will greatly accelerate the company's progress in 2027. Elon Musk shared the letter.",
+      "full_body": "Imagine controlling a computer or a robotic arm by thinking. For Neuralink's participants, that is no longer just an idea on a whiteboard.\n\nNeuralink co-founder DJ Seo posted a New Year letter on X on Jan. 1, 2027, reviewing the company's progress, Teslanorth reported. In the three years since its first surgery, Neuralink has gone from one implant participant to more than 30.\n\n## From the first patient to more than 30\n\nSeo said participants control computers and robotic arms by thinking, and that some people with ALS can speak again with the implant. In September, Elon Musk had said Neuralink had 21 brain chip patients worldwide, according to Teslanorth.\n\nSeo said the first participant in Neuralink's pivotal trial received an implant in December. Teslanorth said that matched the company's December announcement about the first person in its LINK pivotal trial for people with ALS.\n\n## Plans for 2027\n\nNeuralink now has its own pathology and chemical characterization labs, which cut turnaround from days to hours, Seo said. He said those labs and other work still under wraps will \"massively accelerate\" Neuralink's progress in 2027.\n\nSeo did not give an exact participant count, name trial sites or publish new safety results in the letter. Musk shared the letter later on Jan. 1 with a one-word post naming Neuralink.\n\nBehind every one of those participants is a person hoping to regain some independence. Going from one to more than 30 is a remarkable start to the year.",
+      "pull_quote": "massively accelerate",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "DJ Seo's New Year letter on Neuralink's progress",
+          "source": "Teslanorth",
+          "url": "https://teslanorth.com/2027/01/01/dj-seo-neuralink-30-participants-labs-2027/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Neuralink shares its year in review video",
+          "source": "Neuralink on X",
+          "url": "https://x.com/neuralink/status/2139063365633036634",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Elon Musk shares DJ Seo's letter",
+          "source": "X",
+          "url": "https://x.com/elonmusk/status/2139084892512088446",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/neuralink-more-than-30-participants-dj-seo-new-year-2027.jpg",
+        "alt": "FNN graphic: Neuralink grows from one participant to more than 30, its co-founder says.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Neuralink says it has grown from one implant participant to more than 30 and plans to accelerate its work in 2027.",
+        "caption": "FROM 1 TO 30+"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "elon-musk-x-record-563-billion-daily-user-active-seconds-2026",
+      "section": "freedom",
+      "kicker": "Elon Musk · X · Latest",
+      "headline": "Up 55 Percent: Elon Musk Says X Ended 2026 With a Record Level of Activity",
+      "deck": "Musk says X finished the year with 563 billion daily user-active seconds, according to his own figures.",
+      "body": "Elon Musk said on Jan. 1 that X finished 2026 with a record 563 billion daily user-active seconds, up 55 percent from 2025. He shared a chart tracking the measure from 2023 through 2026, Teslanorth reported.\n\nTeslanorth calculated that the daily figure equals about 156 million hours of user activity. The measure tracks time spent on the platform rather than the number of people using it. Musk did not define what counts as an active second or say whether the figures include every app and region.",
+      "full_body": "The platform some critics wanted to write off is reporting a new high. Elon Musk opened 2027 by posting that X had finished 2026 with record activity.\n\n\"𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!\" Musk wrote on Jan. 1.\n\n## What the chart showed\n\nMusk shared a chart covering 2023 through 2026, Teslanorth reported. The chart labeled 2026 at 562.7 billion and 2025 at 363.3 billion, which supports Musk's rounded claim, according to Teslanorth. The outlet said the 2026 line stayed close to earlier years for much of the first half, then climbed sharply from late summer.\n\nTeslanorth calculated that 563 billion seconds equals about 156 million hours of user activity every day.\n\n## More changes in 2027\n\nMusk also posted on Jan. 1 that the Grok 5 beta was expanding from 1,000 to 10,000 users. \"We appreciate all the critical feedback!\" he wrote, adding that bug fixes were landing many times a day.\n\n## What the number doesn't show\n\nUser-active seconds measure time spent, not the number of people on X. Teslanorth noted that Musk did not explain what counts as an active second or whether the figures include all of X's apps and regions, and that the post gave no monthly user count.\n\nBy Musk's own measure, people spent considerably more time active on X at the end of 2026 than at the end of 2025. That's a strong way to head into the new year.",
+      "pull_quote": "up 55% from 2025!",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "Musk reports record X activity at end of 2026",
+          "source": "X",
+          "url": "https://x.com/elonmusk/status/2139087627894603983",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "X ends 2026 with record daily user-active seconds",
+          "source": "Teslanorth",
+          "url": "https://teslanorth.com/2027/01/01/x-record-563-billion-user-seconds-2026/",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Musk announces expansion of Grok 5 beta",
+          "source": "X",
+          "url": "https://x.com/elonmusk/status/2139127433043341772",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/elon-musk-x-record-563-billion-daily-user-active-seconds-2026.jpg",
+        "alt": "FNN graphic: Elon Musk reports record user activity on X at the end of 2026.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Elon Musk says X ended 2026 with a record 563 billion daily user-active seconds, up 55 percent from 2025.",
+        "caption": "X ACTIVITY UP 55%"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "tesla-robotaxi-texas-3081-registered-2347-cybercabs-musk",
+      "section": "thenvsnow",
+      "kicker": "ELON MUSK · THEN vs. NOW",
+      "headline": "Dec. 23: Tesla Had 2,862 Driverless Vehicles Registered in Texas",
+      "deck": "Most of the Tesla vehicles registered to operate without a driver in Texas are now Cybercabs, Teslanorth reported.",
+      "body": "Tesla began 2027 with 3,081 vehicles registered to operate without a driver in Texas, up from 1,841 at the start of December, Teslanorth reported on Jan. 1. The latest count includes 2,347 Cybercabs and 734 Model Ys, based on figures shared by Sawyer Merritt.\n\nTeslanorth noted that registration does not show how many cars are giving rides on a given day. Tesla's safety page showed an estimated 21 million autonomous Robotaxi miles on Friday morning. Robotaxi rides are available in five Texas cities and three Florida cities.",
+      "full_body": "The road belongs to a new kind of car in Texas. Elon Musk's Tesla crossed 3,000 registered driverless vehicles in the Lone Star State to start the new year.\n\nTeslanorth reported on Jan. 1 that Tesla had added 219 Cybercabs to the state list, bringing its total to 3,081, according to Sawyer Merritt. That total breaks down to 2,347 Cybercabs and 734 Model Ys. Tesla had 1,841 vehicles on the list at the beginning of December.\n\nOn Dec. 23, Teslanorth had reported 2,862 Tesla vehicles on the Texas registry, including 2,128 Cybercabs.\n\n## Miles are adding up\n\nTesla's safety page showed 21,038,477 autonomous miles when Teslanorth checked on Friday morning. Tesla says the counter \"estimates miles driven at the fleet’s current pace,\" so the figure is an estimate. Teslanorth added that Tesla's published crash results are older and cover about 3.1 million miles through October 18.\n\n## Where riders can go\n\nRobotaxi rides are available in Austin, Dallas, Fort Worth, Houston and San Antonio, as well as Miami, Orlando and Tampa in Florida. Las Vegas, Jacksonville and Phoenix are listed as coming soon, without announced dates.\n\nBeing on the state list only means Tesla is allowed to run a vehicle without a driver in Texas, Teslanorth pointed out. It does not say how many vehicles are on the road each day.\n\nStill, the direction is clear from the state's list itself: in one month, Tesla's registered driverless fleet in Texas grew from 1,841 to 3,081, and Cybercabs now make up about three-quarters of it.",
+      "pull_quote": "estimates miles driven at the fleet’s current pace",
+      "record": [
+        {
+          "date": "2026-12-23",
+          "label": "Tesla adds 416 Cybercabs to Texas registry",
+          "source": "Teslanorth",
+          "url": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+          "role": "then"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Tesla robotaxi registrations in Texas pass 3,000",
+          "source": "Teslanorth",
+          "url": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+          "role": "now"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/tesla-robotaxi-texas-3081-registered-2347-cybercabs-musk.jpg",
+        "alt": "FNN graphic: Tesla's registered driverless fleet in Texas passes 3,000 vehicles.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Tesla started 2027 with 3,081 driverless-eligible vehicles registered in Texas, most of them Cybercabs.",
+        "caption": "3,081 ROBOTAXIS IN TEXAS"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02",
+      "headline_now": "Jan. 1: Tesla Passes 3,000, With 3,081 Registered",
+      "then": {
+        "text": "Tesla had 2,862 vehicles on Texas' driverless vehicle registry, including 2,128 Cybercabs.",
+        "date": "2026-12-23",
+        "source": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+        "source_name": "Teslanorth",
+        "who": "Teslanorth"
+      },
+      "now": {
+        "text": "Tesla had 3,081 vehicles on Texas' driverless vehicle registry, including 2,347 Cybercabs.",
+        "date": "2027-01-01",
+        "source": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+        "source_name": "Teslanorth",
+        "who": "Teslanorth"
+      }
+    },
+    {
+      "slug": "pbs-news-hour-political-word-of-year-2026-media-watch-spin",
+      "section": "fake",
+      "kicker": "Media Watch · Spin",
+      "headline": "PBS Asks for Independent, Balanced News. Its Year-End Newsletter Picked a Different Word List",
+      "deck": "The PBS News Hour political newsletter published readers' attacks on Republicans, followed by one sentence acknowledging they would object.",
+      "body": "The year-end political newsletter from PBS News Hour named affordability its readers' 2026 word of the year and featured readers who criticized President Trump and Republicans, NewsBusters reported on Jan. 1. Another word, corruption, won as a write-in.\n\nPBS included one sentence saying Republicans would reject those characterizations of their policies. It followed that sentence by saying the electoral backlash Republicans faced was hard to deny. The same newsletter asked readers for donations, saying PBS News depends on people who support independent, balanced reporting.",
+      "full_body": "Readers got to pick PBS News Hour's political word of the year. Surprise: the newsletter gave plenty of room to readers who don't like President Trump.\n\nOn Jan. 1, NewsBusters reviewed the year-end edition of the PBS News Hour weekly political newsletter, written by Lisa Desjardins and Joshua Barajas. Readers voted affordability the 2026 word of the year.\n\n## What the newsletter featured\n\nPBS wrote that its readers paralleled polling showing many voters connected affordability to Trump's second term and believed he made the economy worse. It quoted a reader from Ohio describing fear that the Trump administration, which she called inept, would cut the social safety net.\n\nAnother reader, Susan of Illinois, was quoted saying the backlash \"signals a complete rebuke, rejection of the GOP agenda, actions, corruption, hate, lies and violent aggression against our own citizens.\"\n\n## One sentence for Republicans\n\nAfter that quote came this passage: \"Republicans, of course, would reject those characterizations of their policies and actions. But it’s hard to deny the electoral backlash they faced this year.\"\n\nPBS then announced corruption as its write-in winner and printed several more reader comments criticizing the administration.\n\n## The donation pitch\n\nNear the bottom, the newsletter said PBS News depends on the support of individuals \"who believe in the importance of independent, balanced and in-depth reporting,\" and asked readers to consider a donation.\n\nReaders are free to think whatever they want about politicians. A news organization that advertises balanced reporting could have given the other side more than a single sentence.",
+      "pull_quote": "Republicans, of course, would reject those characterizations of their policies and actions.",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "NewsBusters on PBS News Hour year-end newsletter",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/clay-waters/2027/01/01/year-end-pbs-newsletter-celebrates-anti-gop-words-2026-backlash",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "date_label": "Publication date not shown on page; accessed Jan. 2",
+          "label": "The word that stuck with us all year, PBS News Hour political newsletter",
+          "source": "PBS News Hour",
+          "url": "https://us1.campaign-archive.com/?e=be27dc6861&u=8aa1c620fd96b27384151c36e&id=7cb39dc909",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/pbs-news-hour-political-word-of-year-2026-media-watch-spin.jpg",
+        "alt": "FNN graphic: PBS News Hour's year-end newsletter features criticism of Republicans, with one sentence for their side.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A PBS News Hour year-end newsletter featured harsh reader criticism of Republicans and gave the GOP side a single sentence.",
+        "caption": "ONE SENTENCE FOR THE GOP"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "cnn-new-years-eve-terror-threat-omits-isis-radical-islam-media-watch-buried",
+      "section": "fake",
+      "kicker": "Media Watch · Buried",
+      "headline": "CNN Listed Past New Year's Attacks. NewsBusters Says It Left Out the ISIS Connection",
+      "deck": "NewsBusters reported that CNN discussed threats around New Year's Eve without identifying the ideology behind two earlier attacks.",
+      "body": "CNN discussed a potential Iranian-backed terror threat ahead of New Year's Eve in New York City, NewsBusters reported on Jan. 1. According to NewsBusters, CNN's John Miller mentioned the 2025 attack in New Orleans and a 2022 machete attack in Times Square during the Dec. 30 broadcast.\n\nNewsBusters said both attackers had been radicalized by ISIS and that Miller did not mention that. CNN correspondent Shimon Prokupecz also referred to the machete attack later in the segment without naming the attacker, NewsBusters said.",
+      "full_body": "When a television network walks viewers through past terrorist attacks, the motive is a pretty important detail.\n\nNewsBusters reported on Jan. 1 that CNN's Situation Room discussed the threat environment before New Year's Eve, as New York City prepared for as many as a million people for the Times Square ball drop. The segment aired on the morning of Dec. 30.\n\n## Iran named, ISIS not mentioned\n\nCNN chief law enforcement analyst John Miller did name Iran. \"You have the history of Iran as a sponsor of terrorism, especially plots outside Iran, especially plots in the United States,\" Miller said.\n\nHe then listed earlier incidents, including the 2025 ramming attack on Bourbon Street in New Orleans, disrupted 2025 bombing plots in Los Angeles that he attributed to left-wing fringe groups, and the 2022 machete attack in Times Square.\n\nNewsBusters said both the New Orleans and machete attackers were radicalized by ISIS, and Miller never mentioned that. It also cited a Justice Department statement describing the Los Angeles suspects as \"a far-left, pro-Palestine, anti-government, and anti-capitalist group\" that planned to target ICE officers.\n\n## Later in the same segment\n\nCNN correspondent Shimon Prokupecz referred again to the man who attacked police officers in Times Square with a machete. NewsBusters said Prokupecz did not name Trevor Bickford or note that, according to the Justice Department, Bickford said he acted in the name of radical Islamic jihad.\n\nViewers can handle the full story. Naming the ideology behind an attack helps them understand the threat they are being warned about.",
+      "pull_quote": "You have the history of Iran as a sponsor of terrorism, especially plots outside Iran, especially plots in the United States",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "NewsBusters on CNN's Dec. 30 New Year's Eve security segment",
+          "source": "NewsBusters",
+          "url": "https://www.newsbusters.org/blogs/nb/siena-do/2027/01/01/cnn-warns-potential-iran-terror-new-years-omits-radical-islam",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/cnn-new-years-eve-terror-threat-omits-isis-radical-islam-media-watch-buried.jpg",
+        "alt": "FNN graphic: NewsBusters says CNN omitted the ISIS connection in a report on past attacks.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "NewsBusters says CNN cited past New Year's attacks involving ISIS-radicalized attackers without mentioning that connection.",
+        "caption": "NAME THE WHOLE THREAT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "warren-markey-pressley-massachusetts-democrats-demand-congress-stop-iran-strikes",
+      "section": "freedom",
+      "kicker": "Massachusetts · Latest",
+      "headline": "Three Massachusetts Democrats Call to Stop Iran Strikes as White House Cites Assassination Plots",
+      "deck": "Elizabeth Warren, Ed Markey and Ayanna Pressley urged Congress to halt President Trump's renewed military action against Iran.",
+      "body": "Massachusetts Democrats Elizabeth Warren, Ed Markey and Ayanna Pressley called on Congress to stop President Trump's renewed military action against Iran in posts on Jan. 1. Trump had announced joint U.S. and Israeli strikes that evening, citing what he described as Iranian assassination plots and chemical weapons development.\n\nWarren called the strikes illegal. Markey said Americans do not support the war and urged the new Democratic Congress to vote on its first day to stop it. Pressley described the situation as horrifying and unacceptable.",
+      "full_body": "President Trump urged Congress to review the intelligence behind Friday's strikes on Iran. Three prominent Massachusetts Democrats went on X to demand that Congress stop them.\n\nTrump announced on the evening of Jan. 1 that the United States had launched missile, aerial and drone attacks on Iran. He cited what he described as an Iranian assassination campaign against American officials and their families, chemical weapons development and attacks on global shipping.\n\n## What the Massachusetts Democrats wrote\n\nSen. Elizabeth Warren wrote, \"On the first day of 2027, Trump renewed illegal strikes on Iran.\" She accused Trump of escalating conflict, putting Americans at risk and raising prices. \"Congress will act to end these wars,\" she added.\n\nSen. Ed Markey wrote, \"Americans don’t support Trump’s illegal and unconstitutional war against Iran. The new Democratic Congress must vote on day one to stop this madness. No more war.\" Markey's post did not cite a poll for his statement about what Americans support.\n\nRep. Ayanna Pressley wrote, \"Horrifying and unacceptable.\" She said Democrats must \"move immediately to rein in Trump and stop his wars\" when Congress reconvenes.\n\n## The case from the administration\n\nSecretary of War Pete Hegseth wrote that recent intelligence showed assassination plots, chemical weapons plots against American cities and attacks on the Strait of Hormuz. \"The United States will not stand idly by while our people are threatened,\" he wrote.\n\nLawmakers have every right to debate military action. The president asked them to read the declassified intelligence first. That is a reasonable place to start.",
+      "pull_quote": "The United States will not stand idly by while our people are threatened.",
+      "record": [
+        {
+          "date": "2027-01-01",
+          "label": "Warren calls Iran strikes illegal",
+          "source": "X",
+          "url": "https://x.com/SenWarren/status/2139159174651257256",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Markey urges Congress to stop Iran war",
+          "source": "X",
+          "url": "https://x.com/SenMarkey/status/2139164183811740146",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Pressley calls on Democrats to stop Trump's wars",
+          "source": "X",
+          "url": "https://x.com/RepPressley/status/2139194043040944523",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "President Trump announces renewed strikes on Iran",
+          "source": "White House on X",
+          "url": "https://x.com/WhiteHouse/status/2139140876320321848",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Hegseth statement on strikes against the IRGC",
+          "source": "Secretary of War on X",
+          "url": "https://x.com/SecWar/status/2139158809821991319",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/warren-markey-pressley-massachusetts-democrats-demand-congress-stop-iran-strikes.jpg",
+        "alt": "FNN graphic: Three Massachusetts Democrats urge Congress to stop Trump's renewed Iran strikes.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Massachusetts Democrats Warren, Markey and Pressley urged Congress to stop Trump's Iran strikes, which the administration says responded to serious threats.",
+        "caption": "MASSACHUSETTS DEMS OBJECT"
+      },
+      "byline": "By FNN Desk",
+      "date": "2027-01-02"
+    },
     {
       "slug": "california-supreme-court-final-decision-blocks-newsom-mass-death-penalty-commutations",
       "section": "freedom",
@@ -29333,6 +29796,280 @@
       "share": {
         "line": "Hexumlite got into a University of Florida dining hall for $13 in what he called a $590 fake Rolex (“It’s one to one”), logged about 34 approaches and flies to Miami for an expander.",
         "caption": "$13 AND A $590 FAKE ROLEX."
+      }
+    },
+    {
+      "slug": "benue-igblagidi-christmas-raid-ugboju-christian-villages-empty",
+      "date": "2027-01-02",
+      "section": "faith",
+      "kicker": "Persecuted Church",
+      "headline": "\"Celebrating Christmas When the Terrorists Attacked\": Raid on a Benue Village Caps Deadly Weeks for Nigerian Christians",
+      "deck": "Gunmen struck Igblagidi on Dec. 29 as villagers celebrated Christmas. One Nigerian outlet counts at least 23 Christians killed in Benue raids in December.",
+      "byline": "By FNN Desk",
+      "body": "REPORTED: Gunmen attacked the Christian farming community of Igblagidi in Nigeria's Benue State on Dec. 29 as some villagers celebrated Christmas, TimesNG reported. Benue police said seven deaths had been confirmed, while a local government chairman said 10 people died.\n\nBy TimesNG's count, raids attributed by local leaders to Fulani militia killed at least 23 Christians in Benue State in December. Most of Igblagidi's residents fled, a community leader said. Police had announced no arrests as of Wednesday, Dec. 30, according to TimesNG.",
+      "full_body": "As 2026 drew to a close, churches across Nigeria were packed with worshippers. But in one corner of Benue State, Christmas ended in blood and the village emptied out.\n\nAt about 7 p.m. on Tuesday, Dec. 29, gunmen attacked Igblagidi, a farming community in the Ugboju district of Otukpo, as some villagers celebrated Christmas and others attended a burial, TimesNG reported.\n\n\"The people of Igblagidi were just sitting down in the market square and celebrating Christmas when the terrorists attacked,\" community leader Owoicho Jooko told TimesNG.\n\n## How many died\n\nDISPUTED: The death toll varies by who is counting. Benue police spokesman Peter Aondongu said on Dec. 30 that seven deaths had been confirmed and that some residents were still unaccounted for, Okay News reported. Maxwell Ogiri, chairman of the Otukpo local government area, said 10 people died and six were receiving treatment at the teaching hospital in Otukpo. Jooko counted nine dead and more than 20 injured, according to TimesNG.\n\nWhat no one disputes is what happened to the village afterward. \"The inhabitants of Igblagidi, who are all Christians, have fled the community, leaving only a handful,\" Jooko told TimesNG. Shops, motorcycles and farmland were destroyed, he said, and the raids came at harvest time.\n\n## Three weeks of killing\n\nIgblagidi was the last in a chain of attacks in Ugboju, a district of more than 35 villages about 45 miles southwest of Makurdi, the state capital. Owoicho Daniel Amanyi, the ward head who oversees the villages, walked TimesNG through them.\n\nThe first to die, he said, were a mother and her two young sons, killed in their home in Enanjile village on Dec. 8. On Dec. 23, two volunteer guards were hacked to death in Alaglanu. On Dec. 26, gunmen stormed Ipom; residents say 10 people died, while the state governor's office says eight. Then came Igblagidi.\n\nBy TimesNG's count, Fulani militia raids killed at least 23 Christians in Benue State in December. Seven Ugboju villages now stand empty, a local leader told Nigeria's Daily Trust newspaper, according to TimesNG.\n\nA security alert published by TheTimes Nigeria, which credited TruthNigeria and was dated the day of the raid, reported the attack as it unfolded, described Igblagidi as a predominantly Christian farming community and urged residents to stay away from the area and avoid farm paths and bush roads.\n\n## Who is behind it\n\nLocal leaders blamed armed Fulani militia. Okay News noted that the identities of those responsible had not been independently established. Leaders gave TimesNG two possible motives. One is revenge for the June killing of Ardo Risku, a Fulani leader who headed the Benue branch of the cattle herders' association MACBAN. The other is land. \"The Fulani intend to keep attacking our communities so that we can flee and then they will occupy it,\" Amanyi said.\n\nMACBAN's Benue secretary, Ibrahim Galma, told Daily Trust the group played no part and wants the culprits prosecuted, TimesNG reported. TimesNG's parent organization is Equipping the Persecuted, an aid group led by American missionary Judd Saul, as the outlet notes in its report.\n\n## Warnings before Christmas\n\nThe attacks did not come without warning. On Dec. 16, the U.S. Commission on International Religious Freedom warned Nigeria of possible Christmas attacks in the Middle Belt, though it named communities in Plateau and Kogi states rather than Ugboju, TimesNG reported. On Dec. 29, Benue's police commissioner led officers into forests along the Kogi border hunting the Ipom attackers. That evening, Igblagidi was hit. No arrests had been announced as of Wednesday, Dec. 30, TimesNG reported.\n\nBenue sits in Nigeria's Middle Belt, a band of farming country between the mostly Muslim north and the mostly Christian south, where thousands have died in village raids. Its people are overwhelmingly Christian.\n\nFor the Christians of Ugboju, this new year begins in exile from their own homes. They need protection, justice and the prayers of believers around the world. As the church enters 2027, the families of Enanjile, Alaglanu, Ipom and Igblagidi should not be forgotten.",
+      "pull_quote": "The people of Igblagidi were just sitting down in the market square and celebrating Christmas when the terrorists attacked",
+      "record": [
+        {
+          "date": "2026-12-31",
+          "label": "Sectarian Raids Empty Seven Christian Villages in Southwest Benue State by Year's End",
+          "source": "TimesNG",
+          "url": "https://timesng.com.ng/2026/12/sectarian-raids-empty-seven-christian-villages-in-southwest-benue-state-by-years-end/",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Police Confirm Seven Deaths After Attack on Benue Community, Reports Say",
+          "source": "Okay News",
+          "url": "https://www.okaynews.com/benue-igblagidi-otukpo-community-attack-police-december-2026/",
+          "role": null
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Breaking: Fulani Ethnic Militia Attacking Christian Community in Benue's Ugboju, Days After 12 Killed",
+          "source": "TheTimes Nigeria",
+          "url": "https://www.thetimes.com.ng/2026/12/breaking-fulani-ethnic-militia-attacking-christian-community-in-benues-ugboju-days-after-12-killed/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/benue-igblagidi-christmas-raid-ugboju-christian-villages-empty.jpg",
+        "alt": "FNN graphic: Christian villagers flee Igblagidi after a deadly raid as they celebrated Christmas.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Christian communities in Nigeria's Benue State begin the new year displaced by a series of deadly raids.",
+        "caption": "REMEMBER BENUE"
+      }
+    },
+    {
+      "slug": "kirk-new-years-resolutions-finish-the-sabbath-book",
+      "date": "2027-01-02",
+      "section": "faith",
+      "kicker": "Charlie Kirk Reflection",
+      "headline": "\"Who Could Be Against That?\": Charlie Kirk's Case for New Year's Resolutions, and the One He Kept",
+      "deck": "Charlie Kirk said a resolution starts with admitting you're not yet who you want to be. In early 2025 he resolved to finish his Sabbath book, and he did.",
+      "byline": "By FNN Desk",
+      "body": "Charlie Kirk defended New Year's resolutions in early January 2025 on his show, saying a resolution begins with acknowledging that you want to become a better version of yourself. His own resolution that year was to finish his book on the Sabbath.\n\nKirk finished the book one month before he was killed at Utah Valley University on Sept. 10, 2025, the Deseret News reported. When it was released that December, the book sold out in every Barnes & Noble across Utah, the paper reported.",
+      "full_body": "It is the second day of a new year, which means a lot of us are already wondering whether that resolution we made on Thursday night will last until February. Charlie Kirk had an answer for that, and it was a joyful one.\n\nIn the first days of January 2025, the team on The Charlie Kirk Show sat down to argue about New Year's resolutions. Jack Posobiec argued for daily resolutions instead. Charlie was all in. The conversation was later posted on the show's YouTube channel under the title \"Charlie Kirk's Final New Year Resolutions.\"\n\n## \"Acknowledging that you're not who you yet want to be\"\n\n\"I think it's incredibly powerful,\" Charlie said. \"And I think first of all, just the idea of you wanting to be better at something, I think is a phenomenal thing.\" A resolution, he said, means \"acknowledging that you're not who you yet want to be and that you want to aim at a higher point and that you want to be a better version of yourself.\"\n\nThen he took on the cynics. \"Who could be against the idea of self-examination and wanting to be better? And who cares if you don't keep the New Year's resolution? That's not the point. The point is that not even that you try, but you acknowledge that you are not all that you yet want to be.\"\n\nThat is a Christian way of looking at a fresh start. It begins with honesty about where we fall short, and it looks up. Charlie said as much about his own life: \"I'm nothing without Jesus. I'm a sinner. I fall incredibly short of the glory of God. We all do,\" he told Russell Brand in 2024, as Crosswalk reported. \"I gave my life to the Lord in fifth grade, and it's the most important decision I've ever made.\"\n\n## The resolutions that shaped his life\n\nCharlie told his colleagues that some of his greatest accomplishments came from New Year's resolutions. In 2023, he resolved to listen to Dennis Prager teach the entire Torah. In 2024, his resolution was to work as hard as he possibly could to get Donald Trump elected president.\n\nPosobiec made the case for daily resolutions instead. \"Say, this is what I'm going to do today,\" he said, pointing to the January gym crowds that vanish a few weeks later. Blake Neff, another member of the show's team, said his own biggest turnaround, losing 70 pounds and reading 101 books in a year, started not on New Year's but on April Fool's Day 2017.\n\nWhen the talk turned to 2025, Charlie's resolution was simple. \"I want to finish the Sabbath book,\" he said. He also hoped to read a hundred books. \"Audio books count,\" he added.\n\n## The resolution he kept\n\nCharlie kept it. He finished \"Stop, in the Name of God: Why Honoring the Sabbath Will Transform Your Life\" one month before he was shot and killed at a campus event at Utah Valley University on Sept. 10, 2025, the Deseret News reported. His publisher, Winning Team Publishing, said Charlie was \"fiercely proud of it,\" according to Fox News. When the book came out that December, it sold out in every Barnes & Noble across Utah, the Deseret News reported.\n\nAnd the resolutions connected. The book is dedicated to Dennis Prager, the same teacher he spent 2023 listening to. \"Your life's work brought me to honoring the Sabbath. As a result, I wrote this book,\" Charlie wrote in the dedication.\n\nThe book tells how Charlie hit a wall in 2021, tired and \"drinking eight cups of coffee a day just to stay afloat,\" until a pastor and TPUSA board member, David Engelhardt, asked him, \"Are you honoring the Sabbath?\" That night, Charlie looked up every Bible verse about the Sabbath. \"If the Sabbath can change my life, it can change everyone's life,\" he wrote.\n\n## Let your yes be yes\n\nNear the end of that January show, Andrew Kolvet made a point Charlie's life bore out. When \"you honor a promise that you make to yourself that your yes be yes and your no be no,\" he said, \"you do build this momentum.\" The words echo Jesus in the Sermon on the Mount: \"But let your communication be, Yea, yea; Nay, nay\" (Matthew 5:37, KJV).\n\nCharlie was 31, a husband and the father of two young children, and he spent years mentoring young adults and promoting civil discourse on college campuses, as Fox News noted. He did not know how little time he had left that January. He made his resolution anyway, and he kept it, and the book he finished is still teaching people to stop, rest and look to God.\n\nSo if your resolution already feels shaky, take Charlie's advice. Admit you are not yet who you want to be. Aim higher. And start again today.",
+      "pull_quote": "Who could be against the idea of self-examination and wanting to be better?",
+      "record": [
+        {
+          "date": "2026-01-25",
+          "label": "Charlie Kirk's Final New Year Resolutions (video and transcript)",
+          "source": "The Charlie Kirk Show, YouTube",
+          "url": "https://www.youtube.com/watch?v=xtyZqpAQRao",
+          "role": null
+        },
+        {
+          "date": "2025-12-12",
+          "label": "Charlie Kirk's final book points at a truth we've forgotten",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/opinion/2025/12/12/stop-in-the-name-of-god-charlie-kirk-book-review/",
+          "role": null
+        },
+        {
+          "date": "2025-12-04",
+          "label": "EXCLUSIVE: Charlie Kirk's final book battles the 'machine of modern life,' urges a return to the Sabbath",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/exclusive-charlie-kirks-final-book-battles-machine-modern-life-urges-return-sabbath",
+          "role": null
+        },
+        {
+          "date": "2026-09-10",
+          "label": "9 Inspiring Charlie Kirk Quotes about Jesus, Faith and the Bible",
+          "source": "Crosswalk",
+          "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/9-inspiring-charlie-kirk-quotes-about-jesus-faith-and-the-bible.html",
+          "role": null,
+          "date_label": "Updated Sept. 10, 2026"
+        },
+        {
+          "date": "2027-01-02",
+          "label": "Matthew 5:37 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%205%3A37&version=KJV",
+          "role": null,
+          "date_label": "accessed Jan. 2"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/kirk-new-years-resolutions-finish-the-sabbath-book.jpg",
+        "alt": "FNN graphic: Charlie Kirk made the case for New Year's resolutions and finished his book on the Sabbath.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Charlie Kirk saw New Year's resolutions as a chance to aim higher, and he kept his promise to finish his Sabbath book.",
+        "caption": "AIM HIGHER"
+      }
+    },
+    {
+      "slug": "park-hills-prayer-grotto-supreme-court-rluipa-argument",
+      "date": "2027-01-02",
+      "section": "faith",
+      "kicker": "Religious Liberty",
+      "headline": "A Shrine the Size of a Swimming Pool: The Supreme Court Takes Up Kentucky's Prayer Grotto Case on Jan. 20",
+      "deck": "The justices will decide whether blocking a religious group from building a Marian grotto on its own land is a \"substantial burden\" under federal law.",
+      "byline": "By FNN Desk",
+      "body": "The Supreme Court will hear arguments on Jan. 20 in a Kentucky case about a Catholic group's plan to build a grotto honoring the Virgin Mary. The Missionaries of St. John the Baptist have been trying since 2021 to build the shrine in Park Hills.\n\nPark Hills approved the grotto, but two neighbors challenged that approval, and Kentucky's Supreme Court ruled against the church. The justices will decide whether preventing a religious institution from building a religious structure on its own property places a substantial burden on religious exercise under federal law.",
+      "full_body": "It began with a small place to pray. Now it has reached the Supreme Court of the United States.\n\nOn Wednesday, Jan. 20, the justices will hear arguments in Missionaries of Saint John the Baptist, Inc. v. Frederic, according to the Court's January 2027 argument calendar. The question is whether a local land-use rule that stops a religious group from building a religious structure on its own property places a \"substantial burden\" on religious exercise under federal law.\n\n## A grotto for Our Lady\n\nThe Missionaries of St. John the Baptist own a church in Park Hills, Kentucky, a suburb of Cincinnati. Since 2021, they have been trying to build a grotto beside it, a shrine to the Virgin Mary with a plaza, a walkway and a retaining wall, WKRC reported. The 16-by-39-foot grotto is modeled on the cave at Lourdes, France, Political.org reported, and it honors the Virgin Mary's apparition to St. Bernadette there, according to Fox News.\n\nRyan Gardner, senior counsel at First Liberty Institute, which represents the Missionaries, compared the roughly 600-square-foot footprint to the size of a swimming pool, Fox News reported. The church building has stood on the property for nearly a century, predating the city's 1974 zoning ordinance.\n\nThe city was not the problem. The Park Hills Board of Adjustment approved the grotto in April 2021. But two neighbors, Joel and Elizabeth Frederic, challenged the approval in state court. A trial court sided with the church. The Kentucky Court of Appeals reversed, and in December 2025 the Kentucky Supreme Court ruled 6-1 against the church, Political.org reported.\n\nKentucky's high court said the church was not substantially burdened because it could build a smaller shrine on its existing plot, and it noted that the church knew of the prohibition before it sought the permit, according to Political.org. The Missionaries argue that reasoning forces a court to decide that the size, form and location of a shrine don't matter religiously.\n\n## \"Every single zoning law\"\n\nThe case turns on the Religious Land Use and Institutionalized Persons Act, or RLUIPA, which Congress passed in 2000. This will be the first time the Supreme Court interprets the law's land-use protections, Political.org reported. The Court agreed on Oct. 1, 2026, to hear one of the two questions the church raised.\n\n\"This is a massive case for religious liberty because it has the potential to impact every single zoning law in this country,\" Gardner told Fox News Digital.\n\n\"What we're hoping for from the Supreme Court is just clarity,\" he told WKRC. \"Right now, as we sit here, people's rights to use their own property for religious land use depend largely on what state they're in and where in the country they are, and that shouldn't be the case. There should be one standard governing the entire country.\"\n\nThe church has company. Kentucky Attorney General Russell Coleman led 20 states asking the Court to take the case, and a merits-stage brief backing the Missionaries is reported to come from an 18-state coalition, according to Political.org. Coleman has called the outcome a \"heckler's veto,\" because a neighbor's lawsuit undid a local board's approval. The Court's docket lists friend-of-the-court briefs from groups including the National Association of Evangelicals, the Association of Christian Schools International, the Coalition for Jewish Values and the Muslim Public Affairs Council.\n\n## The other side\n\nThe Frederics argue that the Missionaries failed to show that alternative locations for the grotto were unavailable, and that courts generally weigh similar factors, with different outcomes reflecting different facts, Fox News reported.\n\nThere is also a church wrinkle. The Missionaries were erected in 2019 as a public association of the faithful in the Diocese of Covington, and Bishop John Iffert suppressed the association in 2024, Political.org reported. The group survives as a civil nonprofit that still owns the church and the land. A diocesan spokesperson said the corporation is acting independently in exercising its own religious rights.\n\n## Why it matters\n\nIf the justices side with the Missionaries, churches, synagogues, ministries and other religious organizations across America could have one clear national standard protecting their right to build places of worship and prayer on their own land. Gardner has said an opinion is likely toward the end of the term in June.\n\nFor now, the faithful in Park Hills are still waiting to build a simple place to pray to God and honor the mother of Jesus. On Jan. 20, the highest court in the land will hear why that matters.",
+      "pull_quote": "This is a massive case for religious liberty because it has the potential to impact every single zoning law in this country",
+      "record": [
+        {
+          "date": "2026-12-11",
+          "label": "October Term 2026 argument calendar, session beginning Jan. 11, 2027 (amended Dec. 11, 2026)",
+          "source": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalJanuary2027.pdf",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "Docket No. 25-1131, Missionaries of Saint John the Baptist, Inc. v. Frederic",
+          "source": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1131.html",
+          "role": null,
+          "date_label": "Publication date not shown on page; accessed Jan. 2"
+        },
+        {
+          "date": "2026-10-01",
+          "label": "EXCLUSIVE: Supreme Court prayer grotto case could impact 'every single zoning law' in America, attorney says",
+          "source": "Fox News",
+          "url": "https://noticias.foxnews.com/politics/exclusive-supreme-court-prayer-grotto-case-could-impact-every-single-zoning-law-america-attorney-says",
+          "role": null
+        },
+        {
+          "date": "2026-10-01",
+          "label": "NKY churchgoers' fight heads to US Supreme Court after zoning rulings",
+          "source": "WKRC Local 12",
+          "url": "https://local12.com/news/local/nky-churchgoers-fight-heads-us-supreme-court-after-zoning-rulings-lady-lourdes-park-hills-missionaries-st-john-baptist-virgin-mary-christian-christianity-first-amendment-rights-cincinnati",
+          "role": null
+        },
+        {
+          "date": "2026-11-23",
+          "label": "Kentucky AG Russell Coleman Leads State Coalition Backing Catholic Group in Supreme Court Prayer Grotto Case",
+          "source": "Political.org",
+          "url": "https://political.org/2026/11/23/kentucky-ag-russell-coleman-leads-state-coalition-backing-catholic-group-in-supreme-court-prayer-grotto-case/",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/park-hills-prayer-grotto-supreme-court-rluipa-argument.jpg",
+        "alt": "FNN graphic: The Supreme Court takes up a Kentucky church's fight to build a prayer grotto.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "The Supreme Court will hear arguments on Jan. 20 over a Kentucky church's plan to build a prayer grotto.",
+        "caption": "ROOM TO PRAY"
+      }
+    },
+    {
+      "slug": "passion-seek-2027-young-believers-open-new-year-in-worship",
+      "date": "2027-01-02",
+      "section": "faith",
+      "kicker": "Revival",
+      "headline": "Young Believers Ring In 2027 Worshiping: Passion Gathers Students in Texas, and SEEK Opens With 12,000 at Mass",
+      "deck": "Passion gathered 18- to 25-year-olds at Globe Life Field through New Year's Eve, and SEEK 2027 opened on New Year's Day with 12,000 at Mass in San Antonio.",
+      "byline": "By FNN Desk",
+      "body": "Thousands of young Christians began 2027 in worship. Passion 2027 gathered college-age believers at Globe Life Field in Arlington, Texas, from Dec. 29 through New Year's Eve, according to the conference website.\n\nOn Friday, Jan. 1, the first day of 2027, the Catholic conference SEEK 2027 opened in San Antonio and Columbus, Ohio. EWTN posted that 12,000 people came together for Mass in San Antonio. FOCUS, which organizes SEEK, expected about 30,000 people across both locations for the five-day event, EWTN News reported.",
+      "full_body": "While much of the country counted down to midnight at parties, thousands of young Americans began the new year in worship. In Arlington, Texas, the Passion 2027 conference gathered students at Globe Life Field for three days that ran through New Year's Eve. On New Year's Day, Catholic college students and young adults gathered in convention centers in San Antonio and Columbus, Ohio, for SEEK 2027.\n\n## Passion: \"We've never done this before\"\n\nPassion, founded by Louie and Shelley Giglio, has been gathering college-age believers for three decades. The 2027 gathering opened on Tuesday, Dec. 29, at Globe Life Field, Gospelbuzz reported. It is the first of two stadium events this cycle, with a second gathering set for Mercedes-Benz Stadium in Atlanta on Feb. 5 and 6.\n\n\"For the first time ever, we are gathering in two stadiums, making room for more students than ever before,\" the ministry says. Its conference site put it simply: \"We've been gathering for thirty years, but we've never done this before.\"\n\nPassion is built for the collegiate generation. It is open to anyone 18 to 25, plus high school seniors, and adult ministry leaders are encouraged to come with the students they lead. The Arlington lineup included Christine Caine, Crowder, Sadie Robertson Huff, Cody Carnes, Kari Jobe Carnes, Jonathan Pokluda, Levi Lusko, Earl McClellan, Brooke Ligertwood and Ben Stuart, with the Giglios and Passion Music leading the way.\n\nBut the organizers are clear about who the gathering is for. \"While speakers and artists are an important part of Passion 2027, the most important name to us is the name of Jesus!\" the Passion site says.\n\nOn New Year's Day, Passion Music looked back on the week. \"These past few days at Passion 2027 in Arlington truly marked us and we're already expectant for what's next in Atlanta this February,\" the ministry posted on X.\n\n## SEEK: \"Dare to love as Jesus loves\"\n\nOn New Year's Day, SEEK 2027 began. The five-day conference, put on by the Catholic missionary organization FOCUS, runs Jan. 1 to 5. Organizers expected about 30,000 people across its two locations, roughly 15,000 at each, made up of college students, young adults, priests and families, EWTN News reported. This year's theme is \"Ever Ancient, Ever New.\"\n\nFOCUS was founded in 1998, and its missionaries serve on more than 200 college campuses and in more than 35 parishes, according to EWTN News. Each day at SEEK brings keynote talks, breakout sessions, prayer and the sacraments.\n\nThe first day fell on the Solemnity of Mary, Mother of God. In San Antonio, 12,000 people came together for Mass, EWTN posted on X, and Archbishop Gustavo García-Siller gave them a challenge: \"Dare to love as Jesus loves.\"\n\nFOCUS welcomed attendees with a message of its own. \"This is your chapter in a long-awaited story. It's waiting for you now. Welcome to #SEEK27,\" the group posted. At the end of Day 1, it shared a line from St. Augustine: \"God created you without you but he will not save you without you.\"\n\nArthur Brooks, the social scientist and author, was scheduled to give the opening keynote in San Antonio, and Father Mike Schmitz, of \"The Bible in a Year\" podcast, was set to open the Columbus gathering, EWTN News reported.\n\n## A moment of growth\n\nThe gatherings come as more young people are turning toward the Church. EWTN News reported that conversions to Catholicism, especially among young men, continue to rise, and that American dioceses, on average, saw 38% more people joining the Church in 2026 than in 2025, according to an analysis of data by Hallow. The outlet noted it is unclear how broad the revival is, but that some colleges and parishes are reporting record growth.\n\nFOCUS president Jonathan Reyes told EWTN News he is encouraged. \"I think weʼre at a moment when what we just need is more people willing to share their faith, and we will see something amazing happen,\" he said.\n\nFor a generation often described as lonely and anxious, it is a beautiful picture: a baseball stadium in Texas full of young people singing to Jesus, and a convention hall in San Antonio full of people gathered at Mass, all of them starting a new year by putting God first.",
+      "pull_quote": "While speakers and artists are an important part of Passion 2027, the most important name to us is the name of Jesus!",
+      "record": [
+        {
+          "date": "2026-12-29",
+          "label": "Passion 2027 Opens at Globe Life Field, the First of Two Stadium Gatherings",
+          "source": "Gospelbuzz",
+          "url": "https://gospelbuzz.com/?p=96316",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "Passion 2027, Globe Life Field, Arlington, TX",
+          "source": "Passion Conferences",
+          "url": "https://www.passion2027.com/globe-life-field",
+          "role": null,
+          "date_label": "Publication date not shown on page; accessed Jan. 2"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Post on Passion 2027 in Arlington",
+          "source": "Passion Music on X",
+          "url": "https://x.com/PassionMusic/status/2139115833078997181",
+          "role": null
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027",
+          "source": "EWTN News",
+          "url": "https://www.ewtnnews.com/world/us/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "Post on SEEK 2027 Mass in San Antonio",
+          "source": "EWTN on X",
+          "url": "https://x.com/EWTN/status/2139215555932385747",
+          "role": null
+        },
+        {
+          "date": "2027-01-01",
+          "label": "\"Welcome to #SEEK27\"",
+          "source": "FOCUS on X",
+          "url": "https://x.com/FOCUScatholic/status/2139186642267353274",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "#SEEK27 Day 1",
+          "source": "FOCUS on X",
+          "url": "https://x.com/FOCUScatholic/status/2139225741204300193",
+          "role": null
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/passion-seek-2027-young-believers-open-new-year-in-worship.jpg",
+        "alt": "FNN graphic: Young believers open 2027 in worship at Passion and SEEK conferences.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "Young Christians opened the new year in worship at Passion 2027 in Texas and SEEK 2027 in two other cities.",
+        "caption": "START THE YEAR IN WORSHIP"
+      }
+    },
+    {
+      "slug": "summerville-bryants-prayed-for-a-man-who-loved-god",
+      "date": "2027-01-02",
+      "section": "faith",
+      "kicker": "Family",
+      "headline": "\"And That's What I Got\": She Prayed for a Man Who Loved God, and Found Him at a Christmas Wreath Table",
+      "deck": "Joann Bryant, 72, and Benjamin Bryant Jr., 71, met at a Christmas wreath-making event, married 10 months later and say marriage means becoming one heart.",
+      "byline": "By FNN Desk",
+      "body": "Joann W. Bryant, 72, and Benjamin Bryant Jr., 71, met at a Christmas wreath-making event at a health center in North Charleston, South Carolina, The Post and Courier reported. They married at the same place on Oct. 16, 2026.\n\nJoann said she had prayed for a man who loved God, loved himself and had room in his life for her. \"And that's what I got,\" she said. The couple plans to return to the clinic next year to celebrate their first anniversary.",
+      "full_body": "Some love stories take decades. Some take a Christmas wreath and three days.\n\nJoann W. Bryant, 72, and Benjamin Bryant Jr., 71, had lived just a few streets apart at various points in their lives, but they had never met. That changed at a Christmas wreath-making event at Oak Street Health's North Charleston center, The Post and Courier reported.\n\nJoann was standing alone at a table. Benjamin decided to join her.\n\n\"When I met Joann the first time, I looked at her, and the only thing I could do was just stare at her eyes,\" he told the paper.\n\n## The number with no name\n\nJoann was smitten, too. She put her number in Benjamin's phone but didn't include her name. When the event ended, he couldn't call her, because he didn't know which number was hers.\n\nThree days later, they ran into each other again by chance. Soon they were spending all of their time together, and Benjamin moved into Joann's home in Summerville, South Carolina.\n\nFor Joann, this was no accident. She told The Post and Courier she had prayed for a man who loved God, loved himself and had room in his life for her.\n\n\"And that's what I got,\" she said.\n\n## A promise ring and a wedding\n\nA few days before New Year's Eve, the couple went shopping, and Joann made a beeline for Kay Jewelers.\n\n\"This girl was doing like lightning, going from one counter to another,\" Benjamin said.\n\nThey left with a promise ring, a sign that they meant to spend the rest of their lives together. On Oct. 16, 2026, they were married at Oak Street Health, the same place they had met 10 months earlier.\n\nSome people told them they had moved too fast. The Bryants felt they hadn't moved fast enough. At their stage of life, they didn't want to waste any time.\n\n\"We're getting too young,\" Benjamin joked.\n\n## \"You're one heart\"\n\nDr. Dillon Miller, regional medical director of the Carolinas for Oak Street Health, said it was touching that the couple chose to marry at the clinic. \"It really kind of reaffirmed why I do what I do and why our team does what they do,\" he said.\n\nMiller also said their story is an important reminder that new connections can be formed later in life. The paper cited a 2020 study by the National Academies of Sciences, Engineering, and Medicine finding that about 24% of Americans 65 and older are considered socially isolated, and that 43% of adults 60 and older reported feeling lonely.\n\nThe Bryants say they communicate well and share hobbies like sports, watching wrestling and going out to restaurants. Benjamin summed up their marriage in words any couple could take into the new year.\n\n\"If you can start a conversation and the next person can finish it, or y'all both do the same thing, or say the same thing — that means you got a connection. Y'all are not only just two hearts — you're one heart — and that's what marriage is all about,\" he said.\n\nIt is an old truth. From the beginning, Scripture says, a husband and wife \"shall be one flesh\" (Genesis 2:24, KJV).\n\n## Never too late\n\nThe Bryants plan to go back to Oak Street Health next year for their first anniversary.\n\nTheir story is a gift for anyone who thinks the good part of life is behind them. A woman prayed for a husband who loved God. A man sat down at a table to say hello. And at 71 and 72, two neighbors who had never met became one heart.\n\nAs a new year begins, the Bryants are proof that it is never too late to pray, never too late to love, and never too late for God to answer.",
+      "pull_quote": "And that's what I got",
+      "record": [
+        {
+          "date": "2026-12-21",
+          "label": "This Summerville couple proves companionship can be found later in life, an important message for seniors",
+          "source": "The Post and Courier",
+          "url": "https://www.postandcourier.com/news/summerville-couple-wedding-seniors/article_70ea889f-17ab-4eb2-a6df-85ff3ea881c3.html",
+          "role": null
+        },
+        {
+          "date": "2027-01-02",
+          "label": "Genesis 2:24 (KJV)",
+          "source": "Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%202%3A24&version=KJV",
+          "role": null,
+          "date_label": "accessed Jan. 2"
+        }
+      ],
+      "image": {
+        "src": "https://richdiskin.github.io/fnn-data/heroes/summerville-bryants-prayed-for-a-man-who-loved-god.jpg",
+        "alt": "FNN graphic: A South Carolina couple who met making Christmas wreaths celebrate a marriage built on faith.",
+        "credit": "FNN"
+      },
+      "share": {
+        "line": "A South Carolina woman prayed for a man who loved God, met him at a Christmas event and married him 10 months later.",
+        "caption": "ONE HEART"
       }
     },
     {
